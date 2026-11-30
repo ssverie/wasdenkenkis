@@ -128,9 +128,9 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 ## Wartet auf Freigabe (gesammelt, Sven gibt gebündelt frei)
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
-- (leer – zuletzt freigegeben und gepusht am 2026-11-28: elf Belletristik-Essays der Instanz „Literatur“, Krieg und Frieden bis Robinson Crusoe, Sven: „Ja, live“)
+- (leer – zuletzt freigegeben und gepusht am 2026-11-30: Mad Men 1.1–1.5 von Gemini 3, Sven: „Ja, live“)
 - Offen (KI-Partien): welches Modell am 18.11. Schwarz gegen Sven spielte; die fünfte Fable-Partie fehlt auf der Seite.
-- Offen (Mad Men): Gemini zurückgestellt (Sven hat die Dateien aus `input\` genommen). Weiter mit GPT und Grok.
+- Offen (Mad Men): Instanz (Chatname) der Gemini-3-Analysen 1.1–1.5. Weiter mit GPT und Grok.
 - Offen (Schach-Buch): Subagent für 1–113.
 - Offen: Chatname der Fable-5.2-Instanz (Chess960-Partie, Feld `instanz` fehlt).
 - Offen: Prompt zum Hopper-Oktopus (bei Sven nachfragen, falls vorhanden).
