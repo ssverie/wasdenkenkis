@@ -15,7 +15,7 @@ Kurzfassung seit 2026-11-11 (Sven: „musst du es mal wieder refaktorieren?“ �
 - **Bei jedem Podcast- oder Film-Link zuerst `input\` prüfen** (2026-10-31 bei Hinton übersehen).
 - Kanäle: nur anlegen, wenn Sven es sagt. Gibt es den Kanal einer neuen Folge schon unter Kanäle, bekommt er einen Unterlink „Folge mit … auf dieser Seite“; Gäste mit eigenem Kanal nur nach Rückfrage.
 - IMDb verbietet automatisches Auslesen: Werte nur einzeln auf Svens Ansage im Browserfenster lesen, kein Sammellauf (Sven: „das ist ok, wir machen ja nur ein paar“). Cookie-Banner ablehnen.
-- Mad Men: Mein Vergleich Claude/GPT bleibt vorerst offline (Sven, 2026-11-08: „lass es erstmal“). Gemini seit 2026-11-30 mit 1.1–1.5 (Gemini 3); weiter mit GPT und Grok.
+- Mad Men: Mein Vergleich Claude/GPT bleibt vorerst offline (Sven, 2026-11-08: „lass es erstmal“). Gemini 3 mit Staffel 1 komplett (seit 2026-12-04); weiter mit GPT und Grok.
 - Keine offiziellen Plakate, keine geschützten Figuren als Bild (Kermit-Fall, CLAUDE.md).
 
 ## Filme
@@ -53,7 +53,7 @@ Kurzfassung seit 2026-11-11 (Sven: „musst du es mal wieder refaktorieren?“ �
 
 ## Stand (2026-11-11)
 
-- **Mad Men:** Claude alle 92 Folgen + Gesamteinschätzung (Instanz „21.10.2026 - 22:08 - Mad Men episode summaries“, Schnitt 8,62, dreimal 10). **GPT-6 alle 92** (Instanz „22.10.2026 - 21:05 - Filmserien“, Wertungen steigen von 8,8 auf bis zu 10). **Grok 4.5** Staffel 1 und 2 komplett (ohne Instanz, Schnitt je 8,5; Staffel 2 seit 2026-12-04), Staffel 3 komplett (Schnitt 8,4). **Gemini 3** 1.1–1.5 (seit 2026-11-30, Instanz offen; Titel deutsch mit Originaltitel, Angabenzeile Regie/Drehbuch/Erstausstrahlung als `description`, Wortlaut sonst unverändert).
+- **Mad Men:** Claude alle 92 Folgen + Gesamteinschätzung (Instanz „21.10.2026 - 22:08 - Mad Men episode summaries“, Schnitt 8,62, dreimal 10). **GPT-6 alle 92** (Instanz „22.10.2026 - 21:05 - Filmserien“, Wertungen steigen von 8,8 auf bis zu 10). **Grok 4.5** Staffel 1 und 2 komplett (ohne Instanz, Schnitt je 8,5; Staffel 2 seit 2026-12-04), Staffel 3 komplett (Schnitt 8,4). **Gemini 3** Staffel 1 komplett (1.1–1.5 seit 2026-11-30, 1.6–1.13 seit 2026-12-04, Schnitt 9,07, Instanz offen; deutsche Titel meist selbst übersetzt und falsch – Anmerkungen; Titel deutsch mit Originaltitel, Angabenzeile Regie/Drehbuch/Erstausstrahlung als `description`, Wortlaut sonst unverändert).
 - **Gomorra:** Claude Opus 5.5 als Hauptbesprechung, Staffel 1 komplett (Schnitt 8,75) und 2.01–2.07 (seit 2026-12-04, Instanz „27.11.2026 - 23:17 - Gomorrha“; Titel „Gomorrha – 1.0N „…"“ wortgleich, „Deutscher Titel: …“ als `description`).
 - **The Sopranos:** GPT-6 Staffel 1 (seit 2026-11-23) und Staffel 2 (seit 2026-11-26), Zweitstimmen ohne Claude-Hauptbesprechung. `serie-einlesen.pl` holt Folgentitel ersatzweise aus den Seriendaten, nimmt Untertitel auch ohne Sternchen, Kopfzeilen mit führender Null („2.01“) und behandelt Angabezeilen der Instanz („Staffel 2 · Folge 5“, „Erstausstrahlung: …“) als Kopf.
 - **Serien mit Raster:** Mad Men, The Sopranos, Black Mirror (34 mit Bandersnatch als 4.7), Breaking Bad, Better Call Saul, Game of Thrones (73, ein Special fehlt), The Wire, Gomorra, Chernobyl, The Last Dance, Mr Inbetween. Ohne Raster: Band of Brothers, Sherlock, Dekalog, Narcos, Narcos: Mexico, Six Feet Under, Rectify. Serienliste 18.
