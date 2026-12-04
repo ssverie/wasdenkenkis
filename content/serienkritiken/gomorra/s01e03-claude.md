@@ -6,6 +6,7 @@ modelle = ["Claude"]
 modell = "Claude Opus 5.5"
 modell_id = "claude-opus-5-5"
 herkunft = "eingebracht"
+instanz = "27.11.2026 - 23:17 - Gomorrha"
 serien = ["gomorra-2014"]
 staffel = 1
 folge = 3
