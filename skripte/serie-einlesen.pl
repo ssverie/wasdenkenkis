@@ -92,7 +92,8 @@ for my $f (@ARGV) {
     my $art = (grep { /^# / } @z[0 .. ($#z < 6 ? $#z : 6)]) ? 'md' : 'klar';
 
     # Kopf
-    while (@z && ($z[0] =~ /^\s*$/ || $z[0] =~ /^(\[\d+\] )?$M\S*\s*$/)) { push @kopf, shift @z }
+    # auch eine Zeile nur mit der Nachrichtennummer „[23]“ (Sopranos 3.05, 2026-12-05)
+    while (@z && ($z[0] =~ /^\s*$/ || $z[0] =~ /^(\[\d+\] )?$M\S*\s*$/ || $z[0] =~ /^\[\d+\]\s*$/)) { push @kopf, shift @z }
     if ($art eq 'md') {
         my $h1;   # Untertitel auch ohne Sternchen direkt nach der „# “-Zeile (Sopranos 1.4, 2026-11-23)
         while (@z && ($z[0] =~ /^\s*$/ || $z[0] =~ /^# / || $z[0] =~ /^\*[^*].*\*$/
@@ -110,7 +111,8 @@ for my $f (@ARGV) {
         die "$f: Kopfzeile „… $st.$fo: …“ erwartet, gefunden „$k“\n" unless $k =~ /\b$st\.0?$fo\b/;   # „2.01“ (Sopranos 2, 2026-11-26)
         $untertitel = shift @z; push @kopf, $untertitel;
         # Leerzeilen und Angabezeilen der Instanz („Staffel 2 · Folge 5“, „Erstausstrahlung: …“) gehören zum Kopf (Sopranos 2)
-        while (@z && ($z[0] =~ /^\s*$/ || $z[0] =~ /^(Staffel \d+ · Folge \d+|Erstausstrahlung: .+)$/)) {
+        # seit Sopranos 3.05 (2026-12-05) auch kombiniert: „Staffel 3, Folge 5 · Erstausstrahlung: …“ / „Staffel 3 · Folge 6 · Erstausstrahlung: …“
+        while (@z && ($z[0] =~ /^\s*$/ || $z[0] =~ /^(Staffel \d+(?:,| ·) Folge \d+(?: · Erstausstrahlung: .+)?|Erstausstrahlung: .+)$/)) {
             push @meldung, "Kopfzeile entfernt: $z[0]" if $z[0] =~ /\S/;
             push @kopf, shift @z;
         }
@@ -123,8 +125,10 @@ for my $f (@ARGV) {
     for my $l (@z) {
         if ($byline_gesehen) { push @entfernt, $l if $l =~ /\S/; next; }
         if ($l =~ /^\s*(---|\*\*\*|___)\s*$/) { push @entfernt, $l; $vorher_text = 0; next; }
+        # „Als Nächstes: …“ auch ohne Byline davor (Sopranos 3.07 ff., 2026-12-05: Byline fehlt, danach Quellen-Block, der bleibt)
+        if ($l =~ /^Als Nächstes: /) { push @entfernt, $l; $vorher_text = 0; next; }
         if ($l =~ /^$M\S* · /) { push @koerper, '' if @koerper && $koerper[-1] ne ''; push @koerper, $l; $byline_gesehen = 1; next; }
-        if ($l =~ /^(?:\*\*)?(Persönliche Bewertung: ([\d,]+) \/ 10\.?)(?:\*\*)?\s*$/) {
+        if ($l =~ /^(?:\*\*)?((?:Meine p|P)ersönliche Bewertung: ([\d,]+) \/ 10\.?)(?:\*\*)?\s*$/) {   # „Meine …“ seit Sopranos 3.09
             ($wertung = $2) =~ tr/,/./;
             push @koerper, '' if @koerper && $koerper[-1] ne '';
             push @koerper, "## $1", ''; $vorher_text = 0; next;
