@@ -59,6 +59,8 @@ Rosario war bisher eine Figur im Hintergrund. In Staffel 1 hat er für Ciro Brun
 
 Rosario ist eifersüchtig. Ciro wendet sich 'o Principe zu, und Rosario fühlt sich ersetzt. Seine Warnung, dass 'o Principe die Allianz betrügt, mag sachlich sein, aber sie ist auch persönlich. Der Zwerg hat Angst, dass der Prinz seinen Platz an Ciros Seite einnimmt.
 
+Dazu gehört ein sprachliches Detail, das man in deutschen Untertiteln leicht falsch versteht. Ciro und Rosario sind keine leiblichen Brüder, aber Ciro nennt ihn so. Im Neapolitanischen ist „frate'" oder „fratemo", mein Bruder, die übliche Anrede für einen sehr engen Freund. Die Serie betont diese Brüderlichkeit zwischen den beiden in der zweiten Staffel immer wieder. Mit diesem Wissen bekommt Rosarios Eifersucht ein anderes Gewicht: Es ist nicht bloßer Neid auf einen Konkurrenten, sondern die Angst, seinen Bruder zu verlieren. Und umso schwerer wiegt es, dass Ciro ihn verprügeln und verstoßen lässt.
+
 Und dann wird ihm etwas angehängt, das er vermutlich nicht getan hat. Er wird verprügelt, aus der Allianz geworfen, verliert seinen Platz. Das ist eine bittere Demütigung für einen Mann, der für Ciro so viel getan hat. Und Ciro lässt es zu.
 
 Rosarios öffentliche Entschuldigung bei 'o Principe ist eine der stärksten Szenen der Folge. Ein Mann entschuldigt sich für etwas, das er nicht getan hat, vor dem Mann, den er hasst, um wieder aufgenommen zu werden. Und dann rächt er sich sofort an dem, der seinen Platz bekommen hatte. Das Muster kenne ich aus Staffel 1: Demütigung führt zu Gewalt. Pietro hat Ciro in 1.2 gedemütigt, und Ciro hat ihn verraten. Conte hat 'o Mulatto in 2.3 gedemütigt, und 'o Mulatto hat ihn getötet. Jetzt wird Rosario gedemütigt. Ich bin gespannt, was daraus wird.
