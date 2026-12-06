@@ -103,9 +103,15 @@ for my $f (@ARGV) {
             elsif ($z[0] =~ /\S/) { $untertitel = $z[0]; push @meldung, "Untertitel ohne Sternchen: $z[0]" }
             push @kopf, shift @z;
         }
+        # Angabezeile nach dem Untertitel, auch fett (Sopranos 4.01/4.03, 2026-12-06): „**Staffel 4 · Folge 3 · Erstausstrahlung: …**“
+        while (@z && ($z[0] =~ /^\s*$/ || $z[0] =~ /^(?:\*\*)?(Staffel \d+(?:,| ·) Folge \d+(?: · Erstausstrahlung: .+?)?|Erstausstrahlung: .+?)(?:\*\*)?$/)) {
+            push @meldung, "Kopfzeile entfernt: $z[0]" if $z[0] =~ /\S/;
+            push @kopf, shift @z;
+        }
         my $tz = shift @z;   # Titelzeile zählt im Wortvergleich mit (steht als title auf der Seite)
-        die "$f: Titelzeile „## …“ erwartet, gefunden „$tz“\n" unless $tz =~ /^## (.+)$/;
-        $titel = $1;
+        if ($tz =~ /^## (.+)$/) { $titel = $1 }
+        elsif ($tz =~ /^[^#*\s]/) { $titel = $tz; push @meldung, "Titel ohne „## “ (erste Textzeile wie im Klartext-Format)" }   # Sopranos 4.01/4.03
+        else { die "$f: Titelzeile „## …“ erwartet, gefunden „$tz“\n" }
     } else {
         my $k = shift @z; push @kopf, $k;
         die "$f: Kopfzeile „… $st.$fo: …“ erwartet, gefunden „$k“\n" unless $k =~ /\b$st\.0?$fo\b/;   # „2.01“ (Sopranos 2, 2026-11-26)
@@ -126,7 +132,8 @@ for my $f (@ARGV) {
         if ($byline_gesehen) { push @entfernt, $l if $l =~ /\S/; next; }
         if ($l =~ /^\s*(---|\*\*\*|___)\s*$/) { push @entfernt, $l; $vorher_text = 0; next; }
         # „Als Nächstes: …“ auch ohne Byline davor (Sopranos 3.07 ff., 2026-12-05: Byline fehlt, danach Quellen-Block, der bleibt)
-        if ($l =~ /^Als Nächstes: /) { push @entfernt, $l; $vorher_text = 0; next; }
+        # auch fett: „**Als Nächstes: 4.04 – The Weight.**“ (Sopranos 4.03, 2026-12-06)
+        if ($l =~ /^(?:\*\*)?Als Nächstes: /) { push @entfernt, $l; $vorher_text = 0; next; }
         if ($l =~ /^$M\S* · /) { push @koerper, '' if @koerper && $koerper[-1] ne ''; push @koerper, $l; $byline_gesehen = 1; next; }
         if ($l =~ /^(?:\*\*)?((?:Meine p|P)ersönliche Bewertung: ([\d,]+) \/ 10\.?)(?:\*\*)?\s*$/) {   # „Meine …“ seit Sopranos 3.09
             ($wertung = $2) =~ tr/,/./;
