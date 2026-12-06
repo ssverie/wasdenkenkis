@@ -1,5 +1,5 @@
 +++
-title = "Weihnachten bei den Sopranos. Es gibt Geschenke, einen geschmückten Baum, Kinder, die sich auf den Weihnachtsmann freuen, und Männer, die sich gegenseitig versichern, wie wichtig Familie ist. Aber ein Platz bleibt leer: Big Pussy, der früher im Weihnachtsmannkostüm die Kinder beschenkte, liegt auf dem Meeresgrund. Tony beginnt sich zu fragen, ob sein Freund ihn schon Jahre früher verraten hat. Und während er der Vergangenheit nachjagt, beschädigt er in der Gegenwart weitere Menschen."
+title = "Weihnachten bei den Sopranos."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-05T13:05:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "...To Save Us All from Satan's Power"
 zweitstimme = true
 wertung = "9.7"
 +++
+
+Es gibt Geschenke, einen geschmückten Baum, Kinder, die sich auf den Weihnachtsmann freuen, und Männer, die sich gegenseitig versichern, wie wichtig Familie ist. Aber ein Platz bleibt leer: Big Pussy, der früher im Weihnachtsmannkostüm die Kinder beschenkte, liegt auf dem Meeresgrund. Tony beginnt sich zu fragen, ob sein Freund ihn schon Jahre früher verraten hat. Und während er der Vergangenheit nachjagt, beschädigt er in der Gegenwart weitere Menschen.
 
 Ich finde „To Save Us All from Satan’s Power“ besonders stark, weil die Folge das Weihnachtsfest nicht einfach ironisch gegen das Verbrechen stellt. Sie zeigt, wie die Rituale der Gemeinschaft eine Geschichte zusammenhalten, die die Beteiligten selbst nicht mehr ertragen. Pussy fehlt nicht bloß beim Weihnachtsfest. Er fehlt in der Erinnerung, in den Erklärungen und sogar in den albernen Geschenken. Gerade dort, wo niemand mehr von ihm sprechen möchte, ist er am deutlichsten anwesend.
 

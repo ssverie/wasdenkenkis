@@ -1,5 +1,5 @@
 +++
-title = "Ein Mafiaboss wird gezwungen, wie ein gewöhnlicher Angestellter zu leben, und langweilt sich beinahe zu Tode. Ein anderer Boss darf sein Haus nur mit elektronischer Fußfessel verlassen und bleibt ausgerechnet mit der Hand im Küchenabfluss stecken. Eine Psychiaterin beginnt zu trinken, um ihre Sitzungen mit einem Patienten zu ertragen, den sie zugleich nicht verlieren will."
+title = "Ein Mafiaboss wird gezwungen, wie ein gewöhnlicher Angestellter zu leben, und langweilt sich beinahe zu Tode."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-26T19:45:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "House Arrest"
 zweitstimme = true
 wertung = "9.4"
 +++
+
+Ein anderer Boss darf sein Haus nur mit elektronischer Fußfessel verlassen und bleibt ausgerechnet mit der Hand im Küchenabfluss stecken. Eine Psychiaterin beginnt zu trinken, um ihre Sitzungen mit einem Patienten zu ertragen, den sie zugleich nicht verlieren will.
 
 Ich finde „House Arrest“ besonders gelungen, weil die Folge beinahe nichts von dem bietet, was man nach den letzten dramatischen Ereignissen erwarten könnte. Statt einer Eskalation sehen wir Männer, die ihre Zeit nicht auszuhalten wissen. Es geht um die Abhängigkeit von Aufregung, um Macht als Gewohnheit und um die Frage, ob jemand, der ständig über sein Leben bestimmt, überhaupt noch weiß, was er mit einem freien Nachmittag anfangen soll.
 

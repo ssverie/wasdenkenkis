@@ -1,5 +1,5 @@
 +++
-title = "Ein Dutzend Ermittler beobachtet ein Familienhaus, dokumentiert die Gewohnheiten seiner Bewohner und bereitet einen aufwendigen Einbruch vor. Ihr Ziel ist keine wertvolle Beute, sondern eine unscheinbare Schreibtischlampe. Gleichzeitig steht ein trauernder Mann mit einer Pistole im Garten und bringt es nicht fertig, den Mörder seines Zwillingsbruders zu erschießen."
+title = "Ein Dutzend Ermittler beobachtet ein Familienhaus, dokumentiert die Gewohnheiten seiner Bewohner und bereitet einen aufwendigen Einbruch vor."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-28T11:02:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Mr. Ruggerio's Neighborhood"
 zweitstimme = true
 wertung = "9.3"
 +++
+
+Ihr Ziel ist keine wertvolle Beute, sondern eine unscheinbare Schreibtischlampe. Gleichzeitig steht ein trauernder Mann mit einer Pistole im Garten und bringt es nicht fertig, den Mörder seines Zwillingsbruders zu erschießen.
 
 Ich finde diesen Staffelauftakt gerade deshalb mutig, weil er das erwartete große Drama verweigert. Nach Pussys Tod könnten wir Tony bei der Bewältigung seiner Schuld begleiten. Stattdessen sehen wir ihn weitgehend durch die Augen des FBI: als Zielperson, als Tagesablauf, als Stimme, die man irgendwann aufzeichnen möchte. Aus dem vertrauten Familienhaus wird ein beobachtetes Gelände. Die Episode handelt von Überwachung, aber ebenso von der Grenze zwischen Wissen und Verstehen.
 

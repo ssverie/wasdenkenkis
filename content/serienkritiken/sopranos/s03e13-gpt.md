@@ -1,5 +1,5 @@
 +++
-title = "Ein junger Mann wird von einem Killer erschossen, den er kennt. Ein anderer soll durch eine Militärschule lernen, was Verantwortung bedeutet, und bricht beim Anziehen der Uniform zusammen. Bei einer Beerdigung reden Menschen über Familie, die für den Tod des Verstorbenen mitverantwortlich sind. Am Ende singt Junior ein italienisches Liebeslied, und beinahe alle lassen sich von der Schönheit seiner Stimme trösten."
+title = "Ein junger Mann wird von einem Killer erschossen, den er kennt."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-05T13:15:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Army of One"
 zweitstimme = true
 wertung = "9.8"
 +++
+
+Ein anderer soll durch eine Militärschule lernen, was Verantwortung bedeutet, und bricht beim Anziehen der Uniform zusammen. Bei einer Beerdigung reden Menschen über Familie, die für den Tod des Verstorbenen mitverantwortlich sind. Am Ende singt Junior ein italienisches Liebeslied, und beinahe alle lassen sich von der Schönheit seiner Stimme trösten.
 
 Ich halte „Army of One“ für ein stilles, vernichtendes Staffelfinale. Es versucht nicht, „Pine Barrens“ an Komik oder „Amour Fou“ an Spannung zu übertreffen. Stattdessen fragt es, was aus den jungen Männern wird, die in der Welt der Sopranos aufwachsen. Jackie Jr. ist bereits verloren. A.J. könnte auf einen anderen Weg geraten, doch seine Eltern besitzen kaum ein gemeinsames Verständnis davon, wie sie ihm helfen sollen. Und Tony muss erkennen, dass ein Kind nicht dadurch stärker wird, dass man ihm die Härte der eigenen Welt aufzwingt.
 

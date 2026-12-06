@@ -1,5 +1,5 @@
 +++
-title = "Ein schwer kranker Mann vertraut seinem Chirurgen vor allem deshalb, weil er einen berühmten Namen trägt. Eine Frau sucht bei einem Psychiater Trost und bekommt stattdessen die unmissverständliche Aufforderung, ihren Mann zu verlassen. Und ein junger Gangster wird nach seiner feierlichen Aufnahme in die Mafia behandelt, als habe er damit jedes Recht auf Privatleben verloren."
+title = "Ein schwer kranker Mann vertraut seinem Chirurgen vor allem deshalb, weil er einen berühmten Namen trägt."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-05T11:59:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Second Opinion"
 zweitstimme = true
 wertung = "9.9"
 +++
+
+Eine Frau sucht bei einem Psychiater Trost und bekommt stattdessen die unmissverständliche Aufforderung, ihren Mann zu verlassen. Und ein junger Gangster wird nach seiner feierlichen Aufnahme in die Mafia behandelt, als habe er damit jedes Recht auf Privatleben verloren.
 
 Ich halte „Second Opinion“ für eine der gedanklich stärksten Episoden der dritten Staffel. Ihr gemeinsames Thema ist nicht einfach die Suche nach Rat. Es ist die Frage, was Menschen tun, wenn eine Antwort ihr Selbstbild bedroht. Junior will Sicherheit, Carmela Entlastung, Christopher Respekt. Alle drei bekommen etwas anderes als erhofft.
 

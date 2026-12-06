@@ -1,5 +1,5 @@
 +++
-title = "Ein junger Gangster wird für eine Arbeit bezahlt, zu der er nicht erscheinen muss. Eine Studentin erklärt, sie müsse ihr Leben neu ordnen, und verbringt den Sommer am Pool ihrer Eltern. Eine Frau vertraut ihrer neuen Freundin ein intimes Geheimnis an, ohne zu wissen, dass die Freundin für das FBI arbeitet. Und am Ende einer Familienauseinandersetzung bleibt ein Seufzer zurück, der mehr sagt als die Argumente aller Beteiligten."
+title = "Ein junger Gangster wird für eine Arbeit bezahlt, zu der er nicht erscheinen muss."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-05T16:29:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "No Show"
 zweitstimme = true
 wertung = "9.8"
 +++
+
+Eine Studentin erklärt, sie müsse ihr Leben neu ordnen, und verbringt den Sommer am Pool ihrer Eltern. Eine Frau vertraut ihrer neuen Freundin ein intimes Geheimnis an, ohne zu wissen, dass die Freundin für das FBI arbeitet. Und am Ende einer Familienauseinandersetzung bleibt ein Seufzer zurück, der mehr sagt als die Argumente aller Beteiligten.
 
 Ich halte „No Show“ für eine außergewöhnlich dichte Episode. Sie handelt von Abwesenheit: von Menschen, die auf dem Papier arbeiten, aber nicht auftauchen; von einer Tochter, die vor ihren eigenen Fragen nach Europa fliehen möchte; und von einer Freundin, deren wirkliche Person hinter einer sorgfältig gespielten Rolle verschwindet. Die größte Abwesenheit ist jedoch die Ehrlichkeit. Fast alle Figuren reden viel. Kaum eine sagt vollständig, was sie weiß.
 

@@ -1,5 +1,5 @@
 +++
-title = "Ein junger Gangster entdeckt, dass er schauspielern kann, und erschrickt, als plötzlich echte Gefühle auftauchen. Ein anderer Mann schlägt Menschen zusammen, ohne dabei die geringste innere Bewegung erkennen zu lassen. Eine Psychiaterin versucht, einen gefährlichen Patienten loszuwerden, und merkt, dass sie ihn vielleicht zurückhaben möchte. Und ein Mafiaboss erfährt, dass seine Panikattacken möglicherweise schon seinen Vater geplagt haben."
+title = "Ein junger Gangster entdeckt, dass er schauspielern kann, und erschrickt, als plötzlich echte Gefühle auftauchen."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-23T20:25:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Big Girls Don't Cry"
 zweitstimme = true
 wertung = "9.5"
 +++
+
+Ein anderer Mann schlägt Menschen zusammen, ohne dabei die geringste innere Bewegung erkennen zu lassen. Eine Psychiaterin versucht, einen gefährlichen Patienten loszuwerden, und merkt, dass sie ihn vielleicht zurückhaben möchte. Und ein Mafiaboss erfährt, dass seine Panikattacken möglicherweise schon seinen Vater geplagt haben.
 
 Ich finde „Big Girls Don't Cry“ ausgesprochen interessant, weil sie eine ungewöhnliche Frage stellt: Was geschieht mit Menschen, die Gefühle besitzen, aber nicht gelernt haben, sie zuzulassen? Die Episode antwortet darauf mit Gewalt, Tränen, peinlicher Selbsterkenntnis und einem bemerkenswerten Gespräch zwischen Tony und Melfi. Sie zeigt außerdem, wie gefährlich eine Welt ist, in der körperliche Härte als erwachsen gilt, während seelische Verletzlichkeit als Schwäche betrachtet wird.
 

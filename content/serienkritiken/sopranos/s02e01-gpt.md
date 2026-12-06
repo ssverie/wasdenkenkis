@@ -1,5 +1,5 @@
 +++
-title = "Tony Soprano hat den Krieg gegen seinen Onkel überlebt, seine Feinde weitgehend beseitigt und die Kontrolle über sein Geschäft gewonnen. Eigentlich müsste es ihm besser gehen. Stattdessen verliert er das Bewusstsein am Steuer, sein bester Freund kehrt mit einer zweifelhaften Geschichte zurück, seine Schwester taucht auf, und die einzige Frau, mit der er einigermaßen offen reden konnte, will ihn nicht mehr sehen."
+title = "Tony Soprano hat den Krieg gegen seinen Onkel überlebt, seine Feinde weitgehend beseitigt und die Kontrolle über sein Geschäft gewonnen."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-23T14:48:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Guy Walks into a Psychiatrist's Office..."
 zweitstimme = true
 wertung = "9.3"
 +++
+
+Eigentlich müsste es ihm besser gehen. Stattdessen verliert er das Bewusstsein am Steuer, sein bester Freund kehrt mit einer zweifelhaften Geschichte zurück, seine Schwester taucht auf, und die einzige Frau, mit der er einigermaßen offen reden konnte, will ihn nicht mehr sehen.
 
 Ich finde diesen Staffelauftakt bemerkenswert, weil er den vermeintlichen Sieg des vorigen Finales nicht feiert. Er zeigt, was danach kommt: kein neues Leben, sondern die Fortsetzung des alten mit anderen Gesichtern. Die erste Staffel fragte, ob Tony seiner Familie trauen kann. Die zweite beginnt mit der unangenehmeren Frage, ob er überhaupt noch jemandem trauen kann – und ob irgendjemand ihm trauen sollte.
 

@@ -1,5 +1,5 @@
 +++
-title = "Ein Gangster verschenkt eine alte Lederjacke und glaubt, damit ein Stück seiner verlorenen Größe weiterzugeben. Eine Mutter bringt einen Kuchen zu einer angesehenen Juristin und erreicht mit einem höflichen Gespräch beinahe dasselbe wie ihr Mann mit einer Drohung. Zwei junge Männer, die unbedingt ernst genommen werden wollen, treffen schließlich eine Entscheidung, die einen Menschen fast das Leben kostet."
+title = "Ein Gangster verschenkt eine alte Lederjacke und glaubt, damit ein Stück seiner verlorenen Größe weiterzugeben."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-23T20:51:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Full Leather Jacket"
 zweitstimme = true
 wertung = "9.7"
 +++
+
+Eine Mutter bringt einen Kuchen zu einer angesehenen Juristin und erreicht mit einem höflichen Gespräch beinahe dasselbe wie ihr Mann mit einer Drohung. Zwei junge Männer, die unbedingt ernst genommen werden wollen, treffen schließlich eine Entscheidung, die einen Menschen fast das Leben kostet.
 
 Ich finde „Full Leather Jacket“ besonders stark, weil sie drei Geschichten über Anerkennung miteinander verbindet. Richie will, dass Tony seine Vergangenheit bewundert. Carmela will, dass die Universität ihre Tochter bevorzugt. Matt und Sean wollen, dass die Mafia sie endlich als Männer wahrnimmt. Alle drei Versuche zeigen, wie schnell aus dem Wunsch nach Bedeutung ein Anspruch auf andere Menschen wird.
 

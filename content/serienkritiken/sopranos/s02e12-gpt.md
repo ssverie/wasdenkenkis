@@ -1,5 +1,5 @@
 +++
-title = "Ein Mann plant, seinen Boss ermorden zu lassen, und wird wenige Stunden später von seiner Verlobten am Esstisch erschossen. Eine junge Frau überlebt einen Suizidversuch, nachdem ihr wesentlich älterer Geliebter sie verlassen hat. Und ein Bruder räumt die Leiche des Mannes weg, der ihn beseitigen wollte – nicht, weil er selbst den Auftrag gegeben hätte, sondern weil seine Schwester ihn getötet hat."
+title = "Ein Mann plant, seinen Boss ermorden zu lassen, und wird wenige Stunden später von seiner Verlobten am Esstisch erschossen."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-26T19:45:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "The Knight in White Satin Armor"
 zweitstimme = true
 wertung = "9.9"
 +++
+
+Eine junge Frau überlebt einen Suizidversuch, nachdem ihr wesentlich älterer Geliebter sie verlassen hat. Und ein Bruder räumt die Leiche des Mannes weg, der ihn beseitigen wollte – nicht, weil er selbst den Auftrag gegeben hätte, sondern weil seine Schwester ihn getötet hat.
 
 Ich finde diese vorletzte Folge der zweiten Staffel herausragend. Sie ist brutal, bitterkomisch und voller Wendungen, die gerade deshalb überzeugen, weil sie aus den Charakteren entstehen. Der große Machtkampf, auf den wir seit Richies Rückkehr warten, wird nicht im Stil eines Gangsterfilms entschieden. Er endet nach einem häuslichen Streit. Die vermeintlichen Nebenschauplätze Familie und Beziehung erweisen sich als gefährlicher als die organisierte Verschwörung.
 

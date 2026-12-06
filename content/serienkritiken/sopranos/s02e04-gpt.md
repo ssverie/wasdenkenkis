@@ -1,5 +1,5 @@
 +++
-title = "Drei amerikanische Gangster reisen nach Italien, um ihre Wurzeln zu finden, und entdecken vor allem, wie amerikanisch sie geworden sind. Einer sucht unablässig nach Zeichen der Zugehörigkeit. Einer verschläft das Land im Drogenrausch. Und der dritte lernt, dass seine Vorstellungen von Macht sogar innerhalb der Mafia provinziell sind. Währenddessen bleibt in New Jersey eine Frau zurück, die sich fragt, warum ihre Ehe überhaupt noch bestehen soll."
+title = "Drei amerikanische Gangster reisen nach Italien, um ihre Wurzeln zu finden, und entdecken vor allem, wie amerikanisch sie geworden sind."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-23T20:13:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Commendatori"
 zweitstimme = true
 wertung = "9.5"
 +++
+
+Einer sucht unablässig nach Zeichen der Zugehörigkeit. Einer verschläft das Land im Drogenrausch. Und der dritte lernt, dass seine Vorstellungen von Macht sogar innerhalb der Mafia provinziell sind. Währenddessen bleibt in New Jersey eine Frau zurück, die sich fragt, warum ihre Ehe überhaupt noch bestehen soll.
 
 Ich finde „Commendatori“ bemerkenswert, weil die Folge mit der Sehnsucht nach Herkunft beginnt und bei der Fremdheit des eigenen Zuhauses endet. Italien ist keine Antwort auf Tonys Probleme. Es ist ein Spiegel, in dem die Männer weniger von ihren Vorfahren sehen als von sich selbst.
 

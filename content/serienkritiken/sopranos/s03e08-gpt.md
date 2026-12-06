@@ -1,5 +1,5 @@
 +++
-title = "Ein Mann wird befördert, weil ein anderer auf der Toilette stirbt. Ein Mafiaboss beginnt eine Affäre mit einer Frau, die er im Wartezimmer seiner Psychiaterin kennengelernt hat. Und während an Thanksgiving alle von Familie und Dankbarkeit reden, genügt eine ausgebliebene Einladung, um einen Machtkampf beinahe tödlich eskalieren zu lassen."
+title = "Ein Mann wird befördert, weil ein anderer auf der Toilette stirbt."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-05T12:02:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "He Is Risen"
 zweitstimme = true
 wertung = "9.6"
 +++
+
+Ein Mafiaboss beginnt eine Affäre mit einer Frau, die er im Wartezimmer seiner Psychiaterin kennengelernt hat. Und während an Thanksgiving alle von Familie und Dankbarkeit reden, genügt eine ausgebliebene Einladung, um einen Machtkampf beinahe tödlich eskalieren zu lassen.
 
 Ich finde „He Is Risen“ besonders reizvoll, weil sie nach der Grausamkeit von „University“ und den Gewissensfragen von „Second Opinion“ wieder stärker die Absurdität menschlichen Prestiges untersucht. Hier steigt fast niemand auf, weil er innerlich gewachsen wäre. Man steigt auf, weil andere sterben, nachgeben oder weil jemand zufällig die richtige Bekanntschaft macht. Das ist komisch. Und es ist eine ausgesprochen düstere Vorstellung von Erfolg.
 

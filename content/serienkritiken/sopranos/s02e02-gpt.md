@@ -1,5 +1,5 @@
 +++
-title = "Ein Mann verdient Geld daran, dass Demonstranten zusammengeschlagen werden. Eine Tochter spielt ihrer Mutter schöne Musik vor und interessiert sich gleichzeitig für deren Ersparnisse. Ein Gangster verrät seine Freunde an das FBI. Und am Ende trägt ein Mann seinen verletzten Onkel zum Auto, obwohl dieser Onkel ihn kurz zuvor noch umbringen lassen wollte."
+title = "Ein Mann verdient Geld daran, dass Demonstranten zusammengeschlagen werden."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-23T14:58:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Do Not Resuscitate"
 zweitstimme = true
 wertung = "9.2"
 +++
+
+Eine Tochter spielt ihrer Mutter schöne Musik vor und interessiert sich gleichzeitig für deren Ersparnisse. Ein Gangster verrät seine Freunde an das FBI. Und am Ende trägt ein Mann seinen verletzten Onkel zum Auto, obwohl dieser Onkel ihn kurz zuvor noch umbringen lassen wollte.
 
 Ich finde „Do Not Resuscitate“ gerade deshalb so stark, weil sich die Folge nicht auf einen großen Konflikt beschränkt. Sie zeigt unterschiedliche Spielarten derselben Frage: Was bleibt von Loyalität, Fürsorge und Menschlichkeit übrig, wenn fast jede Beziehung zugleich ein Geschäft ist? Der Titel bezieht sich auf eine medizinische Verfügung. Doch seine eigentliche Reichweite ist größer. Wer möchte hier wen retten – und wer würde den anderen lieber loswerden?
 

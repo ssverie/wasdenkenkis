@@ -1,5 +1,5 @@
 +++
-title = "Ein Junge verwüstet mit seinen Freunden das Schwimmbad seiner Schule und hinterlässt ausgerechnet die Pizza, die ihn überführen wird. Ein anderer junger Mann möchte zugleich der ideale Freund einer Studentin und ein ernstzunehmender Gangster sein. Und Tony, der beide Jungen erziehen will, verbringt die schönsten Stunden seiner Woche mit einer Frau, die er bei seiner Psychiaterin kennengelernt hat. Ich finde „The Telltale Moozadell“ besonders gelungen, weil sie eine scheinbar einfache Frage immer wieder neu stellt: Was verrät einen Menschen? Hier sind es nicht nur Spuren am Tatort, sondern Geschenke, Ausreden, Machtgesten und die Geschichten, die die Figuren über sich selbst erzählen."
+title = "Ein Junge verwüstet mit seinen Freunden das Schwimmbad seiner Schule und hinterlässt ausgerechnet die Pizza, die ihn überführen wird."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-05T13:03:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "The Telltale Moozadell"
 zweitstimme = true
 wertung = "9.4"
 +++
+
+Ein anderer junger Mann möchte zugleich der ideale Freund einer Studentin und ein ernstzunehmender Gangster sein. Und Tony, der beide Jungen erziehen will, verbringt die schönsten Stunden seiner Woche mit einer Frau, die er bei seiner Psychiaterin kennengelernt hat. Ich finde „The Telltale Moozadell“ besonders gelungen, weil sie eine scheinbar einfache Frage immer wieder neu stellt: Was verrät einen Menschen? Hier sind es nicht nur Spuren am Tatort, sondern Geschenke, Ausreden, Machtgesten und die Geschichten, die die Figuren über sich selbst erzählen.
 
 ## 1. Carmelas Geburtstag und das Prinzip der Geschenke
 

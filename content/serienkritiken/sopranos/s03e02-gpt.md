@@ -1,5 +1,5 @@
 +++
-title = "Eine Mutter stirbt, und ihr Sohn weiß nicht, ob er trauern oder erleichtert sein soll. Eine Tochter organisiert ein öffentliches Gedenken, bei dem fast niemand etwas Gutes über die Verstorbene sagen kann. Und am Ende weint ein Mafiaboss vor einem alten Schwarzweißfilm, weil er dort etwas sieht, das er im eigenen Leben nie bekommen hat."
+title = "Eine Mutter stirbt, und ihr Sohn weiß nicht, ob er trauern oder erleichtert sein soll."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-28T11:04:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Proshai, Livushka"
 zweitstimme = true
 wertung = "9.8"
 +++
+
+Eine Tochter organisiert ein öffentliches Gedenken, bei dem fast niemand etwas Gutes über die Verstorbene sagen kann. Und am Ende weint ein Mafiaboss vor einem alten Schwarzweißfilm, weil er dort etwas sieht, das er im eigenen Leben nie bekommen hat.
 
 Ich finde „Proshai, Livushka“ außergewöhnlich: keine gewöhnliche Folge über den Verlust eines geliebten Menschen, sondern über den Verlust eines Menschen, dessen Liebe man vergeblich gesucht hat. Livias Tod beendet die Beziehung nicht. Er macht sie endgültig. Tony wird nie mehr die Antwort erhalten, auf die er sein Leben lang gehofft hat.
 

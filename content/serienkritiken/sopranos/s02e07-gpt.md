@@ -1,5 +1,5 @@
 +++
-title = "Ein junger Gangster möchte Künstler werden und stellt fest, dass die Filmwelt ihn vor allem als Lieferanten aufregender Geschichten betrachtet. Ein Junge entdeckt Nietzsche und Camus und fragt, warum man überhaupt leben soll. Und ein Mann, der seinen Freund an das FBI verrät, erklärt dessen Sohn unter Tränen, was Freundschaft bedeutet."
+title = "Ein junger Gangster möchte Künstler werden und stellt fest, dass die Filmwelt ihn vor allem als Lieferanten aufregender Geschichten betrachtet."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-23T20:47:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "D-Girl"
 zweitstimme = true
 wertung = "9.6"
 +++
+
+Ein Junge entdeckt Nietzsche und Camus und fragt, warum man überhaupt leben soll. Und ein Mann, der seinen Freund an das FBI verrät, erklärt dessen Sohn unter Tränen, was Freundschaft bedeutet.
 
 Ich finde „D-Girl“ besonders stark, weil alle drei Geschichten um dieselbe Schwierigkeit kreisen: Wer bin ich, wenn die Rolle, die andere mir zuweisen, nicht mehr zu meinem Selbstbild passt? Christopher möchte nicht länger nur Gangster sein, A.J. möchte die Antworten seiner Eltern nicht einfach übernehmen, und Pussy möchte gleichzeitig ein guter Freund und ein Informant bleiben. Keiner kann diese Widersprüche mit einem schönen Satz aus der Welt schaffen.
 

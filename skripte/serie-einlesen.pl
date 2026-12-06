@@ -126,6 +126,13 @@ for my $f (@ARGV) {
     }
     $titel = $versal{$titel} // ($o{versalien} && versal($titel) ? die "$f: Titel in Versalien ohne Tabelleneintrag: $titel\n" : $titel);
     die "$f: Titel in Versalien – Tabelle mit --versalien angeben: $titel\n" if versal($titel);
+    # Langer Einleitungsabsatz an der Titelstelle (GPT-Sopranos ab Staffel 2; Sven, 2026-12-06: „nur den 1. Satz, sieht ja sonst blöd aus“):
+    # Titel = erster Satz, der Rest des Absatzes wird der erste Absatz des Textes (Wortlaut und Reihenfolge bleiben).
+    if (length($titel) > 200) {
+        my ($s1, $rest) = $titel =~ /^(.+?[.!?…][“"’]?)\s+(\S.*)$/ or die "$f: langer Titel ohne Satzende: $titel\n";
+        push @meldung, "Titel = 1. Satz: $s1";
+        $titel = $s1; push @koerper, $rest, '';
+    }
 
     my $nr = 1; my $vorher_text = 0;
     for my $l (@z) {

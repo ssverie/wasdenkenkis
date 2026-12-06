@@ -1,5 +1,5 @@
 +++
-title = "Ein junger Mann hört eine Geschichte aus der Vergangenheit und hält sie für eine Anleitung zum Erfolg. Ein anderer Mann erkennt in seiner Geliebten etwas von seiner verstorbenen Mutter und reagiert nicht mit Erkenntnis, sondern mit Gewalt. Dazwischen steht Carmela, die sich vor Krankheit und moralischer Schuld fürchtet und erneut nach einer Antwort sucht, mit der sie ihre Ehe fortsetzen kann."
+title = "Ein junger Mann hört eine Geschichte aus der Vergangenheit und hält sie für eine Anleitung zum Erfolg."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-05T13:12:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Amour Fou"
 zweitstimme = true
 wertung = "10"
 +++
+
+Ein anderer Mann erkennt in seiner Geliebten etwas von seiner verstorbenen Mutter und reagiert nicht mit Erkenntnis, sondern mit Gewalt. Dazwischen steht Carmela, die sich vor Krankheit und moralischer Schuld fürchtet und erneut nach einer Antwort sucht, mit der sie ihre Ehe fortsetzen kann.
 
 Ich halte „Amour Fou“ für eine der härtesten und intelligentesten Episoden der dritten Staffel. Nach dem beinahe absurden Abenteuer in „Pine Barrens“ wird die Gewalt wieder ganz konkret. Die Folge stellt zwei Katastrophen nebeneinander, die nicht einfach durch Pech entstehen: Tony und Gloria können ihre Nähe nicht von Macht trennen; Jackie Jr. verwechselt eine Legende mit einem Freibrief. Beide Geschichten handeln von Menschen, die eine verlockende Erzählung über sich selbst glauben – und andere dafür bezahlen lassen.
 

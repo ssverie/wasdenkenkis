@@ -1,5 +1,5 @@
 +++
-title = "Ein Mann kommt nach zehn Jahren aus dem Gefängnis und erwartet, dass die Welt ihm seinen alten Platz freihält. Ein Mädchen verwüstet das Haus seiner Großmutter und bekommt fast selbst die Wahl ihrer Strafe überlassen. Und eine Psychiaterin verabschiedet sich von einem ehemaligen Patienten mit einem albernen „Toodle-oo“, über das sie länger nachdenkt, als ihr lieb ist."
+title = "Ein Mann kommt nach zehn Jahren aus dem Gefängnis und erwartet, dass die Welt ihm seinen alten Platz freihält."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-23T15:19:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Toodle-Fucking-Oo"
 zweitstimme = true
 wertung = "9.4"
 +++
+
+Ein Mädchen verwüstet das Haus seiner Großmutter und bekommt fast selbst die Wahl ihrer Strafe überlassen. Und eine Psychiaterin verabschiedet sich von einem ehemaligen Patienten mit einem albernen „Toodle-oo“, über das sie länger nachdenkt, als ihr lieb ist.
 
 Mich überzeugt diese Folge, weil sie drei Formen von Kontrollverlust nebeneinanderstellt. Tony muss einen gefährlichen Rückkehrer in seine Ordnung einfügen, seine Tochter dazu bringen, Verantwortung zu übernehmen, und hinnehmen, dass Melfi auch außerhalb seiner Reichweite ein eigenes Innenleben besitzt. In keinem dieser Fälle reicht es aus, der Boss zu sein.
 

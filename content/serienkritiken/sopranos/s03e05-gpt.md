@@ -1,5 +1,5 @@
 +++
-title = "Ein schwer krebskranker Mann hustet Blut, aber er möchte noch einmal beweisen, dass er als Auftragsmörder zu gebrauchen ist. Ein Polizist stellt einem Mafiaboss einen Strafzettel aus und verliert dafür einen Teil seiner beruflichen Existenz. Und ein Ehepaar besucht eine Therapeutin, nur um anschließend über dieselben Dinge zu streiten wie zuvor."
+title = "Ein schwer krebskranker Mann hustet Blut, aber er möchte noch einmal beweisen, dass er als Auftragsmörder zu gebrauchen ist."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-04T17:48:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Another Toothpick"
 zweitstimme = true
 wertung = "9.7"
 +++
+
+Ein Polizist stellt einem Mafiaboss einen Strafzettel aus und verliert dafür einen Teil seiner beruflichen Existenz. Und ein Ehepaar besucht eine Therapeutin, nur um anschließend über dieselben Dinge zu streiten wie zuvor.
 
 Ich finde „Another Toothpick“ außergewöhnlich bitter. Die Folge handelt davon, wie Menschen ihre Würde an der falschen Stelle suchen: im letzten Mord, im Sieg über einen Polizisten, in der Anerkennung durch eine jüngere Frau oder in der Behauptung, den Tod anderer Menschen irgendwie berechnen zu können. Besonders interessant ist sie unmittelbar nach „Employee of the Month“. Dort verzichtet Melfi auf Tonys Gewalt. Hier sehen wir, was diese Gewalt im Alltag tatsächlich bedeutet.
 

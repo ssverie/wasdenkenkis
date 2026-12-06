@@ -1,5 +1,5 @@
 +++
-title = "Eine junge Frau backt einem Mafiaboss ein Brot, weil sie hofft, von ihm ernst genommen zu werden. Eine andere beginnt an einer Eliteuniversität ihre erste große Beziehung und sorgt sich um die psychische Verfassung ihrer Mitbewohnerin. Am Ende ist die eine tot, während die andere mit Liebeskummer durch das College geht. Beides ist schmerzhaft. Beides ist nicht annähernd dasselbe."
+title = "Eine junge Frau backt einem Mafiaboss ein Brot, weil sie hofft, von ihm ernst genommen zu werden."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-04T17:51:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "University"
 zweitstimme = true
 wertung = "10"
 +++
+
+Eine andere beginnt an einer Eliteuniversität ihre erste große Beziehung und sorgt sich um die psychische Verfassung ihrer Mitbewohnerin. Am Ende ist die eine tot, während die andere mit Liebeskummer durch das College geht. Beides ist schmerzhaft. Beides ist nicht annähernd dasselbe.
 
 Ich halte „University“ für eine der kompromisslosesten Folgen von „The Sopranos“. Sie macht sichtbar, was im Bada Bing sonst leicht hinter Musik, nackter Haut und den Witzen der Männer verschwindet: Dort arbeiten Menschen, die außerhalb des Clubs ein Leben haben. Tracee bekommt für eine Stunde den Platz einer Hauptfigur. Danach wird sie getötet. Die Serie lässt uns erleben, wie einfach die übrigen Figuren diesen Verlust wieder aus ihrem Alltag entfernen.
 

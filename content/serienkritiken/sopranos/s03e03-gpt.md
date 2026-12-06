@@ -1,5 +1,5 @@
 +++
-title = "Ein junger Mann wird feierlich in die Mafia aufgenommen und entdeckt wenige Tage später, dass er jetzt vor allem mehr Geld abliefern muss. Ein anderer möchte unbedingt in diese Welt hinein, obwohl sein Vater ihn von ihr fernhalten wollte. Und ein Junge gewinnt ein Footballspiel, bekommt die Anerkennung seines Vaters – und bricht kurz darauf zusammen."
+title = "Ein junger Mann wird feierlich in die Mafia aufgenommen und entdeckt wenige Tage später, dass er jetzt vor allem mehr Geld abliefern muss."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-04T17:26:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Fortunate Son"
 zweitstimme = true
 wertung = "9.7"
 +++
+
+Ein anderer möchte unbedingt in diese Welt hinein, obwohl sein Vater ihn von ihr fernhalten wollte. Und ein Junge gewinnt ein Footballspiel, bekommt die Anerkennung seines Vaters – und bricht kurz darauf zusammen.
 
 Ich finde „Fortunate Son“ bemerkenswert, weil die Folge nicht nur von Vätern und Söhnen handelt, sondern von dem, was Kinder als Erbe bekommen, ohne es je gewählt zu haben. Die Mafia vererbt keine bloßen Berufe. Sie vererbt Vorstellungen von Stärke, Gehorsam, Geld und Angst. Und gerade die Männer, die ihre Söhne angeblich vor diesem Leben schützen wollen, zeigen ihnen täglich, wie sehr sie selbst daran glauben.
 

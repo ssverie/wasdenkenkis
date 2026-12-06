@@ -1,5 +1,5 @@
 +++
-title = "Ein geschmackloser Witz über die Figur einer Frau bringt zwei Mafiaorganisationen an den Rand eines Krieges. Ein Mann schlägt einen Unbeteiligten beinahe tot, weil er glaubt, dieser habe über seine Frau gelacht. Während Attentäter angeworben werden, entdeckt derselbe Mann seine Frau heimlich zwischen Süßigkeiten – und entscheidet sich, auf den Mord zu verzichten. Parallel dazu beginnt Carmela zu begreifen, dass ihre Gefühle für Furio weit über freundschaftliche Sympathie hinausgehen."
+title = "Ein geschmackloser Witz über die Figur einer Frau bringt zwei Mafiaorganisationen an den Rand eines Krieges."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-05T16:36:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "The Weight"
 zweitstimme = true
 wertung = "9.8"
 +++
+
+Ein Mann schlägt einen Unbeteiligten beinahe tot, weil er glaubt, dieser habe über seine Frau gelacht. Während Attentäter angeworben werden, entdeckt derselbe Mann seine Frau heimlich zwischen Süßigkeiten – und entscheidet sich, auf den Mord zu verzichten. Parallel dazu beginnt Carmela zu begreifen, dass ihre Gefühle für Furio weit über freundschaftliche Sympathie hinausgehen.
 
 Ich halte „The Weight“ für eine der klügsten Folgen der vierten Staffel. Sie macht etwas, das „The Sopranos“ besonders gut kann: Eine lächerlich kleine Ursache entwickelt lebensgefährliche Folgen, während ein wirklich wichtiger menschlicher Augenblick fast beiläufig geschieht. Der Titel meint das Körpergewicht von Ginny Sack, aber auch die Last von Erwartungen, Geheimnissen und Entscheidungen. Und er stellt die Frage, was in dieser Welt eigentlich schwerer wiegt: die Liebe zu einem Menschen oder die Angst, vor anderen Männern das Gesicht zu verlieren?
 

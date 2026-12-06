@@ -1,5 +1,5 @@
 +++
-title = "Eine Frau sieht die Witwe eines ermordeten Mafiamitglieds an der Supermarktkasse arbeiten und fragt sich zum ersten Mal mit wirklicher Unruhe, was aus ihrem eigenen Wohlstand werden könnte. Ein Mafiaboss erklärt seinem Neffen, er wolle ihm eines Tages die Geschäfte überlassen, und schenkt ihm zugleich einen Namen: den des Mannes, der angeblich dessen Vater ermordete. Am Ende klebt ein Zwanzigdollarschein am Kühlschrank, als könne ein Geldstück eine jahrzehntealte Schuld begleichen."
+title = "Eine Frau sieht die Witwe eines ermordeten Mafiamitglieds an der Supermarktkasse arbeiten und fragt sich zum ersten Mal mit wirklicher Unruhe, was aus ihrem eigenen Wohlstand werden könnte."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-05T16:29:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "For All Debts Public and Private"
 zweitstimme = true
 wertung = "9.7"
 +++
+
+Ein Mafiaboss erklärt seinem Neffen, er wolle ihm eines Tages die Geschäfte überlassen, und schenkt ihm zugleich einen Namen: den des Mannes, der angeblich dessen Vater ermordete. Am Ende klebt ein Zwanzigdollarschein am Kühlschrank, als könne ein Geldstück eine jahrzehntealte Schuld begleichen.
 
 Ich finde „For All Debts Public and Private“ als Auftakt der vierten Staffel ungewöhnlich düster. Die Folge zeigt kaum etwas von der ungehemmten Aufbruchsstimmung früherer Staffeln. Fast jeder fühlt sich um Geld, Vertrauen oder Anerkennung betrogen. Und beinahe jeder versucht, die eigene Unsicherheit zu lindern, indem er einen anderen Menschen abhängiger macht. Der Titel ist deshalb hervorragend: Bezahlt werden hier nicht nur finanzielle Schulden. Es geht um Loyalität, Liebe, Rache und um die Frage, ob man einen Menschen mit einer vermeintlich großzügigen Tat für immer an sich binden kann.
 

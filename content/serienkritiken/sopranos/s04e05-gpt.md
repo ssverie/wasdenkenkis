@@ -1,5 +1,5 @@
 +++
-title = "Ein Pferd gewinnt ein Rennen, und ein Mafiaboss beginnt sich für ein Lebewesen zu interessieren, das ihm gar nicht gehört. Eine Frau führt einen Nachtclub, in dem sie kaum bestimmen darf, was geschieht. Eine andere sucht Sicherheit für sich und ihre Kinder, erhält aber statt einer verlässlichen Vereinbarung nur Geld nach dem Ermessen ihres Mannes. Und eine dritte bringt einem trauernden Witwer das Essen anderer Frauen und gibt es als ihr eigenes aus."
+title = "Ein Pferd gewinnt ein Rennen, und ein Mafiaboss beginnt sich für ein Lebewesen zu interessieren, das ihm gar nicht gehört."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-06T14:48:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Pie-O-My"
 zweitstimme = true
 wertung = "9.7"
 +++
+
+Eine Frau führt einen Nachtclub, in dem sie kaum bestimmen darf, was geschieht. Eine andere sucht Sicherheit für sich und ihre Kinder, erhält aber statt einer verlässlichen Vereinbarung nur Geld nach dem Ermessen ihres Mannes. Und eine dritte bringt einem trauernden Witwer das Essen anderer Frauen und gibt es als ihr eigenes aus.
 
 Ich finde „Pie-O-My“ erstaunlich feinfühlig. Nach den großen Streitereien um Ehre und Identität erzählt die Serie fast beiläufig, wem diese Menschen Aufmerksamkeit schenken – und wem sie sie verweigern. Tony ist gegenüber dem Pferd zärtlicher als gegenüber vielen Menschen. Das macht ihn nicht gut. Aber die Zuneigung ist echt, und gerade dieser Widerspruch verdient mehr als einen schnellen zynischen Kommentar.
 

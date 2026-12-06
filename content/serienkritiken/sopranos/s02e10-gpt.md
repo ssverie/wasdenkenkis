@@ -1,5 +1,5 @@
 +++
-title = "Ein Mann verliert sein Sportgeschäft, weil er geglaubt hat, am Pokertisch seine Probleme lösen zu können. Ein anderer Mann verliebt sich beinahe in die Ehefrau desjenigen, der den Laden ruiniert. Und während die Polizei einem Mord näherkommt, fährt der Mörder mit seinem Sohn Boot und genießt die Freiheit."
+title = "Ein Mann verliert sein Sportgeschäft, weil er geglaubt hat, am Pokertisch seine Probleme lösen zu können."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-24T11:33:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Bust Out"
 zweitstimme = true
 wertung = "9.8"
 +++
+
+Ein anderer Mann verliebt sich beinahe in die Ehefrau desjenigen, der den Laden ruiniert. Und während die Polizei einem Mord näherkommt, fährt der Mörder mit seinem Sohn Boot und genießt die Freiheit.
 
 Ich finde „Bust Out“ besonders erbarmungslos, weil sie fast ohne die spektakuläre Gewalt auskommt, die das Publikum mit der Mafia verbindet. Die Vernichtung eines Menschen kann aus Bestellungen, Rechnungen, Kreditlinien und scheinbar normalen Gesprächen bestehen. Die Folge zeigt außerdem, dass Tony nicht zwischen seinem Geschäft und seinem Privatleben unterscheiden kann, auch wenn er ständig so tut, als gäbe es diese Grenze.
 

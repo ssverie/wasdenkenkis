@@ -1,5 +1,5 @@
 +++
-title = "Ein junger Mann überlebt einen Mordanschlag und erzählt anschließend, er sei in der Hölle gewesen. Einer seiner älteren Freunde fürchtet plötzlich die Strafe für sämtliche Morde seines Lebens. Ein anderer behauptet, seine Taten seien die eines Soldaten und könnten deshalb gar keine Sünden sein. Am Ende fleht ein verängstigter Junge um seine Mutter, bevor zwei Männer ihn erschießen."
+title = "Ein junger Mann überlebt einen Mordanschlag und erzählt anschließend, er sei in der Hölle gewesen."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-23T21:42:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "From Where to Eternity"
 zweitstimme = true
 wertung = "9.8"
 +++
+
+Einer seiner älteren Freunde fürchtet plötzlich die Strafe für sämtliche Morde seines Lebens. Ein anderer behauptet, seine Taten seien die eines Soldaten und könnten deshalb gar keine Sünden sein. Am Ende fleht ein verängstigter Junge um seine Mutter, bevor zwei Männer ihn erschießen.
 
 Ich finde „From Where to Eternity“ außergewöhnlich, weil die Episode die Frage nach dem Jenseits mit einer sehr konkreten Frage nach dem Diesseits verbindet: Was bedeutet Schuld, wenn man gerade nicht an ihre Folgen denken möchte? Das Übernatürliche bleibt rätselhaft. Die Gewalt dagegen ist erschreckend eindeutig.
 

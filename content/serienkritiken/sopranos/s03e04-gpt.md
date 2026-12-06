@@ -1,5 +1,5 @@
 +++
-title = "Eine Frau wird Opfer eines brutalen Verbrechens. Die Polizei identifiziert den Täter, lässt ihn aber wegen eines Verfahrensfehlers frei. Die Frau weiß, dass sie nur wenige Worte sagen müsste, um einen mächtigen Gangster auf ihn anzusetzen. Sie sagt diese Worte nicht."
+title = "Eine Frau wird Opfer eines brutalen Verbrechens."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-04T17:26:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Employee of the Month"
 zweitstimme = true
 wertung = "10"
 +++
+
+Die Polizei identifiziert den Täter, lässt ihn aber wegen eines Verfahrensfehlers frei. Die Frau weiß, dass sie nur wenige Worte sagen müsste, um einen mächtigen Gangster auf ihn anzusetzen. Sie sagt diese Worte nicht.
 
 Ich halte „Employee of the Month“ für eine der moralisch anspruchsvollsten Folgen der Serie. Ihr entscheidender Augenblick ist keine Gewalttat, sondern eine Entscheidung gegen Gewalt. Und diese Entscheidung hat einen Preis: Der Täter bleibt frei. Die Serie macht es uns absichtlich schwer, Melfis Verhalten als einfachen Sieg zu feiern.
 

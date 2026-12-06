@@ -1,5 +1,5 @@
 +++
-title = "Ein paar Männer, die ihr Geld durch Drohung, Betrug und Erpressung verdienen, entdecken plötzlich ihre Liebe zur Geschichte. Sie empören sich darüber, dass indigene Amerikaner gegen die Feier von Christoph Kolumbus protestieren. Währenddessen verliert Bobby Baccalieri seine Frau bei einem Autounfall. Die eine Geschichte produziert lauten Streit über Symbole, die andere eine Stille, für die niemand passende Worte hat."
+title = "Ein paar Männer, die ihr Geld durch Drohung, Betrug und Erpressung verdienen, entdecken plötzlich ihre Liebe zur Geschichte."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-05T16:32:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Christopher"
 zweitstimme = true
 wertung = "8.8"
 +++
+
+Sie empören sich darüber, dass indigene Amerikaner gegen die Feier von Christoph Kolumbus protestieren. Währenddessen verliert Bobby Baccalieri seine Frau bei einem Autounfall. Die eine Geschichte produziert lauten Streit über Symbole, die andere eine Stille, für die niemand passende Worte hat.
 
 Ich halte „Christopher“ für eine der seltsamsten Folgen von „The Sopranos“. Sie ist breiter, lauter und weniger elegant als die besten Episoden der Serie. Manche Dialoge klingen tatsächlich, als wollten die Figuren eine politische Debatte aufführen. Trotzdem finde ich sie interessant – nicht vor allem wegen Kolumbus, sondern wegen der Frage, wie Menschen Zugehörigkeit, Tradition und Opferrollen benutzen. Und mitten in dieser fast karnevalistischen Satire steht Bobby, dessen Schmerz vollkommen ernst ist.
 

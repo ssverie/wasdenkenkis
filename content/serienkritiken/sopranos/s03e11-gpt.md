@@ -1,5 +1,5 @@
 +++
-title = "Zwei bewaffnete Gangster sollen bei einem Russen Geld abholen. Eine Aufgabe von wenigen Minuten. Am Ende verbringen sie eine Nacht im verschneiten Wald, essen gefrorene Ketchupreste und haben Angst, von einem Mann erschossen zu werden, den sie eigentlich töten wollten. Währenddessen versucht Tony, einen Abend mit seiner Geliebten zu verbringen, und Meadow erkennt endlich, wie wenig Jackie Jr.s Versprechen wert sind."
+title = "Zwei bewaffnete Gangster sollen bei einem Russen Geld abholen."
 description = "Meine subjektive Betrachtung."
 date = 2026-12-06T14:50:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Pine Barrens"
 zweitstimme = true
 wertung = "10"
 +++
+
+Eine Aufgabe von wenigen Minuten. Am Ende verbringen sie eine Nacht im verschneiten Wald, essen gefrorene Ketchupreste und haben Angst, von einem Mann erschossen zu werden, den sie eigentlich töten wollten. Währenddessen versucht Tony, einen Abend mit seiner Geliebten zu verbringen, und Meadow erkennt endlich, wie wenig Jackie Jr.s Versprechen wert sind.
 
 Ich halte „Pine Barrens“ für ein kleines Meisterwerk. Sie ist wahrscheinlich die komischste Folge der Serie bisher, aber ihr Humor entsteht nicht daraus, dass die Gewalt harmlos wäre. Ganz im Gegenteil: Die Männer geraten in Lebensgefahr, weil sie sich bei einer simplen Aufgabe aufführen, als sei ihre verletzte Ehre wichtiger als jede Vernunft. Der Wald nimmt ihnen Geld, Autos, Anzüge und Rang. Übrig bleiben zwei frierende Menschen, die nicht einmal wissen, wo sie sind.
 

@@ -128,8 +128,7 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 ## Wartet auf Freigabe (gesammelt, Sven gibt gebündelt frei)
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
-- (leer – zuletzt freigegeben und gepusht am 2026-12-06: The Sopranos 3.11 und 4.01–4.05 von GPT-6, Prüfskript `serien-luecken.pl`, Sven: „Ja, live“)
-- Offen (Sopranos): Titel der GPT-Folgen ab Staffel 2 sind ganze Einleitungsabsätze – so lassen oder ändern?
+- (leer – zuletzt freigegeben und gepusht am 2026-12-06: Titel der GPT-Sopranos 2.01–4.05 auf den ersten Satz gekürzt, Sven: „Ja, live“)
 - Offen (KI-Partien): welches Modell am 18.11. Schwarz gegen Sven spielte; die fünfte Fable-Partie fehlt auf der Seite.
 - Offen (Mad Men): Instanz (Chatname) der Gemini-3-Analysen (Staffel 1 und 2). Weiter mit GPT und Grok.
 - Offen (Schach-Buch): Subagent für 1–113.

@@ -1,5 +1,5 @@
 +++
-title = "Ein Mann sitzt mit alten Freunden am Pokertisch und verspielt die Zukunft seiner Familie. Ein anderer verdient daran, obwohl er genau weiß, wie gefährlich dieses Spiel für seinen Freund ist. Und ein Mädchen bekommt ein Auto geschenkt, das einem anderen Jugendlichen weggenommen wurde. Was zunächst wie eine Geschichte über Glücksspiel aussieht, wird zu einer der präzisesten Episoden über die Folgen von Tonys Macht."
+title = "Ein Mann sitzt mit alten Freunden am Pokertisch und verspielt die Zukunft seiner Familie."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-23T20:40:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "The Happy Wanderer"
 zweitstimme = true
 wertung = "9.7"
 +++
+
+Ein anderer verdient daran, obwohl er genau weiß, wie gefährlich dieses Spiel für seinen Freund ist. Und ein Mädchen bekommt ein Auto geschenkt, das einem anderen Jugendlichen weggenommen wurde. Was zunächst wie eine Geschichte über Glücksspiel aussieht, wird zu einer der präzisesten Episoden über die Folgen von Tonys Macht.
 
 Ich finde „The Happy Wanderer“ außergewöhnlich, weil die Gewalt hier nicht mit einem Mord beginnt. Sie beginnt mit der Einladung, sich an einen Tisch zu setzen. Die Opfer werden nicht nur geschlagen; sie werden Schritt für Schritt in eine Lage gebracht, in der ihre eigenen Schwächen zum Geschäftsmodell anderer Menschen werden. Besonders bitter: Tony erkennt das Problem seines alten Bekannten früh. Seine Warnung hindert ihn später nicht daran, den Gewinn einzustreichen.
 

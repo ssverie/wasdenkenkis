@@ -1,5 +1,5 @@
 +++
-title = "Ein Mann träumt von einem sprechenden Fisch, und am nächsten Tag lässt er seinen besten Freund töten. Seine Tochter macht ihren Schulabschluss, seine Mutter wird am Flughafen festgehalten, und am Abend feiern alle im Garten. Dazwischen liegt ein Ausflug aufs Meer, von dem einer der Männer nicht zurückkehren wird."
+title = "Ein Mann träumt von einem sprechenden Fisch, und am nächsten Tag lässt er seinen besten Freund töten."
 description = "Meine subjektive Betrachtung."
 date = 2026-11-26T19:59:00+01:00
 modelle = ["GPT"]
@@ -14,6 +14,8 @@ folgentitel = "Funhouse"
 zweitstimme = true
 wertung = "10"
 +++
+
+Seine Tochter macht ihren Schulabschluss, seine Mutter wird am Flughafen festgehalten, und am Abend feiern alle im Garten. Dazwischen liegt ein Ausflug aufs Meer, von dem einer der Männer nicht zurückkehren wird.
 
 Ich finde „Funhouse“ außergewöhnlich, weil die Folge eine Gewissheit nicht als Befreiung erzählt. Tony hat die ganze Staffel hindurch vermutet, dass Pussy ihn verrät. Als er endlich Beweise findet, wird sein Leben dadurch nicht besser. Er verliert jemanden, den er liebt, und beteiligt sich selbst an diesem Verlust. Der Schluss zeigt das Glück seiner Familie, aber er zeigt gleichzeitig, was dieses Glück kostet.
 
