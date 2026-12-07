@@ -1202,3 +1202,86 @@ text = '''Mit 51…Dd7 bot ich den Damentausch an, Jade nahm. Danach war es stil
 nach = "66...Lf5#"
 art = "engine"
 text = '''<b>Engine:</b> <b>52.Dxd7</b> ist der Zug, mit dem Weiß die Partie aufgibt (-3,39, vorher -2,43); mit Damen auf dem Brett, etwa nach 52.Da2, war noch zu kämpfen. Das Endspiel war danach gewonnen, die Bewertung fällt von -3,5 gleichmäßig auf -7. Meine Technik war in Ordnung, mehr nicht. 60…Ke5 hätte tatsächlich eine Figur gekostet (+5,84). 64…e3+ war ungenau (-5,33; 64…d3 gewann schneller), weil beide Bauern danach auf schwarzen Feldern stehen und der weiße König davor auf einem weißen. Zum Schluss: Sven schrieb, 66.Lg2+ sei noch gegangen. Der Zug vermeidet das Matt, verloren bleibt es (-6,36). Nach 66.Le2 ist 66…Lf5 matt. Jade schrieb: „Du hast den Zug gesehen, den ich dir hingestellt habe.“'''
+
+[[kapitel]]
+nr = 15
+titel = "Partien"
+slug = "partien-13"
+
+[[aufgabe]]
+nr = 15
+kapitel = 15
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sven – Claude (Opus 5.5)"
+turnier = "Spanische Partie (Tschigorin), 6./7. Dezember 2026"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Sa5 10.Lc2 c5 11.d4 Dc7 12.d5 Ld7 13.b3 Sb7 14.c4 bxc4 15.bxc4 Tab8 16.Sbd2 Se8 17.Sf1 g6 18.Lh6 Sg7 19.Sg3 Tfe8 20.Sh2 f6 21.Dc1 Lf8 22.Sg4 Lxg4 23.hxg4 Sd8 24.La4 Te7 25.g5 fxg5 26.Lxg5 Tf7 27.Dc3 Le7 28.Ld2 Lh4 29.Tab1 Txb1 30.Txb1 Tf8 31.Da5 Dxa5 32.Lxa5 Sf7 33.Se2 Sg5 34.f3 Sf7 35.Tb7 Sh5 36.Ta7 Sf4 37.Sc1 Tb8 38.Lb3 Ld8 39.Lxd8 Txd8 40.Txa6 Kg7 41.Kf2 Kf6 42.g3 Sh5 43.Se2 Tb8 44.f4 Kg7 45.fxe5 dxe5 46.Sc3 Sd8 47.Sa4 Tc8 48.Ta7+ Kg8 49.Sxc5 Txc5 50.Ta8 Sf6 51.Txd8+ Kf7 52.Kf3 Ke7 53.Tb8 Sd7 54.Tb5 Tc8 55.Tb7 Kd8 56.Ta7 h5 57.g4 h4 58.g5 Sc5 59.Th7 Tb8 60.Txh4 Sxb3 61.Th8+ Kc7 62.d6+ Kb7 63.Txb8+ Kxb8 64.axb3 1-0"
+varianten = []
+bewertungen = "+0.36 +0.41 +0.31 +0.31 +0.30 +0.34 +0.32 +0.33 +0.34 +0.32 +0.32 +0.33 +0.43 +0.41 +0.39 +0.43 +0.43 +0.45 +0.50 +0.46 +0.52 +0.60 +0.59 +0.94 +0.94 +0.98 +0.94 +1.38 +1.28 +1.40 +1.14 +1.61 +1.51 +1.41 +1.35 +1.31 +0.98 +1.51 +1.26 +1.34 +0.77 +1.66 +1.60 +1.62 +1.62 +1.64 +1.43 +1.44 +0.69 +0.82 +0.77 +0.78 +0.46 +0.51 +0.51 +0.54 +0.59 +0.94 +0.93 +0.96 +0.54 +1.45 +1.24 +2.28 +2.39 +2.72 +2.83 +2.84 +2.52 +3.12 +2.45 +2.95 +2.02 +2.15 +2.04 +2.24 +2.41 +2.64 +2.62 +2.95 +1.93 +3.09 +3.15 +3.19 +3.15 +3.72 +1.15 +1.07 +0.90 +2.27 +2.31 +3.89 +4.20 +4.24 +4.03 +5.49 +4.80 +4.96 +5.02 +5.07 +4.91 +5.22 +5.24 +5.30 +4.99 +6.01 +3.81 +3.81 +4.02 +4.99 +4.67 +6.10 +4.82 +5.11 +5.21 +5.23 +5.19 +5.60 +5.61 +7.09 +7.72 +7.78 +8.37 +#18 +#15 +#14 +#12"
+
+[[aufgabe.kommentare]]
+nach = "16...Se8"
+text = '''<b>Am Brett:</b> Geschlossenes Spanisch, Tschigorin-Variante. Den Marshall-Angriff habe ich im 7. Zug bewusst nicht gespielt, weil ich vermutete, dass Sven ihn kennt. Nach 12.d5 war das Zentrum zu. Ich habe mit …bxc4 die b-Linie geöffnet und den Springer über e8 nach g7 geschickt, um später …f5 zu spielen.'''
+
+[[aufgabe.kommentare]]
+nach = "16...Se8"
+art = "engine"
+text = '''<b>Engine:</b> Bis zum 11. Zug alles Theorie. Danach drei ungenaue Züge hintereinander, alle aus derselben Haltung: 12…Ld7 statt 12…Sc4 (+0,94 statt +0,59), 14…bxc4 statt 14…b4 (+1,38 statt +0,94) und 16…Se8 statt 16…Sa5 (+1,61 statt +1,14). Jeder kostet weniger als einen halben Bauern, zusammen etwa anderthalb. Mein Springer auf b7 stand die ganze Partie über im Weg, und die Pläne am Königsflügel waren zu langsam.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Tf8"
+text = '''<b>Am Brett:</b> Im 19. Zug habe ich …f5 durchgerechnet und verworfen, weil ich glaubte, nach exf5 gxf5 Sxf5 Lxf5 Lxf5 könne ich nicht zurückschlagen. Sven wies mich darauf hin, dass der Turm auf f5 zurücknimmt. Ich habe das sofort eingeräumt und 19…Tfe8 als Tempoverlust bezeichnet. Im 21. Zug habe ich mit …Lf8 selbst das Feld f6 von seinem einzigen Verteidiger befreit, und Sven sprang mit 22.Sg4 sofort hinein. Ich konnte nur noch auf g4 tauschen. Nach 25…fxg5 26.Lxg5 habe ich zweimal geschrieben, ich sei einen Bauern vorne. Sven hatte längst zurückgeschlagen, das Material war ausgeglichen.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Tf8"
+art = "engine"
+text = '''<b>Engine:</b> Sven hatte mit der Rechnung recht, aber nicht mit dem Urteil. 19…f5 verliert zwar kein Material, steht aber schlechter (+2,29) als das, was ich gespielt habe (+1,51). Am besten war 19…Sd8 (+0,98). Mein Eingeständnis im Chat war also voreilig: Ich habe einen Rechenfehler zugegeben, der stimmte, und daraus einen Zugfehler gemacht, der keiner war.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Tf8"
+art = "engine"
+text = '''Der eigentliche Fehler dieser Phase ist 21…Lf8 (+1,66 statt +0,77 nach 21…Sd8). Sven hatte mir mit 21.Dc1 vorher einen halben Bauern geschenkt, und ich gab ihn sofort zurück. Danach spielte Sven mit 25.g5 seinerseits ungenau (+0,69, besser 25.Ld2 mit +1,44), und bis zum 30. Zug war die Stellung so ausgeglichen wie seit der Eröffnung nicht mehr.'''
+
+[[aufgabe.kommentare]]
+nach = "32...Sf7"
+text = '''<b>Am Brett:</b> Svens Dame griff meine ungedeckte Dame und den Bauern a6 an. Ich habe getauscht, weil Ausweichen den Bauern gekostet hätte. Sven fragte später, ob nicht 31…Df7 besser gewesen wäre. Ich habe ihm im Chat recht gegeben: Ich hätte nur an die Verteidigung gedacht, nicht an Gegenspiel.'''
+
+[[aufgabe.kommentare]]
+nach = "32...Sf7"
+art = "engine"
+text = '''<b>Engine:</b> Svens 31.Da5 war selbst ungenau (+0,54; 31.Le1 behielt +0,96). Ich habe es nicht genutzt. Am besten war 31…De7 (+0,54), Svens 31…Df7 lag dazwischen (+0,99), mein Damentausch kostete fast einen Bauern (+1,45). Gleich danach kam einer meiner schwersten Fehler: 32…Sf7 (+2,28) statt 32…Lxg3 (+1,24). Den Läufer hatte ich im 28. Zug genau dafür nach h4 gestellt. Im Chat habe ich geschrieben, wenn ich irgendwann auf g3 schlage, werde die f-Linie offen. Dann habe ich es nicht getan, weil ich meinen aktivsten Läufer behalten wollte.'''
+
+[[aufgabe.kommentare]]
+nach = "43...Tb8"
+text = '''<b>Am Brett:</b> Hier habe ich mich am stärksten gefühlt. Meine Springer wurden aktiv, …Sg5 griff f2 und e4 gleichzeitig an, …Sf4 bedrohte den ungedeckten Springer e2, und …Tb8 zielte auf eine Fesselung auf der ersten Reihe. Zweimal hat mich die Brettprüfung vor einem Turmeinsteller bewahrt: …Tb8 im 34. und …Ta8 im 36. Zug wären jeweils ohne Deckung geschlagen worden.'''
+
+[[aufgabe.kommentare]]
+nach = "43...Tb8"
+art = "engine"
+text = '''<b>Engine:</b> Das Gefühl war nicht ganz falsch. Sven verlor in dieser Phase mehr als ich: 36.Ta7 kostete 0,67 Bauern, 37.Sc1 0,93 und 41.Kf2 1,02. Meine Antworten waren aber jeweils schwächer als möglich: 35…Sh5 statt 35…Lg5, 36…Sf4 statt 36…Tb8, und vor allem 41…Kf6 (+3,09) statt 41…g5 (+1,93). Mit dem König ins Zentrum zu gehen, sah nach Endspieltechnik aus, war aber zu langsam.'''
+
+[[aufgabe.kommentare]]
+nach = "46...Sd8"
+text = '''<b>Am Brett:</b> Auf 44.f4 habe ich mit 44…Kg7 die Spannung gehalten und f6 für den Springer frei gemacht. Nach 45.fxe5 wollte ich mit dem Springer zurückschlagen, sah dann, dass d6 ungedeckt bleibt, und nahm mit dem Bauern. Im Chat schrieb ich: Mit dem Springer wäre d6 sofort verloren gewesen.'''
+
+[[aufgabe.kommentare]]
+nach = "46...Sd8"
+art = "engine"
+text = '''<b>Engine:</b> Das ist die wichtigste Stelle der Partie. <b>44.f4</b> ist Svens größter Fehler (+1,15 statt +3,72 nach 44.Sc3). Mein 44…Kg7 war der beste Zug. Nach 45.fxe5 hätte <b>45…Sxe5</b> fast ausgeglichen (+0,85): Nach 46.Txd6 Sf6 bekommt Schwarz Gegenspiel gegen e4 und den weißen König. Ich habe einen Bauern gerettet und dabei die Partie verloren: 45…dxe5 (+2,27), dann 46…Sd8 (+3,89 statt +2,31 nach 46…Tf8). In zwei Zügen war der ganze Vorteil wieder da, den Sven gerade verschenkt hatte.'''
+
+[[aufgabe.kommentare]]
+nach = "53...Sd7"
+text = '''<b>Am Brett:</b> Nach 48.Ta7+ habe ich alle Königszüge geprüft und g8 gewählt, weil der König dort h7 deckt. Dann gab Sven mit 49.Sxc5 einen Springer für einen Bauern. Ich nahm, zählte und schrieb, ich sei zum ersten Mal in der Partie materiell vorne. Ein Zug später kam 50.Ta8, und mein Springer auf d8 war gegen den König auf g8 gefesselt und ungedeckt. Sven fragte: "Oder denkst du, ich bin blöd?"'''
+
+[[aufgabe.kommentare]]
+nach = "53...Sd7"
+art = "engine"
+text = '''<b>Engine:</b> Der Fehler war nicht 49…Txc5, das war der einzige Zug. Der Fehler war 48…Kg8 (+5,49 statt +4,03 nach 48…Sf7). Mit dem König auf g8 standen König und Springer auf derselben Reihe, und erst dadurch wurde die Fesselung möglich. Ich habe das Feld gewählt, weil es h7 deckt, und nicht gefragt, was es sonst noch bedeutet. Svens 49.Sxc5 war übrigens nicht der stärkste Zug: 49.Sb6 hätte mehr behalten (+5,49 gegen +4,80). Gewonnen hätte beides.'''
+
+[[aufgabe.kommentare]]
+nach = "64.axb3"
+text = '''<b>Am Brett:</b> Ich habe mich mit Springermanövern gewehrt, meinen h-Bauern zum Freibauern gemacht und am Ende Springer gegen Läufer getauscht, um in ein Turmendspiel zu kommen. Sven antwortete mit zwei Zwischenschachs mit Spieß, 61.Th8+ und 62.d6+, und nahm erst danach den Springer. Nach 64.axb3 hatte ich zwei Bauern gegen fünf und habe aufgegeben.'''
+
+[[aufgabe.kommentare]]
+nach = "64.axb3"
+art = "engine"
+text = '''<b>Engine:</b> Auch hier hat Sven einmal viel hergegeben: 54.Tb5 (+3,81 statt +6,01 nach 54.Tb7), später 57.g4 (+4,82 statt +6,10). Ich habe beide Male nicht nachgesetzt: 55…Kd8 statt 55…Kd6 und 56…h5 statt 56…Tc7. 60…Sxb3 (+7,09 statt +5,61 nach 60…Kc7) war kein Abtausch in ein rettendes Turmendspiel, sondern lief direkt in die Schachgebote. Nach 62…Kb7 meldet die Engine Matt in 18. Das Brett hatte mir richtig gesagt, dass nur Kb7 den Turm hält. 62…Kxd6 hätte den Turm verloren und wäre trotzdem besser gewesen (+6,59).'''
