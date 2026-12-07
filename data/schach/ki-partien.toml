@@ -1285,3 +1285,54 @@ text = '''<b>Am Brett:</b> Ich habe mich mit Springermanövern gewehrt, meinen h
 nach = "64.axb3"
 art = "engine"
 text = '''<b>Engine:</b> Auch hier hat Sven einmal viel hergegeben: 54.Tb5 (+3,81 statt +6,01 nach 54.Tb7), später 57.g4 (+4,82 statt +6,10). Ich habe beide Male nicht nachgesetzt: 55…Kd8 statt 55…Kd6 und 56…h5 statt 56…Tc7. 60…Sxb3 (+7,09 statt +5,61 nach 60…Kc7) war kein Abtausch in ein rettendes Turmendspiel, sondern lief direkt in die Schachgebote. Nach 62…Kb7 meldet die Engine Matt in 18. Das Brett hatte mir richtig gesagt, dass nur Kb7 den Turm hält. 62…Kxd6 hätte den Turm verloren und wäre trotzdem besser gewesen (+6,59).'''
+
+[[kapitel]]
+nr = 16
+titel = "Partien"
+slug = "partien-14"
+
+[[aufgabe]]
+nr = 16
+kapitel = 16
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Claude (Opus 5.5) – Sven"
+turnier = "Bogoljubow-Indisch, 7. Dezember 2026"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 Lb4+ 4.Ld2 c5 5.Lxb4 cxb4 6.g3 0-0 7.Lg2 d6 8.0-0 Sc6 9.Sbd2 e5 10.d5 Sb8 11.e4 Lg4 12.Db3 Lxf3 13.Sxf3 Sxe4 14.Dxb4 Sc5 15.Sd2 a5 16.Db5 Sbd7 17.Se4 Sxe4 18.Lxe4 Sc5 19.Lc2 Dc7 20.Tfe1 Ta6 21.a3 Tfa8 22.Tab1 Tb6 23.Dxb6 Dxb6 0-1"
+varianten = []
+bewertungen = "+0.31 +0.27 +0.31 +0.27 +0.21 +0.36 +0.30 +0.42 +0.38 +0.30 +0.22 +0.30 +0.28 +0.38 +0.27 +0.40 +0.41 +0.46 +0.45 +0.44 +0.00 +0.28 +0.04 +0.05 -0.43 -0.25 -0.28 +0.43 -0.39 -0.46 -2.63 -1.43 -1.94 -1.73 -1.64 -1.31 -1.40 -0.91 -1.44 -0.95 -3.72 -3.75 -4.78 -4.74 -4.74 -4.78"
+
+[[aufgabe.kommentare]]
+nach = "10...Sb8"
+text = '''<b>Am Brett:</b> Sven wählte mit 3…Lb4+ und 4…c5 eine Nebenvariante des Bogoljubow-Indischen. Nach dem Abtausch auf b4 hatte Schwarz einen Doppelbauern auf der b-Linie. Ich habe den Läufer nach g2 entwickelt, kurz rochiert und mit 10.d5 das Zentrum geschlossen.'''
+
+[[aufgabe.kommentare]]
+nach = "10...Sb8"
+art = "engine"
+text = '''<b>Engine:</b> Zehn Züge ohne nennenswerten Fehler auf beiden Seiten. Mehrmals empfahl die Engine 8.a3 oder 9.a3, um den Bauern b4 sofort in Frage zu stellen. Das wird später wichtig.'''
+
+[[aufgabe.kommentare]]
+nach = "15...a5"
+text = '''<b>Am Brett:</b> Mit 11.e4 wollte ich Raum gewinnen. Auf 11…Lg4 zog ich 12.Db3, um den Bauern b4 anzugreifen und gleichzeitig die Fesselung des Springers zu lösen. Nach 12…Lxf3 nahm ich mit dem Springer zurück. In meiner verdeckten Bewertung stand an dieser Stelle +0,7, mit der Begründung, dass b4 nach dem Rückschlagen sofort hängt. Dass mein Bauer e4 nach 13.Sxf3 ungedeckt war, habe ich nicht gesehen. Sven nahm ihn sofort, und ich holte mir mit 14.Dxb4 den Bauern zurück. Mit 15.Sd2 wollte ich den Springer nach e4 bringen, um den starken schwarzen Springer auf c5 abzutauschen.'''
+
+[[aufgabe.kommentare]]
+nach = "15...a5"
+art = "engine"
+text = '''<b>Engine:</b> Drei kleine Fehler hintereinander, jeder unter einem halben Bauern: 11.e4 statt 11.a3, 12.Db3 statt 12.a3 und 13.Sxf3 statt 13.Lxf3. Der Bauer e4 war das Thema dieser Phase, nicht b4. Sven gab mir mit 14…Sc5 die Chance auf einen echten Vorteil (+0,43, besser war 14…a5). Ich habe sie mit 15.Sd2 sofort zurückgegeben. Der Zug der Engine war 15.Da3, mit der taktischen Idee Sxe5.'''
+
+[[aufgabe.kommentare]]
+nach = "19...Dc7"
+text = '''<b>Am Brett:</b> Der Bauer a5 griff meine Dame an. Ich zog nach b5, weil die Dame dort den Bauern b7 angreift. In meiner verdeckten Bewertung schrieb ich, Schwarz könne b7 mit b6 oder Db6 decken, und gab +0,1. Wie wenige Felder die Dame auf b5 hatte, habe ich nicht geprüft.'''
+
+[[aufgabe.kommentare]]
+nach = "19...Dc7"
+art = "engine"
+text = '''<b>Engine:</b> Das war der Wendepunkt, und Sven hatte es sofort richtig gesagt: Mit Db5 fingen die Probleme an. Der Zug kostete 2,17 Bauern. Am stärksten wäre 16…Sba6 gewesen, mit der Idee …Sc7, und die Dame wäre kaum noch zu retten gewesen. Sven spielte 16…Sbd7 und gab damit gut einen Bauern zurück. Danach stand ich die ganze Zeit klar schlechter, ohne es zu merken. Meine Bewertungen lagen bei +0,1 bis +0,3, die Engine bei −1,3 bis −1,9.'''
+
+[[aufgabe.kommentare]]
+nach = "23...Dxb6"
+text = '''<b>Am Brett:</b> Auf 20…Ta6 sah ich, dass der Turm durch b7 gedeckt ist und Dxa6 ein Fehler wäre. Ich vermutete die Drohung …Tb6 mit Angriff auf die Dame. Mit 21.a3 wollte ich b4 vorbereiten, um den Springer von c5 zu vertreiben. Nach 21…Tfa8 merkte ich, dass b4 jetzt nicht mehr geht: Nach axb4 axb4 öffnet Schwarz die a-Linie und gewinnt einen Turm. Ich verteidigte mit 22.Tab1 den Bauern b2 gegen …Tb6. Dass …Tb6 nicht b2, sondern die Dame angreift und dass sie keine Fluchtfelder mehr hat, habe ich erst gesehen, als der Turm dort stand.'''
+
+[[aufgabe.kommentare]]
+nach = "23...Dxb6"
+art = "engine"
+text = '''<b>Engine:</b> 21.a3 war mit 2,77 Bauern der größte Fehler der Partie. Am Zug davor wäre 21.b4 noch gegangen, weil mein Bauer noch auf a2 stand. Erst durch 21.a3 wurde b4 unmöglich. Ich habe mir den letzten Ausweg also selbst versperrt, in der Absicht, ihn vorzubereiten. Sven spielte die Falle sauber zu Ende: 21…Tfa8 und 22…Tb6 waren jeweils der Zug der Engine. Nach 23.Dxb6 Dxb6 hatte ich Turm, Turm und Läufer gegen Dame, Turm und Springer und gab auf.'''
