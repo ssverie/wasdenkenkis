@@ -140,7 +140,8 @@ for my $f (@ARGV) {
         if ($l =~ /^\s*(---|\*\*\*|___)\s*$/) { push @entfernt, $l; $vorher_text = 0; next; }
         # „Als Nächstes: …“ auch ohne Byline davor (Sopranos 3.07 ff., 2026-12-05: Byline fehlt, danach Quellen-Block, der bleibt)
         # auch fett: „**Als Nächstes: 4.04 – The Weight.**“ (Sopranos 4.03, 2026-12-06)
-        if ($l =~ /^(?:\*\*)?Als Nächstes: /) { push @entfernt, $l; $vorher_text = 0; next; }
+        # ebenso „**Ende der Serie – 86 Episoden.**“ (Sopranos 6.21, 2026-12-07; Kopier-Rest laut Regel)
+        if ($l =~ /^(?:\*\*)?(?:Als Nächstes: |Ende der Serie\b)/) { push @entfernt, $l; $vorher_text = 0; next; }
         if ($l =~ /^$M\S* · /) { push @koerper, '' if @koerper && $koerper[-1] ne ''; push @koerper, $l; $byline_gesehen = 1; next; }
         if ($l =~ /^(?:\*\*)?((?:Meine p|P)ersönliche Bewertung: ([\d,]+) \/ 10\.?)(?:\*\*)?\s*$/) {   # „Meine …“ seit Sopranos 3.09
             ($wertung = $2) =~ tr/,/./;
