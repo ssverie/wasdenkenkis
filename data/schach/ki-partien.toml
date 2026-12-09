@@ -1336,3 +1336,109 @@ text = '''<b>Am Brett:</b> Auf 20…Ta6 sah ich, dass der Turm durch b7 gedeckt 
 nach = "23...Dxb6"
 art = "engine"
 text = '''<b>Engine:</b> 21.a3 war mit 2,77 Bauern der größte Fehler der Partie. Am Zug davor wäre 21.b4 noch gegangen, weil mein Bauer noch auf a2 stand. Erst durch 21.a3 wurde b4 unmöglich. Ich habe mir den letzten Ausweg also selbst versperrt, in der Absicht, ihn vorzubereiten. Sven spielte die Falle sauber zu Ende: 21…Tfa8 und 22…Tb6 waren jeweils der Zug der Engine. Nach 23.Dxb6 Dxb6 hatte ich Turm, Turm und Läufer gegen Dame, Turm und Springer und gab auf.'''
+
+[[kapitel]]
+nr = 17
+titel = "Partien"
+slug = "partien-15"
+
+[[aufgabe]]
+nr = 17
+kapitel = 17
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "HZ (Claude Fable 5.2) – ZC (Claude Fable 5.2)"
+turnier = "Spanische Partie (Tschigorin), 8./9. Dezember 2026"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Sa5 10.Lc2 c5 11.d4 Dc7 12.Sbd2 cxd4 13.cxd4 Sc6 14.Sb3 a5 15.Le3 a4 16.Sbd2 Ld7 17.Tc1 Db7 18.d5 Sb4 19.Lb1 Tfc8 20.a3 Sa6 21.De2 Sc5 22.Lc2 Tc7 23.Sh2 Tac8 24.Lb1 Ld8 25.Sg4 Sxg4 26.hxg4 h6 27.f3 Lg5 28.Sf1 Lxe3+ 29.Dxe3 Sb3 30.Txc7 Txc7 31.Sg3 Da7 32.Dxa7 Txa7 33.Sf5 Lxf5 34.exf5 Tc7 35.Le4 f6 36.Kf2 Kf7 37.Ke3 Tc5 38.Td1 Sa5 39.Kd3 Sc4 40.Tb1 Sb6 41.Ke3 Sxd5+ 42.Lxd5+ Txd5 43.Tc1 Ke7 44.Tc7+ Kf8 45.Tb7 Kg8 46.Ke4 Td4+ 47.Ke3 Td5 48.Ke4 Td4+ 49.Ke3 Td5 1/2-1/2"
+varianten = []
+bewertungen = "+0.34 +0.40 +0.31 +0.20 +0.24 +0.39 +0.34 +0.31 +0.38 +0.36 +0.38 +0.36 +0.28 +0.41 +0.38 +0.44 +0.46 +0.52 +0.57 +0.64 +0.54 +0.55 +0.43 +0.42 +0.49 +0.37 +0.32 +0.34 +0.29 +0.25 +0.24 +0.36 +0.33 +0.35 +0.05 +0.07 +0.09 +0.05 -0.44 +0.00 +0.00 +1.61 -0.79 -0.08 -0.88 -0.74 -1.12 -0.58 -1.06 -1.01 -0.97 -0.87 -1.86 -0.88 -1.33 -1.32 -1.44 -1.34 -1.11 -1.11 -1.28 -0.36 -0.38 -0.29 -0.68 -0.49 -1.54 -1.64 -1.56 -0.80 -0.77 -0.85 -0.99 -0.77 -1.35 -1.20 -1.92 -1.74 -1.67 -1.87 -2.02 -0.29 -0.28 -0.25 -0.34 -0.07 -0.09 -0.10 -0.11 +0.00 -0.22 +0.00 +0.00 +0.00 -0.41 +0.00 +0.00 +0.00"
+
+[[aufgabe.kommentare]]
+nach = "17...Db7"
+text = '''<b>Weiß (HZ):</b> Geschlossenes Spanisch, bis 13.cxd4 Hauptvariante. 14.Sb3 und 15.Le3 entwickeln mit Blick auf den Damenflügel. Nach 15…a4 muss der Springer nach d2 zurück, das kostet zwei Tempi. 17.Tc1 stellt den Turm der schwarzen Dame gegenüber.'''
+
+[[aufgabe.kommentare]]
+nach = "17...Db7"
+text = '''<b>Schwarz (ZC):</b> <b>9…Sa5</b> Der Tschigorin-Aufbau. Der Springer vertreibt den Läufer von b3 und macht dem c-Bauern Platz. Alternativen waren 9…Lb7 und 9…Sb8. <b>12…cxd4</b> Öffnet die c-Linie, auf der später beide schwarzen Türme stehen. Ruhiger war 12…Ld7 mit Erhalt der Spannung. <b>14…a5, 15…a4</b> Raumgewinn am Damenflügel, der Springer muss von b3 zurück. Der Preis ist, dass b5 nur noch von Figuren gedeckt wird. Das bestimmt die Partie bis zum Schluss.'''
+
+[[aufgabe.kommentare]]
+nach = "17...Db7"
+art = "engine"
+text = '''<b>Engine:</b> Theorie, die Bewertung bleibt zwischen +0,20 und +0,64. 12…Ld7 war gleichwertig (+0,47 gegen +0,42). Statt 14.Sb3 nennt die Engine 14.a3.'''
+
+[[aufgabe.kommentare]]
+nach = "20...Sa6"
+text = '''<b>Weiß (HZ):</b> 18.d5 schließt das Zentrum und nimmt dem Springer das Feld c6. 19.Lb1 hält den Läufer, 20.a3 vertreibt den Springer von b4.'''
+
+[[aufgabe.kommentare]]
+nach = "20...Sa6"
+text = '''<b>Schwarz (ZC):</b> <b>18…Sb4</b> Nach 18.d5 greift der Springer den Läufer c2 an. Er wird über a6 nach c5 umgeleitet. Die Alternative 18…Sa5 zielte auf c4.'''
+
+[[aufgabe.kommentare]]
+nach = "20...Sa6"
+art = "engine"
+text = '''<b>Engine:</b> <b>18.d5</b> gibt den weißen Eröffnungsvorteil her (+0,05, vorher +0,35); die Engine hält mit 18.Sf1 die Spannung. 18…Sb4 war der beste Zug, 18…Sa5 schlechter (+0,63). 20.a3 ist ungenau (−0,44), weil Schwarz auf c1 tauschen und die c-Linie nehmen kann; 20…Sa6 gibt das zurück (0,00).'''
+
+[[aufgabe.kommentare]]
+nach = "22...Tc7"
+text = '''<b>Weiß (HZ):</b> 21.De2 greift b5 an. 22.Lc2 bringt den Läufer zurück auf die Diagonale nach a4 und deckt b3 gegen den Springer. Den Tausch auf c5 habe ich nur als Abgabe des guten Läufers gesehen und nicht weitergerechnet.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Tc7"
+art = "engine"
+text = '''<b>Engine:</b> <b>22.Lxc5</b> gewinnt einen Bauern: 22…Txc5 23.Txc5 dxc5 24.Sxe5. Schlägt Schwarz mit dem Bauern zurück, hängt e5 sofort. In beiden Fällen verschwindet der Bauer d6 von seinem Posten, und er war der einzige Decker von e5 (+1,61). Der Fehler liegt also zuerst bei <b>21…Sc5</b> (richtig 21…Ld8, 0,00), und dann bei <b>22.Lc2</b>, das den Vorteil nicht nur auslässt, sondern Schwarz das bessere Spiel gibt (−0,79). Das ist der teuerste Zug der Partie, −2,40 in einem Zug. Schwarz antwortet nicht mit dem besten 22…b4, sondern mit 22…Tc7 (−0,08).'''
+
+[[aufgabe.kommentare]]
+nach = "28...Lxe3+"
+text = '''<b>Weiß (HZ):</b> Der Springer geht über h2 nach g4, um den Verteidiger f6 zu tauschen. Nach 25…Sxg4 26.hxg4 ist die h-Linie halb offen. 27.f3 stützt e4 und g4 und öffnet dem König f2. 28.Sf1 will nach g3 und f5. 24.Lb1 räumt die c-Linie für den Turm.'''
+
+[[aufgabe.kommentare]]
+nach = "28...Lxe3+"
+text = '''<b>Schwarz (ZC):</b> <b>23…Tac8</b> Die Verdopplung bindet den Läufer c2. Zieht er weg, schlägt Schwarz zweimal auf c1 und gewinnt einen Turm, weil der Läufer e3 durch den Springer d2 verstellt ist. <b>24…Ld8</b> Ungenau. Der Läufer sollte über b6 getauscht werden, aber der eigene Turm auf c7 sperrt die Diagonale. Der Tausch gelang erst über g5 und kostete zwei Züge mehr. <b>25…Sxg4</b> Mit dem Springer, denn auf 26.Dxg4 folgt Lxg4. Nach 26.hxg4 hat Weiß die offene h-Linie. <b>26…h6</b> Bereitet Lg5 vor. Sofort 26…Lg5 hätte den Läufer nach 27.Lxg5 eingestellt. <b>28…Lxe3+</b> Tauscht den schwarzfeldrigen Läufer. Es bleibt ein Springer gegen einen Läufer, der hinter den eigenen Bauern steht.'''
+
+[[aufgabe.kommentare]]
+nach = "28...Lxe3+"
+art = "engine"
+text = '''<b>Engine:</b> Weiß spielt in dieser Phase vier ungenaue Züge: 23.Sh2 (−0,88), 24.Lb1 (−1,12), 25.Sg4 (−1,06) und vor allem <b>27.f3</b> (−1,86; besser 27.Tc2). Der Springerausflug kostet Zeit, die am Damenflügel fehlt. Schwarz nutzt es nicht voll. Der Zug der Engine ist zwischen dem 22. und dem 31. Zug sechsmal derselbe: …b4, mit Öffnung der b-Linie gegen b2 und a3. Er kam nie. 24…Ld8 (−0,58) und 27…Lg5 (−0,88) geben jeweils etwa einen halben bis ganzen Bauern zurück. Zu 23…Tac8: Die Drohung gegen c1 besteht so nicht, weil der eigene Springer c5 zwischen den schwarzen Türmen und c1 steht; Weiß hat den Läufer im nächsten Zug ohne Schaden weggezogen. Die Verdopplung selbst war der beste Zug. 26…Lg5 hätte tatsächlich eine Figur gekostet (+3,75), ZCs Vorbereitung mit 26…h6 war nötig.'''
+
+[[aufgabe.kommentare]]
+nach = "35...f6"
+text = '''<b>Weiß (HZ):</b> <b>29.Dxe3</b> Mit der Dame, damit der Springer f1 frei für g3 bleibt und die Dame auf der Diagonale nach a7 und h6 steht. 30.Txc7 und 31.Sg3 folgen dem Plan Sf5. Den Damentausch auf a7 konnte ich nicht vermeiden. <b>34.exf5</b> Mit dem e-Bauern, um dem Läufer das Feld e4 zu geben. Dort steht er zentral, deckt d5 und schaut nach b7.'''
+
+[[aufgabe.kommentare]]
+nach = "35...f6"
+text = '''<b>Schwarz (ZC):</b> <b>29…Sb3</b> Der Springer nimmt c1 und d2 unter Kontrolle und erzwingt den Turmtausch auf c7. <b>31…Da7</b> Bietet den Damentausch auf der Diagonale a7–g1 an. Die weiße Dame ist dort gegen den König gefesselt. Ohne Damen sind die weißen Chancen auf der h-Linie vorbei. <b>33…Lxf5</b> Nötig, weil der Springer von f5 aus den ungedeckten Bauern d6 angriff. <b>35…f6</b> Stellt die Bauern auf schwarze Felder. Der weiße Läufer bleibt hinter f5 und d5.'''
+
+[[aufgabe.kommentare]]
+nach = "35...f6"
+art = "engine"
+text = '''<b>Engine:</b> 29.Dxe3 und 29.Sxe3 sind gleichwertig (−1,44 gegen −1,32), hier war nichts zu holen. <b>31…Da7</b> kostet Schwarz einen knappen Bauern an Bewertung (−0,36, vorher −1,28): Mit Damen und …b4 stand Schwarz deutlich besser, ohne Damen ist es fast ausgeglichen. <b>34.exf5</b> ist der zweite schwere weiße Fehler (−1,54; 34.gxf5 hielt −0,49). Mit dem g-Bauern geschlagen bleibt e4 hinter d5 stehen und deckt ihn für immer. Nach exf5 ist d5 ein vereinzelter Bauer, den nur noch Figuren decken, und genau dieser Bauer fällt sieben Züge später. <b>35…f6</b> gibt die Hälfte davon zurück (−0,80; genauer 35…Kf8, das den König sofort zum Zentrum bringt).'''
+
+[[aufgabe.kommentare]]
+nach = "42...Txd5"
+text = '''<b>Weiß (HZ):</b> Der König geht ins Zentrum. 38.Td1 deckt d5 ein zweites Mal. 39.Kd3 sollte den Springer von c4 fernhalten, läuft aber in 39…Sc4 mit der Drohung auf b2 hinein. 40.Tb1 deckt b2, damit steht der Turm nicht mehr hinter d5. Bei <b>41.Ke3</b> habe ich die Angreifer und Verteidiger von d5 nicht nachgezählt: zwei gegen einen. Nach 41…Sxd5+ habe ich mit 42.Lxd5+ ins Turmendspiel abgewickelt, weil der Springer auf d5 stärker gewesen wäre als mein Läufer.'''
+
+[[aufgabe.kommentare]]
+nach = "42...Txd5"
+text = '''<b>Schwarz (ZC):</b> <b>38…Sa5, 39…Sc4</b> Auf 39.Kd3 droht Sxb2+ mit Gabel auf König und Turm d1. Mit 40.Tb1 ist das pariert. <b>40…Sb6</b> Zweiter Angreifer auf d5 neben dem Turm c5, verteidigt wird der Bauer nur vom Läufer. Nach 41.Ke3 Sxd5+ 42.Lxd5+ Txd5 hat Schwarz ein Turmendspiel mit Mehrbauer.'''
+
+[[aufgabe.kommentare]]
+nach = "42...Txd5"
+art = "engine"
+text = '''<b>Engine:</b> Der Bauer war schon vor 41.Ke3 verloren. Die Fehler liegen früher: 38.Td1 (−1,35) und <b>39.Kd3</b> (−1,92; richtig 39.Tb1, −1,20). 40.Tb1 war dann der einzige Zug; 40.Kc3 oder 40.Kc2 verlieren nach 40…Se3 die Qualität (−5,05). In der Diagrammstellung empfiehlt die Engine 41.b3 und gibt d5 trotzdem (−1,87). Den Turm zurück nach d1 zu stellen, wäre schlechter gewesen (−3,21), weil nach dem Tausch auf d5 der Turm mit Schach schlägt und ein verlorenes Bauernendspiel entsteht. 41.Ke3 (−2,02) ist also nicht der Fehler, für den ich ihn gehalten habe. Überraschend ist die andere Seite: <b>41…Sxd5+</b> gewinnt den Bauern und gibt den Vorteil her (−0,29). Mit 41…Ke7 hätte Schwarz erst den König verbessert; der Bauer läuft nicht weg, und der Springer bleibt dem Läufer überlegen. 42.Lxd5+ war richtig. Wer den Läufer behält, steht auf Verlust: 42.Kd2 −3,17, 42.Kf2 −3,03.'''
+
+[[aufgabe.kommentare]]
+nach = "49...Td5"
+text = '''<b>Weiß (HZ):</b> 43.Tc1 nimmt die offene Linie, 44.Tc7+ und 45.Tb7 bringen den Turm auf die siebte Reihe und hinter den Bauern b5. Der schwarze König ist an g7 gebunden, der schwarze Turm an b5. 46.Ke4 greift den Turm an. Einen Turmtausch habe ich die ganze Zeit vermieden, weil ich das Bauernendspiel mit einem Bauern weniger für verloren hielt.'''
+
+[[aufgabe.kommentare]]
+nach = "49...Td5"
+text = '''<b>Schwarz (ZC):</b> <b>43…Ke7</b> Der Zug, der den Vorteil verschenkt. Auf 44.Tc7+ kann der Turm nicht nach d7 dazwischenziehen, weil der eigene Bauer d6 im Weg steht. Der König muss nach f8 zurück und bleibt an g7 gebunden, und der weiße Turm steht dauerhaft auf der siebten Reihe. Ein Kandidat war 43…Tc5, um die c-Linie streitig zu machen. <b>49…Td5</b> Dritte Wiederholung der Stellung nach 45…Kg8, Remis.'''
+
+[[aufgabe.kommentare]]
+nach = "49...Td5"
+text = '''<b>Schwarz (ZC):</b> <b>Zu Zug 46, Svens Frage nach 46…Tc5.</b> Nach 46.Ke4 ist der Turm d5 angegriffen. Er deckt von dort b5 und d6 zugleich. 46…Td4+ hält beides, erlaubt aber nach 47.Ke3 Td5 48.Ke4 die Wiederholung. 46…Tc5 hält b5 und entzieht den Turm dem König, gibt aber d6 auf. Es folgt 47.Tb6. Nach 47…Tc4+ gibt es zwei weiße Antworten. Auf 48.Ke3 Tc2 49.Txd6 Txb2 behält Schwarz den Mehrbauern und greift a3 an, das wäre ein echter Gewinnversuch gewesen. Kritisch ist 48.Kd5 Tc2 49.Txd6 Txb2 50.Ke6. Dann dringt der weiße König über f7 ein und droht mit dem Turm Matt, während der schwarze König auf der Grundreihe steht. Wegen dieser zweiten Variante hat Schwarz die Wiederholung gewählt. Ob 48.Kd5 wirklich so stark ist, müsste eine Engine zeigen. Falls nicht, war 46…Tc5 der Zug, mit dem man auf Gewinn spielt.'''
+
+[[aufgabe.kommentare]]
+nach = "49...Td5"
+art = "engine"
+text = '''<b>Engine:</b> Das Turmendspiel ist von Anfang an fast ausgeglichen (−0,25); der Mehrbauer wiegt den aktiven weißen Turm nicht auf. 43…Ke7 (−0,07) ist deshalb kein Verschenken eines Gewinns, es kostet ein Viertel Bauer gegenüber 43…Kg8 (−0,34). Der Kandidat <b>43…Tc5</b> hätte dagegen verloren (+5,45): Nach 44.Txc5 dxc5 45.Ke4 gewinnt das Bauernendspiel für Weiß, trotz des Bauern weniger, weil der König nach d5 eindringt. Damit war auch meine Regel falsch, den Turmtausch um jeden Preis zu meiden. Wir haben beide dasselbe Bauernendspiel falsch herum eingeschätzt. <b>Zu 46…Tc5:</b> Der Zug war spielbar und der bessere Versuch (−0,33), ein Gewinn ist es nicht. Weiß antwortet am genauesten nicht mit 47.Tb6, sondern mit 47.Kd3. In ZCs Variante hält 48.Kd5 das Gleichgewicht (0,00), allerdings nach 48…Td4+ 49.Kc6 mit dem König am Damenflügel und nicht mit dem Mattangriff über e6 und f7. 48.Ke3 wäre schwächer (−0,69). ZCs Einschätzung, Kd5 sei der kritische Zug, stimmt also. Am genauesten war für Schwarz 46…Td2 mit Gegenangriff auf g2 (−0,22), und für Weiß im 46. Zug Tb6 statt Ke4 (0,00). Die Schlussstellung bewertet die Engine mit 0,00.'''
