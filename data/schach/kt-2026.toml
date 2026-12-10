@@ -1,0 +1,585 @@
+# Kandidatenturnier Pegia (Zypern) 2026, 29.3.–15.4.2026: Doppelrundenturnier, 8 Spieler, 14 Runden, 56 Partien; Sieger Javohir Sindarov
+# (10 aus 14, ohne Niederlage) – Herausforderer in der WM 2026 gegen Gukesh.
+# Angezeigt auf /schach/partien/kandidaten/2026-pegia/ per {{< kreuztabelle daten="kt-2026" >}}, {{< rundenuebersicht daten="kt-2026" >}}
+# und {{< schachaufgaben daten="kt-2026" nachspielen="alle" partien="ja" >}} (Sven, 2026-12-10: „ok, neue kachel,
+# https://de.wikipedia.org/wiki/Kandidatenturnier_Pegia_2026, vor jede partie die fortlaufende nummer wie im wm match“).
+# Kapitel = Runde (Titel mit Datum aus der Rundenübersicht der de-Wikipedia), Partien 1–56 in der Reihenfolge dieser Übersicht.
+# Paarungen, Farben, Ergebnisse, Daten, Namensschreibung: de-Wikipedia (action=raw, abgerufen 10.12.2026).
+# Züge und ECO: Lichess-Übertragung „FIDE Candidates 2026: Open“ (lichess.org/api/broadcast/BLA70Vds.pgn, abgerufen 10.12.2026) –
+# einzige Quelle mit Zügen (en- und de-Wikipedia haben keine Notation). Jede Lichess-Partie passt in Runde, Farben und Ergebnis
+# zur Wikipedia-Paarung (Wegwerf-Skript bauen.pl, 0 Abweichungen).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/kt-2026.toml und perl skripte/loesung-nachspielen.pl data/schach/kt-2026.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "1. Runde, 29. März 2026"
+slug = "runde-1"
+
+[[kapitel]]
+nr = 2
+titel = "2. Runde, 30. März 2026"
+slug = "runde-2"
+
+[[kapitel]]
+nr = 3
+titel = "3. Runde, 31. März 2026"
+slug = "runde-3"
+
+[[kapitel]]
+nr = 4
+titel = "4. Runde, 1. April 2026"
+slug = "runde-4"
+
+[[kapitel]]
+nr = 5
+titel = "5. Runde, 3. April 2026"
+slug = "runde-5"
+
+[[kapitel]]
+nr = 6
+titel = "6. Runde, 4. April 2026"
+slug = "runde-6"
+
+[[kapitel]]
+nr = 7
+titel = "7. Runde, 5. April 2026"
+slug = "runde-7"
+
+[[kapitel]]
+nr = 8
+titel = "8. Runde, 7. April 2026"
+slug = "runde-8"
+
+[[kapitel]]
+nr = 9
+titel = "9. Runde, 8. April 2026"
+slug = "runde-9"
+
+[[kapitel]]
+nr = 10
+titel = "10. Runde, 9. April 2026"
+slug = "runde-10"
+
+[[kapitel]]
+nr = 11
+titel = "11. Runde, 11. April 2026"
+slug = "runde-11"
+
+[[kapitel]]
+nr = 12
+titel = "12. Runde, 12. April 2026"
+slug = "runde-12"
+
+[[kapitel]]
+nr = 13
+titel = "13. Runde, 14. April 2026"
+slug = "runde-13"
+
+[[kapitel]]
+nr = 14
+titel = "14. Runde, 15. April 2026"
+slug = "runde-14"
+
+# Partie 1 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-1/uLCZwqAK/0DOOxhwM)
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javohir Sindarov – Andrei Jessipenko"
+turnier = "Kandidatenturnier Pegia 2026, 1. Runde, 29. März 2026 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sf6 4.Sc3 Le7 5.cxd5 exd5 6.Lf4 0-0 7.e3 c5 8.Ld3 Sc6 9.0-0 c4 10.Lc2 Sh5 11.Le5 f6 12.Lg3 f5 13.Le5 Le6 14.b3 Da5 15.Se2 b5 16.Sf4 Sxf4 17.exf4 Dd8 18.Te1 Dd7 19.Te3 Tae8 20.h4 h6 21.g3 a6 22.Kg2 Lf7 23.Dd2 Lb4 24.De2 Lh5 25.a4 La5 26.axb5 axb5 27.Ld1 Lxf3+ 28.Dxf3 Lb6 29.Ta6 Sxd4 30.Dh5 Txe5 31.Txe5 Dc6 32.bxc4 bxc4 33.La4 Dc5 34.Dg6 La7 35.Te8 Txe8 36.Dxe8+ Kh7 37.Dg6+ Kg8 38.Ld7 c3 39.De8+ Kh7 40.Dg6+ Kg8 41.Te6 1-0"
+
+# Partie 2 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-1/uLCZwqAK/MXjq3pPw)
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Matthias Blübaum – Wei Yi"
+turnier = "Kandidatenturnier Pegia 2026, 1. Runde, 29. März 2026 · ECO D41"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 c5 5.cxd5 cxd4 6.Dxd4 exd5 7.Lg5 Le7 8.e3 0-0 9.Td1 Le6 10.Lb5 h6 11.Lh4 a6 12.La4 Sc6 13.Dd3 Se4 14.Lxe7 Sxe7 15.0-0 Sxc3 16.Dxc3 Tc8 17.De5 Tc4 18.Lb3 Te4 19.Dc3 Lg4 20.Td2 Lxf3 21.gxf3 Dd7 22.fxe4 Dg4+ 23.Kh1 Df3+ 24.Kg1 Dg4+ 25.Kh1 Df3+ 26.Kg1 Dg4+ ½-½"
+
+# Partie 3 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-1/uLCZwqAK/qIPzQJgf)
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Anish Giri"
+turnier = "Kandidatenturnier Pegia 2026, 1. Runde, 29. März 2026 · ECO B23"
+loesung = "1.e4 c5 2.Sc3 d6 3.f4 g6 4.Sf3 Lg7 5.Lb5+ Ld7 6.a4 Sc6 7.0-0 a6 8.Lc4 e6 9.d3 Sge7 10.f5 exf5 11.De1 Le6 12.exf5 gxf5 13.Lxe6 fxe6 14.Dxe6 Dd7 15.Dc4 0-0-0 16.Lg5 Tde8 17.Tae1 Sg6 18.Sd5 Kb8 19.Sf6 Lxf6 20.Lxf6 Thf8 21.Lc3 f4 22.Txe8+ Txe8 23.Te1 Tf8 24.De6 Dxe6 25.Txe6 Kc7 26.Sg5 Kd7 27.Te4 Tf5 28.Sxh7 d5 29.Te2 d4 30.Le1 Sce5 31.Te4 Sg4 32.h3 Se3 33.c3 Sd5 34.h4 dxc3 35.bxc3 Th5 36.Sg5 Sf6 37.Te6 Txg5 38.Txf6 Tg4 39.h5 Se5 40.h6 Sf3+ 41.Kf1 Sxe1 42.Kxe1 Txg2 43.Txf4 Th2 44.Tf6 Th3 45.Kd2 Th2+ 46.Ke3 Th3+ 47.Ke4 c4 48.dxc4 Txc3 49.Kf5 Ke7 50.Tb6 Txc4 51.h7 1-0"
+
+# Partie 4 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-1/uLCZwqAK/iGcbKclc)
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Hikaru Nakamura"
+turnier = "Kandidatenturnier Pegia 2026, 1. Runde, 29. März 2026 · ECO A13"
+loesung = "1.Sf3 d5 2.c4 e6 3.g3 d4 4.Lg2 Sc6 5.0-0 Lc5 6.e3 Sge7 7.Sxd4 Sxd4 8.b4 Lxb4 9.exd4 0-0 10.Db3 La5 11.Sc3 Sf5 12.La3 Te8 13.d5 Sd4 14.Da4 b6 15.Tae1 Ld7 16.Dd1 c5 17.Lb2 Tb8 18.a4 a6 19.dxe6 Lxe6 20.Sd5 Dd6 21.Lxd4 cxd4 22.Te4 Lxd5 23.Txe8+ Txe8 24.Lxd5 Lb4 25.h4 a5 26.d3 Df6 27.Kg2 De5 28.Df3 Df6 29.Dg4 Lc5 30.h5 h6 31.Th1 Dg5 32.Dd1 De7 33.Lc6 Tc8 34.Te1 Dc7 35.Ld5 Kf8 36.Dg4 Td8 37.De4 Kg8 38.Df5 Dd7 39.Df3 Tf8 40.Te5 Ld6 41.Tf5 De7 42.Dg4 Le5 43.Tf3 Lf6 44.Tf4 Dd8 45.Le4 Te8 46.Tf5 Dd7 47.Df4 Lg5 48.Df3 Dc7 49.Txf7 Dxf7 50.Ld5 Te6 51.Dg4 Kf8 52.Lxe6 De8 53.Ld7 Da8+ 54.Kg1 Lf6 55.De6 Dd8 56.Lc6 De7 57.Dc8+ Dd8 58.Db7 Le5 59.Ld5 Dc7 60.Da8+ Ke7 61.Dg8 Kd6 62.Le4 Ke7 63.Lg6 Lf6 64.Df7+ Kd6 65.Dd5+ Ke7 66.Lf5 Le5 67.f4 Lf6 68.Kg2 Dd6 69.Db7+ Kf8 70.Kf3 De7 71.De4 Dxe4+ 72.dxe4 Le7 73.e5 Lb4 74.Ld3 Le1 75.g4 Ke7 76.Ke4 Lg3 77.f5 Kd7 78.Kd5 Lh4 79.f6 gxf6 80.e6+ Ke7 81.Kc6 Kxe6 82.Kxb6 Le1 83.c5 1-0"
+
+# Partie 5 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-2/FRTlzP2X/q1PvC2Uo)
+[[aufgabe]]
+nr = 5
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Andrei Jessipenko – Hikaru Nakamura"
+turnier = "Kandidatenturnier Pegia 2026, 2. Runde, 30. März 2026 · ECO A13"
+loesung = "1.c4 e6 2.g3 d5 3.Lg2 Sf6 4.Sf3 c5 5.cxd5 Sxd5 6.0-0 Le7 7.d4 cxd4 8.Sxd4 0-0 9.Db3 Sc6 10.Sxc6 bxc6 11.e4 Sf6 12.h3 La6 13.Td1 Db6 14.Le3 Lc5 15.Lxc5 Dxc5 16.Dc3 Db6 17.Sd2 c5 18.b3 Tad8 19.Sc4 Lxc4 20.Dxc4 e5 21.Tac1 Txd1+ 22.Txd1 a5 23.Tc1 Tc8 24.Dc3 Dc7 25.h4 h6 26.Tc2 g6 27.De3 Dd8 28.Td2 Db6 29.Lf1 Kg7 30.a4 Tc6 31.Tc2 c4 32.Dxb6 Txb6 33.Lxc4 Sxe4 34.Te2 f5 35.f3 Sd6 36.Txe5 Sxc4 37.bxc4 Tb4 38.Txa5 Txc4 39.Ta7+ Kf6 40.a5 Tc3 41.Kf2 Tc2+ 42.Ke3 Tc3+ 43.Ke2 Tc2+ 44.Kd3 Tg2 45.Ta6+ Kf7 46.Kd4 Txg3 47.Ke5 Txf3 48.Ta7+ Ke8 49.a6 Ta3 50.Ke6 Kd8 51.Kf6 ½-½"
+
+# Partie 6 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-2/FRTlzP2X/AtOYVAjA)
+[[aufgabe]]
+nr = 6
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Fabiano Caruana"
+turnier = "Kandidatenturnier Pegia 2026, 2. Runde, 30. März 2026 · ECO D30"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sd7 4.g3 dxc4 5.Lg2 Tb8 6.a4 b6 7.Sfd2 a5 8.Sxc4 La6 9.Sba3 Lb4+ 10.Ld2 Lxa3 11.Sxa3 Se7 12.0-0 0-0 13.b4 axb4 14.Lxb4 c5 15.Lc3 Sf5 16.Sb5 Lxb5 17.axb5 cxd4 18.Lxd4 Sxd4 19.Dxd4 Sc5 20.Tad1 Dxd4 21.Txd4 Tfd8 22.Tfd1 Txd4 23.Txd4 Kf8 24.Td6 Ke7 25.Tc6 Td8 26.f4 Td6 27.Tc7+ Td7 28.Tc6 Td6 29.Tc7+ Td7 30.Tc6 Td6 ½-½"
+
+# Partie 7 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-2/FRTlzP2X/qxEw2unq)
+[[aufgabe]]
+nr = 7
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wei Yi – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Pegia 2026, 2. Runde, 30. März 2026 · ECO C11"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.e5 Sfd7 5.f4 c5 6.Sf3 Sc6 7.Le3 Le7 8.Dd2 a6 9.Ld3 0-0 10.0-0 f6 11.exf6 Sxf6 12.Kh1 b6 13.Se5 Dc7 14.Tae1 Ld6 15.Sxc6 Dxc6 16.Le2 Ta7 17.Lf3 Taf7 18.f5 c4 19.Lg5 Lb4 20.De2 Lxc3 21.fxe6 Te7 22.bxc3 Txe6 23.Dd2 Se4 24.Lxe4 Txf1+ 25.Txf1 Txe4 26.Lf4 Te7 27.Le5 Dg6 28.Df4 Tf7 29.Dxf7+ Dxf7 30.Txf7 Kxf7 31.Kg1 Lf5 32.Kf2 Lxc2 33.Lc7 b5 34.a3 Ke6 35.Ke3 Kf5 36.h3 h5 37.g3 g5 38.Ld8 Ld3 39.h4 Kg4 40.Lxg5 Kxg3 41.Ld8 Le4 42.Le7 Kg2 43.Ld8 Kf1 44.Kd2 Kf2 45.Le7 Kf3 46.Ld8 ½-½"
+
+# Partie 8 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-2/FRTlzP2X/CcAexOtH)
+[[aufgabe]]
+nr = 8
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javohir Sindarov – Matthias Blübaum"
+turnier = "Kandidatenturnier Pegia 2026, 2. Runde, 30. März 2026 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sd3 Sxe4 5.De2 De7 6.Sf4 c6 7.f3 Sf6 8.d4 Lf5 9.c3 Dxe2+ 10.Lxe2 h5 11.Sa3 Sa6 12.Sc4 Sc7 13.Se3 Lh7 14.h4 Kd7 15.Kf2 Te8 16.g3 Se6 17.Sh3 d5 18.Sg5 Lg6 19.Lf1 Sh7 20.Lh3 Sxg5 21.hxg5 Kc7 22.Sf5 Lxf5 23.Lxf5 g6 24.Lc2 Ld6 25.Le3 Te7 26.Tae1 The8 27.f4 Sg7 28.Kf3 Kd7 29.Lf2 Txe1 30.Lxe1 Tf8 31.g4 f5 32.gxh5 Sxh5 33.Ld2 Th8 34.Ld3 Th7 35.Lxf5+ gxf5 36.g6 Tg7 37.Txh5 Ke6 38.Th6 Kf6 39.Le1 Txg6 40.Th7 Tg7 41.Th6+ Tg6 42.Th7 Tg7 ½-½"
+
+# Partie 9 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-3/SDizieNR/8fhADxUe)
+[[aufgabe]]
+nr = 9
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Matthias Blübaum – Andrei Jessipenko"
+turnier = "Kandidatenturnier Pegia 2026, 3. Runde, 31. März 2026 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sf6 4.Sc3 Le7 5.cxd5 exd5 6.Lf4 0-0 7.e3 c5 8.dxc5 Lxc5 9.Le2 Sc6 10.0-0 Le6 11.Tc1 Tc8 12.Ld3 h6 13.h3 a6 14.Lb1 De7 15.Te1 Tfd8 16.Te2 d4 17.exd4 Sxd4 18.Td2 Sxf3+ 19.Dxf3 Txd2 20.Lxd2 Td8 21.Le3 Lxe3 22.Dxe3 Kf8 23.a3 Ld7 24.Dxe7+ Kxe7 25.Te1+ Le6 26.Se4 b6 27.Tc1 Td4 28.Sc3 Lc4 29.Td1 Txd1+ 30.Sxd1 Sd5 31.Se3 Sxe3 32.fxe3 g5 33.g3 Kd6 34.Kf2 Ke5 35.h4 f6 36.Lc2 a5 37.Kf3 Le6 38.Ld3 Ld7 39.Lc2 Lc8 40.Ld3 Ld7 41.Lc2 ½-½"
+
+# Partie 10 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-3/SDizieNR/NUotXF78)
+[[aufgabe]]
+nr = 10
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Javohir Sindarov"
+turnier = "Kandidatenturnier Pegia 2026, 3. Runde, 31. März 2026 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.Sf3 Sf6 5.Lf4 0-0 6.e3 c5 7.dxc5 Lxc5 8.a3 Sc6 9.Dc2 Te8 10.Lg5 d4 11.Lxf6 Dxf6 12.Se4 Df5 13.b4 Sxb4 14.axb4 Lxb4+ 15.Kd1 dxe3 16.Ld3 Dg6 17.fxe3 f5 18.Sg3 Lc5 19.Dc3 e5 20.Lc2 e4 21.Sd2 Td8 22.Kc1 Dg5 23.Te1 De7 24.Te2 Lb4 25.Db2 a5 26.Sb3 Ta6 27.Sd4 Dg5 28.Kb1 h5 29.Ka2 h4 30.Sf1 Ld7 31.Td1 Tc8 32.Sd2 Tb6 33.c5 Txc5 34.Db3+ Kh8 35.Df7 Txc2+ 36.Kb1 Txd2 37.Tdxd2 Lxd2+ 38.Ka2 Lxe3 39.Dxd7 Lxd4 40.Dxd4 Df6 0-1"
+
+# Partie 11 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-3/SDizieNR/8EWUBjpx)
+[[aufgabe]]
+nr = 11
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Wei Yi"
+turnier = "Kandidatenturnier Pegia 2026, 3. Runde, 31. März 2026 · ECO A15"
+loesung = "1.Sf3 Sf6 2.c4 c5 3.g3 g6 4.Sc3 d5 5.cxd5 Sxd5 6.Lg2 Lg7 7.Da4+ Sc6 8.Sg5 Sb6 9.Lxc6+ bxc6 10.Dxc6+ Ld7 11.Dxc5 h6 12.Sf3 Tc8 13.Da5 Lh3 14.Db5+ Sd7 15.Tg1 0-0 16.g4 Tc5 17.Db3 Se5 18.Sxe5 Txe5 19.Sd1 1-0"
+
+# Partie 12 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-3/SDizieNR/AaJLmuxI)
+[[aufgabe]]
+nr = 12
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Anish Giri"
+turnier = "Kandidatenturnier Pegia 2026, 3. Runde, 31. März 2026 · ECO A28"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.d3 d5 5.cxd5 Sxd5 6.e4 Sf6 7.Le2 Lg4 8.Le3 Dd7 9.0-0 Lxf3 10.Lxf3 Sd4 11.g3 Lc5 12.Tc1 Lb6 13.Lg2 0-0 14.Sa4 Tfd8 15.a3 h6 16.Te1 Tac8 17.h3 Se6 18.Sxb6 axb6 19.Lf1 c5 20.De2 Sd4 21.Lxd4 Dxd4 22.Tc4 Dd7 23.b4 Se8 24.bxc5 bxc5 25.Db2 Sd6 26.Tcc1 Te8 27.Tb1 b5 28.Tec1 De6 29.Db3 c4 30.Db4 Tc7 31.a4 bxa4 32.Dxa4 De7 33.Tc3 Tec8 34.Lg2 cxd3 35.Txd3 Se8 36.Da3 Dxa3 37.Txa3 Tc1+ 38.Txc1 Txc1+ 39.Lf1 Sf6 40.Kg2 g6 41.Ta5 ½-½"
+
+# Partie 13 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-4/97di6JjX/xbSQ7kmG)
+[[aufgabe]]
+nr = 13
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Andrei Jessipenko – Anish Giri"
+turnier = "Kandidatenturnier Pegia 2026, 4. Runde, 1. April 2026 · ECO B95"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Lg5 e6 7.Ld3 Le7 8.De2 Sxe4 9.Sxe4 Lxg5 10.Sf5 Le7 11.Sxg7+ Kd7 12.0-0 Sc6 13.c4 Kc7 14.Sh5 Ld7 15.Tfd1 Tc8 16.b4 Sxb4 17.Tab1 Sxd3 18.Dxd3 La4 19.Td2 Kb8 20.Tdb2 Lc6 21.c5 dxc5 22.Dxa6 Dd5 23.f3 Tc7 24.Shg3 Td8 25.Sf2 c4 26.Sge4 f5 27.Sc3 Dc5 28.Te2 Lf6 29.Sa4 Lxa4 30.Dxa4 c3 31.Dc2 Lg5 32.Kf1 Dc4 33.Td1 Td2 34.Txd2 cxd2 0-1"
+
+# Partie 14 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-4/97di6JjX/YLi0q7tr)
+[[aufgabe]]
+nr = 14
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wei Yi – Hikaru Nakamura"
+turnier = "Kandidatenturnier Pegia 2026, 4. Runde, 1. April 2026 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.Sc3 Sf6 4.Lc4 a6 5.d4 cxd4 6.Sxd4 g6 7.f3 b5 8.Lb3 Lb7 9.Le3 Sbd7 10.a4 bxa4 11.Lxa4 Lg7 12.Sc6 Dc7 13.Sa5 0-0 14.Lxd7 Sxd7 15.Ld4 Lh6 16.0-0 e6 17.De1 Tab8 18.Dh4 Lg7 19.Lxg7 Kxg7 20.Df2 Lc8 21.Sd1 Sf6 22.c4 d5 23.cxd5 exd5 24.e5 Sg8 25.Sc3 Se7 26.Tfc1 Dd8 27.Td1 Le6 28.Sc4 Sf5 29.Sd6 Sxd6 30.exd6 Dxd6 31.Dd4+ Kg8 32.Sxd5 Lxd5 33.Dxd5 Db6+ 34.Dd4 Dxd4+ 35.Txd4 Txb2 36.Txa6 Tc8 37.h4 Tcc2 38.Tg4 h5 39.Tg5 Tc4 40.Kh2 Txh4+ 41.Kg1 Tb1+ 42.Kf2 Thh1 43.Ta2 Kg7 44.Te5 Kh6 45.Tee2 Thf1+ 46.Kg3 Kg5 47.Ta4 Th1 48.Tee4 Tb2 49.Tab4 Txb4 50.Txb4 h4+ 51.Kf2 f5 52.Ta4 Tb1 53.Tc4 Ta1 54.Tb4 Td1 55.Ta4 Tb1 56.Tc4 Tb2+ 57.Kg1 h3 58.gxh3 f4 59.h4+ Kxh4 60.Txf4+ Kg3 61.Tg4+ Kxf3 62.Txg6 ½-½"
+
+# Partie 15 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-4/97di6JjX/Jzyakrf4)
+[[aufgabe]]
+nr = 15
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javohir Sindarov – Fabiano Caruana"
+turnier = "Kandidatenturnier Pegia 2026, 4. Runde, 1. April 2026 · ECO D26"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 dxc4 4.e3 Sf6 5.Lxc4 c5 6.0-0 Sc6 7.De2 a6 8.Sc3 b5 9.Ld3 Lb7 10.a4 b4 11.Se4 Sa5 12.Sxf6+ gxf6 13.dxc5 Sb3 14.c6 Lxc6 15.Sd4 Sxd4 16.exd4 Tg8 17.g3 f5 18.Lc4 Tg4 19.Le3 Ld5 20.Tac1 Le7 21.Lxa6 Kf8 22.Lb5 Lf6 23.Tfd1 Kg7 24.Lc6 Ta5 25.Lxd5 Txd5 26.Tc5 Td7 27.d5 exd5 28.Df3 Lxb2 29.Tcxd5 Txd5 30.Txd5 De8 31.Txf5 Tg6 32.h4 Lc3 33.h5 Ta6 34.Dg4+ Kh8 35.Ld4+ f6 36.Tc5 1-0"
+
+# Partie 16 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-4/97di6JjX/QH9KXWpV)
+[[aufgabe]]
+nr = 16
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Matthias Blübaum – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Pegia 2026, 4. Runde, 1. April 2026 · ECO D45"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 c6 5.e3 a6 6.Dc2 c5 7.cxd5 exd5 8.dxc5 Lxc5 9.Le2 Sc6 10.0-0 Le6 11.a3 Tc8 12.b4 Ld6 13.Lb2 0-0 14.Tac1 Se5 15.Sxe5 Lxe5 16.Db1 Dd6 17.f4 Lxc3 18.Lxc3 Se4 19.Le5 Dd7 20.Txc8 Txc8 21.Tc1 f6 22.Lb2 Sd6 23.Txc8+ Dxc8 24.Dc1 Sc4 25.Lxc4 Dxc4 26.Dxc4 dxc4 27.e4 f5 28.exf5 Lxf5 29.Kf2 Kf7 30.Ke3 g6 31.Kd4 Ld3 32.Ke5 Lf1 33.g3 Lh3 34.Kd5 Lf1 35.Ke5 Lh3 36.Kd5 Lf1 37.Ke5 Lh3 ½-½"
+
+# Partie 17 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-5/liBI9Brw/doQytm8e)
+[[aufgabe]]
+nr = 17
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Andrei Jessipenko"
+turnier = "Kandidatenturnier Pegia 2026, 5. Runde, 3. April 2026 · ECO A06"
+loesung = "1.Sf3 d5 2.e3 Sf6 3.c4 e6 4.b3 Le7 5.Lb2 0-0 6.Le2 c5 7.cxd5 Sxd5 8.Sc3 b6 9.Sxd5 exd5 10.0-0 Le6 11.d4 Sd7 12.La6 Sf6 13.De2 Ld6 14.Tac1 De7 15.Se5 Se4 16.Tfd1 Tae8 17.f3 Sf6 18.Df2 Dc7 19.Ld3 Tc8 20.f4 De7 21.Df3 Tc7 22.Td2 Lc8 23.Tdc2 Lb7 24.Dg3 h6 25.h3 De6 26.Kh1 Tfc8 27.Kh2 Te8 28.Kh1 Tec8 29.Kh2 Te8 30.Kh1 Tec8 31.Kh2 ½-½"
+
+# Partie 18 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-5/liBI9Brw/wuNBfSXX)
+[[aufgabe]]
+nr = 18
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Matthias Blübaum"
+turnier = "Kandidatenturnier Pegia 2026, 5. Runde, 3. April 2026 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sc4 Sxe4 5.Sc3 Sxc3 6.dxc3 d5 7.Se3 c6 8.Ld2 g6 9.f4 Lg7 10.Df3 Sd7 11.0-0-0 Sc5 12.f5 0-0 13.g4 Se4 14.Ld3 Te8 15.Lxe4 Txe4 16.h4 Le5 17.c4 Db6 18.c3 Da5 19.h5 g5 20.cxd5 Tf4 21.De2 cxd5 22.Kb1 Ta4 23.c4 Da6 24.Sxd5 f6 25.Lc3 Dxc4 26.Sxf6+ Lxf6 27.De8+ Kg7 28.h6# 1-0"
+
+# Partie 19 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-5/liBI9Brw/IDNHChak)
+[[aufgabe]]
+nr = 19
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Javohir Sindarov"
+turnier = "Kandidatenturnier Pegia 2026, 5. Runde, 3. April 2026 · ECO D31"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 c6 4.e4 dxe4 5.Sxe4 Lb4+ 6.Ld2 Dxd4 7.Lxb4 Dxe4+ 8.Le2 Sa6 9.Ld6 Dxg2 10.Lf3 Dg5 11.Se2 Se7 12.Sg3 0-0 13.h4 Da5+ 14.b4 Sxb4 15.0-0 Te8 16.Dd2 c5 17.Tad1 Sf5 18.Sxf5 exf5 19.Df4 Sc6 20.Kh1 Sd4 21.Tg1 g6 22.Ld5 Le6 23.Lxb7 Se2 24.Dd2 Dxd2 25.Txd2 Sxg1 26.Lxa8 Txa8 27.Kxg1 Td8 28.Lf4 Txd2 29.Lxd2 Lxc4 30.Le3 Lxa2 31.Lxc5 a5 32.f4 f6 33.Kf2 Kf7 34.La3 Ke6 35.Lf8 a4 36.Ke3 Kf7 37.Lb4 h6 38.Kf2 g5 39.Kg3 Ld5 40.La3 Le4 41.Lc1 gxh4+ 0-1"
+
+# Partie 20 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-5/liBI9Brw/2pyjWUYv)
+[[aufgabe]]
+nr = 20
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Wei Yi"
+turnier = "Kandidatenturnier Pegia 2026, 5. Runde, 3. April 2026 · ECO E05"
+loesung = "1.c4 e6 2.g3 d5 3.Lg2 Sf6 4.Sf3 Le7 5.0-0 0-0 6.d4 dxc4 7.Dc2 a6 8.a4 Ld7 9.Dxc4 c5 10.dxc5 Lc6 11.Sc3 a5 12.Se5 Lxg2 13.Kxg2 Sbd7 14.Sd3 Sxc5 15.Sxc5 Dc7 16.Le3 Tac8 17.S3e4 Sxe4 18.Dxe4 Lxc5 19.Tac1 b6 20.Tfd1 De7 21.Lxc5 Txc5 22.Txc5 Dxc5 23.Td7 g6 24.b3 Dc3 25.Df3 Dxf3+ 26.exf3 Tc8 27.Td6 b5 28.axb5 Tb8 29.b6 Kf8 30.Tc6 Tb7 31.g4 Ke8 32.h4 Kd7 33.Tc5 Txb6 34.Txa5 Ke7 35.h5 h6 36.f4 Txb3 37.hxg6 fxg6 38.Ta7+ Kf6 39.Th7 h5 40.gxh5 gxh5 41.Txh5 Td3 42.f3 Td5 ½-½"
+
+# Partie 21 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-6/WmbQrSNz/JSl2MlKS)
+[[aufgabe]]
+nr = 21
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Andrei Jessipenko"
+turnier = "Kandidatenturnier Pegia 2026, 6. Runde, 4. April 2026 · ECO A14"
+loesung = "1.Sf3 d5 2.c4 e6 3.g3 Sf6 4.Lg2 Le7 5.0-0 0-0 6.b3 c5 7.Lb2 Sc6 8.e3 b6 9.De2 Lb7 10.Td1 Dd7 11.d4 cxd4 12.Sxd4 Sxd4 13.Lxd4 Dc8 14.cxd5 Lxd5 15.Sc3 Lxg2 16.Kxg2 Db7+ 17.Df3 Dxf3+ 18.Kxf3 Tfc8 19.Td3 Sd7 20.Tdd1 f6 21.Sb5 a6 22.Lb2 axb5 23.Txd7 Lf8 24.Ld4 b4 25.Lxb6 Ta6 26.Ld8 Td6 27.Txd6 Lxd6 28.Lb6 Tc6 29.La7 Tc2 30.Ld4 e5 31.La7 Kf7 32.e4 Ke6 33.g4 g6 34.Le3 Le7 35.h3 f5 36.gxf5+ gxf5 37.Tc1 Txa2 38.Tc6+ Kd7 39.Tc4 fxe4+ 40.Kxe4 Tb2 41.Kxe5 Txb3 42.Kd5 Ta3 43.Te4 Ta5+ 44.Kc4 Th5 45.Ld2 Txh3 46.Lxb4 Lxb4 ½-½"
+
+# Partie 22 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-6/WmbQrSNz/kMneswLv)
+[[aufgabe]]
+nr = 22
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Pegia 2026, 6. Runde, 4. April 2026 · ECO E44"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 b6 5.Se2 c5 6.a3 La5 7.Ld2 0-0 8.d5 exd5 9.Sxd5 Sxd5 10.cxd5 Lxd2+ 11.Dxd2 La6 12.Sg3 Lxf1 13.Kxf1 d6 14.h4 Sd7 15.e4 Df6 16.Te1 g6 17.h5 Se5 18.Th3 b5 19.Kg1 c4 20.Dh6 Sg4 21.Dd2 Se5 22.Dh6 Sg4 23.Dd2 Se5 ½-½"
+
+# Partie 23 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-6/WmbQrSNz/EIKU0dE4)
+[[aufgabe]]
+nr = 23
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Matthias Blübaum"
+turnier = "Kandidatenturnier Pegia 2026, 6. Runde, 4. April 2026 · ECO D35"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Sf6 4.cxd5 exd5 5.Lg5 c6 6.e3 Lf5 7.Df3 Lg6 8.Lxf6 Dxf6 9.Dxf6 gxf6 10.h4 h5 11.Sge2 Ld6 12.g3 Sd7 13.Lg2 Kf8 14.0-0 Kg7 15.a3 a5 16.b3 The8 17.Tfc1 Ta7 18.Sa4 Lf5 19.Lf3 Kh6 20.Sb2 Ta6 21.Sc3 Ta7 22.Kg2 Lg6 23.Le2 Tea8 24.Sd3 Lf5 25.Sa4 Le4+ 26.Kf1 Lf5 27.Sac5 Sb6 28.Sb2 Le7 29.Sba4 Sc8 30.Sd3 Sd6 31.Sc3 Lg6 32.Sf4 Se8 33.Sa4 Sd6 34.Sc5 Se8 35.Ta2 Ld6 36.Sfd3 Le7 37.Sa4 Sd6 38.Sf4 Se8 39.Sb6 Td8 40.Sd3 Sd6 41.Sf4 Te8 42.Kg1 Ld8 43.Sa4 Le7 44.Lf1 Lf5 45.Sc5 Tea8 46.Kh2 Se8 47.Sa4 Sd6 48.Sc3 Se8 49.Ld3 Lxd3 50.Sxd3 f5 51.Kg2 Sf6 52.Sa4 Ld6 53.Sac5 Kg7 54.Tcc2 Se4 55.Sa4 Sf6 56.Sc3 Se4 57.Se2 Sf6 58.Sb2 Se4 59.Sa4 Sf6 60.Sac3 Se4 61.Kf3 Sf6 62.Sf4 Kh6 63.Sd3 Se4 64.Se2 Kg7 65.Tc1 Sf6 66.Kg2 Se4 67.Se1 Sf6 68.Td1 Se4 69.Td3 Sf6 70.Sc2 Se4 71.Tb2 Ta6 72.Kf1 Sf6 73.Ta2 Se4 74.Kg2 T6a7 75.Se1 Sf6 76.Sf3 Se4 77.Sd2 Sf6 78.Sb1 Se4 79.Tb2 Ta6 80.Td1 Tb6 81.Tc1 Tba6 82.Sec3 Tb6 83.Sa4 Tba6 84.Sac3 Tb6 ½-½"
+
+# Partie 24 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-6/WmbQrSNz/lkyNaDkn)
+[[aufgabe]]
+nr = 24
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wei Yi – Javohir Sindarov"
+turnier = "Kandidatenturnier Pegia 2026, 6. Runde, 4. April 2026 · ECO C24"
+loesung = "1.e4 e5 2.Sc3 Sc6 3.Lc4 Sf6 4.d3 Sa5 5.a3 Sxc4 6.dxc4 Lc5 7.Sf3 d6 8.Dd3 Le6 9.Lg5 a5 10.Sd5 c6 11.Sxf6+ gxf6 12.Lh4 Tg8 13.0-0 a4 14.b4 axb3 15.cxb3 Lg4 16.b4 Lxf3 17.Dxf3 Ld4 18.Lxf6 Dd7 19.Tad1 De6 20.h3 Dxc4 21.Td3 De6 22.Tfd1 Tg6 23.Lh4 Kf8 24.Dh5 Kg8 25.Kh1 c5 26.f4 exf4 27.Df3 Te8 28.Lf2 Lxf2 29.Dxf2 Dxe4 30.Txd6 Txd6 31.Txd6 De3 32.Df3 c4 33.Dg4+ Kf8 34.Td1 c3 35.Dg5 f3 36.Dxe3 Txe3 0-1"
+
+# Partie 25 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-7/aVbIuZ7Q/GyvRkvrq)
+[[aufgabe]]
+nr = 25
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Andrei Jessipenko – Wei Yi"
+turnier = "Kandidatenturnier Pegia 2026, 7. Runde, 5. April 2026 · ECO C43"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.d4 Sxe4 4.De2 d5 5.Sxe5 Le7 6.f3 Sd6 7.Sc3 Sf5 8.Df2 0-0 9.Lf4 f6 10.Sd3 Sc6 11.Se2 Sb4 12.Sxb4 Lxb4+ 13.c3 Ld6 14.Ld2 De8 15.Kd1 Da4+ 16.Kc1 b5 17.Sf4 c5 18.Ld3 cxd4 19.Lc2 Da6 20.cxd4 Ld7 21.Kb1 Tac8 22.Ld3 Tc4 23.Se2 Se7 24.g4 Tfc8 25.h4 b4 26.b3 Lb5 27.bxc4 Lxc4 28.Lc2 Ld3 29.Lc3 bxc3 30.Sc1 Tb8+ 0-1"
+
+# Partie 26 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-7/aVbIuZ7Q/y08guWvT)
+[[aufgabe]]
+nr = 26
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javohir Sindarov – Anish Giri"
+turnier = "Kandidatenturnier Pegia 2026, 7. Runde, 5. April 2026 · ECO D38"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Lb4 5.Lg5 h6 6.Lxf6 Dxf6 7.e3 0-0 8.Tc1 dxc4 9.Lxc4 c5 10.0-0 cxd4 11.Se4 De7 12.exd4 Td8 13.De2 Sc6 14.Tfd1 La5 15.Lb5 Ld7 16.Sc5 Le8 17.d5 exd5 18.Dxe7 Sxe7 19.Sxb7 Tdb8 20.Sxa5 Txb5 21.Sb3 a5 22.Td2 a4 23.Sbd4 Tb7 24.h3 Tab8 25.b3 axb3 26.axb3 f6 27.g4 h5 28.Se1 hxg4 29.hxg4 Sg6 30.f3 Se5 31.Kf2 g5 32.Sd3 Ld7 33.Kg3 Sxd3 34.Txd3 Tb6 35.Td2 Kf7 36.Tc5 T8b7 37.Th2 Td6 38.Kf2 Kg7 39.Ta5 Tb4 40.Ke3 Tdb6 41.Txd5 Le6 42.Td8 Txb3+ 43.Sxb3 Txb3+ 44.Kf2 Tb2+ 45.Kg3 Txh2 46.Kxh2 Kf7 47.Kg3 Ke7 48.Ta8 Kf7 49.Ta7+ Kf8 50.Kf2 Ke8 51.Ke3 Kf8 52.Kd4 Ke8 53.Kc5 Kf8 54.Tb7 La2 55.Tc7 Lb3 56.Kd6 La2 57.Tc2 Lb3 58.Tb2 Lc4 59.Tb4 La2 60.Tb5 Kf7 61.Tb7+ Kf8 62.Tb2 Lc4 63.Tf2 Lb3 64.Tf1 Lc4 65.Ta1 Lb3 66.Ta3 Lc4 67.Ta5 Kf7 68.Ta7+ Kf8 69.Kd7 Kf7 70.Tc7 Lb3 71.Tc5 Le6+ 72.Kc6 Lb3 73.Tf5 Le6 74.Kd6 Lb3 75.Tb5 La2 76.Tb4 Kf8 77.f4 gxf4 78.Txf4 Kg7 79.Ke7 Kg6 80.Txf6+ Kg5 81.Tf2 Lb3 82.Tg2 Ld1 83.Ke6 Lxg4+ 84.Ke5 Kh5 85.Txg4 Kxg4 ½-½"
+
+# Partie 27 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-7/aVbIuZ7Q/hD8wlplM)
+[[aufgabe]]
+nr = 27
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Matthias Blübaum – Hikaru Nakamura"
+turnier = "Kandidatenturnier Pegia 2026, 7. Runde, 5. April 2026 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sf6 4.Sc3 h6 5.a3 c6 6.e3 Sbd7 7.Ld3 Ld6 8.e4 dxe4 9.Sxe4 Sxe4 10.Lxe4 0-0 11.0-0 e5 12.Lc2 Lc7 13.Te1 exd4 14.Dxd4 Se5 15.De4 Sxf3+ 16.Kh1 g6 17.Dxf3 Dh4 18.h3 Ld7 19.Le3 Tfe8 20.Tad1 Tad8 21.Lxa7 Dxc4 22.Lb6 Txe1+ 23.Txe1 Dxc2 24.Lxc7 Te8 25.Txe8+ Lxe8 26.Le5 Db1+ 27.Kh2 Df5 28.De3 De6 29.Dd4 g5 30.Lh8 Kf8 31.f4 gxf4 32.Dxf4 Ke7 33.Lg7 h5 34.Lc3 Kd7 35.Kh1 b5 36.La5 Dd5 37.Db8 Dd1+ 38.Kh2 Dd6+ 39.Dxd6+ Kxd6 40.Kg3 f6 ½-½"
+
+# Partie 28 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-7/aVbIuZ7Q/JgG5oLO8)
+[[aufgabe]]
+nr = 28
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Fabiano Caruana"
+turnier = "Kandidatenturnier Pegia 2026, 7. Runde, 5. April 2026 · ECO D17"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.Se5 Dc7 7.Sxc4 Sa6 8.f3 Td8 9.e4 Le6 10.Se5 Sb4 11.Le3 a5 12.Lc4 Sd7 13.Lxe6 Sxe5 14.0-0 fxe6 15.Lf4 Sbd3 16.Dxd3 Sxd3 17.Lxc7 Txd4 18.Tfd1 Td7 19.Lxa5 g6 20.Se2 Lg7 21.Lc3 Lxc3 22.Sxc3 Kf7 23.a5 Thd8 24.a6 bxa6 25.Txa6 Td6 26.h4 Tb8 27.Td2 h6 28.Sd1 g5 29.h5 Se5 30.Txd6 exd6 31.Ta7+ Kf8 32.Kf1 d5 33.exd5 cxd5 34.Ta6 Ke7 35.Ta7+ Kf8 36.Ta6 Ke7 37.Ta7+ Kf8 38.Ta6 ½-½"
+
+# Partie 29 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-8/XYRPyV8x/ZX9XCBWV)
+[[aufgabe]]
+nr = 29
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Andrei Jessipenko – Javohir Sindarov"
+turnier = "Kandidatenturnier Pegia 2026, 8. Runde, 7. April 2026 · ECO A13"
+loesung = "1.c4 e6 2.g3 d5 3.Lg2 Sf6 4.Sf3 Ld6 5.0-0 0-0 6.d4 Sc6 7.e3 Te8 8.Sbd2 a5 9.b3 a4 10.Lb2 Lb4 11.a3 Lxd2 12.Sxd2 axb3 13.Dxb3 Sa5 14.Dc2 Ld7 15.Tfc1 dxc4 16.Sxc4 Lc6 17.Sxa5 Lxg2 18.Kxg2 Dd5+ 19.Kg1 Txa5 20.Dxc7 h5 21.De5 Dd8 22.Dc7 Dd5 23.De5 Dd8 24.Dc7 Dd5 ½-½"
+
+# Partie 30 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-8/XYRPyV8x/EcncMf6v)
+[[aufgabe]]
+nr = 30
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wei Yi – Matthias Blübaum"
+turnier = "Kandidatenturnier Pegia 2026, 8. Runde, 7. April 2026 · ECO C24"
+loesung = "1.e4 e5 2.Sc3 Sf6 3.Lc4 Sc6 4.d3 Lb4 5.Sf3 d5 6.exd5 Sxd5 7.0-0 Lxc3 8.bxc3 Lg4 9.Te1 0-0 10.Ld2 Lh5 11.a4 Kh8 12.a5 Tb8 13.Lb5 Sde7 14.Ta4 Dd5 15.Lc4 Dd6 16.Lc1 f6 17.La3 Dd7 18.Lb5 Tfd8 19.Th4 Lf7 20.Lxe7 Dxe7 21.d4 Lg6 22.a6 Dd6 23.Ld3 Lxd3 24.Dxd3 h6 25.axb7 Txb7 26.g4 Kg8 27.Th5 Dd7 28.h3 Df7 29.De4 Dd5 30.De2 Te8 31.c4 Df7 32.De4 Dxc4 33.Txh6 gxh6 34.Dg6+ Kf8 35.Dxf6+ Kg8 36.Dg6+ Kf8 37.Df6+ Kg8 38.Dg6+ Kf8 39.Dxh6+ Kg8 40.Dg6+ Kf8 41.Df6+ Kg8 42.Sg5 Sxd4 43.Dg6+ Kf8 44.Df6+ Kg8 45.Dg6+ Kf8 46.Dh6+ Ke7 47.Txe5+ Kd8 48.Df6+ Kd7 49.Dg7+ Kd8 50.Df6+ Kd7 51.Dg7+ Kd8 52.Df6+ ½-½"
+
+# Partie 31 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-8/XYRPyV8x/Zf9KYA5U)
+[[aufgabe]]
+nr = 31
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Pegia 2026, 8. Runde, 7. April 2026 · ECO D24"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 dxc4 5.e4 b5 6.e5 Sd5 7.Sxb5 Sb6 8.Le2 Le7 9.0-0 0-0 10.a4 La6 11.Sa3 c5 12.a5 Sd5 13.Lxc4 Dxa5 14.Sc2 Db6 15.Lxd5 exd5 16.Te1 Lb7 17.Lg5 Lxg5 18.Sxg5 h6 19.dxc5 Dxc5 20.Sf3 Sc6 21.Scd4 Sxd4 22.Sxd4 Lc8 23.Dd2 Tb8 24.Tec1 Db6 25.b3 Ld7 26.h3 Tfc8 27.Td1 Tc5 28.Kh2 a5 29.f4 f6 30.Te1 Te8 31.Te2 fxe5 32.fxe5 Dc7 33.Tae1 a4 34.bxa4 Lxa4 35.Kh1 Df7 36.e6 Dg6 37.Tf2 Tc4 38.Tf4 h5 39.Df2 Lc2 40.e7 Le4 41.Tf8+ Kh7 42.Txe8 Dxe8 43.Txe4 dxe4 44.Df5+ 1-0"
+
+# Partie 32 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-8/XYRPyV8x/I1fOQ2oU)
+[[aufgabe]]
+nr = 32
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Fabiano Caruana"
+turnier = "Kandidatenturnier Pegia 2026, 8. Runde, 7. April 2026 · ECO A33"
+loesung = "1.c4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 e6 6.Lf4 d5 7.cxd5 Sxd5 8.Sxc6 bxc6 9.Ld2 Lb4 10.Da4 a5 11.e4 Sxc3 12.bxc3 Le7 13.Le2 0-0 14.Lf4 La6 15.Lxa6 Txa6 16.Td1 Db6 17.0-0 Db5 18.Dc2 Lc5 19.c4 Db7 20.Le5 De7 21.Dd3 f6 22.Ld6 Lxd6 23.Dxd6 Dxd6 24.Txd6 Tb8 25.Txe6 Tb2 26.Te7 Tab6 27.Ta7 Txa2 28.h3 h5 29.Td1 Tbb2 30.Td8+ Kh7 31.Tdd7 Txf2 32.Txg7+ Kh8 33.Th7+ Kg8 34.Tag7+ Kf8 35.Tf7+ Kg8 36.Thg7+ Kh8 37.Tg6 Tf4 38.Tfxf6 Txf6 39.Txf6 Kg7 40.Txc6 Tc2 41.Tc5 Kg6 42.Txa5 Txc4 43.Te5 h4 44.Kf2 Tc2+ 45.Kf3 Tc3+ 46.Kg4 Tg3+ 47.Kxh4 Txg2 48.Tf5 Tg1 49.Tf4 Ta1 50.Kg3 Tg1+ 51.Kf3 Tf1+ 52.Ke3 Te1+ 53.Kd4 Ta1 54.Tf5 Th1 55.Tf3 Ta1 56.h4 Ta4+ 57.Ke5 Ta5+ 58.Kf4 Th5 59.Kg4 Te5 60.Tf4 Kh6 61.Kf3 Kg6 62.Ke3 Ta5 63.Tg4+ Kf6 64.Tg5 Ta1 65.Tf5+ Kg6 66.h5+ Kh6 67.e5 1-0"
+
+# Partie 33 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-9/hTVc2Qgj/k4o9glRT)
+[[aufgabe]]
+nr = 33
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Andrei Jessipenko"
+turnier = "Kandidatenturnier Pegia 2026, 9. Runde, 8. April 2026 · ECO D55"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.Sf3 Sf6 5.Lg5 0-0 6.e3 c5 7.cxd5 Sxd5 8.Lxe7 Dxe7 9.Sxd5 exd5 10.dxc5 Dxc5 11.Le2 Sc6 12.0-0 Db6 13.Dd2 Td8 14.Tfd1 Lg4 15.h3 Lxf3 16.Lxf3 d4 17.Lxc6 dxe3 18.Dxe3 bxc6 19.Dc3 h6 20.Tac1 c5 21.b3 Da6 22.Td2 Txd2 23.Dxd2 Db6 24.De3 Tc8 25.Tc4 a5 26.g3 h5 27.h4 g6 28.Dc3 Kh7 29.De5 Dc7 30.De3 Dd6 31.Kh2 Kg8 32.Dc3 Db6 33.Dc2 Kg7 34.De2 Kg8 35.De3 Kg7 36.Ta4 Kg8 37.Te4 Kg7 38.Tf4 Dc7 39.Ta4 Kg8 40.Dc3 Db6 41.Txa5 c4 42.Kg1 Dc6 43.Te5 cxb3 44.Dxc6 Txc6 45.axb3 Tb6 46.Te3 f6 47.f4 Kf7 48.Kf2 g5 49.fxg5 fxg5 50.hxg5 Kg6 51.Ke2 Kxg5 52.Kd2 Tb8 53.Kc3 Tc8+ 54.Kb2 Tb8 55.Te7 Kg4 56.Tg7+ Kf5 57.Ka2 Ta8+ 58.Kb1 Tc8 59.Kb2 Tb8 60.Td7 Kg4 61.Td5 Th8 62.Td3 Tb8 63.Kc3 Tc8+ 64.Kd2 Tb8 65.Ke2 Tb4 66.Tc3 Tb8 67.Kf2 Kg5 68.Td3 Tb7 69.Kf3 Tb8 70.Ke4 Kg4 71.Tc3 Te8+ 72.Kd5 Td8+ 73.Ke5 Tb8 74.Kd6 Kh3 75.Kd5 Kg4 76.Te3 Kh3 77.Kc4 Tc8+ 78.Kd3 Tb8 79.Kc3 Tc8+ 80.Kb2 Tb8 81.Te5 Kg4 82.Tc5 Th8 83.Tc3 Tb8 84.Td3 Kh3 85.Kc3 Tc8+ 86.Kd2 Tb8 87.Ke2 Kg4 88.Kf2 Kg5 89.Kg2 Tb7 90.Kf3 Tb8 91.Tc3 Tf8+ ½-½"
+
+# Partie 34 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-9/hTVc2Qgj/oK0Qfzp0)
+[[aufgabe]]
+nr = 34
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Anish Giri"
+turnier = "Kandidatenturnier Pegia 2026, 9. Runde, 8. April 2026 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.0-0 Sf6 5.d3 0-0 6.Sbd2 d6 7.c3 a5 8.h3 Le6 9.Lb5 La7 10.Te1 Se7 11.d4 Sg6 12.Ld3 Sh5 13.Sf1 Shf4 14.Sg3 Sxd3 15.Dxd3 a4 16.d5 Ld7 17.Lg5 f6 18.Le3 Lxe3 19.fxe3 b5 20.b4 axb3 21.axb3 Db8 22.c4 Db6 23.Sf5 Tfe8 24.S3h4 b4 25.Kh2 Ta3 26.Tab1 Ta2 27.Dd1 Sxh4 28.Sxh4 Tea8 29.Te2 Da7 30.Tc1 Db6 31.Sf3 h6 32.Se1 Kh7 33.Txa2 Txa2 34.Sc2 Le8 35.Dd3 Lg6 36.Ta1 Txa1 37.Sxa1 c5 38.Kg3 Da7 39.Db1 h5 40.Kf3 h4 41.Kg4 De7 42.Dd3 f5+ 43.exf5 Kh6 0-1"
+
+# Partie 35 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-9/hTVc2Qgj/Be6M3c27)
+[[aufgabe]]
+nr = 35
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Wei Yi"
+turnier = "Kandidatenturnier Pegia 2026, 9. Runde, 8. April 2026 · ECO D40"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 c5 5.Lg5 cxd4 6.Sxd4 dxc4 7.e3 Le7 8.Lxc4 0-0 9.0-0 Ld7 10.Sf3 Sc6 11.e4 Tc8 12.De2 Sg4 13.Lf4 Lf6 14.Ld6 Te8 15.Tad1 Sge5 16.Sxe5 Lxe5 17.Lb3 Db6 18.Lxe5 Sxe5 19.Kh1 Tcd8 20.Dh5 Sc6 21.e5 Db4 22.Td3 Df4 23.Tf3 Dxe5 24.Dxf7+ Kh8 25.Td1 Lc8 26.h3 Txd1+ 27.Sxd1 Tg8 28.Te3 Dd6 29.Sc3 Sd4 30.Se4 De5 31.f4 Df5 32.Sd6 Dc5 33.De7 Dc1+ 34.Kh2 h6 35.Te4 Sxb3 36.axb3 Kh7 37.Tc4 Dd2 38.Dc7 b5 39.Te4 Dd3 40.Te1 Dd2 41.Tf1 La6 42.Dc6 Td8 43.Sf7 Td7 44.De4+ g6 45.f5 exf5 46.De8 Dd4 47.Tf3 Tc7 48.Se5 Tg7 49.Sf7 Tg8 50.De7 Dg7 51.Td3 Lc8 52.Tc3 Tf8 53.Tc7 Kg8 54.Sd6 Dxe7 55.Txe7 a6 56.Sxc8 ½-½"
+
+# Partie 36 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-9/hTVc2Qgj/f5Qxbrgi)
+[[aufgabe]]
+nr = 36
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Matthias Blübaum – Javohir Sindarov"
+turnier = "Kandidatenturnier Pegia 2026, 9. Runde, 8. April 2026 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sf6 4.Sc3 Le7 5.Lf4 dxc4 6.e4 b5 7.Sxb5 Lb4+ 8.Ld2 Lxd2+ 9.Sxd2 0-0 10.Lxc4 a6 11.Sc3 Dxd4 12.De2 Lb7 13.0-0-0 Db6 14.f4 Sbd7 15.g4 Sc5 16.g5 Se8 17.Lb3 Sd6 18.Lc2 a5 19.Sc4 Sxc4 20.Dxc4 Tfb8 21.Dd4 Lc6 22.b3 a4 23.Sxa4 Sxa4 24.bxa4 Lxa4 25.Dxb6 cxb6 26.Lb3 Lxb3 27.axb3 Ta2 28.Kb1 Tba8 29.f5 exf5 30.exf5 T2a5 31.Thf1 g6 32.fxg6 hxg6 33.h4 Ta2 34.Td8+ Txd8 35.Kxa2 Td4 36.Th1 b5 37.Kb2 b4 38.Kc2 Kg7 39.Th2 f5 40.gxf6+ Kxf6 41.Th1 Kf7 42.Th2 Kg8 43.h5 g5 44.h6 Th4 45.Tg2 g4 46.Kd3 Kh7 47.Ke4 Kxh6 48.Kf5 Th5+ 49.Kf4 Th3 50.Kxg4 Txb3 51.Kf4 Tc3 52.Tb2 b3 53.Ke4 Tc4+ 54.Kd3 Tb4 55.Kc3 Tb8 56.Tb1 b2 57.Kc2 Tc8+ 58.Kxb2 Tb8+ 59.Kc2 Txb1 60.Kxb1 ½-½"
+
+# Partie 37 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-10/G3oSxPgs/UO81qK9U)
+[[aufgabe]]
+nr = 37
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Andrei Jessipenko – Matthias Blübaum"
+turnier = "Kandidatenturnier Pegia 2026, 10. Runde, 9. April 2026 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sc4 Sxe4 5.De2 De7 6.d4 Sc6 7.c3 d5 8.Se3 Le6 9.Sd2 f5 10.Sxe4 fxe4 11.f3 exf3 12.Dxf3 0-0-0 13.Ld3 Dd7 14.0-0 g6 15.Sc2 Lg7 16.Lg5 Tdf8 17.Dg3 Txf1+ 18.Txf1 Tf8 19.Dh4 Txf1+ 20.Lxf1 Lf8 21.Se3 Df7 22.Df2 Dxf2+ 23.Kxf2 Sd8 24.Ld3 Sf7 25.Lf4 Kd7 26.h4 c5 27.Sc2 c4 28.Le2 Le7 29.g3 g5 30.hxg5 Sxg5 31.Ke3 Lf5 32.Se1 a6 33.Sf3 Sxf3 34.Lxf3 Ke6 35.a3 b5 36.Lc7 Lg5+ 37.Lf4 Le7 38.Lc7 Lg5+ 39.Lf4 Le7 40.Lc7 Lg5+ ½-½"
+
+# Partie 38 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-10/G3oSxPgs/RN9BrHlK)
+[[aufgabe]]
+nr = 38
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javohir Sindarov – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Pegia 2026, 10. Runde, 9. April 2026 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Sbd7 5.Lf4 Lb4 6.cxd5 exd5 7.e3 Se4 8.Dc2 g5 9.Lg3 h5 10.Ld3 h4 11.Lxe4 dxe4 12.Dxe4+ Kf8 13.Le5 f6 14.Sxg5 Lxc3+ 15.bxc3 Sxe5 16.dxe5 fxg5 17.f4 h3 18.Td1 De7 19.g3 gxf4 20.0-0 Th6 21.Txf4+ Kg8 22.Tdf1 Ld7 23.Tf7 Dxf7 24.Txf7 Kxf7 25.Df4+ Kg7 26.Dg5+ Kh7 27.De7+ Kg8 28.Dxd7 Tf8 29.Dg4+ Kh8 30.a4 a5 31.Dg5 Th7 32.e6 Te8 33.Dxa5 b6 34.De5+ Kg8 35.Dg5+ Tg7 36.Df5 Tge7 37.Dg4+ Kf8 38.Dxh3 Txe6 39.Kf2 T8e7 40.Dh8+ Kf7 41.g4 Te4 42.Dh5+ Kg7 43.Dg5+ Kf7 44.Kf3 Txa4 45.h4 Ta5 46.Dh6 Tae5 47.Dh7+ Kf8 48.Dh8+ Kf7 49.e4 b5 50.h5 c5 51.h6 Tg5 52.Dd8 Tg8 53.Dd5+ 1-0"
+
+# Partie 39 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-10/G3oSxPgs/rnuH0n1M)
+[[aufgabe]]
+nr = 39
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wei Yi – Fabiano Caruana"
+turnier = "Kandidatenturnier Pegia 2026, 10. Runde, 9. April 2026 · ECO C15"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Lb4 4.Se2 Se7 5.a3 Lxc3+ 6.Sxc3 Sbc6 7.Lf4 dxe4 8.Dd2 e5 9.dxe5 Dxd2+ 10.Lxd2 Lf5 11.0-0-0 0-0-0 12.Te1 Sxe5 13.Sxe4 f6 14.Sg3 Lg6 15.f4 S5c6 16.Lc4 Sd5 17.Thf1 h5 18.f5 Lf7 19.Se4 h4 20.g4 hxg3 21.hxg3 Se5 22.Le2 Se7 23.g4 Ld5 24.Sc5 S7c6 25.Lc3 Th2 26.Sd3 Lc4 27.Sxe5 Lxe2 28.Sxc6 bxc6 29.Tg1 Td5 30.g5 Txf5 31.gxf6 gxf6 32.Tg6 Lf3 33.Txf6 Txf6 34.Lxf6 Th1 35.Txh1 Lxh1 36.Kb1 Lg2 37.Kc1 Lh1 38.Kb1 Lg2 39.Kc1 Lh1 ½-½"
+
+# Partie 40 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-10/G3oSxPgs/Uav0LRGT)
+[[aufgabe]]
+nr = 40
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Hikaru Nakamura"
+turnier = "Kandidatenturnier Pegia 2026, 10. Runde, 9. April 2026 · ECO D31"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 h6 4.cxd5 exd5 5.Lf4 c6 6.e3 Ld6 7.Sge2 Sa6 8.Lxd6 Dxd6 9.Sg3 Sc7 10.Ld3 Sf6 11.h3 Ld7 12.Db3 b6 13.0-0 0-0 14.Tad1 Tfe8 15.Tfe1 Tad8 16.Lb1 Se6 17.e4 dxe4 18.Scxe4 Sxe4 19.Sxe4 Db8 20.Dc2 Sf8 21.Te3 Kh8 22.a3 Te7 23.Sc5 Txe3 24.Sxd7 Txd7 25.fxe3 c5 26.dxc5 Txd1+ 27.Dxd1 bxc5 28.La2 Dxb2 29.Lxf7 Dxa3 30.Dd6 Dxe3+ 31.Kh2 Sd7 32.Dxd7 De5+ 33.Kh1 De1+ 34.Kh2 De5+ 35.Kh1 De1+ 36.Kh2 De5+ ½-½"
+
+# Partie 41 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-11/seMTFSPr/8vgpc9aK)
+[[aufgabe]]
+nr = 41
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Andrei Jessipenko"
+turnier = "Kandidatenturnier Pegia 2026, 11. Runde, 11. April 2026 · ECO D31"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.cxd5 exd5 5.Lf4 Sf6 6.e3 0-0 7.Sf3 c5 8.dxc5 Lxc5 9.Le2 Sc6 10.0-0 Le6 11.Da4 h6 12.Tfd1 Db6 13.Db5 a6 14.Dxb6 Lxb6 15.Sa4 La7 16.Ld6 Tfc8 17.Lc5 Lxc5 18.Sxc5 Se5 19.Tac1 Sed7 20.Sd3 Kf8 21.Sd4 Ke7 22.f3 Se8 23.Kf2 Sd6 24.g4 g5 25.h4 Sc4 26.Th1 Sce5 27.Sxe5 Sxe5 28.Tcd1 Th8 29.Kg3 Sc6 30.Sxe6 fxe6 31.f4 Tag8 32.fxg5 hxg5 33.hxg5 Se5 34.Txh8 Txh8 35.e4 dxe4 36.Td4 Tg8 37.Tb4 b5 38.Txe4 Txg5 39.a4 Sf7 40.axb5 axb5 41.Td4 Sd6 42.Kf2 Tc5 43.Ke3 ½-½"
+
+# Partie 42 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-11/seMTFSPr/Pc2LpFiv)
+[[aufgabe]]
+nr = 42
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Wei Yi"
+turnier = "Kandidatenturnier Pegia 2026, 11. Runde, 11. April 2026 · ECO E05"
+loesung = "1.Sf3 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.0-0 0-0 6.d4 dxc4 7.Dc2 a6 8.a4 Ld7 9.Dxc4 Lc6 10.Lg5 Ld5 11.Dc2 Le4 12.Dc1 Sc6 13.e3 h6 14.Lxf6 Lxf6 15.Sbd2 Ld3 16.Td1 Sb4 17.Dc3 a5 18.Sb3 Le4 19.Tdc1 Sd3 20.Td1 Sb4 21.Tdc1 Sd3 22.Td1 Sb4 ½-½"
+
+# Partie 43 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-11/seMTFSPr/ErakVcBp)
+[[aufgabe]]
+nr = 43
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Javohir Sindarov"
+turnier = "Kandidatenturnier Pegia 2026, 11. Runde, 11. April 2026 · ECO E05"
+loesung = "1.Sf3 d5 2.c4 e6 3.g3 Sf6 4.Lg2 Le7 5.0-0 0-0 6.d4 dxc4 7.Se5 Sc6 8.Lxc6 bxc6 9.Sxc6 De8 10.Sxe7+ Dxe7 11.Le3 Sd5 12.Dc1 Tb8 13.Sc3 Sxe3 14.Dxe3 Txb2 15.Tab1 Txb1 16.Txb1 a6 17.f3 Ld7 18.Kf2 Lc6 19.d5 Ld7 20.Tb7 Dd6 21.Se4 Dxd5 22.Txc7 e5 23.Dc5 Le6 24.Dxd5 Lxd5 25.Sc3 Le6 26.Tc5 f6 27.Tc6 Kf7 28.Txa6 Tb8 29.Ta7+ Kg6 30.Te7 Tb6 31.g4 h5 32.gxh5+ Kh6 33.Ke1 Lf5 34.Tc7 Le6 35.Kd2 Td6+ 36.Kc2 Td7 37.Tc6 Lf7 38.a4 Ta7 39.Kb2 Kxh5 40.Ka3 Tb7 41.Sb5 Kg5 42.Tc5 Kf4 43.a5 Ke3 44.a6 Tb6 45.a7 Ta6+ 46.Kb4 Le8 47.Tc7 Kxe2 48.Sc3+ Kxf3 49.Txg7 e4 50.Te7 f5 51.Txe8 Txa7 52.Tf8 Th7 53.Txf5+ Kg2 54.Sxe4 Kxh2 55.Sf6 Tc7 56.Tc5 Txc5 57.Kxc5 c3 58.Sg4+ ½-½"
+
+# Partie 44 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-11/seMTFSPr/LmFrCH8s)
+[[aufgabe]]
+nr = 44
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Matthias Blübaum"
+turnier = "Kandidatenturnier Pegia 2026, 11. Runde, 11. April 2026 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sd3 Sxe4 5.Sc3 Sf6 6.Sf4 d5 7.d4 Le7 8.Df3 c6 9.Ld3 0-0 10.h3 Sa6 11.Lxa6 bxa6 12.Sd3 a5 13.0-0 La6 14.Te1 Te8 15.Lg5 Db6 16.Se5 Tac8 17.Te3 Dxd4 18.Tae1 h6 19.Sd7 Sxd7 20.Txe7 Txe7 21.Txe7 Se5 22.De3 Db4 23.Dxe5 hxg5 24.b3 Tf8 25.Tc7 Db6 26.Sa4 Db5 27.Kh2 Db4 28.c3 Da3 29.Txa7 Lb5 30.Sb6 Dxa2 31.De3 Dxb3 32.Sd7 Tc8 33.Se5 Te8 34.Df3 d4 35.Sxf7 Tf8 36.Sh6+ gxh6 37.De4 Ld3 38.De5 Tf7 39.Ta8+ Tf8 40.Ta7 Tf7 41.Ta8+ Tf8 42.Ta7 ½-½"
+
+# Partie 45 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-12/9SHysZuu/Y6jzoASo)
+[[aufgabe]]
+nr = 45
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Andrei Jessipenko – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Pegia 2026, 12. Runde, 12. April 2026 · ECO A13"
+loesung = "1.c4 e6 2.g3 d5 3.Lg2 d4 4.Sf3 Sc6 5.0-0 Sh6 6.e3 g6 7.b4 dxe3 8.Lb2 exf2+ 9.Txf2 f6 10.b5 Sa5 11.De2 a6 12.Sg5 Lc5 13.Se4 Lxf2+ 14.Dxf2 Sg4 15.Sxf6+ Sxf6 16.Lxf6 Tf8 17.Lxd8 Txf2 18.Kxf2 Kxd8 19.Sa3 axb5 20.cxb5 Ta7 21.b6 cxb6 22.Sb5 Ta8 23.Sc3 Ld7 24.Tb1 Kc7 25.Tb4 Tf8+ 26.Ke3 Lc6 27.Le4 Kd6 28.Ld3 Kc5 29.a3 e5 30.Se4+ Lxe4 31.Txe4 Sc6 32.a4 Kd6 33.Tc4 Td8 34.h4 Tf8 35.Tc1 Sb4 36.Le4 Ta8 37.Tf1 Txa4 38.Tf7 Ta3+ 39.d3 Sc2+ 40.Kf3 Sb4 41.Txh7 Sxd3 42.Kg2 Ta2+ 43.Kg1 Ta1+ 44.Kg2 Ta2+ 45.Kg1 Ta1+ 46.Kg2 Ta2+ ½-½"
+
+# Partie 46 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-12/9SHysZuu/AIHuz0Li)
+[[aufgabe]]
+nr = 46
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Matthias Blübaum – Fabiano Caruana"
+turnier = "Kandidatenturnier Pegia 2026, 12. Runde, 12. April 2026 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Sbd7 5.cxd5 exd5 6.Dc2 Lb4 7.Lf4 0-0 8.e3 Sh5 9.Lg5 f6 10.Lh4 Sb6 11.Le2 g6 12.Sd2 Sg7 13.Lg3 c6 14.h3 Sf5 15.Lh2 Ld6 16.0-0 Lxh2+ 17.Kxh2 Sd6 18.b4 Lf5 19.Db3 Kg7 20.b5 cxb5 21.Sxb5 Sxb5 22.Lxb5 Tf7 23.Tfc1 Tc7 24.Txc7+ Dxc7+ 25.Kg1 Tc8 26.Db4 Kf7 27.Sb3 Sc4 28.Tc1 De7 29.Da4 Sd6 30.Txc8 Lxc8 31.Le2 b6 32.Lf3 Db7 33.Sc1 Lf5 34.Se2 Le4 35.Sc3 Lxf3 36.gxf3 Sf5 37.Db3 Se7 38.e4 Dd7 39.Kg2 Ke6 40.a4 g5 41.Dc2 f5 42.Db3 fxe4 43.fxe4 Kf6 44.Sxd5+ Sxd5 45.exd5 g4 46.Dc4 gxh3+ 47.Kh2 Df5 48.Dc6+ Kg5 49.d6 Dxf2+ 50.Kxh3 De3+ 51.Kg2 Dd2+ 52.Kg3 Dd3+ ½-½"
+
+# Partie 47 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-12/9SHysZuu/Vgtzckwb)
+[[aufgabe]]
+nr = 47
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javohir Sindarov – Hikaru Nakamura"
+turnier = "Kandidatenturnier Pegia 2026, 12. Runde, 12. April 2026 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sf6 4.Sc3 h6 5.g3 Le7 6.Lg2 0-0 7.0-0 dxc4 8.Se5 Sc6 9.Lxc6 bxc6 10.Sxc6 De8 11.Sxe7+ Dxe7 12.Da4 a5 13.Dxc4 La6 14.Dc5 Dxc5 15.dxc5 Tfd8 16.Te1 Sd5 17.Sxd5 Txd5 18.Le3 a4 19.f3 f6 20.Kf2 c6 21.Ted1 Lc4 22.Td4 Txd4 23.Lxd4 Td8 24.Lc3 h5 25.Ke1 e5 26.Td1 Txd1+ 27.Kxd1 Lxa2 28.e4 Lb3+ 29.Kd2 Lc4 30.La5 Lb3 31.Lc3 Lc4 32.La5 Lb3 33.Lc3 Lc4 ½-½"
+
+# Partie 48 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-12/9SHysZuu/EqHkv1Mp)
+[[aufgabe]]
+nr = 48
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wei Yi – Anish Giri"
+turnier = "Kandidatenturnier Pegia 2026, 12. Runde, 12. April 2026 · ECO C26"
+loesung = "1.e4 e5 2.Sc3 Sf6 3.Lc4 Lc5 4.d3 0-0 5.f4 exf4 6.Lxf4 c6 7.d4 Lb4 8.Se2 Sxe4 9.0-0 d5 10.Sxe4 dxc4 11.c3 Le7 12.S2g3 Sa6 13.De2 Sc7 14.Dxc4 Sd5 15.Ld2 a5 16.Sf5 Lxf5 17.Txf5 g6 18.Tf3 f5 19.Sc5 b5 20.Df1 Lxc5 21.dxc5 a4 22.c4 bxc4 23.Dxc4 Te8 24.Te3 Txe3 25.Lxe3 Tb8 26.Lh6 Df6 27.Td1 g5 28.Txd5 cxd5 29.Dxd5+ Df7 30.Dd2 f4 31.c6 Da7+ 32.Kh1 Dc5 33.c7 Te8 34.h3 Dxc7 35.Lxg5 f3 36.gxf3 Dc4 37.Kg1 Dxa2 38.Kf2 De6 39.h4 Tb8 40.Lf4 Db6+ 41.Kg3 Td8 42.De2 Dc6 43.h5 Kf7 44.De5 Dd5 45.Dc7+ Td7 46.Dc2 Dxh5 47.Dc4+ Kf8 48.Db4+ Kg8 49.Dc4+ Tf7 50.Dc8+ Tf8 51.Dc4+ Df7 52.Dxa4 Dg6+ 53.Kh2 h6 54.Db3+ Kh7 55.Lg3 Tg8 56.Db7+ Tg7 57.Db8 Dc2+ 58.Kh3 Df5+ 59.Kg2 Dc2+ 60.Kh3 Dd1 61.Df4 Dh1+ 62.Lh2 Df1+ 63.Kh4 De1+ 64.Lg3 Dh1+ 65.Lh2 Db1 66.Lg3 Te7 67.b4 Dh1+ 68.Lh2 De1+ 69.Lg3 Db1 70.Kh3 Df1+ 71.Kh4 Db5 72.Kh3 Dd5 73.Kg2 Te2+ 74.Lf2 Te7 75.Lg3 Da2+ 76.Kh3 Dd5 77.Kg2 ½-½"
+
+# Partie 49 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-13/rFG1W5Tp/jIlkfHzg)
+[[aufgabe]]
+nr = 49
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wei Yi – Andrei Jessipenko"
+turnier = "Kandidatenturnier Pegia 2026, 13. Runde, 14. April 2026 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.c4 Le7 6.d4 d5 7.Ld3 Lb4+ 8.Kf1 c6 9.Dc2 0-0 10.a3 La5 11.Lf4 Sd7 12.Sc3 Lxc3 13.bxc3 Da5 14.cxd5 cxd5 15.c4 b6 16.Sd2 f5 17.Kg1 Lb7 18.f3 Tac8 19.h4 Sdc5 20.dxc5 Dxc5+ 21.Kh2 Df2 22.Kh3 Dd4 23.Lxe4 fxe4 24.Lg3 e3 25.Sb3 Df6 26.c5 La6 27.Tac1 bxc5 28.Dd1 Lc4 29.Sa5 De6+ 30.Kh2 La6 31.Sb3 Lc4 32.Sa5 La6 33.Sb3 Lc4 34.Te1 Tfe8 35.Sa5 La6 36.Sb3 Lc4 37.Sa5 La6 38.Da4 Ted8 39.Sb3 Lc4 40.Sa5 La6 41.Sb3 Lc4 42.Tc3 e2 43.Sc1 Da6 44.Dc2 Te8 45.Sd3 Df6 46.Txe2 1-0"
+
+# Partie 50 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-13/rFG1W5Tp/VQ8n3g1Y)
+[[aufgabe]]
+nr = 50
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Javohir Sindarov"
+turnier = "Kandidatenturnier Pegia 2026, 13. Runde, 14. April 2026 · ECO D31"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.cxd5 exd5 5.Lf4 Sf6 6.e3 0-0 7.Ld3 c5 8.Sge2 Sc6 9.0-0 Lg4 10.dxc5 Lxc5 11.h3 Lxe2 12.Sxe2 d4 13.e4 Te8 14.Sg3 Sd7 15.a3 Sde5 16.Lxe5 Sxe5 17.f4 Sxd3 18.Dxd3 Db6 19.e5 Da6 20.Dxa6 bxa6 21.Se4 Lb6 22.Sd6 Te6 23.Sc4 f6 24.Tad1 fxe5 25.fxe5 Td8 26.Tf4 d3+ 27.Kf1 Lc7 28.Te4 Td5 29.Kf2 Lxe5 30.Txe5 Texe5 31.Sxe5 Txe5 32.Txd3 Tb5 33.b3 Kf7 34.a4 Tb7 35.Ke2 Ke6 36.Te3+ Kd6 37.Kd2 a5 38.Tg3 g6 39.Kc3 Tc7+ 40.Kb2 Tc5 41.h4 Te5 42.Tg4 Kc6 43.Tc4+ Kd6 44.g4 Te2+ 45.Ka3 h6 46.Td4+ Kc6 47.Tf4 Th2 48.g5 hxg5 49.Tf6+ Kb7 50.hxg5 Tg2 51.Txg6 a6 52.Tg8 Ka7 53.Tg7+ Kb6 54.g6 Kc6 55.Ta7 Kb6 56.Tg7 Kc6 57.Ta7 Kb6 58.Tg7 Kc6 ½-½"
+
+# Partie 51 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-13/rFG1W5Tp/yAKbKBUi)
+[[aufgabe]]
+nr = 51
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Matthias Blübaum"
+turnier = "Kandidatenturnier Pegia 2026, 13. Runde, 14. April 2026 · ECO D53"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Sf6 4.Lg5 Le7 5.Sf3 h6 6.Lxf6 Lxf6 7.cxd5 exd5 8.e3 0-0 9.Db3 c6 10.Ld3 Db6 11.Dc2 Le6 12.0-0 Sd7 13.Sa4 Db4 14.a3 De7 15.b4 b5 16.Sc5 Sxc5 17.bxc5 a5 18.a4 b4 19.Tae1 Dd7 20.Sd2 g6 21.f4 Lf5 22.Lxf5 Dxf5 23.Dxf5 gxf5 24.Sf3 Kh7 25.Kf2 Tae8 26.Ke2 Tg8 27.g3 Te6 28.Kd3 Tg7 29.Tg1 h5 30.h3 Kg8 31.Tef1 Ld8 32.Se5 Lc7 33.Sf3 Ld8 34.Tf2 Th6 35.Tfg2 Kf8 36.Ke2 Tg8 37.Th2 Tg7 38.Se5 Lc7 39.Sd3 Ke7 40.Kf3 Tg8 41.Thg2 ½-½"
+
+# Partie 52 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-13/rFG1W5Tp/OoIq5ptK)
+[[aufgabe]]
+nr = 52
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Pegia 2026, 13. Runde, 14. April 2026 · ECO E21"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Sf3 b6 5.Lg5 h6 6.Lh4 g5 7.Lg3 Se4 8.Dc2 Lb7 9.e3 d6 10.Ld3 Lxc3+ 11.bxc3 f5 12.c5 Sd7 13.cxd6 cxd6 14.0-0 De7 15.Lxe4 Lxe4 16.De2 Lb7 17.Sd2 h5 18.Sc4 f4 19.exf4 h4 20.fxg5 hxg3 21.fxg3 Tc8 22.g6 La6 23.g7 Tg8 24.Dh5+ Kd8 25.Tf7 Lxc4 26.Txe7 Kxe7 27.Dg6 Sf6 28.d5 Sxd5 29.h4 Sf6 30.h5 Sxh5 31.Dxh5 Txg7 32.Td1 Ld5 33.Dh4+ Kd7 34.Da4+ Kd8 35.Tf1 Txc3 36.Tf8+ Kc7 37.Dxa7+ Lb7 38.Db8+ Kc6 39.De8+ Kc5 40.Dxe6 Tcxg3 41.Tf5+ Kc6 42.Tf2 Kc7 43.Tf7+ ½-½"
+
+# Partie 53 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-14/oBkeHnpi/gi2VX6NQ)
+[[aufgabe]]
+nr = 53
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Andrei Jessipenko – Fabiano Caruana"
+turnier = "Kandidatenturnier Pegia 2026, 14. Runde, 15. April 2026 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Dd3 g6 7.Lg5 Lg7 8.0-0-0 0-0 9.Le2 Sc6 10.Sb3 Le6 11.De3 Tc8 12.Kb1 Se5 13.h3 Txc3 14.bxc3 Dc7 15.f4 Sed7 16.Td4 b5 17.g4 Sb6 18.f5 Lc4 19.Lxc4 Sxc4 20.De1 a5 21.Lc1 Sd7 22.h4 Tc8 23.fxg6 hxg6 24.h5 a4 25.hxg6 fxg6 26.e5 Scxe5 27.Sa1 Dc6 28.Th3 Sf6 29.g5 Sd5 30.Ld2 Tf8 31.Tdh4 Tf3 32.Kc1 Dd7 33.Dh1 Df5 34.Th8+ Lxh8 35.Txh8+ Kf7 36.Dh7+ Ke6 37.Dg8+ Df7 38.Dc8+ Sd7 39.Th2 Tf1+ 40.Kb2 Sb6 0-1"
+
+# Partie 54 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-14/oBkeHnpi/dNacvFdc)
+[[aufgabe]]
+nr = 54
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Hikaru Nakamura"
+turnier = "Kandidatenturnier Pegia 2026, 14. Runde, 15. April 2026 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sf6 4.Sc3 h6 5.g3 Le7 6.Lg2 0-0 7.Se5 Sc6 8.Sxc6 bxc6 9.c5 e5 10.dxe5 Sg4 11.Dd4 f6 12.f4 Tb8 13.h3 fxe5 14.fxe5 Sf2 15.Th2 Se4 16.Sxe4 dxe4 17.Le3 Lf5 18.0-0-0 Lg5 19.Dc4+ Kh8 20.Txd8 Lxe3+ 21.Td2 Tfd8 22.Dc3 Lxd2+ 23.Dxd2 Txd2 24.Kxd2 Txb2+ 25.Ke3 Kg8 26.Lxe4 Le6 27.Th1 Kf7 28.h4 Txa2 29.Tb1 Ta3+ 30.Kd4 Ta4+ 31.Ke3 Ta3+ 32.Kd4 Ta4+ 33.Ke3 Ta3+ ½-½"
+
+# Partie 55 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-14/oBkeHnpi/f07nrkYa)
+[[aufgabe]]
+nr = 55
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Matthias Blübaum – Anish Giri"
+turnier = "Kandidatenturnier Pegia 2026, 14. Runde, 15. April 2026 · ECO D38"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Lb4 5.Da4+ Sc6 6.e3 0-0 7.Ld2 dxc4 8.Lxc4 Ld6 9.Sg5 a6 10.Dc2 h6 11.h4 Te8 12.a3 b5 13.La2 Lb7 14.0-0-0 b4 15.d5 Sd4 16.exd4 bxc3 17.dxe6 cxd2+ 18.Dxd2 fxe6 19.Sxe6 Dc8 20.Da5 Ld5 21.Lxd5 Sxd5 22.Sxg7 Kxg7 23.Dxd5 De6 24.Dxe6 Txe6 25.g3 Tf8 26.Td2 Tef6 27.Tf1 Tf3 28.Kd1 Txg3 0-1"
+
+# Partie 56 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-14/oBkeHnpi/9j4CNe46)
+[[aufgabe]]
+nr = 56
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javohir Sindarov – Wei Yi"
+turnier = "Kandidatenturnier Pegia 2026, 14. Runde, 15. April 2026 · ECO C48"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sc3 Sc6 4.Lb5 Sd4 5.Sxd4 exd4 6.e5 dxc3 7.exf6 Dxf6 8.dxc3 Lc5 9.De2+ De6 10.0-0 Dxe2 11.Lxe2 d5 12.Lf4 c6 13.c4 dxc4 14.Lxc4 0-0 15.Tfe1 Ld7 16.Le3 Lxe3 17.Txe3 Tfe8 18.Tae1 Txe3 19.Txe3 Te8 20.Txe8+ Lxe8 21.f4 Kf8 22.Kf2 Ke7 23.Ke3 f6 24.c3 Kd6 25.Ld3 h6 26.a3 c5 27.g3 b6 28.Lc2 Ld7 29.Ld3 Le8 30.Lc2 Ld7 31.Ld3 Le8 32.Lc2 Ld7 ½-½"

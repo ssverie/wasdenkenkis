@@ -1,0 +1,6 @@
+{{- /* Halbe Punkte als Text: 0 → „0“, 1 → „½“, 3 → „1½“, 4 → „2“ (Kreuztabelle, Rundenübersicht) */ -}}
+{{- $h := int . }}
+{{- $t := "" }}
+{{- if or (ge $h 2) (eq $h 0) }}{{ $t = string (div $h 2) }}{{ end }}
+{{- if eq (mod $h 2) 1 }}{{ $t = printf "%s½" $t }}{{ end }}
+{{- return $t }}

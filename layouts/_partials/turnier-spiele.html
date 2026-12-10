@@ -1,0 +1,12 @@
+{{- /* Partien eines Turniers aus data/schach/<daten>.toml als Liste für Kreuztabelle und Rundenübersicht (seit 2026-12-10):
+       je Partie nr, k (Kapitel = Runde), w/s (Namen aus `partie` „Weiß – Schwarz“), hw = Ergebnis für Weiß in halben Punkten
+       (aus dem Ende von `loesung`). Aufruf: partial "turnier-spiele.html" "<daten>" – gibt die Liste zurück. */ -}}
+{{- $d := index hugo.Data.schach . }}
+{{- $spiele := slice }}
+{{- range sort $d.aufgabe "nr" }}
+  {{- $n := split .partie " – " }}
+  {{- $erg := index (findRE `(1-0|0-1|½-½|1/2-1/2)$` .loesung 1) 0 }}
+  {{- $hw := cond (eq $erg "1-0") 2 (cond (eq $erg "0-1") 0 1) }}
+  {{- $spiele = $spiele | append (dict "nr" .nr "k" .kapitel "w" (index $n 0) "s" (index $n 1) "hw" $hw) }}
+{{- end }}
+{{- return $spiele }}

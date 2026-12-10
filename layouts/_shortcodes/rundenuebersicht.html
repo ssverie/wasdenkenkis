@@ -1,0 +1,30 @@
+{{- /* Rundenübersicht eines Turniers aus data/schach/<daten>.toml: {{< rundenuebersicht daten="kt-2026" >}}
+       (Sven, 2026-12-10 – Vorbild die Rundenübersicht der de-Wikipedia). Je Runde (= Kapitel, Titel mit Datum) die Partien
+       mit fortlaufender Nummer (springt zum Brett), Weiß und Schwarz mit Zwischenstand vor der Runde in Klammern, Ergebnis.
+       Zwischenstand beim Bauen aus den Partien der früheren Runden berechnet. */ -}}
+{{- $daten := .Get "daten" }}
+{{- $d := index hugo.Data.schach $daten }}
+{{- $spiele := partial "turnier-spiele.html" $daten }}
+{{- $text := slice "0:1" "½:½" "1:0" }}
+<div class="wm-tabelle rundenuebersicht">
+<table>
+  {{- range sort $d.kapitel "nr" }}
+  {{- $k := .nr }}
+  {{- $vorher := where $spiele "k" "lt" $k }}
+  <tbody>
+    <tr class="runde"><th colspan="4" scope="colgroup">{{ .titel }}</th></tr>
+    {{- range where $spiele "k" $k }}
+    <tr>
+      <td class="nr"><a href="#aufgabe-{{ .nr }}">{{ .nr }}</a></td>
+      {{- range slice .w .s }}
+        {{- $name := . }}{{ $p := 0 }}
+        {{- range $vorher }}{{ if eq .w $name }}{{ $p = add $p .hw }}{{ else if eq .s $name }}{{ $p = add $p (sub 2 .hw) }}{{ end }}{{ end }}
+      <td class="spieler">{{ $name }}{{ if gt $k 1 }} <span class="stand">({{ partial "halbpunkte.html" $p }})</span>{{ end }}</td>
+      {{- end }}
+      <td class="ergebnis">{{ index $text .hw }}</td>
+    </tr>
+    {{- end }}
+  </tbody>
+  {{- end }}
+</table>
+</div>
