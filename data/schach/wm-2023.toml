@@ -1,0 +1,180 @@
+# Weltmeisterschaftskampf 2023 in Astana: Ian Nepomniachtchi – Ding Liren, 9.–30.4.2023. 14 klassische Partien 7 : 7,
+# Stichkampf im Schnellschach (Partien 15–18) 2½ : 1½ für Ding – 17. Weltmeister.
+# Angezeigt auf /schach/partien/wm/2023-nepomniachtchi-ding/ per {{< schachaufgaben daten="wm-2023" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-10: „ok, jetz nepo-liren“). Kapitel 1 = klassische Partien, Kapitel 2 = Stichkampf; Nummern wie bei Wikipedia (15–18).
+# Züge, Ergebnisse, ECO: englische Wikipedia „World Chess Championship 2023“ (action=raw, abgerufen 10.12.2026); Datum, Farben
+# und Züge verglichen mit der Lichess-Übertragung (lichess.org/api/broadcast/lrdHUzyS.pgn, abgerufen 10.12.2026): alle 18 gleich.
+# ECO-Codes von Wikipedia (Lichess ordnet Partie 2 und 3 nach den ersten Zügen anders ein: E10, D36).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-2023.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-2023.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Klassische Partien"
+slug = "klassisch"
+
+[[kapitel]]
+nr = 2
+titel = "Stichkampf (Schnellschach)"
+slug = "stichkampf"
+
+# Partie 1 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-1/kx9gaE3w/5XN2BOOy): gleich
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Ding Liren"
+turnier = "WM-Kampf Astana 2023, Partie 1, 9.4.2023 · ECO C85"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Lxc6 dxc6 7.Te1 Sd7 8.d4 exd4 9.Dxd4 0-0 10.Lf4 Sc5 11.De3 Lg4 12.Sd4 Dd7 13.Sc3 Tad8 14.Sf5 Se6 15.Sxe7+ Dxe7 16.Lg3 Lh5 17.f3 f6 18.h3 h6 19.Kh2 Lf7 20.Tad1 b6 21.a3 a5 22.Se2 Txd1 23.Txd1 Td8 24.Td3 c5 25.Dd2 c6 26.Txd8+ Sxd8 27.Df4 b5 28.Db8 Kh7 29.Ld6 Dd7 30.Sg3 Se6 31.f4 h5 32.c3 c4 33.h4 Dd8 34.Db7 Le8 35.Sf5 Dd7 36.Db8 Dd8 37.Dxd8 Sxd8 38.Sd4 Sb7 39.e5 Kg8 40.Kg3 Ld7 41.Lc7 Sc5 42.Lxa5 Kf7 43.Lb4 Sd3 44.e6+ Lxe6 45.Sxc6 Ld7 46.Sd4 Sxb2 47.Kf3 Sd3 48.g3 Sc1 49.Ke3 ½-½"
+
+# Partie 2 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-2/ogOxYZ5q/UZjIYbV1): gleich
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Ian Nepomniachtchi"
+turnier = "WM-Kampf Astana 2023, Partie 2, 10.4.2023 · ECO D27"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.h3 dxc4 5.e3 c5 6.Lxc4 a6 7.0-0 Sc6 8.Sc3 b5 9.Ld3 Lb7 10.a4 b4 11.Se4 Sa5 12.Sxf6+ gxf6 13.e4 c4 14.Lc2 Dc7 15.Ld2 Tg8 16.Tc1 0-0-0 17.Ld3 Kb8 18.Te1 f5 19.Lc2 Sc6 20.Lg5 Txg5 21.Sxg5 Sxd4 22.Dh5 f6 23.Sf3 Sxc2 24.Txc2 Lxe4 25.Td2 Ld6 26.Kh1 c3 27.bxc3 bxc3 28.Td4 c2 29.Dh6 e5 0-1"
+
+# Partie 3 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-3/56p9dDhg/WkpT5kkD): gleich
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Ding Liren"
+turnier = "WM-Kampf Astana 2023, Partie 3, 12.4.2023 · ECO D35"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.cxd5 exd5 5.Lg5 c6 6.e3 h6 7.Lh4 Le7 8.Ld3 0-0 9.Dc2 Te8 10.Sge2 Sbd7 11.0-0 a5 12.a3 Sh5 13.Lxe7 Dxe7 14.Tae1 Sf8 15.Sc1 Sf6 16.f3 Se6 17.S1e2 c5 18.Lb5 Td8 19.dxc5 Dxc5 20.Dd2 Ld7 21.Lxd7 Sxd7 22.Sd4 Sb6 23.Td1 Sc4 24.Df2 Tac8 25.Sa4 De7 26.Tfe1 Df6 27.Sb5 Sc7 28.Sd4 Se6 29.Sb5 Sc7 30.Sd4 Se6 ½-½"
+
+# Partie 4 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-4/Gm6aahO4/4TH4sEZm): gleich
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Ian Nepomniachtchi"
+turnier = "WM-Kampf Astana 2023, Partie 4, 13.4.2023 · ECO A28"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.e3 Lb4 5.Dc2 Lxc3 6.bxc3 d6 7.e4 0-0 8.Le2 Sh5 9.d4 Sf4 10.Lxf4 exf4 11.0-0 Df6 12.Tfe1 Te8 13.Ld3 Lg4 14.Sd2 Sa5 15.c5 dxc5 16.e5 Dh6 17.d5 Tad8 18.c4 b6 19.h3 Lh5 20.Le4 Te7 21.Dc3 Tde8 22.Lf3 Sb7 23.Te2 f6 24.e6 Sd6 25.Tae1 Sf5 26.Lxh5 Dxh5 27.Te4 Dh6 28.Df3 Sd4 29.Txd4 cxd4 30.Sb3 g5 31.Sxd4 Dg6 32.g4 fxg3 33.fxg3 h5 34.Sf5 Th7 35.De4 Kh8 36.e7 Df7 37.d6 cxd6 38.Sxd6 Dg8 39.Sxe8 Dxe8 40.De6 Kg7 41.Tf1 Th6 42.Td1 f5 43.De5+ Kf7 44.Dxf5+ Tf6 45.Dh7+ Ke6 46.Dg7 Tg6 47.Df8 1-0"
+
+# Partie 5 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-5/WROIVlfQ/RfYZFDV3): gleich
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Ding Liren"
+turnier = "WM-Kampf Astana 2023, Partie 5, 15.4.2023 · ECO C84"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.d3 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.a4 Sa5 11.La2 c5 12.Lg5 h6 13.Lxf6 Lxf6 14.axb5 axb5 15.Sbd2 Sc6 16.Ld5 Txa1 17.Dxa1 Dd7 18.Te1 Ta8 19.Dd1 Ld8 20.Sf1 Se7 21.Lxb7 Dxb7 22.Se3 Lb6 23.h4 Dc6 24.h5 c4 25.d4 exd4 26.Sxd4 Dc5 27.Dg4 De5 28.Sf3 De6 29.Sf5 Sxf5 30.exf5 Df6 31.De4 Tb8 32.Te2 Lc5 33.g4 Dd8 34.Dd5 Kf8 35.Kf1 Tc8 36.Te4 Tb8 37.g5 hxg5 38.Tg4 Ta8 39.Sxg5 Ta1+ 40.Ke2 De7+ 41.Se4 De8 42.Kf3 Da8 43.Dxa8+ Txa8 44.f6 g6 45.hxg6 fxg6 46.Txg6 Ta2 47.Kg4 Txb2 48.Th6 1-0"
+
+# Partie 6 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-6/Teae9PdP/DYYUwnnc): gleich
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Ian Nepomniachtchi"
+turnier = "WM-Kampf Astana 2023, Partie 6, 16.4.2023 · ECO D02"
+loesung = "1.d4 Sf6 2.Sf3 d5 3.Lf4 c5 4.e3 Sc6 5.Sbd2 cxd4 6.exd4 Lf5 7.c3 e6 8.Lb5 Ld6 9.Lxd6 Dxd6 10.0-0 0-0 11.Te1 h6 12.Se5 Se7 13.a4 a6 14.Lf1 Sd7 15.Sxd7 Dxd7 16.a5 Dc7 17.Df3 Tfc8 18.Ta3 Lg6 19.Sb3 Sc6 20.Dg3 De7 21.h4 Te8 22.Sc5 e5 23.Tb3 Sxa5 24.Txe5 Df6 25.Ta3 Sc4 26.Lxc4 dxc4 27.h5 Lc2 28.Sxb7 Db6 29.Sd6 Txe5 30.Dxe5 Dxb2 31.Ta5 Kh7 32.Tc5 Dc1+ 33.Kh2 f6 34.Dg3 a5 35.Sxc4 a4 36.Se3 Lb1 37.Tc7 Tg8 38.Sd5 Kh8 39.Ta7 a3 40.Se7 Tf8 41.d5 a2 42.Dc7 Kh7 43.Sg6 Tg8 44.Df7 1-0"
+
+# Partie 7 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-7/7oa37nb4/Zc05AcYt): gleich
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Ding Liren"
+turnier = "WM-Kampf Astana 2023, Partie 7, 18.4.2023 · ECO C07"
+loesung = "1.e4 e6 2.d4 d5 3.Sd2 c5 4.Sgf3 cxd4 5.Sxd4 Sf6 6.exd5 Sxd5 7.S2f3 Le7 8.Lc4 Sc6 9.Sxc6 bxc6 10.0-0 0-0 11.De2 Lb7 12.Ld3 Dc7 13.De4 Sf6 14.Dh4 c5 15.Lf4 Db6 16.Se5 Tad8 17.Tae1 g6 18.Lg5 Td4 19.Dh3 Dc7 20.b3 Sh5 21.f4 Ld6 22.c3 Sxf4 23.Lxf4 Txf4 24.Txf4 Lxe5 25.Th4 Td8 26.Le4 Lxe4 27.Thxe4 Td5 28.Th4 Dd6 29.De3 h5 30.g3 Lf6 31.Tc4 h4 32.gxh4 Td2 33.Te2 Td3 34.Dxc5 Td1+ 35.Kg2 Dd3 36.Tf2 Kg7 37.Tcf4 Dxc3 1-0"
+
+# Partie 8 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-8/tPoWnKSg/8N4czVA4): gleich
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Ian Nepomniachtchi"
+turnier = "WM-Kampf Astana 2023, Partie 8, 20.4.2023 · ECO E28"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+ 6.bxc3 d6 7.Se2 c5 8.Sg3 Sc6 9.Ta2 b6 10.e4 La6 11.Lg5 h6 12.h4 hxg5 13.hxg5 g6 14.gxf6 Dxf6 15.e5 dxe5 16.d5 Se7 17.d6 Sf5 18.Se4 Dd8 19.Dd3 Kg7 20.g4 Lb7 21.Th3 Sh4 22.g5 Lxe4 23.Dxe4 Sf5 24.Td2 Th8 25.Txh8 Dxh8 26.d7 Td8 27.Dxe5+ Kh7 28.Dh2+ Kg7 29.De5+ Kh7 30.Dh2+ Kg7 31.Dc7 Dh4 32.Kd1 Dxg5 33.Kc2 De7 34.Lg2 e5 35.Le4 Sh6 36.Dxa7 Sg4 37.Lf3 Sxf2 38.Txf2 e4 39.Te2 f5 40.Dxb6 Txd7 41.Db8 Dd6 42.Dxd6 Txd6 43.Lxe4 fxe4 44.Txe4 Kf6 45.Te8 ½-½"
+
+# Partie 9 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-9/FgD0ZXaV/f9tsyjnn): gleich
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Ding Liren"
+turnier = "WM-Kampf Astana 2023, Partie 9, 21.4.2023 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.c3 0-0 6.0-0 d5 7.Sbd2 dxe4 8.dxe4 a5 9.a4 De7 10.Dc2 Sb8 11.Te1 Td8 12.h3 h6 13.Sf1 c6 14.Lc4 Sa6 15.Sg3 Dc7 16.La2 b5 17.De2 Tb8 18.Sh4 Lf8 19.Df3 bxa4 20.Lxh6 Sc5 21.Sg6 Txb2 22.Sxf8 Txf8 23.Lg5 Sh7 24.Lc1 Tb5 25.La3 Te8 26.Lc4 Le6 27.Lxe6 Sxe6 28.Sf5 c5 29.De2 Tb3 30.Dc4 Dc6 31.Lc1 Sf6 32.Dxa4 Dxa4 33.Txa4 Txc3 34.Lb2 Tb3 35.Lxe5 Tb4 36.Txa5 Txe4 37.Txe4 Sxe4 38.Ta4 Sd4 39.Lxd4 cxd4 40.Txd4 g6 41.Se3 Kg7 42.Tb4 Sg3 43.Tb7 Sf5 44.Sg4 Te7 45.Tb5 Te1+ 46.Kh2 Te2 47.Tb7 Sd6 48.Ta7 Kf8 49.Kg3 f5 50.Kf3 Te7 51.Ta8+ Te8 52.Txe8+ Kxe8 53.Se5 g5 54.h4 gxh4 55.Kf4 h3 56.gxh3 Ke7 57.Sc6+ Kf6 58.Sd4 Se4 59.f3 Sf2 60.h4 Sd3+ 61.Kg3 Kg6 62.Se6 Kf6 63.Sf4 Sb4 64.Kf2 Ke5 65.Ke3 Sc2+ 66.Kd2 Sd4 67.Sd3+ Kf6 68.Ke3 Sc2+ 69.Kf4 Sd4 70.Kg3 Se2+ 71.Kf2 Sd4 72.Sf4 Ke5 73.Se2 Se6 74.Kg3 Kf6 75.Kg2 Kg7 76.Kf2 f4 77.Kg1 Kg6 78.Kg2 Kh6 79.Sc1 Kh5 80.Kh3 Sd4 81.Sd3 Sxf3 82.Sxf4+ ½-½"
+
+# Partie 10 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-10/UwnYlYd9/HXAd4Mrf): gleich
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Ian Nepomniachtchi"
+turnier = "WM-Kampf Astana 2023, Partie 10, 23.4.2023 · ECO A28"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.e4 Lc5 5.Sxe5 Sxe5 6.d4 Lb4 7.dxe5 Sxe4 8.Df3 Sxc3 9.bxc3 Lc5 10.Dg3 Kf8 11.Le2 d6 12.Lf4 De7 13.Td1 h5 14.0-0 h4 15.Dd3 g5 16.exd6 cxd6 17.Lxd6 Dxd6 18.Dxd6+ Lxd6 19.Txd6 Le6 20.f4 Ke7 21.Td4 gxf4 22.Tfxf4 h3 23.g4 Tac8 24.Kf2 Tc5 25.a4 Ta5 26.Ld1 b6 27.Kg3 Th6 28.Tfe4 Kf8 29.Td8+ Kg7 30.Ta8 Tc5 31.Txa7 Lxc4 32.Tae7 Thc6 33.T7e5 Txe5 34.Txe5 Lb3 35.Lxb3 Txc3+ 36.Kh4 Txb3 37.Tb5 Ta3 38.Txb6 Txa4 39.Kxh3 f5 40.gxf5 Tf4 41.Tb5 Kf6 42.Kg3 Txf5 43.Txf5+ Kxf5 44.h4 Kg6 45.h5+ Kxh5 ½-½"
+
+# Partie 11 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-11/EkD3WyXe/GZfhvSKa): gleich
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Ding Liren"
+turnier = "WM-Kampf Astana 2023, Partie 11, 24.4.2023 · ECO C84"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.d3 b5 7.Lb3 d6 8.a3 Sa5 9.La2 c5 10.Sc3 Le6 11.Lg5 0-0 12.Lxf6 Lxf6 13.Sd5 g6 14.Dd2 Lg7 15.Sg5 c4 16.Sxe6 fxe6 17.Se3 Lh6 18.Tad1 Tb8 19.dxc4 Sxc4 20.Lxc4 bxc4 21.Dxd6 Dxd6 22.Txd6 Lxe3 23.fxe3 Txf1+ 24.Kxf1 Txb2 25.Txe6 Txc2 26.Txa6 Ta2 27.Tc6 Txa3 28.Txc4 Txe3 29.Kf2 Ta3 30.Tc5 Ta2+ 31.Kf3 Ta3+ 32.Kg4 Ta2 33.Kh3 Te2 34.Txe5 Kf7 35.Kg3 Kf6 36.Te8 Kf7 37.Te5 Kf6 38.Te8 Kf7 39.Te5 ½-½"
+
+# Partie 12 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-12/J8916aqB/Ug3FxCtz): gleich
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Ian Nepomniachtchi"
+turnier = "WM-Kampf Astana 2023, Partie 12, 26.4.2023 · ECO D04"
+loesung = "1.d4 Sf6 2.Sf3 d5 3.e3 c5 4.Sbd2 cxd4 5.exd4 Dc7 6.c3 Ld7 7.Ld3 Sc6 8.0-0 Lg4 9.Te1 e6 10.Sf1 Ld6 11.Lg5 0-0 12.Lxf6 gxf6 13.Sg3 f5 14.h3 Lxf3 15.Dxf3 Se7 16.Sh5 Kh8 17.g4 Tg8 18.Kh1 Sg6 19.Lc2 Sh4 20.De3 Tg6 21.Tg1 f4 22.Dd3 De7 23.Tae1 Dg5 24.c4 dxc4 25.Dc3 b5 26.a4 b4 27.Dxc4 Tag8 28.Dc6 Lb8 29.Db7 Th6 30.Le4 Tf8 31.Dxb4 Dd8 32.Dc3 Sg6 33.Lg2 Dh4 34.Te2 f5 35.Txe6 Txh5 36.gxh5 Dxh5 37.d5+ Kg8 38.d6 1-0"
+
+# Partie 13 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-13/ogkIZuf5/W1S9KwTm): gleich
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Ding Liren"
+turnier = "WM-Kampf Astana 2023, Partie 13, 27.4.2023 · ECO C84"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.d3 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.Le3 Sa5 11.Lc2 c5 12.Sbd2 Te8 13.a4 h6 14.d4 exd4 15.cxd4 cxd4 16.Sxd4 Sc4 17.Sxc4 bxc4 18.f3 Lf8 19.Lf2 d5 20.exd5 Sxd5 21.Le4 Te5 22.Tc1 Tc8 23.Se2 De7 24.Dd4 f5 25.Lg3 Txe4 26.fxe4 Dxe4 27.Dxe4 fxe4 28.Tfd1 Sb4 29.Td7 Lc5+ 30.Kh2 Lc6 31.Tc7 Txc7 32.Lxc7 Ld5 33.Sc3 Sd3 34.Tc2 Lc6 35.a5 Kf7 36.Te2 Sc1 37.Te1 Sd3 38.Te2 Sc1 39.Te1 Sd3 40.Te2 ½-½"
+
+# Partie 14 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/round-14/qiMCJOhv/7qDGum8C): gleich
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Ian Nepomniachtchi"
+turnier = "WM-Kampf Astana 2023, Partie 14, 29.4.2023 · ECO E46"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Ld2 d5 6.a3 Le7 7.Sf3 c5 8.dxc5 Lxc5 9.Dc2 dxc4 10.Lxc4 Sbd7 11.Td1 Le7 12.Sg5 h6 13.h4 Dc7 14.Le2 Td8 15.Tc1 Sf8 16.Sge4 Sxe4 17.Sxe4 Dxc2 18.Txc2 Ld7 19.Lb4 Lxb4+ 20.axb4 Lc6 21.Sc5 Lxg2 22.Tg1 Ld5 23.e4 Lc6 24.b5 Le8 25.Sxb7 Td4 26.Tc4 Td7 27.Sc5 Tc7 28.Tc3 Tac8 29.b4 Sd7 30.Tcg3 Sxc5 31.bxc5 Txc5 32.Txg7+ Kf8 33.Ld3 Td8 34.Ke2 Tc3 35.Tg8+ Ke7 36.T1g3 e5 37.Th8 Td6 38.b6 Txb6 39.Txe8+ Kxe8 40.Lb5+ Txb5 41.Txc3 Kd7 42.Tf3 Ke7 43.Tc3 a5 44.Tc7+ Kf6 45.Tc6+ Kg7 46.Ta6 Tb2+ 47.Kf3 Ta2 48.Kg3 h5 49.Ta8 Ta1 50.Kg2 a4 51.Ta5 f6 52.Kf3 a3 53.Ta6 Kf7 54.Ke3 Ke8 55.Ke2 Ke7 56.Kf3 Ta2 57.Ke3 Ta1 58.Ke2 Kf7 59.Kf3 Ta2 60.Ke3 Ke7 61.Kf3 Kd7 62.Txf6 Tb2 63.Ta6 Tb3+ 64.Kg2 Kc7 65.f4 exf4 66.e5 Kb7 67.Ta4 Kc6 68.Ta6+ Kb5 69.Ta7 Kb6 70.Ta8 Kc5 71.Ta6 Kb5 72.Ta7 Kb6 73.Ta8 Kc6 74.Ta6+ Kd7 75.Kf2 Ke7 76.Kg2 Te3 77.Kf2 Tg3 78.Kf1 Tc3 79.Kf2 Te3 80.Kg2 Kd7 81.Kf2 Kc7 82.e6 Kd8 83.Ta7 Ke8 84.Kg2 Txe6 85.Txa3 Tg6+ 86.Kf2 Tg4 87.Ta5 Txh4 88.Kf3 Ke7 89.Tf5 Ke6 90.Txf4 Txf4+ ½-½"
+
+# Partie 15 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/tie-breaks/jCs1wd0E/N0zfHJGL): gleich
+[[aufgabe]]
+nr = 15
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Ian Nepomniachtchi"
+turnier = "WM-Kampf Astana 2023, Stichkampf (Schnellschach), Partie 15, 30.4.2023 · ECO D02"
+loesung = "1.d4 Sf6 2.Sf3 d5 3.c3 c5 4.dxc5 e6 5.Le3 Le7 6.g3 Sc6 7.Lg2 0-0 8.b4 Sg4 9.Ld4 Dc7 10.0-0 e5 11.h3 exd4 12.hxg4 dxc3 13.Sxc3 Sxb4 14.a3 Lf6 15.Tc1 Lxc3 16.Txc3 Sc6 17.Dxd5 Lxg4 18.Sg5 h6 19.Se4 Tae8 20.e3 Te5 21.Dd2 Td8 22.Sd6 Th5 23.Tb1 Se5 24.e4 b6 25.cxb6 axb6 26.Sb5 Txd2 27.Sxc7 Lh3 28.Lxh3 Txh3 29.Kg2 Th5 30.Tb5 Td1 31.Sd5 Tdh1 32.Se7+ Kh7 33.Txe5 T1h2+ 34.Kg1 Th1+ 35.Kg2 ½-½"
+
+# Partie 16 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/tie-breaks/jCs1wd0E/93FF5sF9): gleich
+[[aufgabe]]
+nr = 16
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Ding Liren"
+turnier = "WM-Kampf Astana 2023, Stichkampf (Schnellschach), Partie 16, 30.4.2023 · ECO C84"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.d3 b5 7.Lb3 d6 8.a4 Ld7 9.h3 0-0 10.Le3 Sa5 11.La2 bxa4 12.Ld2 Sc6 13.Sc3 Tb8 14.Sxa4 Sd4 15.Lc4 c6 16.Sxd4 exd4 17.Lf4 Le6 18.Te1 a5 19.Df3 Tb7 20.e5 Sd5 21.exd6 Lxd6 22.Lxd6 Dxd6 23.De4 Sf4 24.De5 Dxe5 25.Txe5 Lxc4 26.dxc4 Tb4 27.Tc5 d3 28.cxd3 Sxd3 29.Txc6 Se5 30.Tc7 Sxc4 31.Sc5 Sxb2 32.Sd7 Te8 33.Txa5 Sd3 34.Tg5 Tf4 35.f3 h6 36.Td5 Sb4 37.Td6 Tf5 38.Tb7 Td5 39.Tdb6 Td8 40.Sf6+ gxf6 41.Txb4 Td4 42.Txd4 Txd4 43.Kh2 Kg7 44.Tb2 Td5 45.Ta2 Td4 46.Tb2 Td5 47.Ta2 Td4 ½-½"
+
+# Partie 17 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/tie-breaks/jCs1wd0E/kg9R9qJr): gleich
+[[aufgabe]]
+nr = 17
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Ian Nepomniachtchi"
+turnier = "WM-Kampf Astana 2023, Stichkampf (Schnellschach), Partie 17, 30.4.2023 · ECO A14"
+loesung = "1.Sf3 d5 2.g3 Sf6 3.Lg2 e6 4.0-0 Le7 5.c4 0-0 6.b3 c5 7.cxd5 Sxd5 8.Lb2 Sc6 9.d4 cxd4 10.Sxd4 Sxd4 11.Dxd4 Lf6 12.Dd2 Sf4 13.gxf4 Dxd2 14.Sxd2 Lxb2 15.Tad1 Lf6 16.Sc4 Tb8 17.Se5 Td8 18.Txd8+ Lxd8 19.Td1 Le7 20.Sd7 Lxd7 21.Txd7 Kf8 22.Lxb7 Td8 23.Tc7 a5 24.Tc4 Lb4 25.Tc2 Td2 26.Txd2 Lxd2 27.e3 Lb4 28.Kf1 Ke7 29.Ke2 Kd6 30.Kd3 Le1 31.Ke2 Lb4 32.Kd3 Le1 33.Ke2 ½-½"
+
+# Partie 18 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2023/tie-breaks/jCs1wd0E/8QvKR1zU): gleich
+[[aufgabe]]
+nr = 18
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Ding Liren"
+turnier = "WM-Kampf Astana 2023, Stichkampf (Schnellschach), Partie 18, 30.4.2023 · ECO C84"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.d3 b5 7.Lb3 d6 8.a4 Ld7 9.h3 0-0 10.Le3 Sa5 11.La2 bxa4 12.Sc3 Tb8 13.Lb1 De8 14.b3 c5 15.Sxa4 Sc6 16.Sc3 a5 17.Sd2 Le6 18.Sc4 d5 19.exd5 Sxd5 20.Ld2 Sxc3 21.Lxc3 Lxc4 22.bxc4 Ld8 23.Ld2 Lc7 24.c3 f5 25.Te1 Td8 26.Ta2 Dg6 27.De2 Dd6 28.g3 Tde8 29.Df3 e4 30.dxe4 Se5 31.Dg2 Sd3 32.Lxd3 Dxd3 33.exf5 Txe1+ 34.Lxe1 Dxc4 35.Ta1 Txf5 36.Ld2 h6 37.Dc6 Tf7 38.Te1 Kh7 39.Le3 Le5 40.De8 Lxc3 41.Tc1 Tf6 42.Dd7 De2 43.Dd5 Lb4 44.De4+ Kg8 45.Dd5+ Kh7 46.De4+ Tg6 47.Df5 c4 48.h4 Dd3 49.Df3 Tf6 50.Dg4 c3 51.Td1 Dg6 52.Dc8 Tc6 53.Da8 Td6 54.Txd6 Dxd6 55.De4+ Dg6 56.Dc4 Db1+ 57.Kh2 a4 58.Ld4 a3 59.Dc7 Dg6 60.Dc4 c2 61.Le3 Ld6 62.Kg2 h5 63.Kf1 Le5 64.g4 hxg4 65.h5 Df5 66.Dd5 g3 67.f4 a2 68.Dxa2 Lxf4 0-1"
