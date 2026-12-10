@@ -1,7 +1,8 @@
 {{- /* Kreuztabelle eines Rundenturniers aus data/schach/<daten>.toml: {{< kreuztabelle daten="kt-2026" >}}
        (Sven, 2026-12-10, Kandidatenturnier 2026 – Vorbild die Kreuztabelle der de-Wikipedia). Alles beim Bauen aus den Partien
        berechnet: Punkte, Sonneborn-Berger (Summe aus eigenem Ergebnis × Endpunkte des Gegners), Siege/Remis/Niederlagen.
-       Reihenfolge: Punkte, dann SB. Je Gegner ein Feld mit zwei Kästchen: weiß = Partie mit Weiß, schwarz = mit Schwarz
+       Reihenfolge: Punkte, dann SB, dann Siege (Toronto 2024: Nakamura vor Nepomniachtchi, beide 8,5/56,00 – eindeutiger
+       Schlüssel, weil Hugos sort nicht stabil ist). Je Gegner ein Feld mit zwei Kästchen: weiß = Partie mit Weiß, schwarz = mit Schwarz
        (Ergebnis aus Sicht der Zeile). Spaltenköpfe = Initialen (erster und letzter Namensteil). Rechnung in halben Punkten,
        SB in Viertelpunkten. */ -}}
 {{- $spiele := partial "turnier-spiele.html" (.Get "daten") }}
@@ -35,7 +36,7 @@
   {{- end }}
   {{- $n := split $name " " }}
   {{- $kurz := upper (printf "%s%s" (substr (index $n 0) 0 1) (substr (index $n (sub (len $n) 1)) 0 1)) }}
-  {{- $zeilen = $zeilen | append (merge . (dict "sb" $sb "kurz" $kurz "schluessel" (add (mul .p 100000) $sb))) }}
+  {{- $zeilen = $zeilen | append (merge . (dict "sb" $sb "kurz" $kurz "schluessel" (add (mul .p 10000000) (mul $sb 100) .sieg))) }}
 {{- end }}
 {{- $zeilen = sort $zeilen "schluessel" "desc" }}
 <div class="wm-tabelle kreuztabelle">

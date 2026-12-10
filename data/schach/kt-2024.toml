@@ -1,0 +1,585 @@
+# Kandidatenturnier Toronto 2024, 4.–21.4.2024: Doppelrundenturnier, 8 Spieler, 14 Runden, 56 Partien; Sieger Gukesh D (9 aus 14)
+# – Herausforderer in der WM 2024 gegen Ding Liren.
+# Angezeigt auf /schach/partien/kandidaten/2024-toronto/ per {{< kreuztabelle daten="kt-2024" >}}, {{< rundenuebersicht daten="kt-2024" >}}
+# und {{< schachaufgaben daten="kt-2024" nachspielen="alle" partien="ja" >}} (Sven, 2026-12-10: „dann weiter mit kanditen 2024“).
+# Kapitel = Runde (Titel mit Datum aus der Rundenübersicht der de-Wikipedia), Partien 1–56 in der Reihenfolge dieser Übersicht.
+# Paarungen, Farben, Ergebnisse, Daten: de-Wikipedia „Kandidatenturnier Toronto 2024“ (action=raw, abgerufen 10.12.2026).
+# Namen international wie auf den WM-Seiten (Sven: „Javokhir“), nicht in der deutschen Umschrift der Wikipedia
+# (dort Jan Nepomnjaschtschi, Nicat Abasov, D. Gukesh, Santosh Gujrathi Vidit).
+# Züge und ECO: Lichess-Übertragung „FIDE Candidates 2024 | Open“ (lichess.org/api/broadcast/wEuVhT9c.pgn, abgerufen 10.12.2026) –
+# einzige Quelle mit Zügen. Jede Lichess-Partie passt in Runde, Farben und Ergebnis zur Wikipedia-Paarung (bauen.pl, 0 Abweichungen).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/kt-2024.toml und perl skripte/loesung-nachspielen.pl data/schach/kt-2024.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "1. Runde, 4. April 2024"
+slug = "runde-1"
+
+[[kapitel]]
+nr = 2
+titel = "2. Runde, 5. April 2024"
+slug = "runde-2"
+
+[[kapitel]]
+nr = 3
+titel = "3. Runde, 6. April 2024"
+slug = "runde-3"
+
+[[kapitel]]
+nr = 4
+titel = "4. Runde, 7. April 2024"
+slug = "runde-4"
+
+[[kapitel]]
+nr = 5
+titel = "5. Runde, 9. April 2024"
+slug = "runde-5"
+
+[[kapitel]]
+nr = 6
+titel = "6. Runde, 10. April 2024"
+slug = "runde-6"
+
+[[kapitel]]
+nr = 7
+titel = "7. Runde, 11. April 2024"
+slug = "runde-7"
+
+[[kapitel]]
+nr = 8
+titel = "8. Runde, 13. April 2024"
+slug = "runde-8"
+
+[[kapitel]]
+nr = 9
+titel = "9. Runde, 14. April 2024"
+slug = "runde-9"
+
+[[kapitel]]
+nr = 10
+titel = "10. Runde, 15. April 2024"
+slug = "runde-10"
+
+[[kapitel]]
+nr = 11
+titel = "11. Runde, 17. April 2024"
+slug = "runde-11"
+
+[[kapitel]]
+nr = 12
+titel = "12. Runde, 18. April 2024"
+slug = "runde-12"
+
+[[kapitel]]
+nr = 13
+titel = "13. Runde, 20. April 2024"
+slug = "runde-13"
+
+[[kapitel]]
+nr = 14
+titel = "14. Runde, 21. April 2024"
+slug = "runde-14"
+
+# Partie 1 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-1/AjqSsU1w/MMeoOjN2)
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Hikaru Nakamura"
+turnier = "Kandidatenturnier Toronto 2024, 1. Runde, 4. April 2024 · ECO B56"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 e5 6.Lb5+ Sbd7 7.Sf5 a6 8.La4 b5 9.Lb3 Sc5 10.Lg5 Lxf5 11.exf5 Le7 12.Lxf6 Lxf6 13.0-0 e4 14.Sxe4 Sxe4 15.Te1 0-0 16.Txe4 Lxb2 17.Tb1 Lf6 18.Dd5 Tc8 19.Db7 Tc5 20.Dxa6 Txf5 21.Td1 d5 22.Tb4 Lc3 23.Txb5 Txf2 24.Tbxd5 Dh4 25.Dd3 Tf6 26.g3 Db4 27.Kg2 Lb2 28.Tf5 g6 29.Txf6 Lxf6 30.Df3 De7 31.a4 Kg7 32.a5 Ta8 33.Td5 Ta7 34.Tb5 Dd8 35.Td5 Dc7 36.h4 Txa5 37.Txa5 Dxa5 38.Db7 Dd8 39.Dxf7+ Kh6 40.Kh3 De7 41.Dc4 De3 ½-½"
+
+# Partie 2 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-1/AjqSsU1w/ngAeMvrU)
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Nijat Abasov – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Toronto 2024, 1. Runde, 4. April 2024 · ECO D53"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Le7 5.e3 h6 6.Lh4 dxc4 7.Lxc4 c5 8.Sf3 cxd4 9.exd4 Sc6 10.0-0 0-0 11.Te1 a6 12.Tc1 b5 13.Lb3 Lb7 14.Lxf6 Lxf6 15.d5 exd5 16.Sxd5 Sa5 17.Sxf6+ Dxf6 18.Dd4 Dxd4 19.Sxd4 Tad8 20.Tcd1 Sxb3 21.Sxb3 Ld5 22.f3 Lxb3 23.axb3 Txd1 24.Txd1 Tc8 25.Td2 Kf8 26.Te2 Td8 27.Kf2 Td4 28.Te4 Td1 29.Te1 Td2+ 30.Te2 Td4 31.Te4 Td1 32.Te1 Td2+ 33.Te2 Td4 34.Te4 ½-½"
+
+# Partie 3 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-1/AjqSsU1w/QL8Rt2un)
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Toronto 2024, 1. Runde, 4. April 2024 · ECO C83"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.c3 Le7 10.Lc2 Lg4 11.De1 Sc5 12.Sbd2 Se6 13.Kh1 Lh5 14.Sb3 Lxf3 15.gxf3 Lg5 16.Tg1 Lxc1 17.Sxc1 Dh4 18.Tg4 Dh5 19.Sd3 0-0 20.De2 f5 21.exf6 Txf6 22.f4 Th6 23.f3 Tf8 24.Df2 Tff6 25.Te1 Df7 26.Dg3 Th5 27.a4 Tfh6 28.Te2 Th3 29.De1 Txf3 30.Sc5 Dh5 31.Sxe6 Dxg4 32.Sg5 Se5 33.Txe5 Txh2+ 34.Kxh2 Dh5+ 35.Kg2 Dg4+ 36.Kh1 Dh5+ 37.Kg2 Dg4+ 38.Kh1 Dh5+ 39.Kg2 ½-½"
+
+# Partie 4 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-1/AjqSsU1w/CsIKgN4H)
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Vidit Gujrathi"
+turnier = "Kandidatenturnier Toronto 2024, 1. Runde, 4. April 2024 · ECO D32"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 c5 4.e3 Sf6 5.Sf3 Sc6 6.a3 a6 7.dxc5 Lxc5 8.b4 Ld6 9.Ta2 Se5 10.Td2 Sxf3+ 11.gxf3 0-0 12.Lb2 a5 13.cxd5 e5 14.Sb5 axb4 15.Sxd6 Dxd6 16.axb4 Dxb4 17.Dc2 Lg4 18.Lc3 Da3 19.Lb2 Db4 20.Lc3 Da3 21.Lb2 Db4 ½-½"
+
+# Partie 5 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-2/GenKIJ8A/PK7eFTkz)
+[[aufgabe]]
+nr = 5
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Vidit Gujrathi"
+turnier = "Kandidatenturnier Toronto 2024, 2. Runde, 5. April 2024 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.c3 0-0 6.0-0 d6 7.h3 Se7 8.d4 c6 9.Ld3 Lb6 10.dxe5 dxe5 11.Sxe5 Lxh3 12.Sc4 Lg4 13.Dc2 Lc7 14.e5 Sd7 15.Lxh7+ Kh8 16.Ld3 b5 17.Se3 Sxe5 18.Le2 f5 19.f4 Lb6 20.Kf2 Sd5 21.Th1+ Kg8 22.fxe5 Dg5 23.Ke1 Lxe3 24.Lxg4 Dxg4 25.Lxe3 Sxe3 26.De2 Dg3+ 27.Kd2 Tad8+ 28.Kc1 Dg5 29.b3 Sf1+ 0-1"
+
+# Partie 6 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-2/GenKIJ8A/wUq7Nq6w)
+[[aufgabe]]
+nr = 6
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Gukesh D"
+turnier = "Kandidatenturnier Toronto 2024, 2. Runde, 5. April 2024 · ECO D30"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sf6 4.g3 Lb4+ 5.Sc3 dxc4 6.Lg2 0-0 7.0-0 Sc6 8.a3 Le7 9.e4 a6 10.Le3 b5 11.De2 Lb7 12.Tad1 Sa5 13.d5 exd5 14.e5 Se8 15.e6 f5 16.Se5 Sf6 17.Dc2 c6 18.Dxf5 De8 19.Sf7 Lc8 20.Tfe1 Sb7 21.Lg5 Ta7 22.Lxf6 Lxf6 23.Lxd5 cxd5 24.Sxd5 Le7 25.Dg4 Sd8 26.Sxd8 Lxd8 27.Dd4 Tb7 28.Te4 Lf6 29.De3 Le7 30.h4 Dc6 31.h5 Lc5 32.Dg5 Lxe6 33.h6 Txf2 0-1"
+
+# Partie 7 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-2/GenKIJ8A/nnMreI7Y)
+[[aufgabe]]
+nr = 7
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Alireza Firouzja"
+turnier = "Kandidatenturnier Toronto 2024, 2. Runde, 5. April 2024 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.c3 0-0 6.0-0 d5 7.exd5 Dxd5 8.Lc4 Dd8 9.b4 Le7 10.Sbd2 a6 11.a4 Lf5 12.Dc2 Sd5 13.Se4 Lg4 14.Da2 Sb6 15.Lb3 Lxf3 16.gxf3 Dxd3 17.Kg2 Dd7 18.Td1 De8 19.h4 Sc8 20.h5 Kh8 21.h6 g5 22.Dd2 Sd6 23.Lb2 Sf5 24.Dd7 Sh4+ 25.Kf1 f5 26.Sg3 Sxf3 27.b5 f4 28.Se4 Sa5 29.Le6 Dg6 30.Dxe7 Dxh6 31.Lf7 Dh3+ 32.Ke2 Df5 33.Ld5 Tae8 34.Dxc7 Dg4 35.Kd3 Td8 36.c4 Txd5+ 37.cxd5 Dh3 38.Sg3 Sc4 39.Dxc4 fxg3 40.fxg3 axb5 41.axb5 Tc8 42.Th1 Dd7 43.De4 Kg8 44.Ke3 Sd4 45.Lxd4 1-0"
+
+# Partie 8 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-2/GenKIJ8A/leSVIIiv)
+[[aufgabe]]
+nr = 8
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Nijat Abasov"
+turnier = "Kandidatenturnier Toronto 2024, 2. Runde, 5. April 2024 · ECO B30"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.Lb5 e5 4.0-0 Ld6 5.d3 Sf6 6.Sc3 0-0 7.h3 a6 8.Lxc6 dxc6 9.Sh4 Te8 10.Df3 g6 11.Lg5 Le7 12.De3 Sh5 13.Lxe7 Dxe7 14.Sf3 b6 15.a3 b5 16.Se2 f6 17.Sd2 Le6 18.f4 Sxf4 19.Sxf4 exf4 20.Txf4 Tad8 21.Df2 Tf8 22.Tf1 Kg7 23.b4 cxb4 24.axb4 Ta8 25.Kh1 a5 26.bxa5 c5 27.Ta1 Ta6 28.e5 f5 29.c4 bxc4 30.dxc4 Tfa8 31.Sb3 g5 32.Dg3 h6 33.Tf2 Lxc4 34.Txf5 Lxb3 35.Dxb3 Txa5 36.Taf1 Kh8 37.Tf7 1-0"
+
+# Partie 9 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-3/xQgaUu2y/VsfGAT8L)
+[[aufgabe]]
+nr = 9
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Nijat Abasov – Hikaru Nakamura"
+turnier = "Kandidatenturnier Toronto 2024, 3. Runde, 6. April 2024 · ECO D10"
+loesung = "1.d4 d5 2.c4 c6 3.cxd5 cxd5 4.Sc3 Sf6 5.Sf3 Sc6 6.Lf4 a6 7.e3 Lg4 8.h3 Lxf3 9.Dxf3 e6 10.Tc1 Ld6 11.Ld3 Lxf4 12.Dxf4 0-0 13.0-0 Tc8 14.Df3 Dd6 15.De2 Sd7 16.Dd2 Se7 17.Se2 g6 18.Txc8 Txc8 19.Tc1 Txc1+ 20.Sxc1 Sc6 21.Sb3 Db4 22.Dxb4 Sxb4 23.Lb1 Sc6 24.Kf1 b6 25.Ld3 Sb4 26.Lb1 Sc6 27.Ld3 Sb4 28.Lb1 Sc6 29.Ld3 ½-½"
+
+# Partie 10 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-3/xQgaUu2y/Gy57hl9T)
+[[aufgabe]]
+nr = 10
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Fabiano Caruana"
+turnier = "Kandidatenturnier Toronto 2024, 3. Runde, 6. April 2024 · ECO B30"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.Lb5 Sf6 4.Sc3 Sd4 5.e5 Sxb5 6.Sxb5 Sd5 7.c4 Sc7 8.Sc3 d5 9.exd6 exd6 10.d4 Le7 11.0-0 0-0 12.Lf4 Se6 13.Le3 Sc7 14.h3 Lf5 15.Te1 Te8 16.Dd2 d5 17.cxd5 c4 18.Lf4 Sxd5 19.Te5 Sxc3 20.Dxc3 Dd7 21.Dxc4 Tac8 22.Db5 Dxb5 23.Txb5 Le4 24.d5 a6 25.Txb7 Lxd5 26.Td7 Le6 27.Ta7 Ta8 28.Txa8 Txa8 29.a3 h6 30.Te1 Td8 31.Le5 Td5 32.Lc3 Lc5 33.Se5 Kh7 34.Sf3 Ld7 35.Te5 Td1+ 36.Te1 Td5 37.Te5 Td1+ 38.Te1 Td5 ½-½"
+
+# Partie 11 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-3/xQgaUu2y/7vkyXs99)
+[[aufgabe]]
+nr = 11
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Toronto 2024, 3. Runde, 6. April 2024 · ECO E01"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 c5 5.cxd5 Sxd5 6.Sf3 cxd4 7.0-0 Lc5 8.Sxd4 0-0 9.Sb3 Le7 10.e4 Sb4 11.Sc3 S8c6 12.Le3 Dxd1 13.Taxd1 Se5 14.a3 Sbc6 15.f4 Sc4 16.Lc1 f6 17.Tfe1 Tb8 18.Lf1 Sd6 19.Sb5 Sxb5 20.Lxb5 Kf7 21.Le3 a6 22.Le2 b5 23.Sc5 Td8 24.Txd8 Lxd8 25.Tc1 Lb6 26.Kf2 Lxc5 27.Lxc5 Lb7 28.Ke3 Td8 29.Lb6 Td7 30.Td1 Txd1 31.Lxd1 g6 32.Lc5 h5 33.b3 Lc8 34.a4 e5 35.axb5 axb5 36.f5 Kg7 37.fxg6 Lg4 38.Lc2 Le6 39.Kd2 b4 40.Ld1 Kxg6 ½-½"
+
+# Partie 12 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-3/xQgaUu2y/1EV7Kx95)
+[[aufgabe]]
+nr = 12
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vidit Gujrathi – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Toronto 2024, 3. Runde, 6. April 2024 · ECO C70"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 f5 5.d4 exd4 6.e5 b5 7.Lb3 Sa5 8.Sxd4 Lb7 9.Sxf5 Sxb3 10.axb3 d6 11.De2 Dd7 12.e6 Dc6 13.Lg5 g6 14.Se3 h6 15.Lf4 Se7 16.c4 b4 17.Dg4 Dc5 18.0-0 Lg7 19.Sd2 0-0-0 20.h4 Tde8 21.Tad1 Lxb2 22.Sd5 Sxd5 23.cxd5 Lxd5 24.e7+ Kb8 25.Le3 Db5 26.Sc4 Lc3 27.Ld4 Thg8 28.Lxc3 bxc3 29.Dd4 Lb7 30.Dxc3 Txe7 31.Sa5 Te5 32.b4 g5 33.h5 g4 34.Tfe1 g3 35.Sxb7 gxf2+ 36.Kxf2 Dxb7 37.Df3 Teg5 38.Dxb7+ Kxb7 39.g4 Txg4 40.Te6 Th4 41.Txh6 Tg5 42.Th7 Thxh5 43.Td7 Kc8 44.Te7 Te5 45.Tg7 Thf5+ 0-1"
+
+# Partie 13 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-4/CPS9dENa/RMm6LMBH)
+[[aufgabe]]
+nr = 13
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Toronto 2024, 4. Runde, 7. April 2024 · ECO C77"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.d3 Lc5 6.0-0 b5 7.Lb3 h6 8.a4 Tb8 9.Le3 Lxe3 10.fxe3 d6 11.axb5 axb5 12.De1 0-0 13.h3 Se7 14.Sc3 Le6 15.Sd2 Dd7 16.Se2 Ta8 17.Lxe6 fxe6 18.Txa8 Txa8 19.Sg3 Sg6 20.Dd1 Ta2 21.Db1 Ta8 22.Dd1 Ta2 23.Db1 Ta8 24.Dd1 ½-½"
+
+# Partie 14 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-4/CPS9dENa/UHlqPZKd)
+[[aufgabe]]
+nr = 14
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Vidit Gujrathi"
+turnier = "Kandidatenturnier Toronto 2024, 4. Runde, 7. April 2024 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Sd6 6.Lxc6 dxc6 7.dxe5 Sf5 8.Dxd8+ Kxd8 9.Sc3 Ld7 10.h3 h6 11.g4 Se7 12.Sh2 g5 13.f4 gxf4 14.Lxf4 Le6 15.Se4 b6 16.Sf3 c5 17.Sf6 Kc8 18.Kg2 Kb7 19.Kg3 a5 20.a3 a4 21.Tad1 Sc6 22.c3 Le7 23.Sh4 h5 24.g5 Ta5 25.Tde1 Tb5 26.Lc1 Tb3 27.g6 fxg6 28.Sxg6 Td8 29.Sxe7 Sxe7 30.Sxh5 Td3+ 31.Tf3 Txf3+ 32.Kxf3 Lxh3 33.e6 b5 34.Lg5 Sd5 35.e7 Ld7 36.Td1 Kc6 37.Ke4 Le8 38.Txd5 Lxh5 39.Lc1 Lg6+ 40.Ke5 b4 41.Kf6 Le8 42.Td8 bxa3 43.bxa3 Ld7 44.Kf7 1-0"
+
+# Partie 15 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-4/CPS9dENa/apkMrsS2)
+[[aufgabe]]
+nr = 15
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Gukesh D"
+turnier = "Kandidatenturnier Toronto 2024, 4. Runde, 7. April 2024 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.0-0 Sf6 5.d3 d6 6.c3 a6 7.a4 La7 8.h3 0-0 9.Sbd2 Te8 10.b4 Le6 11.Lxe6 Txe6 12.Dc2 Te8 13.Te1 h6 14.Sf1 d5 15.Sg3 b5 16.Sf5 dxe4 17.dxe4 Se7 18.Sxe5 Sxf5 19.exf5 c5 20.Lf4 bxa4 21.Sc6 Dd7 22.Txe8+ Txe8 23.Sxa7 cxb4 24.cxb4 Dd4 25.Dc1 Dxa7 26.Txa4 Db7 27.Dd2 Sd5 28.Lg3 f6 29.Ld6 Dc6 30.Ta5 Dxd6 31.Txd5 Te1+ 32.Dxe1 Dxd5 33.g4 Kh7 34.Dc3 De4 35.Kh2 Df4+ 36.Kg2 Kg8 37.f3 Kh7 38.De1 h5 39.De4 Dd2+ 40.Kg3 Dc1 41.De2 hxg4 42.hxg4 Dg1+ 43.Kf4 Dc1+ 44.Ke4 Db1+ 45.Ke3 Dxb4 46.Dxa6 Dc5+ 47.Ke2 Dc2+ 48.Kf1 Dd1+ 49.Kf2 Dd4+ 50.Kg2 Dd2+ 51.Kh3 Dd1 52.Kg2 Dd2+ 53.Kf1 Dd1+ 54.Kf2 Dd4+ 55.Ke1 Dc3+ 56.Ke2 Dc2+ 57.Ke3 Dc1+ 58.Kf2 Dc5+ 59.Kg2 Dc2+ 60.Kg3 Dc7+ 61.Kh3 Dc1 62.De2 Dh1+ 63.Kg3 Dg1+ 64.Dg2 De1+ 65.Df2 De5+ 66.f4 Dc3+ 67.Df3 De1+ 68.Kg2 Dd2+ 69.Kh3 Dc1 70.Df2 Dh1+ 71.Kg3 Dc1 72.Kh2 Kg8 73.Dg3 Kh7 74.Df2 ½-½"
+
+# Partie 16 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-4/CPS9dENa/aJMSTXdZ)
+[[aufgabe]]
+nr = 16
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Nijat Abasov – Alireza Firouzja"
+turnier = "Kandidatenturnier Toronto 2024, 4. Runde, 7. April 2024 · ECO E32"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 d6 5.e3 0-0 6.Ld3 c5 7.dxc5 Lxc5 8.Sf3 d5 9.0-0 dxc4 10.Lxc4 Sbd7 11.b3 a6 12.Ld3 b5 13.Se4 Lb7 14.Sxc5 Sxc5 15.Lxb5 Sxb3 16.Dxb3 axb5 17.Td1 Dc7 18.Lb2 Dc5 19.Lxf6 gxf6 20.Tac1 Df5 21.Sd4 Dg5 22.Sc6 Ta6 23.h4 Dxh4 24.Dxb5 Txa2 25.g3 Lxc6 26.Dxc6 Dh5 27.Kg2 Tb8 28.Df3 Dg6 29.Ta1 Txa1 30.Txa1 Kg7 31.Ta4 Tb5 32.Tf4 h5 33.e4 Tg5 34.Kh3 e5 35.Tf5 Txf5 36.Dxf5 Kh6 37.Df3 Dg5 38.Dd1 Kg7 39.Df3 Kg6 40.Dd1 f5 41.Dd6+ Df6 42.exf5+ Kxf5 43.Dd3+ Kg5 44.De3+ Kg6 45.Kg2 Dc6+ 46.Kh2 Dd5 47.Db6+ f6 48.Db8 De6 49.Da8 f5 50.Dd8 Df6 51.De8+ Kh6 52.Kg2 f4 53.gxf4 Dxf4 54.Dh8+ Kg5 55.Dd8+ Kg4 56.Dd7+ Kh4 57.Dh3+ Kg5 58.Db3 e4 59.Dc3 Dg4+ 60.Kh2 Kh4 61.Df6+ Dg5 62.Dd6 Kg4 63.Dd1+ Kf4 64.Dd2+ ½-½"
+
+# Partie 17 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-5/MDiLWQ5M/sX0yzYfd)
+[[aufgabe]]
+nr = 17
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Hikaru Nakamura"
+turnier = "Kandidatenturnier Toronto 2024, 5. Runde, 9. April 2024 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.d3 Lc5 5.c3 h6 6.b4 Le7 7.Db3 0-0 8.a4 d6 9.Sbd2 Sb8 10.d4 exd4 11.cxd4 a5 12.e5 Sh5 13.b5 Sf4 14.g3 d5 15.Lf1 Se6 16.Lg2 c6 17.0-0 Sd7 18.Lb2 Sb6 19.bxc6 bxc6 20.Lc3 c5 21.Tfb1 Ta6 22.dxc5 Lxc5 23.Db5 Dc7 24.Tc1 Da7 25.De2 Ld7 26.Lf1 Sc4 27.Sb3 Lb6 28.Td1 Da8 29.Lg2 Sc5 30.Sxc5 Lxc5 31.Sh4 Sb6 32.Ld4 Lxd4 33.Txd4 Ta7 34.h3 Tc7 35.g4 Dc8 36.Dd2 Tc5 37.Df4 Te8 38.Sf5 Lxf5 39.gxf5 Dc7 40.Te1 Sd7 41.e6 Dxf4 42.Txf4 Sf6 43.Td4 Kf8 44.Td2 fxe6 45.fxe6 Ke7 46.Tb2 Tec8 47.Lf1 Se4 48.Ld3 Sc3 49.f4 d4 50.Tg2 g5 51.f5 Sd5 52.Te4 Sb4 53.f6+ Kxf6 54.Tf2+ Tf5 55.Txf5+ Kxf5 56.e7 Sxd3 57.e8=D Txe8 58.Txe8 Sf4 59.Kf1 d3 60.Kf2 Sxh3+ 61.Ke3 g4 62.Kxd3 g3 63.Tf8+ Ke6 0-1"
+
+# Partie 18 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-5/MDiLWQ5M/Evh9eivY)
+[[aufgabe]]
+nr = 18
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Nijat Abasov"
+turnier = "Kandidatenturnier Toronto 2024, 5. Runde, 9. April 2024 · ECO C43"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.d4 Sxe4 4.Ld3 d5 5.dxe5 Sc5 6.Le2 Le7 7.0-0 0-0 8.Te1 c6 9.Sbd2 Sbd7 10.h3 a5 11.Sb3 f6 12.exf6 Sxf6 13.Le3 Sce4 14.Sbd2 a4 15.Sxe4 Sxe4 16.a3 Lc5 17.Ld3 Lxe3 18.Txe3 Df6 19.c3 Lf5 20.De2 Sd6 21.Lxf5 Sxf5 22.Te6 Df7 23.Te1 h6 24.Dc2 Dd7 25.c4 d4 26.c5 Df7 27.T6e4 Dd5 28.Te5 Df7 29.T5e4 Dd5 30.Te5 Df7 31.T1e4 Tad8 32.Tf4 d3 33.Dxa4 Da2 34.Kh2 g6 35.Db4 Df7 36.Te1 Tfe8 37.Tfe4 Txe4 38.Txe4 Td5 39.Sd2 Sg7 40.Kg1 Se6 41.Te3 Sxc5 42.Dc4 Se6 43.Txd3 b5 44.Dc3 Sf4 45.Te3 Tg5 46.Se4 Txg2+ 47.Kh1 Sd5 48.Sf6+ Sxf6 49.Kxg2 Sd5 50.Dxc6 Sxe3+ 51.fxe3 Df5 52.b3 h5 53.a4 bxa4 54.bxa4 Dg5+ 55.Kf2 Df5+ 56.Kg2 Dg5+ 57.Kf2 Df5+ 58.Ke2 g5 59.e4 Dxh3 60.Dg6+ Kh8 61.Dh6+ Kg8 62.Dxg5+ Kh8 63.Dh6+ Kg8 64.Dg5+ Kh8 65.a5 h4 66.Dh6+ Kg8 67.Dg6+ Kh8 68.a6 Dh2+ 69.Ke3 Dh3+ 70.Ke2 Dh2+ 71.Kd3 Dh3+ 72.Kc4 Dc8+ 73.Kd5 Dd8+ 74.Dd6 Da5+ 75.Ke6 h3 76.Kf7 Da2+ 77.De6 Dxe6+ 78.Kxe6 h2 79.a7 h1=D 80.a8=D+ Kg7 81.Da7+ Kh6 82.De3+ Kh5 83.Kf5 Df1+ 84.Df4 Db5+ 85.De5 Dd7+ 86.Kf6+ Kh4 87.Dg5+ 1-0"
+
+# Partie 19 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-5/MDiLWQ5M/rPvG2O10)
+[[aufgabe]]
+nr = 19
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vidit Gujrathi – Fabiano Caruana"
+turnier = "Kandidatenturnier Toronto 2024, 5. Runde, 9. April 2024 · ECO B30"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.Lb5 Sf6 4.Lxc6 dxc6 5.d3 Lg4 6.h3 Lh5 7.Lf4 c4 8.Sc3 cxd3 9.cxd3 e6 10.g4 Lg6 11.Db3 Db6 12.Le3 Dc7 13.0-0-0 Sd7 14.Sh4 Ld6 15.Kb1 a5 16.Sxg6 hxg6 17.d4 a4 18.Sxa4 b5 19.Sc5 Sxc5 20.dxc5 Le7 21.h4 Ta4 22.Ld4 e5 23.Dg3 Da7 24.Dxe5 Txa2 25.Dxg7 Tf8 26.De5 Da4 27.Db8+ Ld8 28.De5+ Le7 29.Db8+ Ld8 30.De5+ Le7 ½-½"
+
+# Partie 20 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-5/MDiLWQ5M/MI1pR0AA)
+[[aufgabe]]
+nr = 20
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Toronto 2024, 5. Runde, 9. April 2024 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Ld6 7.0-0 0-0 8.c4 c6 9.Sc3 Sxc3 10.bxc3 dxc4 11.Lxc4 Lf5 12.Lg5 Da5 13.Sh4 Le6 14.Lxe6 Dxg5 15.Sf3 Da5 16.Lh3 Dxc3 17.Tb1 b6 18.Tb3 Da5 19.d5 cxd5 20.Sg5 h6 21.Sxf7 Kxf7 22.Td3 Sd7 23.Txd5 Sc5 24.Txd6 Kg8 25.Dd5+ Kh8 26.Lf5 Sb7 27.Dxa5 Sxa5 28.g4 Sc4 29.Td5 Tae8 30.h3 Se5 31.Kg2 g6 32.Lc2 g5 33.Lf5 Te7 34.Td6 Kg7 35.Te1 Tf6 36.Td5 Sg6 37.Txe7+ Sxe7 38.Td7 Kf8 39.Le4 a5 40.Kg3 Sg6 41.Lxg6 Txg6 42.h4 Tc6 43.hxg5 hxg5 44.Tb7 a4 ½-½"
+
+# Partie 21 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-6/kPqEUBZJ/sst5dNJc)
+[[aufgabe]]
+nr = 21
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Hikaru Nakamura"
+turnier = "Kandidatenturnier Toronto 2024, 6. Runde, 10. April 2024 · ECO B27"
+loesung = "1.e4 c5 2.Sf3 g6 3.c3 d5 4.e5 Lg4 5.Lb5+ Sc6 6.Lxc6+ bxc6 7.0-0 c4 8.d3 cxd3 9.Dxd3 Lxf3 10.Dxf3 Lg7 11.De2 Dc7 12.Te1 e6 13.b4 Se7 14.Sd2 Sc8 15.c4 0-0 16.Lb2 a5 17.a3 axb4 18.axb4 Txa1 19.Txa1 dxc4 20.Sxc4 Sb6 21.Sxb6 Dxb6 22.Lc3 Db5 23.De4 Td8 24.g3 Lf8 25.Kg2 Db7 26.Tc1 Td5 27.Le1 h5 28.Lc3 Le7 29.h4 Lf8 30.Ta1 Le7 31.Tc1 Lf8 32.Ta1 Tb5 33.Tc1 Tb6 34.Ld2 Ta6 35.Tc4 Tb6 36.Le3 Txb4 37.Dxc6 Dxc6+ 38.Txc6 Tb8 39.Lc5 Lxc5 40.Txc5 Kg7 ½-½"
+
+# Partie 22 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-6/kPqEUBZJ/PbcVSZD2)
+[[aufgabe]]
+nr = 22
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vidit Gujrathi – Alireza Firouzja"
+turnier = "Kandidatenturnier Toronto 2024, 6. Runde, 10. April 2024 · ECO B57"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 Sc6 6.Lc4 Db6 7.Sb3 e6 8.Lf4 Dd8 9.Dd2 a6 10.a3 b5 11.Le2 Lb7 12.0-0-0 Db6 13.g4 Dxf2 14.e5 Sd7 15.exd6 Db6 16.Le3 Dd8 17.Thf1 Sce5 18.Dd4 Tc8 19.Da7 Lc6 20.Dxa6 Ta8 21.La7 g6 22.Lxb5 Lh6+ 23.Kb1 Lxb5 24.Sxb5 0-0 25.Sc7 Sxg4 26.Sxa8 Dxa8 27.De2 Dxa7 28.Dxg4 Lg7 29.Dc4 Db7 30.Dc7 Db5 31.Tf4 De2 32.Td2 De5 33.Tfd4 Sf6 34.Dc5 Sd5 35.Ka2 Df6 36.c3 Lh6 37.Txd5 exd5 38.Txd5 Lf4 39.d7 Td8 40.Sd4 1-0"
+
+# Partie 23 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-6/kPqEUBZJ/o9OK7nBI)
+[[aufgabe]]
+nr = 23
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Nijat Abasov"
+turnier = "Kandidatenturnier Toronto 2024, 6. Runde, 10. April 2024 · ECO D32"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.c4 e6 4.Sc3 c5 5.e3 Sc6 6.a3 a6 7.b3 cxd4 8.exd4 Le7 9.c5 b6 10.cxb6 Dxb6 11.b4 Se4 12.Sa4 Db8 13.Le2 0-0 14.0-0 Lf6 15.Le3 Se7 16.Sc5 Sc3 17.Dd2 Sxe2+ 18.Dxe2 Sf5 19.Tab1 e5 20.dxe5 Lxe5 21.Tfd1 d4 22.Lg5 Ld6 23.g4 h6 24.De4 hxg5 25.gxf5 Ta7 26.Txd4 g4 27.Sg5 Lxh2+ 28.Kg2 De5 29.Td5 Dxe4+ 30.Sgxe4 Lb8 31.f6 Lf4 32.Tbd1 Tc7 33.T1d4 Tc6 34.Sd6 g5 35.Sxc8 Tfxc8 36.Td8+ Txd8 37.Txd8+ Kh7 38.Ta8 Txf6 39.Txa6 Tf5 40.Sd7 Kg7 41.Ta5 Kg6 42.a4 g3 43.Txf5 Kxf5 44.a5 gxf2 45.a6 1-0"
+
+# Partie 24 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-6/kPqEUBZJ/nZ6KHk6c)
+[[aufgabe]]
+nr = 24
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Fabiano Caruana"
+turnier = "Kandidatenturnier Toronto 2024, 6. Runde, 10. April 2024 · ECO C47"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Sc3 Sf6 4.d4 exd4 5.Sxd4 Lb4 6.Sxc6 bxc6 7.Ld3 d5 8.exd5 0-0 9.0-0 Lg4 10.f3 Lh5 11.Lg5 cxd5 12.Lxf6 Dxf6 13.Sxd5 Dxb2 14.Tb1 Lc5+ 15.Kh1 De5 16.Te1 Dd6 17.Se7+ Kh8 18.De2 Lg6 19.Sxg6+ hxg6 20.De5 Tab8 21.Dxd6 Lxd6 22.g3 g5 23.Txb8 Txb8 24.Te4 a5 25.Tg4 Le7 26.Td4 Td8 27.Te4 Ld6 28.Ta4 Ta8 29.Tg4 Le7 30.Td4 Td8 31.Ta4 Ta8 32.Le4 Ta7 33.Td4 c5 34.Td1 a4 35.Tb1 g6 36.a3 c4 37.Tb7 Txb7 38.Lxb7 Lxa3 39.Lc6 c3 40.Kg2 Kg7 41.Lxa4 ½-½"
+
+# Partie 25 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-7/X9LGGQoT/OcDwFWvv)
+[[aufgabe]]
+nr = 25
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Toronto 2024, 7. Runde, 11. April 2024 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Ld6 7.0-0 0-0 8.c4 c6 9.Te1 Lf5 10.Db3 Dd7 11.c5 Lc7 12.g3 a5 13.Sbd2 Le6 14.Dxb7 Sxf2 15.Lxh7+ Kxh7 16.Dxa8 Sh3+ 17.Kg2 Lg4 18.Db7 Te8 19.Db3 Txe1 20.Sxe1 De6 21.Dd3+ Lf5 22.Df1 Sd7 23.Sef3 Sf6 24.Sg1 Kg8 25.De2 Se4 26.a4 Lxg3 27.hxg3 Sf4+ 28.gxf4 Dg6+ 29.Kf1 Sg3+ 30.Ke1 Sxe2 31.Sxe2 Lg4 32.Ta3 Lxe2 33.Kxe2 Dg1 34.Sb3 Dg2+ 35.Kd1 Df3+ 36.Kc2 De4+ 37.Kc3 Df3+ 38.Kc2 De4+ 39.Kc3 Df3+ 40.Kc2 De4+ ½-½"
+
+# Partie 26 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-7/X9LGGQoT/ChaqV75t)
+[[aufgabe]]
+nr = 26
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Toronto 2024, 7. Runde, 11. April 2024 · ECO C02"
+loesung = "1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Sc6 5.Sf3 Db6 6.a3 Ld7 7.b4 cxd4 8.cxd4 Tc8 9.Lb2 Sge7 10.Sc3 Sa5 11.Sa4 Dc6 12.Sc5 Sc4 13.Lc3 b6 14.Sxd7 Dxd7 15.Ld3 g6 16.De2 h5 17.Ld2 Sxd2 18.Sxd2 Lh6 19.Lb5 Sc6 20.Sf3 0-0 21.0-0 De7 22.La6 Tc7 23.Tfd1 Sb8 24.Ld3 a5 25.bxa5 bxa5 26.De1 Sc6 27.Tdb1 Ta8 28.Lb5 Dd8 29.g3 Se7 30.Kg2 Dc8 31.Dd1 Tc3 32.Tb3 Dc7 33.Tab1 Tb8 34.a4 Tc2 35.T3b2 Tc3 36.Sg1 Tc1 37.Txc1 Dxc1 38.Dxc1 Lxc1 39.Tb1 Ld2 40.Sf3 Lb4 41.Tc1 Tc8 ½-½"
+
+# Partie 27 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-7/X9LGGQoT/qKYbLhz7)
+[[aufgabe]]
+nr = 27
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Nijat Abasov – Vidit Gujrathi"
+turnier = "Kandidatenturnier Toronto 2024, 7. Runde, 11. April 2024 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lxc6 dxc6 6.0-0 Sd7 7.Sc3 De7 8.Le3 Lxe3 9.fxe3 b6 10.a3 Lb7 11.b4 a5 12.Se2 0-0 13.Sg3 g6 14.Dd2 c5 15.Dc3 f6 16.Tfb1 Tf7 17.Sd2 h5 18.Sf3 De6 19.h3 Kg7 20.Kh2 Dd6 21.Sh4 Kh7 22.De1 Tg7 23.De2 De6 24.c3 Kg8 25.Tf1 a4 26.c4 Td8 27.Dc2 Sf8 28.bxc5 bxc5 29.Tf3 Lc6 30.Taf1 Sh7 31.Se2 Dd6 32.Sc1 f5 33.T3f2 fxe4 34.dxe4 De7 35.Sf3 g5 36.g3 Sf6 37.Sd2 Td6 38.Se2 Ld7 39.Sb1 h4 40.Sbc3 c6 41.gxh4 g4 42.Sg3 gxh3 43.Txf6 Txf6 44.Txf6 Dxf6 45.Sh5 Dxh4 46.Sxg7 Kxg7 47.Dd2 Lc8 48.De2 Lg4 49.Dd2 Lc8 50.De2 Lg4 51.Dd2 ½-½"
+
+# Partie 28 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-7/X9LGGQoT/TaCcmlbw)
+[[aufgabe]]
+nr = 28
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Gukesh D"
+turnier = "Kandidatenturnier Toronto 2024, 7. Runde, 11. April 2024 · ECO A45"
+loesung = "1.d4 Sf6 2.Lf4 d5 3.e3 c5 4.Sf3 e6 5.Sbd2 Db6 6.Tb1 cxd4 7.exd4 Ld7 8.c3 Lb5 9.h4 Sbd7 10.Th3 Le7 11.h5 h6 12.a4 Lxf1 13.Kxf1 0-0 14.Kg1 Dc6 15.Se5 Sxe5 16.dxe5 Sd7 17.Tg3 Kh8 18.a5 Dc7 19.Sf3 Dxa5 20.c4 Tg8 21.Ta1 Db4 22.b3 Sc5 23.Sd4 Se4 24.Te3 Dc5 25.Tc1 Tgd8 26.b4 Dxb4 27.cxd5 Sxf2 28.Kxf2 Txd5 29.Te4 Tad8 30.Le3 Lc5 31.Db3 Dxb3 32.Sxb3 Lxe3+ 33.Txe3 a5 34.Tc7 a4 35.Sc5 Ta8 36.Sd7 Kh7 37.Tf3 a3 38.Txf7 Kh8 39.Sf8 a2 40.Sg6+ 1-0"
+
+# Partie 29 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-8/nUycmG6L/SKYfaPnS)
+[[aufgabe]]
+nr = 29
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Fabiano Caruana"
+turnier = "Kandidatenturnier Toronto 2024, 8. Runde, 13. April 2024 · ECO C77"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.d3 Lc5 6.0-0 d6 7.c3 0-0 8.Te1 Se7 9.Sbd2 Sg6 10.Sf1 d5 11.exd5 Sxd5 12.Lb3 c6 13.d4 exd4 14.Sxd4 Sf6 15.h3 Lxd4 16.cxd4 Sd5 17.Lc2 Le6 18.Sg3 Sdf4 19.Te4 Sd5 20.a3 Te8 21.Ld2 Sf6 22.Lg5 h6 23.Lxf6 Dxf6 24.Dd2 Dg5 25.Te3 Sf4 26.h4 Dd5 27.Te4 Sg6 28.Tae1 Sf8 29.Te5 Dd8 30.h5 Ld7 31.Txe8 Lxe8 32.Sf5 Df6 33.Db4 b5 34.Se7+ Kh8 35.Sd5 1-0"
+
+# Partie 30 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-8/nUycmG6L/fpcPYMO0)
+[[aufgabe]]
+nr = 30
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Nijat Abasov"
+turnier = "Kandidatenturnier Toronto 2024, 8. Runde, 13. April 2024 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d3 Sf6 6.d4 d5 7.Ld3 c5 8.0-0 c4 9.Le2 Sc6 10.b3 cxb3 11.axb3 Ld6 12.c4 0-0 13.Sc3 h6 14.cxd5 Sb4 15.Se5 Sbxd5 16.Sxd5 Sxd5 17.Lc4 Le6 18.Df3 Lb4 19.Dg3 Kh8 20.Ta2 a5 21.Te2 Db6 22.Te4 Sc3 23.Te3 Lxc4 24.Sxc4 Dxd4 25.Lb2 b5 26.Txc3 bxc4 27.Tc2 c3 28.Txc3 Ld6 29.Df3 Le5 30.Tc2 Df4 31.Dxf4 Lxf4 32.Tc4 Ld6 33.Td1 Tfd8 34.Kf1 Kg8 35.Lc3 Le7 36.Txd8+ Lxd8 37.Ke2 Kf8 38.Kd3 Lb6 39.f3 Td8+ 40.Kc2 f6 41.Tc6 Tb8 42.Kb2 Ke7 43.Ka3 Kd7 44.Tc4 Te8 45.Tg4 g5 46.Lxf6 Te2 47.b4 axb4+ 48.Kxb4 Le3 49.h4 gxh4 50.Lxh4 Lc1 51.Kc4 Ke6 52.Tg7 Te5 53.Kd3 Lg5 54.Lf2 Td5+ 55.Ke2 Td2+ 56.Ke1 Ta2 57.g3 Ta1+ 58.Ke2 Ta2+ 59.Kf1 Ta1+ 60.Kg2 Ta2 61.Kf1 Ta1+ 62.Kg2 Ta2 63.Kf1 ½-½"
+
+# Partie 31 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-8/nUycmG6L/v19cTsUv)
+[[aufgabe]]
+nr = 31
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Alireza Firouzja"
+turnier = "Kandidatenturnier Toronto 2024, 8. Runde, 13. April 2024 · ECO B47"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Sc3 Dc7 6.Scb5 Db8 7.Ld3 a6 8.Sxc6 bxc6 9.Sd4 c5 10.Sf3 Se7 11.0-0 Lb7 12.c3 Sg6 13.Tb1 Le7 14.b4 0-0 15.a4 Dc7 16.Te1 d5 17.bxc5 dxe4 18.Txb7 Dxb7 19.Lxe4 Dc7 20.Lxa8 Txa8 21.Le3 Lxc5 22.Lxc5 Dxc5 23.Dd3 Dc6 24.Te4 Tc8 25.h3 h6 26.a5 Dd5 27.Dxa6 Ta8 28.Dc4 Dxa5 29.Te1 Dd5 30.Dxd5 exd5 31.g3 Tc8 32.Te3 Kf8 33.Kg2 Se7 34.Sd4 Sc6 35.Sf5 Td8 36.Td3 h5 37.Se3 d4 38.cxd4 Txd4 39.Txd4 Sxd4 40.h4 g6 ½-½"
+
+# Partie 32 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-8/nUycmG6L/5OGHN5fl)
+[[aufgabe]]
+nr = 32
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vidit Gujrathi – Gukesh D"
+turnier = "Kandidatenturnier Toronto 2024, 8. Runde, 13. April 2024 · ECO C55"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.d3 a6 5.0-0 h6 6.a4 Lc5 7.Le3 d6 8.Sbd2 0-0 9.c3 Te8 10.b4 Lxe3 11.fxe3 Le6 12.b5 Sb8 13.Lxe6 Txe6 14.Dc2 Sbd7 15.d4 De8 16.Tae1 axb5 17.axb5 Ta5 18.c4 Da8 19.h3 Te8 20.Kh2 b6 21.Tf2 Ta2 22.Dd3 Ta3 23.Db1 Da4 24.Sh4 Ta8 25.Sf5 Kf8 26.Tef1 Ta1 27.Dd3 Db4 28.Txa1 Txa1 29.c5 bxc5 30.Sc4 De1 31.Te2 Dg1+ 32.Kg3 Sh5+ 33.Kh4 Sdf6 34.Sxh6 Dh2 35.Sf5 Tf1 36.g4 Txf5 37.exf5 Dg3+ 38.Kg5 Sh7+ 0-1"
+
+# Partie 33 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-9/A7SWsX0x/RAfvq0nj)
+[[aufgabe]]
+nr = 33
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vidit Gujrathi – Hikaru Nakamura"
+turnier = "Kandidatenturnier Toronto 2024, 9. Runde, 14. April 2024 · ECO C55"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.d3 h6 5.c3 d6 6.0-0 g5 7.Sbd2 Lg7 8.Lb3 a5 9.a4 0-0 10.Sc4 Le6 11.Te1 Te8 12.h3 Dd7 13.Ld2 Tad8 14.Dc2 b6 15.La2 Sh5 16.Se3 Lxa2 17.Txa2 Se7 18.d4 exd4 19.cxd4 d5 20.e5 Tc8 21.Ta3 c5 22.dxc5 Txc5 23.Dd1 Sf4 24.b4 Tcc8 25.bxa5 bxa5 26.Lxa5 Sc6 27.Lc3 Sxe5 28.Lxe5 Lxe5 29.Sxd5 Sxd5 30.Sxe5 De6 31.Td3 Sf4 32.Td6 Da2 33.Txh6 Db2 34.Dd7 Db3 35.Df5 Sg6 36.Txg6+ 1-0"
+
+# Partie 34 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-9/A7SWsX0x/Jonjm6dw)
+[[aufgabe]]
+nr = 34
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Toronto 2024, 9. Runde, 14. April 2024 · ECO C77"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.d3 Lc5 6.Lxc6 dxc6 7.c3 De7 8.h3 Ld6 9.Sbd2 a5 10.0-0 Sd7 11.Sc4 b6 12.Sxd6+ cxd6 13.Lg5 Sf6 14.Sd2 h6 15.Le3 La6 16.Dc2 Sd7 17.f4 exf4 18.Lxf4 0-0 19.Tae1 Se5 20.c4 b5 21.b3 c5 22.Sf3 Sg6 23.Lg3 Dd7 24.Sh2 a4 25.Sg4 axb3 26.axb3 bxc4 27.bxc4 Lb7 28.Tb1 Ta6 29.Df2 Lc8 30.Se3 Da7 31.Tb2 Td8 32.Kh2 Ta3 33.De2 Le6 34.Sd5 Ta1 35.Tfb1 Txb1 36.Txb1 f6 37.Tb3 Se5 38.Db2 Lxd5 39.exd5 De7 40.Tb7 Td7 41.Tb8+ ½-½"
+
+# Partie 35 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-9/A7SWsX0x/0uzv6KlO)
+[[aufgabe]]
+nr = 35
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Toronto 2024, 9. Runde, 14. April 2024 · ECO A06"
+loesung = "1.Sf3 d5 2.b3 Sf6 3.Lb2 Lf5 4.g3 c5 5.Lg2 Sc6 6.0-0 e6 7.d3 Le7 8.Sbd2 0-0 9.Te1 h6 10.e4 Lh7 11.Se5 Sxe5 12.Lxe5 Sd7 13.Lb2 d4 14.a4 e5 15.f4 Dc7 16.Df3 b6 17.Lh3 Tae8 18.Sc4 Ld6 19.Lc1 Dc6 20.Sxd6 Dxd6 21.Lxd7 Dxd7 22.f5 f6 23.g4 Kf7 24.h4 Ke7 25.Te2 Kd6 26.Ld2 a5 27.Th2 Kc7 28.Tf1 Th8 29.g5 Lg8 30.gxf6 gxf6 31.h5 Lf7 32.Tg2 Teg8 33.Tg6 Lxg6 34.fxg6 Te8 35.Le1 Te6 36.Lh4 Tf8 37.Dg4 De7 38.Kh2 Kd6 39.Tf5 Dg7 40.Df3 Kc7 41.Df2 Kb7 42.Dg2 Tc6 43.Dg4 Ka6 44.Tf1 Td6 ½-½"
+
+# Partie 36 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-9/A7SWsX0x/vFDx9eb1)
+[[aufgabe]]
+nr = 36
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Nijat Abasov – Fabiano Caruana"
+turnier = "Kandidatenturnier Toronto 2024, 9. Runde, 14. April 2024 · ECO D31"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Lb4 4.a3 Lxc3+ 5.bxc3 Sf6 6.e3 c6 7.a4 0-0 8.Ld3 e5 9.dxe5 dxc4 10.Lxc4 Dxd1+ 11.Kxd1 Sg4 12.Ke1 Sxe5 13.Le2 Td8 14.Sf3 Sd3+ 15.Lxd3 Txd3 16.Lb2 Le6 17.Ke2 Td8 18.Sd2 c5 19.c4 Sc6 20.a5 Td7 21.Lc3 Tad8 22.Thc1 h6 23.Tab1 Lf5 24.Tb5 Se5 25.Lxe5 Txd2+ 26.Kf3 Ta2 27.Txb7 Tdd2 28.Lg3 a6 29.Tc7 Txa5 30.h4 h5 31.Kf4 Le6 32.Ke5 Kh7 33.Ke4 Tb2 34.Tc3 Td2 35.Tc1 Td8 36.Tc6 Td7 37.Ld6 Ta4 38.Kf3 f6 39.Kg3 Lxc4 40.Txc5 Lf7 41.Lf4 Tb4 42.Tc7 Tb7 43.Txd7 Txd7 44.Tc7 ½-½"
+
+# Partie 37 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-10/vfqUR38R/8VO1aJ9b)
+[[aufgabe]]
+nr = 37
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Nijat Abasov"
+turnier = "Kandidatenturnier Toronto 2024, 10. Runde, 15. April 2024 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d3 Sf6 6.d4 d5 7.Ld3 c5 8.c3 c4 9.Lc2 Ld6 10.0-0 0-0 11.h3 Sc6 12.Lg5 h6 13.Lh4 b5 14.Te1 a5 15.Se5 Ta6 16.Sd2 Lc7 17.Df3 Se7 18.b3 a4 19.bxa4 bxa4 20.Sf1 a3 21.Tab1 Te6 22.Sg4 Sxg4 23.hxg4 De8 24.Lg3 La5 25.Txe6 Lxe6 26.Tb7 Sc8 27.Lf4 Dc6 28.Tb8 Se7 29.Tb1 Dd7 30.g5 Lg4 31.Dg3 h5 32.De3 Sg6 33.Lh2 Te8 34.Dd2 Te2 35.Tb8+ Kh7 36.Dc1 De7 37.Le5 De6 38.Sg3 Txe5 39.dxe5 Dxe5 40.Tb5 Lxc3 41.De3 Dxe3 42.fxe3 d4 43.exd4 Lxd4+ 44.Kf1 h4 45.Se2 Le3 46.Ta5 Kg8 47.Txa3 Lxg5 48.Ta8+ Sf8 49.a4 f5 50.Sd4 h3 51.gxh3 Lxh3+ 52.Kf2 Lh4+ 53.Kf3 Lg4+ 54.Kg2 f4 55.Lf5 f3+ 56.Kf1 Lxf5 57.Sxf5 Lg5 58.a5 1-0"
+
+# Partie 38 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-10/vfqUR38R/HkcPdoKG)
+[[aufgabe]]
+nr = 38
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Alireza Firouzja"
+turnier = "Kandidatenturnier Toronto 2024, 10. Runde, 15. April 2024 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Tg1 h5 7.Lc4 g6 8.Lg5 Lg7 9.Dd2 Da5 10.0-0-0 Sc6 11.Sb3 Dxg5 12.Dxg5 Lh6 13.h4 Le6 14.Le2 Kf8 15.Sd4 Sxd4 16.Txd4 Tc8 17.f4 Lxg5 18.hxg5 Sg4 19.Tf1 Ld7 20.Kd2 Lc6 21.Sd5 f5 22.gxf6 Sxf6 23.c4 Kg7 24.Sxe7 Sxe4+ 25.Kd1 Sg3 26.Te1 Sf5 27.Sxf5+ gxf5 28.Ld3 Tcf8 29.Txd6 Tf6 30.c5 h4 31.Te7+ Kg6 32.Te5 Th5 33.Lf1 Txd6+ 34.cxd6 Th8 35.Te6+ Kf7 36.Lc4 Td8 37.Ke1 Kg7 38.Kf2 a5 39.a3 b5 40.Ld3 Ld5 41.Te7+ Lf7 42.Lxb5 Kf6 43.Tc7 Txd6 44.Tc6 Txc6 45.Lxc6 Lb3 46.Ld7 Kg6 47.Kg1 1-0"
+
+# Partie 39 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-10/vfqUR38R/1EXPwSwA)
+[[aufgabe]]
+nr = 39
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Gukesh D"
+turnier = "Kandidatenturnier Toronto 2024, 10. Runde, 15. April 2024 · ECO C70"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sge7 5.d4 exd4 6.Sxd4 Sxd4 7.Dxd4 Sc6 8.De3 Le7 9.Sc3 0-0 10.Sd5 b5 11.Lb3 Sa5 12.Dg3 Ld6 13.Lf4 Lxf4 14.Dxf4 d6 15.0-0 Le6 16.Tfd1 Te8 17.h3 h6 18.Td3 c5 19.Tg3 Kh8 20.c3 Sxb3 21.axb3 Lxd5 22.exd5 Dd7 23.b4 cxb4 24.Dxb4 Te5 25.Dd4 Da7 26.Td3 Te2 27.Dxa7 Txa7 28.b4 Tc2 29.Te1 Kh7 30.Te8 Tc7 31.Ta8 T7xc3 32.Txc3 Txc3 33.Txa6 Tc4 34.Txd6 Txb4 35.Tb6 Tb1+ 36.Kh2 b4 37.d6 Td1 38.Txb4 Txd6 39.Ta4 h5 40.h4 g6 ½-½"
+
+# Partie 40 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-10/vfqUR38R/WbBpchZb)
+[[aufgabe]]
+nr = 40
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Vidit Gujrathi"
+turnier = "Kandidatenturnier Toronto 2024, 10. Runde, 15. April 2024 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lxc6 dxc6 6.De2 Sd7 7.Le3 De7 8.Sc3 Ld6 9.Sd2 Sc5 10.Sc4 Se6 11.Dd2 f6 12.Sxd6+ Dxd6 13.Se2 b6 14.f4 exf4 15.Sxf4 c5 16.Df2 Lb7 17.Sxe6 Dxe6 18.b3 0-0-0 19.0-0 Kb8 20.Tae1 Thf8 21.Df5 Dd6 22.Dh3 h6 23.Tf2 Lc8 24.Dg3 Dxg3 25.hxg3 Le6 26.a4 a5 27.Ld2 Tfe8 28.Lc3 Td7 29.Tf4 Kb7 30.Kf2 Tde7 31.g4 Ld7 32.Ta1 Le6 33.Kg3 Ld7 34.Tf2 Lc8 35.Te1 Ld7 36.Tfe2 Kc6 37.Tf2 Kb7 38.Tfe2 Kc6 39.Tf2 Kb7 ½-½"
+
+# Partie 41 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-11/46ohJ8Qt/k2WUweFl)
+[[aufgabe]]
+nr = 41
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Hikaru Nakamura"
+turnier = "Kandidatenturnier Toronto 2024, 11. Runde, 17. April 2024 · ECO D02"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.c4 c5 4.cxd5 cxd4 5.Dxd4 Dxd5 6.Sc3 Dxd4 7.Sxd4 a6 8.g3 e5 9.Sb3 Sc6 10.Lg2 a5 11.Sb5 Lb4+ 12.Ld2 Ke7 13.a3 Lxd2+ 14.Sxd2 a4 15.Sc4 Le6 16.Tc1 Ta6 17.0-0 Td8 18.Se3 Ta5 19.Lxc6 bxc6 20.Sc3 Lb3 21.Sb1 Ta6 22.f4 e4 23.Kf2 Tb6 24.Sc3 g6 25.Tb1 Sd5 26.Tbc1 f5 27.g4 fxg4 28.Sxg4 Sxf4 29.Ke3 Sd5+ 30.Kxe4 Sxc3+ 31.bxc3 c5 32.Tf4 Ld5+ 33.Ke3 h5 34.c4 La8 35.Sh6 Te6+ 36.Kf2 Tf6 37.Kg3 Th8 38.Txf6 Kxf6 39.Tf1+ Kg7 40.Sf5+ gxf5 41.Txf5 Tc8 42.Txh5 Lb7 43.Kf4 La6 44.Ke5 Kg6 45.Th4 Kg5 46.Th3 Lxc4 47.Tg3+ Kh6 48.e4 Tc6 49.Kf5 Lf7 50.Ke5 c4 51.Kd4 Td6+ 52.Kc5 Td3 53.Kb4 Tb3+ 54.Kxa4 Txg3 0-1"
+
+# Partie 42 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-11/46ohJ8Qt/95j3L4yN)
+[[aufgabe]]
+nr = 42
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vidit Gujrathi – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Toronto 2024, 11. Runde, 17. April 2024 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sc4 Sxe4 5.De2 De7 6.Sc3 Sxc3 7.bxc3 Lg4 8.Dxe7+ Lxe7 9.Tb1 b6 10.d4 Le6 11.a4 0-0 12.Se3 Lg5 13.c4 Te8 14.h4 Lf6 15.c3 c5 16.Ld3 Sc6 17.d5 Se5 18.Lxh7+ Kxh7 19.dxe6 fxe6 20.Ke2 Tad8 21.g4 g6 22.g5 Lg7 23.a5 bxa5 24.Tb7 Td7 25.Txd7 Sxd7 26.Td1 Lf8 27.Sg4 Tb8 28.Lf4 Tb2+ 29.Kf3 e5 30.Le3 Sb6 31.Sf6+ Kh8 32.Ke4 a4 33.Ta1 Tb3 34.Kd3 a3 35.Lc1 a5 36.Lxa3 d5 37.Kc2 dxc4 38.Se4 Tb5 39.Td1 Le7 40.Te1 Kg7 41.Sd2 Ld6 42.Se4 Le7 43.Sg3 Tb3 44.Lc1 Sd5 45.Se4 Kf7 46.Ld2 a4 47.Ta1 Sb6 48.Le3 Tb5 49.Sd2 Ta5 50.Kb2 Ke6 51.Ka3 Tb5 52.Tc1 Kf5 53.f3 Sd5 54.Kxa4 Tb8 55.Sxc4 e4 56.fxe4+ Kxe4 57.Lf2 Kd3 58.Lg3 Sxc3+ 59.Ka3 Tb4 60.Sb2+ Kd2 61.Tf1 c4 62.Tf2+ Se2 63.Le5 c3 64.Tf7 Tb7+ 65.Ka4 c2 66.Sc4+ Kd3 67.Sb2+ Ke4 0-1"
+
+# Partie 43 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-11/46ohJ8Qt/gJItczr7)
+[[aufgabe]]
+nr = 43
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Fabiano Caruana"
+turnier = "Kandidatenturnier Toronto 2024, 11. Runde, 17. April 2024 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Sbd7 5.cxd5 exd5 6.Lg5 h6 7.Lh4 c6 8.e3 g5 9.Lg3 Sh5 10.Ld3 Sxg3 11.hxg3 Lg7 12.0-0 Sb6 13.Dc2 0-0 14.b4 De7 15.Tab1 Le6 16.a4 Sd7 17.a5 a6 18.Sa4 Tad8 19.Sc5 Sxc5 20.bxc5 f5 21.Dc3 Tf7 22.Tb4 Dc7 23.Tb2 Te8 24.Se5 Lxe5 25.dxe5 h5 26.f4 Dd8 27.fxg5 Dxg5 28.Tf3 Dg7 29.Tbf2 Ld7 30.Db4 Lc8 31.Lxf5 Txf5 32.Txf5 Lxf5 33.Txf5 Txe5 34.Txe5 Dxe5 35.Dxb7 Dxg3 36.Dxc6 De1+ 37.Kh2 Dh4+ 38.Kg1 De1+ 39.Kh2 Dh4+ 40.Kg1 De1+ ½-½"
+
+# Partie 44 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-11/46ohJ8Qt/yALfu63F)
+[[aufgabe]]
+nr = 44
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Nijat Abasov"
+turnier = "Kandidatenturnier Toronto 2024, 11. Runde, 17. April 2024 · ECO A05"
+loesung = "1.Sf3 Sf6 2.b3 c5 3.Lb2 Sc6 4.e3 g6 5.d4 cxd4 6.Sxd4 Lg7 7.Le2 0-0 8.0-0 Sxd4 9.Lxd4 d5 10.Sd2 Dd6 11.c4 Td8 12.cxd5 Dxd5 13.Lf3 Df5 14.Tc1 Se8 15.Tc5 e5 16.Sc4 f6 17.Td5 Txd5 18.Lxd5+ Kh8 19.Lc5 Dd7 20.Lf3 Tb8 21.Lxa7 Ta8 22.Sb6 Dxd1 23.Txd1 Txa7 24.Td8 1-0"
+
+# Partie 45 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-12/eJghIBZe/m9Z98CZQ)
+[[aufgabe]]
+nr = 45
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Alireza Firouzja"
+turnier = "Kandidatenturnier Toronto 2024, 12. Runde, 18. April 2024 · ECO C01"
+loesung = "1.e4 e6 2.d4 d5 3.exd5 exd5 4.Sf3 Ld6 5.c4 Sf6 6.c5 Le7 7.Da4+ Ld7 8.Dc2 0-0 9.Le3 Sc6 10.Sc3 b6 11.Le2 Sb4 12.Dd2 Lf5 13.Tc1 Sg4 14.Lf4 bxc5 15.dxc5 Lxc5 16.0-0 Te8 17.a3 d4 18.Sb5 d3 19.Txc5 dxe2 20.Te1 Sd3 21.Txf5 Sxe1 22.Sxe1 Dxd2 23.Lxd2 Tad8 24.Lc3 Td1 25.f3 Se3 26.Sxc7 Te7 27.Tc5 f6 28.Lb4 Kf7 29.h4 h5 30.Kf2 Tb1 31.Sd5 Sd1+ 32.Kg3 Te5 33.Sd3 Te8 34.Le1 Sxb2 35.Tb5 Td1 36.Txb2 Txd3 37.Tb7+ Kf8 38.Sf4 Txa3 39.Kf2 a5 40.Ta7 Ta4 41.g3 g5 42.hxg5 fxg5 43.Sxh5 Te5 44.g4 Ke8 45.Sg7+ Kf8 46.Sf5 Ta2 47.Ta8+ Kf7 48.Sd6+ Ke6 49.Sc4 Tb5 50.Txa5 Tbxa5 51.Sxa5 Kd5 52.Ke3 1-0"
+
+# Partie 46 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-12/eJghIBZe/KcjJuTXj)
+[[aufgabe]]
+nr = 46
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Nijat Abasov – Gukesh D"
+turnier = "Kandidatenturnier Toronto 2024, 12. Runde, 18. April 2024 · ECO E32"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 h6 5.Sf3 c5 6.dxc5 Sa6 7.g3 Sxc5 8.Lg2 Sce4 9.0-0 Sxc3 10.bxc3 Lc5 11.e4 Sh7 12.e5 Tb8 13.Sd2 b6 14.Se4 Lb7 15.h4 Dc7 16.Td1 Lxe4 17.Dxe4 0-0 18.Lf4 Tfd8 19.Td2 Sf8 20.h5 b5 21.cxb5 Txb5 22.Lf1 Tb6 23.Tad1 Tdb8 24.a4 Tb3 25.Td3 Ta3 26.Tf3 Dc6 27.Dxc6 dxc6 28.Tfd3 Txa4 29.Lg2 Ta2 30.T1d2 Txd2 31.Txd2 Tc8 32.Le4 a5 33.Lc2 g5 34.hxg6 Sxg6 35.Kg2 Kg7 36.La4 Se7 37.c4 Tb8 38.Ta2 Lb4 39.Kf3 Td8 40.Le3 Td3 41.Ke2 Tc3 42.c5 Sd5 43.Tc2 Txc2+ 44.Lxc2 a4 45.Kd3 a3 46.Lb3 Kg6 47.Ld4 Kg5 48.Kc4 Le1 49.Kd3 Kg4 50.Ld1+ Kg5 51.Lb3 Kf5 52.Kc4 Ke4 53.Ld1 a2 54.f3+ Kf5 55.Lc2+ Kg5 56.Lb3 Lxg3 57.Lxa2 h5 0-1"
+
+# Partie 47 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-12/eJghIBZe/KG8VAFPr)
+[[aufgabe]]
+nr = 47
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Vidit Gujrathi"
+turnier = "Kandidatenturnier Toronto 2024, 12. Runde, 18. April 2024 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.0-0 Sf6 5.d3 d6 6.c3 a6 7.a4 La7 8.Sbd2 0-0 9.h3 Se7 10.Te1 Sg6 11.a5 c6 12.Lb3 Te8 13.d4 d5 14.dxe5 Sxe5 15.Sxe5 Txe5 16.exd5 Txe1+ 17.Dxe1 Sxd5 18.Lc2 Le6 19.Sf3 Dd7 20.c4 Se7 21.Le3 Lxe3 22.Dxe3 Td8 23.Dc5 h6 24.b3 Dc7 25.Te1 Kf8 26.Te3 Ke8 27.Dh5 Kf8 28.Dc5 Ke8 29.g4 Df4 30.Kg2 Td7 31.Te4 Dd6 32.De3 c5 33.Te5 Sc6 34.Td5 Dc7 35.Txc5 Te7 36.Dc3 Dd6 37.Th5 f6 38.Lg6+ Kd8 39.De3 Kc8 40.Db6 Kb8 41.Tc5 Ld7 42.b4 Df4 43.Lf5 Lxf5 44.Txf5 Dc7 45.Dc5 Te4 46.Dd5 Te2 47.b5 Sxa5 48.Sd4 Tb2 49.bxa6 Sc6 50.Dg8+ Sd8 51.Td5 Ka7 52.Txd8 1-0"
+
+# Partie 48 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-12/eJghIBZe/byTD3PSA)
+[[aufgabe]]
+nr = 48
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Toronto 2024, 12. Runde, 18. April 2024 · ECO C01"
+loesung = "1.e4 e6 2.d4 d5 3.exd5 exd5 4.Sf3 Sc6 5.Sc3 Sge7 6.a3 Lf5 7.Le3 Dd7 8.Le2 Sg6 9.h4 h5 10.Sd2 Lg4 11.Sb3 Le7 12.g3 Lxe2 13.Dxe2 0-0-0 14.0-0-0 Df5 15.Sa4 Sf8 16.Td3 Dg4 17.Dd2 b6 18.Sc3 Se6 19.De2 Dxe2 20.Sxe2 Ld6 21.Ld2 a5 22.a4 Se7 23.Tf3 f6 24.Lf4 Sf5 25.c3 Lxf4+ 26.Sxf4 Sxf4 27.Txf4 Sd6 28.Sd2 Tde8 29.Kd1 Te6 30.Te1 Kd7 31.Tf3 Txe1+ 32.Kxe1 Te8+ 33.Kd1 Kc6 34.Tf4 b5 35.axb5+ Kxb5 36.g4 hxg4 37.Txg4 Te7 38.b3 a4 39.bxa4+ Kxa4 40.Kc2 Sf5 41.Tf4 Sd6 42.Tg4 f5 43.Tg2 f4 44.Kd3 Se4 45.Sxe4 dxe4+ 46.Kc2 c5 47.dxc5 Kb5 48.Tg4 e3 49.fxe3 fxe3 50.Kd1 e2+ 51.Ke1 Kxc5 52.Tg2 Te4 53.h5 Te5 54.Txg7 Txh5 55.Kxe2 ½-½"
+
+# Partie 49 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-13/Dc0DQMaQ/oblbJJh8)
+[[aufgabe]]
+nr = 49
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Hikaru Nakamura"
+turnier = "Kandidatenturnier Toronto 2024, 13. Runde, 20. April 2024 · ECO C70"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Lc5 5.0-0 Sge7 6.c3 Sg6 7.d4 La7 8.Lg5 f6 9.Le3 0-0 10.Sbd2 Kh8 11.Te1 exd4 12.Sxd4 Sxd4 13.Lxd4 Lxd4 14.cxd4 d5 15.exd5 Dxd5 16.Se4 Dd8 17.Lc2 f5 18.Sc5 b6 19.Sd3 Lb7 20.Se5 Dg5 21.d5 Tad8 22.Lb3 c5 23.Sf3 Dh5 24.Se5 Dg5 25.Sf3 Dh5 26.Se5 Dg5 27.Sf3 ½-½"
+
+# Partie 50 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-13/Dc0DQMaQ/jfTiqtRa)
+[[aufgabe]]
+nr = 50
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "R. Praggnanandhaa – Fabiano Caruana"
+turnier = "Kandidatenturnier Toronto 2024, 13. Runde, 20. April 2024 · ECO B30"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.Lb5 Sf6 4.Lxc6 dxc6 5.d3 Dc7 6.Sbd2 e5 7.a4 Le6 8.b3 Le7 9.Sc4 Sd7 10.Sg5 Lxc4 11.bxc4 Sf8 12.Dg4 h5 13.Df5 Ld6 14.0-0 De7 15.Dh3 f6 16.Sf3 g5 17.Sd2 Se6 18.Te1 g4 19.De3 0-0-0 20.De2 Tdg8 21.Sf1 h4 22.Se3 Sd4 23.Dd1 h3 24.g3 Sf3+ 25.Kh1 Sxe1 26.Dxe1 Dd7 27.Tb1 Lf8 28.La3 Kb8 29.De2 Ka8 30.Kg1 Th7 31.Dd1 Thg7 32.Kf1 Dd8 33.De1 Tg5 34.Tb3 Th5 35.Tb1 Ld6 36.Lb2 Lc7 37.Lc3 Dd7 38.Dd1 Ld6 39.De2 Lf8 40.f3 gxf3 41.Dxf3 Th7 42.Sf5 De8 43.Ld2 Dh5 44.Dxh5 Txh5 45.Ke2 b6 46.Kf3 Th7 47.g4 Le7 48.Kg3 Ld8 49.Le3 a5 50.Tb3 Ka7 51.Tb1 Ka6 52.Tb2 Lc7 53.Tb1 Tb8 54.Tf1 b5 55.cxb5+ cxb5 56.Lxc5 bxa4 57.Se3 Ld8 58.La3 Tc8 59.Sc4 Tc6 60.Ta1 Lb6 61.Lc1 Ld4 62.Txa4 Lc3 63.Ta3 Lb4 64.Ta2 Le1+ 65.Kf3 Tb7 66.Lb2 Tb5 67.c3 Tc7 68.La1 Td7 69.d4 Tc7 70.Se3 exd4 71.cxd4 Tb3 72.Kf4 Tc1 73.e5 fxe5+ 74.dxe5 Txa1 75.Txa1 Ld2 76.e6 Lxe3+ 77.Kf5 Lc5 78.Tc1 Kb6 79.g5 Le7 80.Kg6 a4 81.Tc8 Te3 82.Te8 a3 83.Ta8 Kb7 84.Ta5 Txe6+ 85.Kf7 Ta6 86.Txa6 Kxa6 87.g6 a2 88.g7 a1=D 89.g8=D Da2+ 0-1"
+
+# Partie 51 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-13/Dc0DQMaQ/nRGbe0nL)
+[[aufgabe]]
+nr = 51
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vidit Gujrathi – Nijat Abasov"
+turnier = "Kandidatenturnier Toronto 2024, 13. Runde, 20. April 2024 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Le7 8.Sbd2 Sxd2 9.Lxd2 Lg4 10.c3 0-0 11.h3 Lh5 12.g3 Dd7 13.Kg2 Lg6 14.Lxg6 fxg6 15.Lf4 h6 16.Dd3 g5 17.Le5 Tf7 18.Tae1 Taf8 19.Te3 a6 20.De2 Tf5 21.b4 T5f7 22.a4 Sa7 23.g4 Sc8 24.a5 Ld6 25.Te1 Dd8 26.Tf1 Se7 27.Dd3 Dd7 28.Kg1 Sc6 29.Kg2 Se7 30.Kg1 Sc6 31.Kg2 Se7 ½-½"
+
+# Partie 52 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-13/Dc0DQMaQ/KBDR4r0v)
+[[aufgabe]]
+nr = 52
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Alireza Firouzja"
+turnier = "Kandidatenturnier Toronto 2024, 13. Runde, 20. April 2024 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.0-0 Sd4 6.Sxd4 Lxd4 7.Sd2 c6 8.Lc4 d6 9.c3 Lb6 10.Lb3 a5 11.Sc4 La7 12.Se3 0-0 13.Df3 d5 14.Lc2 g6 15.Te1 Le6 16.exd5 cxd5 17.h3 Te8 18.La4 e4 19.dxe4 dxe4 20.De2 Te7 21.Sf1 Dc7 22.Lb3 a4 23.Lxe6 Txe6 24.Le3 a3 25.c4 Sh5 26.g3 Lc5 27.b3 f5 28.Lxc5 Dxc5 29.Tad1 Tf8 30.Td5 De7 31.f4 Sf6 32.Td2 g5 33.Se3 gxf4 34.gxf4 Df7 35.Kh2 Sh5 36.Df2 Tg6 37.Td5 Sg7 38.Ted1 Th6 39.Tg1 Tg6 40.Tgd1 Th6 41.Tg1 Tg6 42.Dh4 Txg1 43.Kxg1 Kh8 44.Kf2 Tg8 45.Dg5 Dg6 46.Dxg6 hxg6 47.Td6 Te8 48.Txg6 Se6 49.Sd5 Sd4 50.Tb6 Sc2 51.Txb7 Te6 52.Te7 Th6 53.c5 Sd4 54.Kg2 Tg6+ 55.Kf2 Th6 56.b4 Txh3 57.Kg2 Th6 58.Tb7 Kg8 59.b5 Kf8 60.b6 Tg6+ 61.Kf2 Th6 62.Tc7 Th2+ 63.Kg3 1-0"
+
+# Partie 53 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-14/S4zisI6M/JPsDSKMA)
+[[aufgabe]]
+nr = 53
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Gukesh D"
+turnier = "Kandidatenturnier Toronto 2024, 14. Runde, 21. April 2024 · ECO D26"
+loesung = "1.d4 d5 2.c4 dxc4 3.Sf3 Sf6 4.e3 e6 5.Lxc4 Le7 6.Sc3 c5 7.a3 0-0 8.0-0 a6 9.De2 b5 10.La2 cxd4 11.exd4 b4 12.Se4 bxa3 13.bxa3 Lb7 14.Sc3 Sd5 15.Ld2 Sxc3 16.Lxc3 Sd7 17.Lb1 Tc8 18.Ld2 Sf6 19.Ld3 Lxf3 20.Dxf3 Dxd4 21.Tfd1 Da4 22.Db7 Lc5 23.Le1 a5 24.Db5 Dxb5 25.Lxb5 Lb6 26.Tac1 Sd5 27.Kf1 Tfd8 28.a4 Kf8 29.g3 Ke7 30.Ke2 f5 31.Tc4 Txc4 32.Lxc4 Sb4 33.Tb1 Lc5 34.Tc1 Sc6 35.Lc3 g5 36.Lb5 La3 37.Tc2 Sd4+ 38.Lxd4 Txd4 39.Tc7+ Kf6 40.Txh7 Lb4 41.Ld3 e5 42.f3 e4 43.fxe4 fxe4 44.Lb5 Le7 45.h4 gxh4 46.gxh4 Tb4 47.Th5 Kg7 48.Ld7 Td4 49.Le8 Ld8 50.Tf5 Lxh4 51.Txa5 Kf6 52.Ta8 Lg5 53.Lh5 Td2+ 54.Kf1 Ta2 55.a5 Ta1+ 56.Kg2 Ta2+ 57.Kf1 Ta1+ 58.Ke2 Ta2+ 59.Kd1 Td2+ 60.Ke1 Td5 61.Ke2 Ld2 62.a6 Txh5 63.a7 Ta5 64.Tf8+ Ke5 65.a8=D Txa8 66.Txa8 e3 67.Ta4 Kd5 68.Kd3 Kc5 69.Te4 Kd5 70.Txe3 Lxe3 71.Kxe3 ½-½"
+
+# Partie 54 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-14/S4zisI6M/tUUzliv2)
+[[aufgabe]]
+nr = 54
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Vidit Gujrathi"
+turnier = "Kandidatenturnier Toronto 2024, 14. Runde, 21. April 2024 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Sd6 6.dxe5 Sxb5 7.a4 Sbd4 8.Sxd4 d5 9.exd6 Sxd4 10.Dxd4 Dxd6 11.De4+ De6 12.Dd4 Dd6 13.De4+ De6 14.Dd4 Dd6 ½-½"
+
+# Partie 55 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-14/S4zisI6M/w3YijTju)
+[[aufgabe]]
+nr = 55
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Nijat Abasov – R. Praggnanandhaa"
+turnier = "Kandidatenturnier Toronto 2024, 14. Runde, 21. April 2024 · ECO E68"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.g3 0-0 5.Lg2 d6 6.Sf3 Sbd7 7.0-0 e5 8.e4 Te8 9.Te1 exd4 10.Sxd4 c6 11.h3 Db6 12.Sb3 Se5 13.Le3 c5 14.Lf1 Le6 15.Sd5 Lxd5 16.exd5 Se4 17.Kg2 a5 18.Sd2 Sxd2 19.Dxd2 Sd7 20.Tab1 a4 21.Dc2 Da6 22.Ld2 Ld4 23.Lc3 Lxc3 24.bxc3 b6 25.a3 Kg7 26.Ld3 Dc8 27.f4 Dc7 28.Dd2 Sf6 29.Lc2 Txe1 30.Txe1 Dd7 31.Tb1 Tb8 32.Dd1 De7 33.De1 Dxe1 34.Txe1 b5 35.cxb5 Txb5 36.Lxa4 Ta5 37.Lc6 Txa3 38.Te3 Ta2+ 39.Kf3 Th2 40.Te7 Kf8 41.Ta7 Tc2 42.Ta3 h6 43.La4 Tc1 44.Lc6 Kg7 45.Tb3 c4 46.Ta3 Td1 47.g4 Td3+ 48.Kg2 Sxd5 49.Lxd5 Txd5 50.h4 Td2+ 51.Kf3 Td3+ 52.Ke4 Th3 53.Kd4 Kf6 0-1"
+
+# Partie 56 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-14/S4zisI6M/eSEMsY2p)
+[[aufgabe]]
+nr = 56
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Toronto 2024, 14. Runde, 21. April 2024 · ECO D35"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.cxd5 exd5 5.Lg5 Lb4 6.e3 h6 7.Lh4 g5 8.Lg3 Se4 9.Dc2 h5 10.f3 Sxg3 11.hxg3 Le6 12.Ld3 c6 13.0-0-0 Sd7 14.f4 Lg4 15.Sf3 De7 16.e4 Lxc3 17.Dxc3 Lxf3 18.gxf3 dxe4 19.Lxe4 gxf4 20.g4 0-0-0 21.d5 h4 22.dxc6 Sc5 23.Lf5+ Kb8 24.Kb1 b6 25.Td7 Txd7 26.cxd7 Td8 27.Dd4 Sxd7 28.Td1 Dc5 29.Dxf4+ Dc7 30.Dd2 h3 31.Le4 a5 32.Dd5 Ka7 33.Dxf7 h2 34.Dh7 Kb8 35.a3 De5 36.Dh6 Dc7 37.g5 Tg8 38.Th1 Sc5 39.Lh7 Txg5 40.Dxg5 Dxh7+ 41.Ka1 Dc2 42.Dg8+ Ka7 43.Ka2 a4 44.f4 Sb3 45.Dg7+ Ka6 46.Dc3 Dg2 47.Dc4+ Kb7 48.Te1 Sc5 49.Df1 Dd5+ 50.Kb1 Df5+ 51.Ka1 Dc2 52.f5 Sd3 53.Tb1 Sc5 54.f6 Sb3+ 55.Ka2 Sd2 56.Dh1+ Ka7 57.Tc1 Db3+ 58.Ka1 De6 59.Tc7+ Ka6 60.f7 Sb3+ 61.Kb1 Df5+ 62.Ka2 Sc5 63.Da8+ Kb5 64.Dc6+ Ka6 65.Da8+ Kb5 66.Dc6+ Ka6 67.Te7 Df1 68.Da8+ Kb5 69.De8+ Ka6 70.Da8+ Kb5 71.De8+ Ka6 72.Te4 Sxe4 73.Dxa4+ Kb7 74.Dxe4+ Ka7 75.Da4+ Kb7 76.Dd7+ Ka6 77.Dc8+ Ka7 78.f8=D Dxf8 79.Dxf8 h1=D 80.a4 Dd5+ 81.Ka3 Dd3+ 82.b3 Dd4 83.Df7+ Kb8 84.De8+ Ka7 85.De7+ Kb8 86.De1 Dd6+ 87.Db4 Df6 88.Dd2 De7+ 89.b4 De6 90.Dd3 Ka7 91.Dc3 Kb8 92.Db3 Df6 93.De3 Dd6 94.Kb3 Dd5+ 95.Kb2 Dd6 96.De8+ Ka7 97.Df7+ Kb8 98.Kc3 De5+ 99.Kd3 Dd6+ 100.Kc4 Dc6+ 101.Kb3 Dd6 102.Df3 Dd4 103.De2 Dd5+ 104.Ka3 Dd6 105.Db5 Dd4 106.Kb3 Ka7 107.De2 Dd5+ 108.Ka3 Dd4 109.Kb3 ½-½"
