@@ -132,7 +132,6 @@ Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorg
 - Offen (KI-Partien): welches Modell am 18.11. Schwarz gegen Sven spielte; die fünfte Fable-Partie fehlt auf der Seite.
 - Offen (Mad Men): Instanz (Chatname) der Gemini-3-Analysen (Staffel 1 und 2). Weiter mit GPT und Grok.
 - Offen (Schach-Buch): Subagent für 1–113.
-- Offen (Schach › Partien): WM 2026 Partie 13 kam allein von Lichess – gegen Wikipedia prüfen, sobald die Züge dort stehen (Skript `input-arc\2026-12-10\schach\wm-2026\vergleich-2026.pl`).
 - Offen: Chatname der Fable-5.2-Instanz (Chess960-Partie, Feld `instanz` fehlt).
 - Offen: Prompt zum Hopper-Oktopus (bei Sven nachfragen, falls vorhanden).
 - Offen (Spiele): Prompt/Entstehung der Fable-5-Apps?

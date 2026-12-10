@@ -9,6 +9,6 @@ jahr = 2026
 
 {{< wm-tabelle daten="wm-2026" >}}
 
-Züge und Eröffnungscodes aus der englischen Wikipedia, verglichen mit der Lichess-Übertragung: Partien 1 bis 12 gleich. Partie 13 vom 10. Dezember stammt bisher allein von Lichess – Wikipedia hatte am Abend des Schlusstags nur das Ergebnis, noch keine Züge.
+Züge und Eröffnungscodes aus der englischen Wikipedia, verglichen mit der Lichess-Übertragung: alle 13 Partien gleich, Partie 13 zusätzlich mit einer ChessBase-PGN.
 
 {{< schachaufgaben daten="wm-2026" kapitel="1" nachspielen="alle" partien="ja" >}}

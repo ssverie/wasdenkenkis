@@ -5,9 +5,11 @@
 # (Sven, 2026-12-10 abends: „vor ein paar minuten ist gukesch sindarov fertig gegangen“).
 # Züge, Ergebnisse, ECO, Datum: englische Wikipedia „World Chess Championship 2026“ (action=raw, abgerufen 10.12.2026, Spielplan
 # für das Datum – die Lichess-PGN trägt bei allen Partien den 11.11.); verglichen mit der Lichess-Übertragung
-# (lichess.org/api/broadcast/qfkdt8mn.pgn, abgerufen 10.12.2026): Partien 1–12 Zug für Zug gleich. **Partie 13 allein aus Lichess** –
-# Wikipedia hatte am Abend des Schlusstags Ergebnis und Farben, aber noch keine Züge (später gegenprüfen).
-# ECO von Wikipedia (Lichess ordnet Partie 5 und 11 als A05 ein, Wikipedia als A07).
+# (lichess.org/api/broadcast/qfkdt8mn.pgn, abgerufen 10.12.2026): alle 13 Partien Zug für Zug gleich. Partie 13 kam zuerst allein
+# von Lichess (Wikipedia hatte am Abend des Schlusstags nur das Ergebnis); um 21 Uhr nachgeprüft gegen Wikipedia und gegen Svens
+# ChessBase-PGN (PlyCount 137): alle drei gleich.
+# ECO von Wikipedia (Lichess ordnet Partie 5 und 11 als A05 ein, Wikipedia als A07); nur Partie 13 B22 wie Lichess – Wikipedia
+# schreibt dort „Sicilian Defence, Alapin Variation“ mit C42 (das wäre Russisch), offensichtlich vertippt.
 # Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-2026.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-2026.toml (beide 0).
 
 [[kapitel]]
@@ -123,7 +125,7 @@ partie = "Gukesh D – Javokhir Sindarov"
 turnier = "WM-Kampf Cologny 2026, Partie 12, 8.12.2026 · ECO C42"
 loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.Sc3 Sxc3 6.dxc3 Sc6 7.Le3 Lf5 8.Dd5 Dd7 9.0-0-0 Le7 10.h4 a6 11.Kb1 h6 12.Te1 Le6 13.Dd2 0-0-0 14.Sd4 Sxd4 15.Lxd4 Thg8 16.c4 h5 17.b3 g6 18.f3 Tde8 19.Df2 Kb8 20.Le2 Dd8 21.g4 Lf6 22.Ld3 Ld7 23.Teg1 Lc6 24.Th3 De7 25.Kc1 De6 26.Kd2 Le5 27.c3 Lf4+ 28.Kc2 Te7 29.Thh1 Tge8 30.gxh5 gxh5 31.Tg7 Ld7 32.Dg2 c5 33.Lf2 De2+ 0-1"
 
-# Partie 13 – Züge allein aus der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k/KZhwFyVX) – bei Wikipedia am 10.12.2026 noch ohne Züge; Ergebnis und Farben laut Wikipedia gleich
+# Partie 13 – Züge aus der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k/KZhwFyVX), nachgeprüft gegen en-Wikipedia und Svens ChessBase-PGN: gleich
 [[aufgabe]]
 nr = 13
 kapitel = 1
