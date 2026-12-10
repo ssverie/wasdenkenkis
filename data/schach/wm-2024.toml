@@ -1,0 +1,139 @@
+# Weltmeisterschaftskampf 2024 in Singapur: Gukesh D – Ding Liren, 25.11.–12.12.2024, 14 Partien, Gukesh gewinnt 7½ : 6½.
+# Angezeigt auf /schach/partien/wm/2024-gukesh-ding/ per {{< schachaufgaben daten="wm-2024" kapitel="1" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-10: „schach/Partien/WM … das letzte Match … Gukesch … alle Partien … zum Nachspielen“; später alle WM-Partien).
+# Züge, Ergebnisse, ECO: englische Wikipedia „World Chess Championship 2024“ (action=raw, abgerufen 10.12.2026); Datum, Farben
+# und Züge verglichen mit der Lichess-Übertragung (lichess.org/api/broadcast/n3yHJI5Y.pgn, abgerufen 10.12.2026): alle Züge gleich,
+# nur Partie 13 endet bei Lichess nach 68…Tc3+ – 69.Kf4 hat das elektronische Brett nicht erfasst, erst damit steht die Stellung
+# zum dritten Mal auf dem Brett. ECO-Codes von Wikipedia (Lichess ordnet Partie 3 und 6 nach den ersten Zügen anders ein: D02, A45).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-2024.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-2024.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Gukesh – Ding Liren, Singapur 2024"
+slug = "2024-gukesh-ding"
+
+# Partie 1 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-1/G2R2lPcA/TAq3z9DR): gleich
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Ding Liren"
+turnier = "WM-Kampf Singapur 2024, Partie 1, 25.11.2024 · ECO C11"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.e5 Sfd7 5.f4 c5 6.Sce2 Sc6 7.c3 a5 8.Sf3 a4 9.Le3 Le7 10.g4 Da5 11.Lg2 a3 12.b3 cxd4 13.b4 Dc7 14.Sexd4 Sb6 15.0-0 Sc4 16.Lf2 Ld7 17.De2 Sxd4 18.Sxd4 Sb2 19.De3 Tc8 20.Tac1 Dc4 21.f5 Dd3 22.De1 Lg5 23.Tc2 Tc4 24.h4 Lf4 25.Db1 Txc3 26.Txc3 Dxc3 27.fxe6 fxe6 28.Se2 Dxe5 29.Sxf4 Dxf4 30.Dc2 Dc4 31.Dd2 0-0 32.Ld4 Sd3 33.De3 Txf1+ 34.Lxf1 e5 35.Lxe5 Dxg4+ 36.Lg2 Lf5 37.Lg3 Le4 38.Kh2 h6 39.Lh3 Dd1 40.Ld6 Dc2+ 41.Kg3 Dxa2 42.Le6+ Kh8 0-1"
+
+# Partie 2 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-2/YL0LEwAL/AljZUNDm): gleich
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Gukesh D"
+turnier = "WM-Kampf Singapur 2024, Partie 2, 26.11.2024 · ECO C50"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.d3 Sf6 5.Sc3 a6 6.a4 d6 7.0-0 h6 8.Le3 Le6 9.a5 Lxc4 10.dxc4 0-0 11.Lxc5 dxc5 12.b3 Dxd1 13.Tfxd1 Tad8 14.Tdc1 Sd4 15.Se1 Td6 16.Kf1 g6 17.Td1 Tfd8 18.f3 Kg7 19.Kf2 h5 20.Se2 Sc6 21.Sc3 Sd4 22.Se2 Sc6 23.Sc3 Sd4 ½-½"
+
+# Partie 3 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-3/RYXkK9po/tEJhDrmj): gleich
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Ding Liren"
+turnier = "WM-Kampf Singapur 2024, Partie 3, 27.11.2024 · ECO D35"
+loesung = "1.d4 Sf6 2.Sf3 d5 3.c4 e6 4.cxd5 exd5 5.Sc3 c6 6.Dc2 g6 7.h3 Lf5 8.Db3 Db6 9.g4 Dxb3 10.axb3 Lc2 11.Lf4 h5 12.Tg1 hxg4 13.hxg4 Sbd7 14.Sd2 Tg8 15.g5 Sh5 16.Lh2 Th8 17.f3 Sg7 18.Lg3 Th5 19.e4 dxe4 20.fxe4 Se6 21.Tc1 Sxd4 22.Lf2 Lg7 23.Se2 Sxb3 24.Txc2 Sxd2 25.Kxd2 Se5 26.Sd4 Td8 27.Ke2 Th2 28.Lg2 a6 29.b3 Td7 30.Tcc1 Ke7 31.Tcd1 Ke8 32.Lg3 Th5 33.Sf3 Sxf3 34.Kxf3 Ld4 35.Th1 Txg5 36.Lh3 f5 37.Lf4 Th5 1-0"
+
+# Partie 4 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-4/9DU8PRwg/5iq4Ivrk): gleich
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Gukesh D"
+turnier = "WM-Kampf Singapur 2024, Partie 4, 29.11.2024 · ECO A06"
+loesung = "1.Sf3 d5 2.e3 Sf6 3.b3 Lf5 4.Le2 h6 5.La3 Sbd7 6.0-0 e6 7.Lxf8 Sxf8 8.c4 S8d7 9.Sc3 0-0 10.cxd5 exd5 11.b4 c6 12.Sd4 Lh7 13.Db3 Se5 14.a4 Tc8 15.a5 b6 16.Sf3 Sxf3+ 17.Lxf3 d4 18.Se2 dxe3 19.dxe3 Le4 20.Tfd1 De7 21.Lxe4 Sxe4 22.axb6 axb6 23.Sc3 Tfd8 24.Sxe4 Dxe4 25.h3 c5 26.Txd8+ Txd8 27.bxc5 bxc5 28.Tc1 De5 29.Dc2 Td5 30.g3 f5 31.Kg2 Kh7 32.Dc4 Dd6 33.e4 Te5 34.exf5 Txf5 35.De4 Dd5 36.Dxd5 Txd5 37.Kf3 Kg6 38.Ke4 Td4+ 39.Ke3 Td5 40.Ke4 Td4+ 41.Ke3 Td5 42.Ke4 Td4+ ½-½"
+
+# Partie 5 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-5/57VhOk8z/g5jsHWxW): gleich
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Ding Liren"
+turnier = "WM-Kampf Singapur 2024, Partie 5, 30.11.2024 · ECO C01"
+loesung = "1.e4 e6 2.d4 d5 3.exd5 exd5 4.Sf3 Sf6 5.Ld3 c5 6.c3 c4 7.Lc2 Ld6 8.De2+ De7 9.Dxe7+ Kxe7 10.0-0 Te8 11.Te1+ Kf8 12.Txe8+ Kxe8 13.Lg5 Sbd7 14.Sbd2 h6 15.Lh4 Sh5 16.Te1+ Kf8 17.g4 Sf4 18.Lg3 Sb6 19.g5 hxg5 20.Sxg5 Ld7 21.Sgf3 Te8 22.Se5 Lxe5 23.dxe5 Sd3 24.Lxd3 cxd3 25.f3 Sc4 26.Sxc4 dxc4 27.Te4 Lc6 28.Td4 Lxf3 29.Kf2 Lc6 30.Txc4 Td8 31.Td4 Txd4 32.cxd4 Ld5 33.b3 Ke7 34.Ke3 Ke6 35.Kxd3 g6 36.Kc3 a6 37.Kd3 Kf5 38.Ke3 Ke6 39.Kd3 Kf5 40.Ke3 Ke6 ½-½"
+
+# Partie 6 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-6/I2LcDwAT/aONfLzUf): gleich
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Gukesh D"
+turnier = "WM-Kampf Singapur 2024, Partie 6, 1.12.2024 · ECO D02"
+loesung = "1.d4 Sf6 2.Lf4 d5 3.e3 e6 4.Sf3 c5 5.c3 Ld6 6.Lb5+ Sc6 7.Lxc6+ bxc6 8.Lxd6 Dxd6 9.Da4 0-0 10.Da3 Se4 11.Sfd2 e5 12.Sxe4 dxe4 13.Dxc5 Dg6 14.Sd2 Dxg2 15.0-0-0 Dxf2 16.dxe5 Tb8 17.Sc4 Le6 18.Td2 Df3 19.Te1 Lxc4 20.Dxc4 Df5 21.Dxc6 Dxe5 22.Dd5 De7 23.Dd6 Dg5 24.Dd5 De7 25.Dd6 Dg5 26.Dd5 Dh4 27.Ted1 g6 28.De5 Tbe8 29.Dg3 Dh5 30.Df4 Da5 31.a3 Db5 32.Td4 De2 33.T1d2 Df3 34.Kc2 Dxf4 35.exf4 f5 36.h4 e3 37.Te2 Te7 38.Kd3 Tfe8 39.h5 gxh5 40.Td5 h4 41.Txf5 Td7+ 42.Kc2 Kg7 43.Tg2+ Kh8 44.Te2 Kg7 45.Tg2+ Kh8 46.Te2 Kg7 ½-½"
+
+# Partie 7 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-7/Nax0ffrf/NLdsNZ8e): gleich
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Ding Liren"
+turnier = "WM-Kampf Singapur 2024, Partie 7, 3.12.2024 · ECO D78"
+loesung = "1.Sf3 d5 2.g3 g6 3.d4 Lg7 4.c4 c6 5.Lg2 Sf6 6.0-0 0-0 7.Te1 dxc4 8.e4 Lg4 9.Sbd2 c5 10.d5 e6 11.h3 Lxf3 12.Lxf3 exd5 13.exd5 Sbd7 14.Sxc4 b5 15.Sa3 Db6 16.Lf4 Tfe8 17.Dd2 Tad8 18.Sc2 Sf8 19.b4 c4 20.Le3 Da6 21.Ld4 Txe1+ 22.Txe1 Dxa2 23.Ta1 Db3 24.Ta3 Db1+ 25.Kg2 Td7 26.Ta5 Db3 27.Ta3 Db1 28.Ta5 Db3 29.Txb5 Dd3 30.Df4 Dxc2 31.Lxf6 Df5 32.Dxf5 gxf5 33.Lxg7 Kxg7 34.Tc5 Sg6 35.Txc4 Se5 36.Td4 Sc6 37.Tf4 Se7 38.b5 Kf6 39.Td4 h6 40.Kf1 Ke5 41.Th4 Sxd5 42.Txh6 Sc3 43.Tc6 Se4 44.Ke1 f6 45.h4 Td3 46.Ld1 f4 47.gxf4+ Kxf4 48.Lc2 Td5 49.Tc4 f5 50.Tb4 Kf3 51.Ld1+ Kg2 52.Tb3 Te5 53.f4 Te7 54.Te3 Th7 55.h5 Sf6 56.Te5 Sxh5 57.Txf5 Sg3 58.Tf8 Tb7 59.La4 Kf3 60.f5 Kf4 61.f6 Se4 62.Lc2 Sd6 63.Td8 Ke5 64.Lb3 Sf7 65.Td5+ Kxf6 66.Kd2 Tb6 67.Lc4 Td6 68.Kc3 Txd5 69.Lxd5 Sd6 70.Kb4 Sxb5 71.Kxb5 a6+ 72.Kxa6 ½-½"
+
+# Partie 8 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-8/EkzWKHiy/P2EfcTI7): gleich
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Gukesh D"
+turnier = "WM-Kampf Singapur 2024, Partie 8, 4.12.2024 · ECO A21"
+loesung = "1.c4 e5 2.Sc3 Lb4 3.Sd5 Le7 4.Sf3 d6 5.g3 c6 6.Sxe7 Sxe7 7.Lg2 f6 8.0-0 Le6 9.b3 d5 10.La3 0-0 11.Tc1 a5 12.Se1 Te8 13.f4 exf4 14.Txf4 dxc4 15.bxc4 Sg6 16.Te4 Sa6 17.Sc2 Dc7 18.Sd4 Lf7 19.d3 Se5 20.Sf3 Sd7 21.Txe8+ Txe8 22.Tb1 b5 23.cxb5 Db6+ 24.Kf1 cxb5 25.Lb2 Lxa2 26.Ld4 Sac5 27.Tc1 Lb3 28.De1 Le6 29.Df2 Tc8 30.Le3 Tc7 31.Sd4 Lf7 32.Sc6 Txc6 33.Lxc6 Dxc6 34.Lxc5 h6 35.Ke1 b4 36.Dd4 Se5 37.Kd2 Dg2 38.Df2 Dd5 39.Dd4 Dg2 40.Df2 Dd5 41.Dd4 Da2+ 42.Tc2 De6 43.Dd8+ Kh7 44.Dxa5 b3 45.Tc1 Dd5 46.Db4 Dg2 47.De4+ Dxe4 48.dxe4 b2 49.Tb1 La2 50.Txb2 Sc4+ 51.Kc3 Sxb2 ½-½"
+
+# Partie 9 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-9/HMJKeeue/mp31I4cA): gleich
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Ding Liren"
+turnier = "WM-Kampf Singapur 2024, Partie 9, 5.12.2024 · ECO E11"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 Lb4+ 4.Ld2 Le7 5.Lg2 d5 6.Sf3 0-0 7.0-0 c6 8.Dc2 Sbd7 9.Td1 b6 10.Lc3 Lb7 11.Sbd2 Dc7 12.Tac1 Tfd8 13.b4 c5 14.bxc5 bxc5 15.Db2 Sb6 16.La5 dxc4 17.Sxc4 Lxf3 18.Lxb6 axb6 19.Lxf3 Ta6 20.Db5 Txa2 21.Sxb6 Da7 22.Db1 Tb8 23.dxc5 Ta6 24.Db5 Lxc5 25.Dxc5 Dxb6 26.Dxb6 Taxb6 27.Tc6 Txc6 28.Lxc6 g5 29.Kg2 Tb2 30.Kf1 Kg7 31.h3 h5 32.Ta1 Tc2 33.Lb5 Tc5 34.Ld3 Sd7 35.f4 gxf4 36.gxf4 Tc3 37.Kf2 Sc5 38.Ke3 Sxd3 39.exd3 Tc2 40.Kf3 Td2 41.Ta3 Kg6 42.Tb3 f6 43.Ta3 Kf5 44.Ta5+ e5 45.fxe5 Txd3+ 46.Ke2 Txh3 47.exf6+ Kxf6 48.Kf2 h4 49.Kg2 Tg3+ 50.Kh2 Kg6 51.Tb5 Tg5 52.Txg5+ Kxg5 53.Kh3 Kf6 54.Kxh4 ½-½"
+
+# Partie 10 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-10/X5h2mPby/2ctuuYPP): gleich
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Gukesh D"
+turnier = "WM-Kampf Singapur 2024, Partie 10, 7.12.2024 · ECO D02"
+loesung = "1.d4 Sf6 2.Sf3 d5 3.Lf4 e6 4.e3 c5 5.Le2 Ld6 6.dxc5 Lxc5 7.c4 0-0 8.0-0 Sc6 9.Sc3 dxc4 10.Lxc4 Sh5 11.Lg5 Le7 12.Se4 Sf6 13.Sxf6+ Lxf6 14.Dxd8 Txd8 15.Lxf6 gxf6 16.Tfd1 Ld7 17.Tac1 Le8 18.Txd8 Txd8 19.Kf1 Kg7 20.a3 f5 21.Ke1 Kf6 22.Le2 Se7 23.g3 Tc8 24.Txc8 Sxc8 25.Sd2 Sd6 26.Sc4 Sxc4 27.Lxc4 Lc6 28.f4 b6 29.Kd2 Ke7 30.Kc3 Kd6 31.b4 f6 32.Kd4 h6 33.Lb3 Lb7 34.Lc4 Lc6 35.Lb3 Lb7 36.Lc4 Lc6 ½-½"
+
+# Partie 11 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-11/z3yejSAa/HR3LzDhm): gleich
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Ding Liren"
+turnier = "WM-Kampf Singapur 2024, Partie 11, 8.12.2024 · ECO A09"
+loesung = "1.Sf3 d5 2.c4 d4 3.b4 c5 4.e3 Sf6 5.a3 Lg4 6.exd4 cxd4 7.h3 Lxf3 8.Dxf3 Dc7 9.d3 a5 10.b5 Sbd7 11.g3 Sc5 12.Lg2 Sfd7 13.0-0 Se5 14.Df4 Td8 15.Td1 g6 16.a4 h5 17.b6 Dd6 18.La3 Lh6 19.Lxc5 Dxc5 20.De4 Sc6 21.Sa3 Td7 22.Sc2 Dxb6 23.Tab1 Dc7 24.Tb5 0-0 25.Sa1 Tb8 26.Sb3 e6 27.Sc5 Te7 28.Tdb1 Dc8 29.Dxc6 1-0"
+
+# Partie 12 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-12/zVdckLtg/7uLmGDKW): gleich
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Gukesh D"
+turnier = "WM-Kampf Singapur 2024, Partie 12, 9.12.2024 · ECO A13"
+loesung = "1.c4 e6 2.g3 d5 3.Lg2 Sf6 4.Sf3 d4 5.0-0 Sc6 6.e3 Le7 7.d3 dxe3 8.Lxe3 e5 9.Sc3 0-0 10.Te1 h6 11.a3 a5 12.h3 Le6 13.Kh2 Tb8 14.Dc2 Te8 15.Sb5 Lf5 16.Tad1 Sd7 17.Dd2 Lg6 18.d4 e4 19.Sg1 Sb6 20.Dc3 Lf6 21.Dc2 a4 22.Se2 Lg5 23.Sf4 Lxf4 24.Lxf4 Tc8 25.Dc3 Sb8 26.d5 Dd7 27.d6 c5 28.Sc7 Tf8 29.Lxe4 Sc6 30.Lg2 Tcd8 31.Sd5 Sxd5 32.cxd5 Sb8 33.Dxc5 Tc8 34.Dd4 Sa6 35.Te7 Db5 36.d7 Tc4 37.De3 Tc2 38.Ld6 f6 39.Txg7+ 1-0"
+
+# Partie 13 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-13/UXqUOvNU/cRImlFZx): Wikipedia hat den Schlusszug 69.Kf4, Lichess nicht (Brett hat ihn nicht erfasst)
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Ding Liren"
+turnier = "WM-Kampf Singapur 2024, Partie 13, 11.12.2024 · ECO C11"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.e5 Sfd7 5.Sce2 c5 6.c3 Sc6 7.a3 Le7 8.Le3 Sb6 9.Sf4 cxd4 10.cxd4 Sc4 11.Lxc4 dxc4 12.Sge2 b5 13.0-0 0-0 14.Sc3 Tb8 15.Sh5 f5 16.exf6 Lxf6 17.Df3 De8 18.Sxf6+ Txf6 19.De2 Dg6 20.f3 Tf8 21.Tad1 Se7 22.Lf4 Tb6 23.Lc7 Tb7 24.Ld6 Te8 25.Lxe7 Texe7 26.De5 a6 27.d5 exd5 28.Dxd5+ De6 29.Dc5 Te8 30.Tde1 Df7 31.Se4 Tf8 32.Sd6 Tc7 33.De5 Df6 34.Dd5+ Kh8 35.Te5 Te7 36.Tfe1 Txe5 37.Txe5 h6 38.Dc5 Ld7 39.Se4 Df4 40.Te7 Lf5 41.Dd4 Tg8 42.h3 Dc1+ 43.Kf2 Lxe4 44.Txe4 c3 45.bxc3 Dxa3 46.Kg3 Db3 47.Te7 a5 48.Tb7 Dc4 49.De5 Dc6 50.Dxb5 Dxc3 51.Ta7 De1+ 52.Kh2 Db4 53.Dxb4 axb4 54.Tb7 Ta8 55.Txb4 Ta2 56.Kg3 Kh7 57.Tb5 Kg6 58.f4 Kf6 59.Kf3 Tc2 60.g3 Tc3+ 61.Kg4 Ta3 62.h4 Tc3 63.Tb6+ Kf7 64.f5 h5+ 65.Kf4 Tc4+ 66.Kf3 Tc3+ 67.Kf4 Tc4+ 68.Kf3 Tc3+ 69.Kf4 ½-½"
+
+# Partie 14 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-championship-2024/game-14/LtsCRK9D/YaARFAYu): gleich
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Gukesh D"
+turnier = "WM-Kampf Singapur 2024, Partie 14, 12.12.2024 · ECO A08"
+loesung = "1.Sf3 d5 2.g3 c5 3.Lg2 Sc6 4.d4 e6 5.0-0 cxd4 6.Sxd4 Sge7 7.c4 Sxd4 8.Dxd4 Sc6 9.Dd1 d4 10.e3 Lc5 11.exd4 Lxd4 12.Sc3 0-0 13.Sb5 Lb6 14.b3 a6 15.Sc3 Ld4 16.Lb2 e5 17.Dd2 Le6 18.Sd5 b5 19.cxb5 axb5 20.Sf4 exf4 21.Lxc6 Lxb2 22.Dxb2 Tb8 23.Tfd1 Db6 24.Lf3 fxg3 25.hxg3 b4 26.a4 bxa3 27.Txa3 g6 28.Dd4 Db5 29.b4 Dxb4 30.Dxb4 Txb4 31.Ta8 Txa8 32.Lxa8 g5 33.Ld5 Lf5 34.Tc1 Kg7 35.Tc7 Lg6 36.Tc4 Tb1+ 37.Kg2 Te1 38.Tb4 h5 39.Ta4 Te5 40.Lf3 Kh6 41.Kg1 Te6 42.Tc4 g4 43.Ld5 Td6 44.Lb7 Kg5 45.f3 f5 46.fxg4 hxg4 47.Tb4 Lf7 48.Kf2 Td2+ 49.Kg1 Kf6 50.Tb6+ Kg5 51.Tb4 Le6 52.Ta4 Tb2 53.La8 Kf6 54.Tf4 Ke5 55.Tf2 Txf2 56.Kxf2 Ld5 57.Lxd5 Kxd5 58.Ke3 Ke5 0-1"

@@ -292,11 +292,18 @@ enableRobotsTXT = true
     parent = "schach"
     weight = 5
   [[menus.main]]
+    # Partien seit 2026-12-10 (Sven: „schach/Partien/WM … das letzte Match … Gukesch … alle Partien … zum Nachspielen“)
+    name = "Partien"
+    identifier = "schach-partien"
+    pageRef = "/schach/partien"
+    parent = "schach"
+    weight = 6
+  [[menus.main]]
     # Schach-Buch seit 2026-11-04 unter Schach nach KI-Partien (Sven: „verschieb die Schachbücher, besser nach KI-Partien im Menü“), vorher unter Bücher
     name = "Schach-Buch"
     pageRef = "/schach-buch"
     parent = "schach"
-    weight = 6
+    weight = 7
   [[menus.main]]
     name = "Wissen"
     identifier = "wissen"
