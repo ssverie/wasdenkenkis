@@ -11,10 +11,13 @@
     {{- end }}
     <div>
       <a class="liste-titel" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{- /* ohne_datum = true im _index.md des Bereichs: kein Einbaudatum (WM-Kämpfe, Sven 2026-12-10: „10.12.2026 kann raus“) */}}
+      {{- if not .Parent.Params.ohne_datum }}
       <div class="meta">
         {{ .Date | time.Format ":date_long" }}{{ with .Params.ausgabe }} · Ausgabe {{ . }}{{ end }}{{ if .Params.archiv }} · ältere Fassung{{ end }}
         {{- with .Params.modell }} · {{ . }}{{ else }}{{ with .GetTerms "modelle" }} · {{ range $i, $t := . }}{{ if $i }}, {{ end }}{{ $t.LinkTitle }}{{ end }}{{ end }}{{ end }}
       </div>
+      {{- end }}
       {{- with .Description }}
       <p>{{ . }}</p>
       {{- end }}

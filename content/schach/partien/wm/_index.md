@@ -6,4 +6,5 @@ type = "partien"
 oben = "/schach/partien"
 einheit = ["Wettkampf", "Wettkämpfe"]
 sortieren_nach = "jahr"
+ohne_datum = true
 +++

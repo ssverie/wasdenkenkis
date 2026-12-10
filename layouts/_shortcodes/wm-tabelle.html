@@ -1,0 +1,62 @@
+{{- /* Ergebnistabelle eines WM-Kampfs aus data/schach/<daten>.toml: {{< wm-tabelle daten="wm-2024" >}}
+       (Sven, 2026-12-10: „wir machen zu jedem match die tabelle“ – Vorbild die Tabellen der Wikipedia).
+       Wird beim Bauen aus den Partien berechnet, nichts von Hand: Spieler aus `partie` („Weiß – Schwarz“) der ersten Partie,
+       Ergebnis aus dem Ende von `loesung`. Je Spieler eine Zeile, je Partie eine Spalte (Nummer springt zum Brett),
+       schwarzes Feld = Partie mit Schwarz. Kapitel 2 = Stichkampf: eigene Spalten, eigene Punktespalte; „Siege“ und
+       „Punkte“ zählen nur die klassischen Partien (Kapitel 1). Rechnung in halben Punkten. */ -}}
+{{- $d := index hugo.Data.schach (.Get "daten") }}
+{{- $partien := sort $d.aufgabe "nr" }}
+{{- $namen := split (index $partien 0).partie " – " }}
+{{- $a := index $namen 0 }}
+{{- $b := index $namen 1 }}
+{{- $zeilen := slice }}
+{{- $vorher := 1 }}
+{{- range $partien }}
+  {{- $weiss := index (split .partie " – ") 0 }}
+  {{- $erg := index (findRE `(1-0|0-1|½-½|1/2-1/2)$` .loesung 1) 0 }}
+  {{- $hw := cond (eq $erg "1-0") 2 (cond (eq $erg "0-1") 0 1) }}
+  {{- $ha := cond (eq $weiss $a) $hw (sub 2 $hw) }}
+  {{- $zeilen = $zeilen | append (dict "nr" .nr "kapitel" .kapitel "aweiss" (eq $weiss $a) "ha" $ha "erste_stich" (and (eq .kapitel 2) (eq $vorher 1))) }}
+  {{- $vorher = .kapitel }}
+{{- end }}
+{{- $n1 := len (where $zeilen "kapitel" 1) }}
+{{- $n2 := len (where $zeilen "kapitel" 2) }}
+<div class="wm-tabelle">
+<table>
+  <thead>
+    {{- if $n2 }}
+    <tr class="gruppen"><th></th><th colspan="{{ $n1 }}">Partien</th><th colspan="{{ $n2 }}" class="stich erste-stich">Stichkampf</th><th colspan="3"></th></tr>
+    {{- end }}
+    <tr>
+      <th></th>
+      {{- range $zeilen }}
+      <th class="nr{{ if eq .kapitel 2 }} stich{{ end }}{{ if .erste_stich }} erste-stich{{ end }}"><a href="#aufgabe-{{ .nr }}">{{ .nr }}</a></th>
+      {{- end }}
+      <th class="summe">Siege</th>
+      <th class="summe">Punkte</th>
+      {{- if $n2 }}<th class="summe">Stichkampf</th>{{ end }}
+    </tr>
+  </thead>
+  <tbody>
+    {{- range slice (dict "name" $a "ist_a" true) (dict "name" $b "ist_a" false) }}
+    {{- $ista := .ist_a }}
+    {{- $siege := 0 }}{{ $p := 0 }}{{ $ps := 0 }}
+    <tr>
+      <th scope="row">{{ .name }}</th>
+      {{- range $zeilen }}
+      {{- $h := cond $ista .ha (sub 2 .ha) }}
+      {{- if eq .kapitel 1 }}{{ $p = add $p $h }}{{ if eq $h 2 }}{{ $siege = add $siege 1 }}{{ end }}{{ else }}{{ $ps = add $ps $h }}{{ end }}
+      <td class="{{ if ne .aweiss $ista }}schwarz{{ else }}weiss{{ end }}{{ if eq .kapitel 2 }} stich{{ end }}{{ if .erste_stich }} erste-stich{{ end }}">{{ index (slice "0" "½" "1") $h }}</td>
+      {{- end }}
+      {{- $t := cond (ge $p 2) (string (div $p 2)) "" }}{{ if eq (mod $p 2) 1 }}{{ $t = printf "%s½" $t }}{{ end }}{{ if eq $t "" }}{{ $t = "0" }}{{ end }}
+      <td class="summe">{{ $siege }}</td>
+      <td class="summe"><strong>{{ $t }}</strong></td>
+      {{- if $n2 }}
+      {{- $ts := cond (ge $ps 2) (string (div $ps 2)) "" }}{{ if eq (mod $ps 2) 1 }}{{ $ts = printf "%s½" $ts }}{{ end }}{{ if eq $ts "" }}{{ $ts = "0" }}{{ end }}
+      <td class="summe"><strong>{{ $ts }}</strong></td>
+      {{- end }}
+    </tr>
+    {{- end }}
+  </tbody>
+</table>
+</div>

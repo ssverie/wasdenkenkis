@@ -7,6 +7,8 @@ oben = "/schach/partien/wm"
 jahr = 2024
 +++
 
+{{< wm-tabelle daten="wm-2024" >}}
+
 Züge und Eröffnungscodes aus der englischen Wikipedia, verglichen mit der Lichess-Übertragung: alle Züge gleich. Nur Partie 13 hört bei Lichess einen Zug früher auf; den Schlusszug 69.Kf4 hat das elektronische Brett nicht erfasst.
 
 {{< schachaufgaben daten="wm-2024" kapitel="1" nachspielen="alle" partien="ja" >}}
