@@ -1,0 +1,112 @@
+# Weltmeisterschaftskampf 2021 in Dubai (Expo 2020): Magnus Carlsen – Ian Nepomniachtchi, Partien vom 26.11. bis 10.12.2021.
+# Angesetzt waren 14 Partien; nach Partie 11 stand es 7½ : 3½, Carlsen verteidigte den Titel.
+# Angezeigt auf /schach/partien/wm/2021-carlsen-nepomniachtchi/ per {{< schachaufgaben daten="wm-2021" kapitel="1" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-10: „ja“ auf meinen Vorschlag, mit Carlsen – Nepomniachtchi weiterzumachen).
+# Züge, Ergebnisse, ECO: englische Wikipedia „World Chess Championship 2021“ (action=raw, abgerufen 10.12.2026); Datum, Farben
+# und Züge verglichen mit der Lichess-Übertragung (lichess.org/api/broadcast/A6snaCgb.pgn, abgerufen 10.12.2026): alle 11 gleich,
+# ECO-Codes ebenfalls gleich.
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-2021.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-2021.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Carlsen – Nepomniachtchi, Dubai 2021"
+slug = "2021-carlsen-nepomniachtchi"
+
+# Partie 1 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-1/olFFWcs6/QiiRpWao): gleich
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Magnus Carlsen"
+turnier = "WM-Kampf Dubai 2021, Partie 1, 26.11.2021 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.h3 Sa5 9.Sxe5 Sxb3 10.axb3 Lb7 11.d3 d5 12.exd5 Dxd5 13.Df3 Ld6 14.Kf1 Tfb8 15.Dxd5 Sxd5 16.Ld2 c5 17.Sf3 Td8 18.Sc3 Sb4 19.Tec1 Tac8 20.Se2 Sc6 21.Le3 Se7 22.Lf4 Lxf3 23.gxf3 Lxf4 24.Sxf4 Tc6 25.Te1 Sf5 26.c3 Sh4 27.Te3 Kf8 28.Sg2 Sf5 29.Te5 g6 30.Se1 Sg7 31.Te4 f5 32.Te3 Se6 33.Sg2 b4 34.Ke2 Tb8 35.Kd2 bxc3+ 36.bxc3 Txb3 37.Kc2 Tb7 38.h4 Kf7 39.Tee1 Kf6 40.Se3 Td7 41.Sc4 Te7 42.Se5 Td6 43.Sc4 Tc6 44.Se5 Td6 45.Sc4 ½-½"
+
+# Partie 2 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-2/lmpUPtlv/iRIJCoYJ): gleich
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Magnus Carlsen – Ian Nepomniachtchi"
+turnier = "WM-Kampf Dubai 2021, Partie 2, 27.11.2021 · ECO E05"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 Le7 5.Lg2 0-0 6.0-0 dxc4 7.Dc2 b5 8.Se5 c6 9.a4 Sd5 10.Sc3 f6 11.Sf3 Dd7 12.e4 Sb4 13.De2 Sd3 14.e5 Lb7 15.exf6 Lxf6 16.Se4 Sa6 17.Se5 Lxe5 18.dxe5 Sac5 19.Sd6 Sb3 20.Tb1 Sbxc1 21.Tbxc1 Sxc1 22.Txc1 Tab8 23.Td1 La8 24.Le4 c3 25.Dc2 g6 26.bxc3 bxa4 27.Dxa4 Tfd8 28.Ta1 c5 29.Dc4 Lxe4 30.Sxe4 Kh8 31.Sd6 Tb6 32.Dxc5 Tdb8 33.Kg2 a6 34.Kh3 Tc6 35.Dd4 Kg8 36.c4 Dc7 37.Dg4 Txd6 38.exd6 Dxd6 39.c5 Dxc5 40.Dxe6+ Kg7 41.Txa6 Tf8 42.f4 Df5+ 43.Dxf5 Txf5 44.Ta7+ Kg8 45.Kg4 Tb5 46.Te7 Ta5 47.Te5 Ta7 48.h4 Kg7 49.h5 Kh6 50.Kh4 Ta1 51.g4 Th1+ 52.Kg3 gxh5 53.Te6+ Kg7 54.g5 Tg1+ 55.Kf2 Ta1 56.Th6 Ta4 57.Kf3 Ta3+ 58.Kf2 Ta4 ½-½"
+
+# Partie 3 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-3/Kn3d1MWW/N86qNAdO): gleich
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Magnus Carlsen"
+turnier = "WM-Kampf Dubai 2021, Partie 3, 28.11.2021 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 Lb7 9.d3 d6 10.Sbd2 Te8 11.Sf1 h6 12.Ld2 Lf8 13.Se3 Se7 14.c4 bxc4 15.Sxc4 Sc6 16.Tc1 a5 17.Lc3 Lc8 18.d4 exd4 19.Sxd4 Sxd4 20.Dxd4 Le6 21.h3 c6 22.Lc2 d5 23.e5 dxc4 24.Dxd8 Texd8 25.exf6 Lb4 26.fxg7 Lxc3 27.bxc3 Kxg7 28.Kf1 Tab8 29.Tb1 Kf6 30.Txb8 Txb8 31.Tb1 Txb1+ 32.Lxb1 Ke5 33.Ke2 f5 34.Lc2 f4 35.Lb1 c5 36.Lc2 Ld7 37.f3 Kf6 38.h4 Ke5 39.Kf2 Kf6 40.Ke2 Ke5 41.Kf2 ½-½"
+
+# Partie 4 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-4/u60nK3CM/9c7edCLW): gleich
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Magnus Carlsen – Ian Nepomniachtchi"
+turnier = "WM-Kampf Dubai 2021, Partie 4, 30.11.2021 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Ld6 7.0-0 0-0 8.c4 c6 9.Te1 Lf5 10.Db3 Dd7 11.Sc3 Sxc3 12.Lxf5 Dxf5 13.bxc3 b6 14.cxd5 cxd5 15.Db5 Dd7 16.a4 Dxb5 17.axb5 a5 18.Sh4 g6 19.g4 Sd7 20.Sg2 Tfc8 21.Lf4 Lxf4 22.Sxf4 Txc3 23.Sxd5 Td3 24.Te7 Sf8 25.Sf6+ Kg7 26.Se8+ Kg8 27.d5 a4 28.Sf6+ Kg7 29.g5 a3 30.Se8+ Kg8 31.Sf6+ Kg7 32.Se8+ Kg8 33.Sf6+ ½-½"
+
+# Partie 5 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-5/H8H4enOL/n3MRN5Th): gleich
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Magnus Carlsen"
+turnier = "WM-Kampf Dubai 2021, Partie 5, 1.12.2021 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 Tb8 9.axb5 axb5 10.h3 d6 11.c3 b4 12.d3 bxc3 13.bxc3 d5 14.Sbd2 dxe4 15.dxe4 Ld6 16.Dc2 h6 17.Sf1 Se7 18.Sg3 Sg6 19.Le3 De8 20.Ted1 Le6 21.La4 Ld7 22.Sd2 Lxa4 23.Dxa4 Dxa4 24.Txa4 Ta8 25.Tda1 Txa4 26.Txa4 Tb8 27.Ta6 Se8 28.Kf1 Sf8 29.Sf5 Se6 30.Sc4 Td8 31.f3 f6 32.g4 Kf7 33.h4 Lf8 34.Ke2 Sd6 35.Scxd6+ Lxd6 36.h5 Lf8 37.Ta5 Ke8 38.Td5 Ta8 39.Td1 Ta2+ 40.Td2 Ta1 41.Td1 Ta2+ 42.Td2 Ta1 43.Td1 ½-½"
+
+# Partie 6 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-6/h7a3P5YF/6OeqL6Ge): gleich
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Magnus Carlsen – Ian Nepomniachtchi"
+turnier = "WM-Kampf Dubai 2021, Partie 6, 3.12.2021 · ECO D02"
+loesung = "1.d4 Sf6 2.Sf3 d5 3.g3 e6 4.Lg2 Le7 5.0-0 0-0 6.b3 c5 7.dxc5 Lxc5 8.c4 dxc4 9.Dc2 De7 10.Sbd2 Sc6 11.Sxc4 b5 12.Sce5 Sb4 13.Db2 Lb7 14.a3 Sc6 15.Sd3 Lb6 16.Lg5 Tfd8 17.Lxf6 gxf6 18.Tac1 Sd4 19.Sxd4 Lxd4 20.Da2 Lxg2 21.Kxg2 Db7+ 22.Kg1 De4 23.Dc2 a5 24.Tfd1 Kg7 25.Td2 Tac8 26.Dxc8 Txc8 27.Txc8 Dd5 28.b4 a4 29.e3 Le5 30.h4 h5 31.Kh2 Lb2 32.Tc5 Dd6 33.Td1 Lxa3 34.Txb5 Dd7 35.Tc5 e5 36.Tc2 Dd5 37.Tdd2 Db3 38.Ta2 e4 39.Sc5 Dxb4 40.Sxe4 Db3 41.Tac2 Lf8 42.Sc5 Db5 43.Sd3 a3 44.Sf4 Da5 45.Ta2 Lb4 46.Td3 Kh6 47.Td1 Da4 48.Tda1 Ld6 49.Kg1 Db3 50.Se2 Dd3 51.Sd4 Kh7 52.Kh2 De4 53.Txa3 Dxh4+ 54.Kg1 De4 55.Ta4 Le5 56.Se2 Dc2 57.T1a2 Db3 58.Kg2 Dd5+ 59.f3 Dd1 60.f4 Lc7 61.Kf2 Lb6 62.Ta1 Db3 63.Te4 Kg7 64.Te8 f5 65.Taa8 Db4 66.Tac8 La5 67.Tc1 Lb6 68.Te5 Db3 69.Te8 Dd5 70.Tcc8 Dh1 71.Tc1 Dd5 72.Tb1 La7 73.Te7 Lc5 74.Te5 Dd3 75.Tb7 Dc2 76.Tb5 La7 77.Ta5 Lb6 78.Tab5 La7 79.Txf5 Dd3 80.Txf7+ Kxf7 81.Tb7+ Kg6 82.Txa7 Dd5 83.Ta6+ Kh7 84.Ta1 Kg6 85.Sd4 Db7 86.Ta2 Dh1 87.Ta6+ Kf7 88.Sf3 Db1 89.Td6 Kg7 90.Td5 Da2+ 91.Td2 Db1 92.Te2 Db6 93.Tc2 Db1 94.Sd4 Dh1 95.Tc7+ Kf6 96.Tc6+ Kf7 97.Sf3 Db1 98.Sg5+ Kg7 99.Se6+ Kf7 100.Sd4 Dh1 101.Tc7+ Kf6 102.Sf3 Db1 103.Td7 Db2+ 104.Td2 Db1 105.Sg1 Db4 106.Td1 Db3 107.Td6+ Kg7 108.Td4 Db2+ 109.Se2 Db1 110.e4 Dh1 111.Td7+ Kg8 112.Td4 Dh2+ 113.Ke3 h4 114.gxh4 Dh3+ 115.Kd2 Dxh4 116.Td3 Kf8 117.Tf3 Dd8+ 118.Ke3 Da5 119.Kf2 Da7+ 120.Te3 Dd7 121.Sg3 Dd2+ 122.Kf3 Dd1+ 123.Te2 Db3+ 124.Kg2 Db7 125.Td2 Db3 126.Td5 Ke7 127.Te5+ Kf7 128.Tf5+ Ke8 129.e5 Da2+ 130.Kh3 De6 131.Kh4 Dh6+ 132.Sh5 Dh7 133.e6 Dg6 134.Tf7 Kd8 135.f5 Dg1 136.Sg7 1-0"
+
+# Partie 7 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-7/gHaonHgE/pj0enFPB): gleich
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Magnus Carlsen"
+turnier = "WM-Kampf Dubai 2021, Partie 7, 4.12.2021 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 Tb8 9.axb5 axb5 10.h3 d6 11.d3 h6 12.Sc3 Te8 13.Sd5 Lf8 14.Sxf6+ Dxf6 15.c3 Se7 16.Le3 Le6 17.d4 exd4 18.cxd4 Lxb3 19.Dxb3 Sg6 20.Tec1 c5 21.e5 Df5 22.dxc5 dxc5 23.Lxc5 Lxc5 24.Txc5 Sxe5 25.Sxe5 Txe5 26.Txe5 Dxe5 27.Dc3 Dxc3 28.bxc3 Tc8 29.Ta5 Txc3 30.Txb5 Tc1+ 31.Kh2 Tc3 32.h4 g6 33.g3 h5 34.Kg2 Kg7 35.Ta5 Kf6 36.Tb5 Kg7 37.Ta5 Kf6 38.Tb5 Kg7 39.Ta5 Kf6 40.Ta6+ Kg7 41.Ta7 ½-½"
+
+# Partie 8 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-8/7k0b6co4/TkCFGN7t): gleich
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Magnus Carlsen – Ian Nepomniachtchi"
+turnier = "WM-Kampf Dubai 2021, Partie 8, 5.12.2021 · ECO C43"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.d4 Sxe4 4.Ld3 d5 5.Sxe5 Sd7 6.Sxd7 Lxd7 7.Sd2 Sxd2 8.Lxd2 Ld6 9.0-0 h5 10.De1+ Kf8 11.Lb4 De7 12.Lxd6 Dxd6 13.Dd2 Te8 14.Tae1 Th6 15.Dg5 c6 16.Txe8+ Lxe8 17.Te1 Df6 18.De3 Ld7 19.h3 h4 20.c4 dxc4 21.Lxc4 b5 22.Da3+ Kg8 23.Dxa7 Dd8 24.Lb3 Td6 25.Te4 Le6 26.Lxe6 Txe6 27.Txe6 fxe6 28.Dc5 Da5 29.Dxc6 De1+ 30.Kh2 Dxf2 31.Dxe6+ Kh7 32.De4+ Kg8 33.b3 Dxa2 34.De8+ Kh7 35.Dxb5 Df2 36.De5 Db2 37.De4+ Kg8 38.Dd3 Df2 39.Dc3 Df4+ 40.Kg1 Kh7 41.Dd3+ g6 42.Dd1 De3+ 43.Kh1 g5 44.d5 g4 45.hxg4 h3 46.Df3 1-0"
+
+# Partie 9 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-9/mOnQPtG7/cuCfhlgA): gleich
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Magnus Carlsen"
+turnier = "WM-Kampf Dubai 2021, Partie 9, 7.12.2021 · ECO A13"
+loesung = "1.c4 e6 2.g3 d5 3.Lg2 d4 4.Sf3 Sc6 5.0-0 Lc5 6.d3 Sf6 7.Sbd2 a5 8.Sb3 Le7 9.e3 dxe3 10.Lxe3 Sg4 11.Lc5 0-0 12.d4 a4 13.Lxe7 Dxe7 14.Sc5 a3 15.bxa3 Td8 16.Sb3 Sf6 17.Te1 Dxa3 18.De2 h6 19.h4 Ld7 20.Se5 Le8 21.De3 Db4 22.Teb1 Sxe5 23.dxe5 Sg4 24.De1 Dxe1+ 25.Txe1 h5 26.Lxb7 Ta4 27.c5 c6 28.f3 Sh6 29.Te4 Ta7 30.Tb4 Tb8 31.a4 Taxb7 32.Tb6 Txb6 33.cxb6 Txb6 34.Sc5 Sf5 35.a5 Tb8 36.a6 Sxg3 37.Sa4 c5 38.a7 Td8 39.Sxc5 Ta8 0-1"
+
+# Partie 10 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-10/RwhGwnPX/64MUG0w3): gleich
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Magnus Carlsen – Ian Nepomniachtchi"
+turnier = "WM-Kampf Dubai 2021, Partie 10, 8.12.2021 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sd3 Sxe4 5.De2 De7 6.Sf4 Sf6 7.d4 Sc6 8.c3 d5 9.Sd2 Sd8 10.Sf3 Dxe2+ 11.Lxe2 Ld6 12.0-0 0-0 13.Ld3 Te8 14.Te1 Txe1+ 15.Sxe1 Se6 16.Sxe6 Lxe6 17.g3 g6 18.Sg2 Te8 19.f3 Sh5 20.Kf2 c6 21.g4 Sg7 22.Lf4 Lxf4 23.Sxf4 g5 24.Se2 f5 25.h3 Kf7 26.Th1 h6 27.f4 fxg4 28.hxg4 Lxg4 29.Txh6 Lf5 30.Lxf5 Sxf5 31.Th7+ Sg7 32.fxg5 Kg6 33.Th3 Kxg5 34.Tg3+ Kf6 35.Tf3+ Ke7 36.Sf4 Kd6 37.Sg6 Te6 38.Se5 Se8 39.Tf7 Tf6+ 40.Txf6+ Sxf6 41.Ke3 ½-½"
+
+# Partie 11 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/world-chess-championship-2021/game-11/3QmqMDV7/jwyzuofg): gleich
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Magnus Carlsen"
+turnier = "WM-Kampf Dubai 2021, Partie 11, 10.12.2021 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.d3 Lc5 5.c3 d6 6.0-0 a5 7.Te1 La7 8.Sa3 h6 9.Sc2 0-0 10.Le3 Lxe3 11.Sxe3 Te8 12.a4 Le6 13.Lxe6 Txe6 14.Db3 b6 15.Tad1 Se7 16.h3 Dd7 17.Sh2 Td8 18.Shg4 Sxg4 19.hxg4 d5 20.d4 exd4 21.exd5 Te4 22.Dc2 Tf4 23.g3 dxe3 24.gxf4 Dxg4+ 25.Kf1 Dh3+ 26.Kg1 Sf5 27.d6 Sh4 28.fxe3 Dg3+ 29.Kf1 Sf3 30.Df2 Dh3+ 31.Dg2 Dxg2+ 32.Kxg2 Sxe1+ 33.Txe1 Txd6 34.Kf3 Td2 35.Tb1 g6 36.b4 axb4 37.Txb4 Ta2 38.Ke4 h5 39.Kd5 Tc2 40.Tb3 h4 41.Kc6 h3 42.Kxc7 h2 43.Tb1 Txc3+ 44.Kxb6 Tb3+ 45.Txb3 h1=D 46.a5 De4 47.Ka7 De7+ 48.Ka8 Kg7 49.Tb6 Dc5 0-1"
