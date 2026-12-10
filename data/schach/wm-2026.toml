@@ -1,0 +1,133 @@
+# Weltmeisterschaftskampf 2026 in Cologny bei Genf (Fondation Martin Bodmer): Gukesh D (Titelverteidiger) – Javokhir Sindarov,
+# Partien vom 24.11. bis 10.12.2026. Nach Partie 13 stand es 7½ : 5½ für Sindarov, Partie 14 und Stichkampf entfielen;
+# Sindarov ist laut Wikipedia der 19. unbestrittene Weltmeister.
+# Angezeigt auf /schach/partien/wm/2026-gukesh-sindarov/ per {{< schachaufgaben daten="wm-2026" kapitel="1" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-10 abends: „vor ein paar minuten ist gukesch sindarov fertig gegangen“).
+# Züge, Ergebnisse, ECO, Datum: englische Wikipedia „World Chess Championship 2026“ (action=raw, abgerufen 10.12.2026, Spielplan
+# für das Datum – die Lichess-PGN trägt bei allen Partien den 11.11.); verglichen mit der Lichess-Übertragung
+# (lichess.org/api/broadcast/qfkdt8mn.pgn, abgerufen 10.12.2026): Partien 1–12 Zug für Zug gleich. **Partie 13 allein aus Lichess** –
+# Wikipedia hatte am Abend des Schlusstags Ergebnis und Farben, aber noch keine Züge (später gegenprüfen).
+# ECO von Wikipedia (Lichess ordnet Partie 5 und 11 als A05 ein, Wikipedia als A07).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-2026.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-2026.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Gukesh – Sindarov, Cologny 2026"
+slug = "2026-gukesh-sindarov"
+
+# Partie 1 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-1/xLgOJ6cb/j7pdr7s2): gleich
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javokhir Sindarov – Gukesh D"
+turnier = "WM-Kampf Cologny 2026, Partie 1, 24.11.2026 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Sd6 6.Lxc6 dxc6 7.dxe5 Sf5 8.Dxd8+ Kxd8 9.Td1+ Ke8 10.Sc3 Se7 11.h3 Sg6 12.Le3 Le7 13.Se4 Ld7 14.c4 a5 15.Td2 a4 16.Tad1 Le6 17.b3 Lb4 18.Te2 h6 19.Sg3 c5 20.Sh5 Tg8 21.g4 Ke7 22.Se1 axb3 23.axb3 Sxe5 24.f4 g6 25.Sg3 Sc6 26.f5 gxf5 27.Sxf5+ Kf6 28.Tf2 Tgd8 29.Sd3 Lxf5 30.Txf5+ Kg7 31.Th5 Lc3 32.Lxh6+ Kg8 33.Tg5+ Kh7 34.Th5 Kg8 35.Tg5+ Kh7 36.Th5 Kg8 37.Tg5+ Kh7 38.Th5 Kg8 ½-½"
+
+# Partie 2 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-2/L3j03TZq/p6HX9bPF): gleich
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Javokhir Sindarov"
+turnier = "WM-Kampf Cologny 2026, Partie 2, 25.11.2026 · ECO D02"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.Lf4 c5 4.e3 e6 5.Sbd2 Sc6 6.c3 Le7 7.Se5 Db6 8.Tb1 Sxe5 9.Lxe5 Ld7 10.a4 0-0 11.Ld3 Dd8 12.0-0 Tc8 13.Ta1 Le8 14.De2 Sd7 15.Lg3 f5 16.f3 Sf6 17.Le5 Sd7 18.Lg3 Sf6 19.Le5 Sd7 20.Lg3 Sf6 ½-½"
+
+# Partie 3 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-3/fnmEB1kH/RD8sbYw1): gleich
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javokhir Sindarov – Gukesh D"
+turnier = "WM-Kampf Cologny 2026, Partie 3, 26.11.2026 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Le7 6.De2 Sd6 7.Lxc6 bxc6 8.dxe5 Sf5 9.De4 g6 10.Sd4 Sxd4 11.Dxd4 d5 12.Sc3 Le6 13.Sa4 Db8 14.a3 Db5 15.Le3 Dc4 16.b3 Dxd4 17.Lxd4 Lf5 18.Ta2 a5 19.f3 h5 20.Te1 g5 21.c3 Kd7 22.Sc5+ Lxc5 23.Lxc5 Thb8 24.b4 axb4 25.cxb4 Ta4 26.Taa1 Ke6 27.Ld4 Ld3 28.Te3 Lc4 29.f4 gxf4 30.Tf3 Tba8 31.h3 Kf5 32.g3 Ke6 33.Kg2 c5 34.Lxc5 d4 35.Txf4 Ld5+ 36.Kf2 d3 37.b5 Txf4+ 38.gxf4 Lc4 39.Lb4 Lxb5 40.Tc1 c6 41.Ke3 Tg8 42.Ke4 f5+ 43.exf6 Tg2 44.Lc3 Te2+ 45.Kf3 c5 46.Te1 Lc6+ 47.Kg3 Txe1 48.f5+ Kxf5 49.Lxe1 Kxf6 50.Kf4 Ke6 51.Ke3 Lb5 52.a4 La6 53.Kd2 Ke5 54.Lf2 Kf4 55.h4 Kg4 56.Kc3 Kf3 57.Le1 Ke2 58.Ld2 Kf3 59.Lg5 Ke2 60.Ld2 Kf3 ½-½"
+
+# Partie 4 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz/IriXvwPw): gleich
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Javokhir Sindarov"
+turnier = "WM-Kampf Cologny 2026, Partie 4, 28.11.2026 · ECO C43"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.d4 Sxe4 4.dxe5 d5 5.Le2 Sc6 6.0-0 a6 7.Sc3 Le6 8.Le3 Le7 9.Db1 Sxc3 10.bxc3 Dc8 11.a4 b6 12.h3 0-0 13.Te1 f6 14.exf6 Lxf6 15.Sd4 Sxd4 16.Lxd4 Dd7 17.a5 b5 18.Db4 Lf5 19.Lf3 Lxd4 20.cxd4 Tae8 21.Txe8 Txe8 22.Te1 Txe1+ 23.Dxe1 Lxc2 24.Lxd5+ Kf8 25.Db4+ De7 26.Dc3 Le4 27.Lxe4 Dxe4 28.Dxc7 Dxd4 29.g3 Df6 30.Dc8+ Kf7 31.Db7+ Kf8 32.Dc8+ Kf7 33.Db7+ Kf8 34.Dc8+ ½-½"
+
+# Partie 5 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW/qF0qEop5): gleich
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javokhir Sindarov – Gukesh D"
+turnier = "WM-Kampf Cologny 2026, Partie 5, 29.11.2026 · ECO A07"
+loesung = "1.Sf3 d5 2.g3 Sf6 3.Lg2 c5 4.0-0 g6 5.d3 Lg7 6.Sbd2 0-0 7.e4 Sc6 8.c3 dxe4 9.dxe4 Dc7 10.De2 Td8 11.Sc4 b5 12.Lf4 Db7 13.e5 Sd5 14.Se3 Le6 15.Tfd1 Sxf4 16.gxf4 Lh6 17.Sg5 Lxg5 18.fxg5 Db6 19.h4 c4 20.Sd5 Lxd5 21.Lxd5 e6 22.Lg2 Dc5 23.h5 Tac8 24.Lxc6 Dxc6 25.h6 Kf8 26.Kh2 Ke8 27.De3 a6 28.Kg3 Td5 29.Txd5 Dxd5 30.a4 Td8 31.f3 Dd2 32.Dxd2 Txd2 33.axb5 axb5 34.Ta8+ Ke7 35.Th8 Td8 36.Txh7 Tb8 37.f4 Td8 38.Tg7 Kf8 39.f5 gxf5 40.g6 fxg6 41.Txg6 Kf7 42.Tf6+ Kg8 43.Txe6 Td2 44.Te7 Txb2 45.e6 Te2 46.Tg7+ Kh8 47.e7 1-0"
+
+# Partie 6 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-6/b0ACq4LF/q6Dz7E8d): gleich
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Javokhir Sindarov"
+turnier = "WM-Kampf Cologny 2026, Partie 6, 30.11.2026 · ECO B27"
+loesung = "1.e4 c5 2.Sf3 g6 3.d4 cxd4 4.Dxd4 Sf6 5.e5 Sc6 6.Da4 Sd5 7.Ld2 Lg7 8.Sc3 Sb6 9.Df4 0-0 10.0-0-0 f6 11.exf6 Txf6 12.Dg3 d5 13.Le3 Txf3 14.Dxf3 d4 15.Se4 Le6 16.Lf4 Ld5 17.a3 Dd7 18.Sc5 Dc8 19.Se4 Sa5 20.Ld3 Dc6 21.De2 Sac4 22.Tde1 Tc8 23.Dg4 Sa4 24.Te2 Saxb2 25.Lxc4 Dxc4 0-1"
+
+# Partie 7 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq): gleich
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javokhir Sindarov – Gukesh D"
+turnier = "WM-Kampf Cologny 2026, Partie 7, 2.12.2026 · ECO C01"
+loesung = "1.e4 e6 2.d4 d5 3.exd5 exd5 4.Sf3 Sc6 5.Sc3 Sge7 6.h3 Sg6 7.a3 Lf5 8.Ld3 Dd7 9.De2+ Le7 10.Le3 0-0-0 11.0-0-0 h5 12.Lxf5 Dxf5 13.Dd3 Dd7 14.Kb1 h4 15.Tde1 Lf6 16.Sh2 Sf8 17.Sg4 Le7 18.f4 f5 19.Se5 Sxe5 20.fxe5 g6 21.Se2 Dc6 22.Teg1 Dc4 23.Dxc4 dxc4 24.g4 hxg3 25.Txg3 Th4 26.Tf1 c5 27.dxc5 Td5 28.e6 Te5 29.Sc3 a6 30.Ka2 Kd8 31.Td1+ Ke8 32.Sd5 Sxe6 33.Txg6 Txh3 34.Lg1 Th1 35.Tg8+ Lf8 36.Tg2 f4 37.Sf6+ Kf7 38.Sd7 Tf5 39.Sxf8 Sxf8 40.Tg4 f3 41.Tdd4 f2 42.Lxf2 Txf2 43.Txc4 Se6 44.c6 bxc6 45.Txc6 a5 46.Te4 Sf4 47.Tec4 Se6 48.Te4 Sf4 ½-½"
+
+# Partie 8 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn): gleich
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Javokhir Sindarov"
+turnier = "WM-Kampf Cologny 2026, Partie 8, 3.12.2026 · ECO A30"
+loesung = "1.c4 c5 2.b3 b6 3.Lb2 Lb7 4.Sf3 Sf6 5.g3 Lxf3 6.exf3 Sc6 7.Lg2 g6 8.Sa3 Lg7 9.Sc2 0-0 10.d4 cxd4 11.Sxd4 Sxd4 12.Dxd4 d5 13.cxd5 Dxd5 14.0-0-0 Tac8+ 15.Kb1 Tfd8 16.Dxd5 Sxd5 17.f4 Sc3+ 18.Lxc3 Lxc3 19.Lb7 Tb8 20.Lf3 e6 21.Kc2 Ld4 22.Td2 Tbc8+ 23.Kb1 Lc3 24.Txd8+ Txd8 25.Tc1 Lb4 26.Tc2 La3 27.Te2 Tc8 28.Tc2 Tc5 29.h3 Kg7 30.g4 f5 31.Txc5 Lxc5 32.gxf5 exf5 33.Kc2 Lxf2 34.Kd3 Lc5 35.Ld5 b5 36.a4 b4 37.Ke2 Ld6 38.Kf3 Kf6 39.Lg8 a5 40.Lc4 Lc7 41.Lg8 ½-½"
+
+# Partie 9 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX): gleich
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javokhir Sindarov – Gukesh D"
+turnier = "WM-Kampf Cologny 2026, Partie 9, 4.12.2026 · ECO B06"
+loesung = "1.e4 g6 2.d4 d6 3.Sc3 a6 4.Le3 Lg7 5.Dd2 b5 6.f3 Sd7 7.h4 h6 8.g4 Lb7 9.Sge2 c5 10.a3 Sgf6 11.Th3 Sb6 12.Sg3 Dc7 13.0-0-0 b4 14.axb4 cxb4 15.Sa2 a5 16.h5 La6 17.Lxa6 Txa6 18.Dd3 Sc4 19.Kb1 a4 20.Tc1 Kd7 21.hxg6 fxg6 22.g5 hxg5 23.Txh8 Lxh8 24.Sf1 Ta5 25.Ld2 Sh5 26.Lxb4 Ta8 27.Sd2 Sxd2+ 28.Lxd2 Db6 29.c3 a3 30.b4 e5 31.Lxg5 exd4 32.e5 dxe5 33.Dc4 De6 34.Db5+ Dc6 35.Dxc6+ Kxc6 36.cxd4+ Kd6 37.dxe5+ Lxe5 38.Kc2 Sg7 39.Le3 Se6 40.Td1+ Ke7 41.Td3 ½-½"
+
+# Partie 10 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF): gleich
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Javokhir Sindarov"
+turnier = "WM-Kampf Cologny 2026, Partie 10, 6.12.2026 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.Sc3 Sxc3 6.dxc3 Le7 7.Le3 Sc6 8.De2 0-0 9.0-0-0 Tb8 10.h4 Lg4 11.Dc4 Dd7 12.Df4 Df5 13.Dg3 Lh5 14.Ld3 Dg4 15.Dh2 Da4 16.Kb1 Lf6 17.Sg5 Lxd1 18.Txd1 Tfe8 19.Sxh7 Dxh4 20.Sxf6+ Dxf6 21.Th1 Kf8 22.Dg3 Txe3 23.Dxe3 De5 24.Le4 Te8 25.f4 De6 26.f5 De5 27.a4 Ke7 28.Df3 Kd7 29.Ld5 Sd8 30.Lc4 c6 31.Ld3 Kc7 32.Dg4 d5 33.Th7 c5 34.Ka2 c4 35.Lf1 De4 36.Dg3+ Kd7 37.Df2 De1 38.Df3 Dd2 39.f6 gxf6 40.Th4 Sc6 41.Dxf6 Dxc2 42.Dxf7+ Kd6 43.Dxe8 ½-½"
+
+# Partie 11 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj/JCsNRDzc): gleich
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javokhir Sindarov – Gukesh D"
+turnier = "WM-Kampf Cologny 2026, Partie 11, 7.12.2026 · ECO A07"
+loesung = "1.Sf3 d5 2.g3 Sf6 3.Lg2 c6 4.d3 Lf5 5.0-0 Sbd7 6.Sc3 h6 7.De1 e5 8.e4 dxe4 9.Sxe4 Sxe4 10.dxe4 Le6 11.b3 g5 12.Dc3 f6 13.Le3 Ld6 14.Se1 h5 15.h3 Lc7 16.Sd3 Lb6 17.b4 Lxe3 18.fxe3 De7 19.a4 0-0 20.a5 Tac8 21.Tfd1 Tc7 22.Sc5 Sxc5 23.bxc5 Td8 24.Td3 Tcd7 25.Tad1 Kf8 26.Kh2 Kg7 27.Db4 Txd3 28.cxd3 Dc7 29.Td2 Td7 30.Kg1 Tf7 31.Dc3 b6 32.d4 bxc5 33.d5 cxd5 34.exd5 Ld7 35.d6 Dc8 36.Ld5 Le6 37.Dc4 Lxd5 38.Dxd5 Td7 39.g4 hxg4 40.hxg4 c4 41.Th2 Db7 42.Dxb7 Txb7 43.Tc2 Kf7 44.Txc4 Ke6 45.Tc6 Td7 46.Kf2 Txd6 47.Tc5 Td5 48.Tc6+ Td6 49.Tc5 e4 50.Ke2 a6 51.Ke1 Td5 52.Tc6+ Td6 53.Tc5 Kd7 54.Tc4 Td5 55.Txe4 Txa5 56.Td4+ Kc6 57.e4 Ta2 58.Kf1 a5 59.Tc4+ Kd6 60.Td4+ Kc6 61.Tc4+ Kd6 62.Td4+ Ke5 63.Td5+ Kxe4 64.Tf5 a4 65.Txf6 a3 66.Ta6 Kf3 67.Kg1 Kxg4 68.Ta5 Kf4 0-1"
+
+# Partie 12 – Züge aus en-Wikipedia, verglichen mit der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-12/vRbnvNEi/AiVxfFne): gleich
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Gukesh D – Javokhir Sindarov"
+turnier = "WM-Kampf Cologny 2026, Partie 12, 8.12.2026 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.Sc3 Sxc3 6.dxc3 Sc6 7.Le3 Lf5 8.Dd5 Dd7 9.0-0-0 Le7 10.h4 a6 11.Kb1 h6 12.Te1 Le6 13.Dd2 0-0-0 14.Sd4 Sxd4 15.Lxd4 Thg8 16.c4 h5 17.b3 g6 18.f3 Tde8 19.Df2 Kb8 20.Le2 Dd8 21.g4 Lf6 22.Ld3 Ld7 23.Teg1 Lc6 24.Th3 De7 25.Kc1 De6 26.Kd2 Le5 27.c3 Lf4+ 28.Kc2 Te7 29.Thh1 Tge8 30.gxh5 gxh5 31.Tg7 Ld7 32.Dg2 c5 33.Lf2 De2+ 0-1"
+
+# Partie 13 – Züge allein aus der Lichess-Übertragung (https://lichess.org/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k/KZhwFyVX) – bei Wikipedia am 10.12.2026 noch ohne Züge; Ergebnis und Farben laut Wikipedia gleich
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Javokhir Sindarov – Gukesh D"
+turnier = "WM-Kampf Cologny 2026, Partie 13, 10.12.2026 · ECO B22"
+loesung = "1.e4 c5 2.c3 Sf6 3.e5 Sd5 4.Sf3 Sc6 5.d4 d6 6.Lc4 Sb6 7.Lb5 cxd4 8.cxd4 a6 9.Lxc6+ bxc6 10.0-0 Lg4 11.h3 Lh5 12.Sc3 e6 13.Se4 d5 14.Sg3 Lg6 15.Lg5 Dd7 16.Tc1 h6 17.Le3 Sc4 18.De2 Le7 19.b3 Sxe3 20.Dxe3 0-0 21.Se2 Tfc8 22.Sf4 Lh7 23.Sd3 Lxd3 24.Dxd3 c5 25.dxc5 Lxc5 26.Tc2 La3 27.Txc8+ Dxc8 28.g4 g6 29.Te1 a5 30.Kg2 Lf8 31.Te2 Ta7 32.Tc2 Tc7 33.Txc7 Dxc7 34.Db5 Lb4 35.De2 Kg7 36.Sd4 g5 37.Sb5 Dc6 38.a4 Kg8 39.Df3 Lf8 40.De3 Lg7 41.Sd6 Dc7 42.De2 Dc3 43.Db5 Dxe5 44.De8+ Kh7 45.Dd7 d4 46.Sxf7 De4+ 47.Kg1 d3 48.Sd8 De1+ 49.Kg2 d2 50.Sxe6 De4+ 51.Kh2 De5+ 52.Kg2 De4+ 53.Kh2 De5+ 54.Kg2 d1=D 55.Sxg5+ hxg5 56.Dxd1 De4+ 57.f3 Dd4 58.Dc2+ Kh6 59.h4 gxh4 60.Dc1+ Kh7 61.Dg5 Lf6 62.Dxa5 Le5 63.De1 Db2+ 64.Kf1 Dh2 65.De4+ Kg7 66.f4 Dh3+ 67.Kf2 Dg3+ 68.Kf1 Dh3+ 69.Kf2 ½-½"
