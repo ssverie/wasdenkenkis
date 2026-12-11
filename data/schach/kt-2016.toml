@@ -1,0 +1,587 @@
+# Kandidatenturnier Moskau 2016, 11.–28.3.2016: Doppelrundenturnier, 8 Spieler, 14 Runden, 56 Partien; Sieger Sergey Karjakin
+# (8½ aus 14) – Herausforderer in der WM 2016 gegen Carlsen.
+# Angezeigt auf /schach/partien/kandidaten/2016-moskau/ per {{< kreuztabelle daten="kt-2016" wertung="direkt" >}},
+# {{< rundenuebersicht daten="kt-2016" >}} und {{< schachaufgaben daten="kt-2016" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-11: „ja“ nach der TWIC-Gegenprobe – als „weiter mit dem Turnier davor“ verstanden).
+# Feinwertung 2016: direkter Vergleich, Siege, SB (en-Wikipedia, Standings).
+# Kapitel = Runde, Partien 1–56 in der Reihenfolge der Rundenübersicht. Paarungen, Farben, Ergebnisse, Daten, ECO: en-Wikipedia
+# „Candidates Tournament 2016“, Abschnitt „Results by round“ (action=raw, abgerufen 11.12.2026) – die de-Wikipedia („Kandidatenturnier
+# Moskau 2016“) hat nur den Endstand, mit dem die Kreuztabelle verglichen ist. Namen wie in der en-Wikipedia (Peter Svidler, Veselin Topalov).
+# Züge: TWIC 1114–1117 (theweekinchess.com) – einzige Quelle mit Zügen, Lichess hat 2016 nicht übertragen. Jede TWIC-Partie passt in
+# Runde, Farben und Ergebnis zur Wikipedia (bauen2016.pl, 0 Abweichungen). ECO: bei 8 Partien weichen Wikipedia und TWIC ab, nach den
+# Zügen entschieden – 7-mal TWIC (Partien 6, 22, 26, 32, 43, 48, 49), einmal Wikipedia (31, Halbslawisch D43).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/kt-2016.toml und perl skripte/loesung-nachspielen.pl data/schach/kt-2016.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "1. Runde, 11. März 2016"
+slug = "runde-1"
+
+[[kapitel]]
+nr = 2
+titel = "2. Runde, 12. März 2016"
+slug = "runde-2"
+
+[[kapitel]]
+nr = 3
+titel = "3. Runde, 13. März 2016"
+slug = "runde-3"
+
+[[kapitel]]
+nr = 4
+titel = "4. Runde, 15. März 2016"
+slug = "runde-4"
+
+[[kapitel]]
+nr = 5
+titel = "5. Runde, 16. März 2016"
+slug = "runde-5"
+
+[[kapitel]]
+nr = 6
+titel = "6. Runde, 17. März 2016"
+slug = "runde-6"
+
+[[kapitel]]
+nr = 7
+titel = "7. Runde, 19. März 2016"
+slug = "runde-7"
+
+[[kapitel]]
+nr = 8
+titel = "8. Runde, 20. März 2016"
+slug = "runde-8"
+
+[[kapitel]]
+nr = 9
+titel = "9. Runde, 21. März 2016"
+slug = "runde-9"
+
+[[kapitel]]
+nr = 10
+titel = "10. Runde, 23. März 2016"
+slug = "runde-10"
+
+[[kapitel]]
+nr = 11
+titel = "11. Runde, 24. März 2016"
+slug = "runde-11"
+
+[[kapitel]]
+nr = 12
+titel = "12. Runde, 25. März 2016"
+slug = "runde-12"
+
+[[kapitel]]
+nr = 13
+titel = "13. Runde, 27. März 2016"
+slug = "runde-13"
+
+[[kapitel]]
+nr = 14
+titel = "14. Runde, 28. März 2016"
+slug = "runde-14"
+
+# Partie 1 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Veselin Topalov"
+turnier = "Kandidatenturnier Moskau 2016, 1. Runde, 11. März 2016 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.0-0 d6 6.c3 0-0 7.Sbd2 Se7 8.d4 exd4 9.cxd4 Lb6 10.Te1 Lg4 11.h3 Lh5 12.a4 a6 13.Lf1 Te8 14.a5 La7 15.Db3 Sc6 16.d5 Sd4 17.Sxd4 Lxd4 18.Dxb7 Sd7 19.Sc4 Sc5 20.Dc6 Sb3 21.Tb1 Sxc1 22.Tbxc1 Tb8 23.Dxa6 Dh4 24.Tc2 Txe4 25.Se3 Dd8 26.Dc4 Lg6 27.Ld3 Tf4 28.Lxg6 hxg6 29.g3 Te4 30.a6 De8 31.Tce2 Lb6 32.Dd3 Ta8 33.Kg2 Da4 34.b3 Td4 35.bxa4 Txd3 36.Sc4 Txa6 37.a5 Ld4 38.Te8+ Kh7 39.T1e7 Tc3 40.Sd2 Tc2 41.Se4 f6 42.h4 Txa5 43.Tf7 g5 44.h5 Txf2+ 45.Sxf2 Ta2 46.Tff8 Txf2+ 47.Kh3 g4+ 48.Kxg4 f5+ 49.Txf5 1-0"
+
+# Partie 2 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Levon Aronian"
+turnier = "Kandidatenturnier Moskau 2016, 1. Runde, 11. März 2016 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lf4 0-0 6.e3 Sbd7 7.c5 c6 8.h3 b6 9.b4 a5 10.a3 h6 11.Ld3 La6 12.0-0 Dc8 13.Tb1 axb4 14.axb4 Lxd3 15.Dxd3 Db7 16.Tfc1 Tfc8 17.Se1 Ld8 18.Dd1 Lc7 19.Sd3 Lxf4 20.exf4 Se4 21.Se2 Ta2 22.Tc2 Tca8 23.f3 Txc2 24.Dxc2 Sef6 25.b5 Tc8 26.Da4 Dc7 27.bxc6 Dxc6 28.Dxc6 Txc6 29.Tc1 Tc7 30.Sc3 bxc5 31.dxc5 Se8 32.Sb5 Tc8 33.Kf2 Sc7 34.Sxc7 Txc7 35.Ke3 Kf8 36.Kd4 Sb8 37.Sb4 Tb7 38.Kc3 Ke7 39.Ta1 Kd7 40.Sd3 f6 41.Ta8 Kc6 42.h4 Kb5 43.Ta1 Sc6 44.Tb1+ Ka6 45.Te1 Te7 46.Ta1+ Kb7 47.Sb4 g5 48.fxg5 fxg5 49.h5 Tf7 50.Ta6 Sxb4 51.Tb6+ Kc8 52.Txb4 Tf4 53.Txf4 gxf4 54.Kd4 Kd7 55.Ke5 Kc6 56.Kxf4 Kxc5 57.g4 Kd6 58.Ke3 e5 59.g5 Ke7 60.g6 Kf6 61.Kd3 e4+ 62.fxe4 dxe4+ 63.Kxe4 Kg7 64.Kf5 Kg8 65.Kf6 Kf8 ½-½"
+
+# Partie 3 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Peter Svidler"
+turnier = "Kandidatenturnier Moskau 2016, 1. Runde, 11. März 2016 · ECO D16"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 c6 4.Sc3 dxc4 5.a4 e6 6.e3 c5 7.Lxc4 Sc6 8.0-0 cxd4 9.Sxd4 Ld7 10.Sf3 a6 11.e4 Dc7 12.h3 Ld6 13.De2 0-0 14.Ld3 Se5 15.Sxe5 Lxe5 16.f4 Ld4+ 17.Le3 Lxe3+ 18.Dxe3 e5 19.Tac1 exf4 20.Dxf4 Dxf4 21.Txf4 Le6 22.Kf2 Tac8 23.Ke3 Sd7 24.Tff1 Tfe8 25.Le2 Sb6 26.Tcd1 Sc4+ 27.Lxc4 Txc4 28.Tf2 Kf8 29.Td4 Txd4 30.Kxd4 Tc8 ½-½"
+
+# Partie 4 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Fabiano Caruana"
+turnier = "Kandidatenturnier Moskau 2016, 1. Runde, 11. März 2016 · ECO A30"
+loesung = "1.c4 c5 2.g3 g6 3.Lg2 Lg7 4.e3 e6 5.d4 cxd4 6.exd4 Se7 7.d5 exd5 8.cxd5 d6 9.Sc3 Sd7 10.Sf3 0-0 11.0-0 h6 12.h4 Sc5 13.Te1 Lg4 14.Lf4 Sf5 15.Dd2 Lxf3 16.Lxf3 Df6 17.Tac1 a5 18.Sb5 Dxb2 19.Dxb2 Lxb2 20.Tc2 Lf6 21.Lxd6 Sxd6 22.Sxd6 b6 23.Tb1 Tab8 24.Sc4 Sa4 25.Lg4 Tfd8 26.d6 h5 27.Lh3 b5 28.Sxa5 Txd6 29.Sc6 Tb6 30.Sb4 Sc3 31.Tb3 ½-½"
+
+# Partie 5 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 5
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Viswanathan Anand"
+turnier = "Kandidatenturnier Moskau 2016, 2. Runde, 12. März 2016 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Sbd7 5.Lf4 dxc4 6.e3 b5 7.Sxb5 Lb4+ 8.Sd2 Sd5 9.Lg3 S7b6 10.Dc2 0-0 11.Le2 La6 12.Sc3 c5 13.dxc5 Sxc3 14.bxc3 Lxc5 15.0-0 Tc8 16.Tfd1 Dg5 17.Sf3 Dg6 18.Dd2 Lb5 19.De1 La4 20.Se5 Dg5 21.Td2 Tfd8 22.Txd8+ Dxd8 23.Sxc4 Sxc4 24.Lxc4 Lxe3 25.Dxe3 Txc4 26.Tb1 Tc8 27.h3 a6 28.c4 Txc4 29.Tb8 Tc8 30.Db6 Txb8 31.Dxb8 ½-½"
+
+# Partie 6 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 6
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Anish Giri"
+turnier = "Kandidatenturnier Moskau 2016, 2. Runde, 12. März 2016 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.c3 0-0 6.0-0 d6 7.Sbd2 Se7 8.d4 exd4 9.cxd4 Lb6 10.Te1 Lg4 11.h3 Lh5 12.Db3 d5 13.e5 Sd7 14.Dd1 f6 15.e6 Sb8 16.Sb3 Dd6 17.g4 Lg6 18.Sh4 Sbc6 19.Lxc6 Dxc6 20.Ld2 Lc2 21.De2 Lxb3 22.axb3 Lxd4 23.Lb4 Lc5 24.Tec1 b6 25.Lxc5 bxc5 26.Ta6 Db7 27.Txc5 Tfe8 28.Db5 Dxb5 29.Txb5 d4 30.Sf5 Tad8 31.Txa7 Sxf5 32.gxf5 d3 33.Ta1 g6 34.Tc5 Te7 35.Td1 gxf5 36.Tc6 Td4 37.Kg2 Kg7 38.Kf3 Kg6 39.Tc4 Td5 40.Tc3 d2 41.Te3 Td6 42.Te2 ½-½"
+
+# Partie 7 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 7
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Hikaru Nakamura"
+turnier = "Kandidatenturnier Moskau 2016, 2. Runde, 12. März 2016 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 d5 8.cxd5 exd5 9.0-0 0-0 10.Sc3 Sbd7 11.Dc2 Te8 12.Tfd1 Sf8 13.Se5 Lb7 14.Lc1 Se6 15.Lb2 Ld6 16.e3 a6 17.Se2 c5 18.dxc5 Sxc5 19.Sd3 Sce4 20.Tac1 Tc8 21.Db1 De7 22.Ld4 Txc1 23.Txc1 b5 24.b4 Sd7 25.a3 Sf8 26.La1 Se6 27.Da2 Lc7 28.Sd4 Lb6 29.h4 Sxg3 30.fxg3 Sxd4 31.Lxd4 Lxd4 32.exd4 De3+ 33.Df2 Dxd3 34.Tc7 f5 35.Txb7 h6 36.Lxd5+ Kh7 37.Lg2 Te2 38.Lf1 1-0"
+
+# Partie 8 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 8
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Veselin Topalov"
+turnier = "Kandidatenturnier Moskau 2016, 2. Runde, 12. März 2016 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.Te1 Sd6 6.Sxe5 Le7 7.Lf1 Sxe5 8.Txe5 0-0 9.Sc3 Se8 10.Sd5 Ld6 11.Te1 c6 12.Se3 Le7 13.c4 Sc7 14.d4 d5 15.cxd5 Lb4 16.Ld2 Lxd2 17.Dxd2 Sxd5 18.Sxd5 Dxd5 19.Te5 Dd6 20.Lc4 Ld7 21.Tae1 b5 22.Lb3 a5 23.a4 bxa4 24.Lxa4 Le6 25.Txa5 Txa5 26.Dxa5 Dxd4 27.Lxc6 Dxb2 28.Ld5 Lxd5 29.Dxd5 Df6 30.g3 g6 ½-½"
+
+# Partie 9 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 9
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Fabiano Caruana"
+turnier = "Kandidatenturnier Moskau 2016, 3. Runde, 13. März 2016 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.c3 0-0 6.0-0 d6 7.h3 Se7 8.d4 Lb6 9.Ld3 Sg6 10.Te1 Te8 11.Dc2 exd4 12.cxd4 c5 13.dxc5 Lxc5 14.Sc3 Le6 15.Le3 Dc8 16.Lxc5 Dxc5 17.Dd2 Se5 18.Le2 Sxf3+ 19.Lxf3 Tad8 20.Ted1 h5 21.Dd4 Dg5 22.Dd2 De5 23.De3 a6 24.Td4 Ld7 25.Tad1 Lc6 26.g3 Te6 27.Lg2 h4 28.gxh4 Tde8 29.Lf3 a5 30.a4 Dc5 31.Df4 Te5 32.T1d3 T8e6 33.Kh2 Db6 34.Td2 Dd8 35.Dg3 Lxe4 36.Lxe4 Sxe4 37.Sxe4 Txe4 38.Txe4 Txe4 39.Txd6 Dxh4 40.Dxh4 ½-½"
+
+# Partie 10 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 10
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Sergey Karjakin"
+turnier = "Kandidatenturnier Moskau 2016, 3. Runde, 13. März 2016 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Sc3 d5 8.cxd5 exd5 9.Lg2 0-0 10.0-0 Te8 11.Se5 Lb7 12.Lc1 Sbd7 13.Lb2 Ld6 14.Sd3 a5 15.Tc1 c6 16.Sa4 Tc8 17.e3 La6 18.Te1 h5 19.Lh3 Sg4 20.Sf4 g6 21.Lxg4 hxg4 22.Dxg4 Sf6 23.Dg5 Le7 24.Sxg6 fxg6 25.Dxg6+ Kh8 26.Sc5 bxc5 27.dxc5 Tf8 28.Dh6+ Kg8 29.Dg6+ Kh8 30.Dh6+ Kg8 ½-½"
+
+# Partie 11 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 11
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Peter Svidler"
+turnier = "Kandidatenturnier Moskau 2016, 3. Runde, 13. März 2016 · ECO D16"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 e6 6.e3 c5 7.Lxc4 Sc6 8.0-0 cxd4 9.exd4 Le7 10.De2 0-0 11.Td1 Sb4 12.Lg5 h6 13.Lxf6 Lxf6 14.Se4 b6 15.Se5 Lh4 16.g3 Le7 17.Sc3 Lf6 18.d5 Dc7 19.d6 Dc5 20.Sg4 Lxc3 21.bxc3 Sc6 22.Tab1 a6 23.d7 Lb7 24.Ld3 Tfd8 25.De4 Kf8 26.Dh7 h5 27.Se3 Se5 28.Le4 Lxe4 29.Dxe4 Ta7 30.Sd5 Sg4 31.Se3 Sf6 32.Db4 Dxb4 33.Txb4 Sxd7 34.Txb6 Sxb6 35.Txd8+ Ke7 36.Td4 a5 37.Sc4 Sd5 38.Td3 Tc7 39.Sxa5 Sxc3 40.Kg2 Sxa4 41.Ta3 Sc3 42.Sb3 g5 43.Sd2 f5 44.h3 Kf6 45.g4 Sd5 46.gxf5 Kxf5 47.Sf1 Sf4+ 48.Kg3 Tc1 49.Se3+ Kg6 50.Kh2 Tb1 51.Sg2 Tb2 52.Sxf4+ gxf4 53.Kg1 e5 54.Ta5 Te2 55.h4 f3 56.Kh2 Txf2+ 57.Kg3 Te2 58.Kxf3 Te1 59.Ta8 Th1 60.Ke4 Txh4+ 61.Kxe5 Tb4 62.Tg8+ Kh7 63.Tg1 Kh6 64.Kf5 ½-½"
+
+# Partie 12 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 12
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Levon Aronian"
+turnier = "Kandidatenturnier Moskau 2016, 3. Runde, 13. März 2016 · ECO A29"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.g3 Lb4 5.Lg2 0-0 6.Sd5 e4 7.Sh4 d6 8.Sxb4 Sxb4 9.a3 Sc6 10.d3 d5 11.0-0 exd3 12.Dxd3 Se5 13.Dd4 Sxc4 14.e4 Le6 15.b3 Sa5 16.Da4 Sc6 17.Td1 Sxe4 18.Lb2 De7 19.b4 a6 20.Dc2 f6 21.Tac1 Tad8 22.Lf1 Td7 23.f3 Sd6 24.Te1 Df7 25.Ld3 g5 26.Sg2 Sc4 27.f4 Sxb2 28.Dxb2 Lh3 29.a4 h6 30.b5 axb5 31.axb5 Se7 32.Df2 Sf5 33.Df3 Kg7 34.Kh1 Te7 35.Txe7 Dxe7 36.Dh5 Lxg2+ 37.Kxg2 Se3+ 38.Kg1 f5 39.De2 Tf6 40.Db2 gxf4 41.gxf4 Kh7 42.Kh1 Dg7 43.De2 d4 44.Df3 c6 45.bxc6 bxc6 46.h3 Tg6 47.Tb1 Tg3 48.Dh5 Dd7 49.Kh2 Tg2+ 50.Kh1 Dd5 0-1"
+
+# Partie 13 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 13
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Veselin Topalov"
+turnier = "Kandidatenturnier Moskau 2016, 4. Runde, 15. März 2016 · ECO C50"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.0-0 Sf6 5.d3 d6 6.c3 h6 7.a4 a5 8.Te1 0-0 9.Sa3 Te8 10.Sc2 La7 11.Le3 Le6 12.Lb5 Ld7 13.Lxa7 Sxa7 14.Lc4 Sc8 15.Se3 Sb6 16.Lb3 c6 17.h3 Le6 18.Lc2 Dc7 19.d4 Sc4 20.Sxc4 Lxc4 21.Dd2 Tad8 22.Tad1 Le6 23.De3 b6 24.Sd2 c5 25.Ld3 Te7 26.d5 Ld7 27.Ta1 Sh5 28.b4 Sf4 29.bxa5 bxa5 30.Teb1 Tf8 31.Lb5 Lc8 32.Lf1 f5 33.c4 Tef7 34.Ta3 fxe4 35.Sxe4 Lf5 36.Tab3 Lg6 37.Tb6 De7 38.Sxd6 Sxh3+ 39.Dxh3 Tf6 40.Sc8 Dd8 41.T1b5 Txf2 42.Txg6 Txf1+ 43.Kh2 Dxc8 44.Dxc8 Txc8 45.Tc6 Te8 46.Tcxc5 e4 47.d6 Td8 48.Tc6 Td1 49.c5 e3 50.Tb2 Td2 51.Tb1 e2 52.Te1 Tf8 ½-½"
+
+# Partie 14 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 14
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Viswanathan Anand"
+turnier = "Kandidatenturnier Moskau 2016, 4. Runde, 15. März 2016 · ECO A06"
+loesung = "1.Sf3 d5 2.e3 Sf6 3.c4 e6 4.b3 Le7 5.Lb2 0-0 6.Sc3 c5 7.cxd5 Sxd5 8.Dc2 Sc6 9.h4 b6 10.a3 f5 11.Lb5 Lb7 12.Sxd5 exd5 13.d4 Tc8 14.dxc5 bxc5 15.0-0 Lf6 16.Tfd1 Se7 17.Lxf6 Txf6 18.g3 La6 19.Lxa6 Txa6 20.Dc3 Tb6 21.Tac1 Dd6 22.Se5 Tb7 23.Sd3 c4 24.bxc4 Txc4 25.De5 Dxe5 26.Sxe5 Txc1 27.Txc1 g6 28.Tc5 Kg7 29.Ta5 Kf6 30.Sd3 Tc7 31.Ta6+ Kg7 32.Sf4 Td7 33.Kf1 Sg8 34.Se6+ Kf7 35.Sd4 Se7 36.Sb5 Sc8 37.a4 Tb7 38.Tc6 Se7 39.Ta6 Sc8 40.Tc6 Se7 41.Td6 Tb6 42.Td7 a6 43.Sc3 1-0"
+
+# Partie 15 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 15
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Anish Giri"
+turnier = "Kandidatenturnier Moskau 2016, 4. Runde, 15. März 2016 · ECO D45"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.e3 e6 5.Sf3 Sbd7 6.Dc2 Ld6 7.Le2 0-0 8.0-0 dxc4 9.Lxc4 b5 10.Le2 Lb7 11.e4 e5 12.dxe5 Sxe5 13.Sd4 Seg4 14.g3 Te8 15.Sf5 Lc5 16.Lf4 Db6 17.Kg2 g6 18.h3 Se5 19.Sh6+ Kg7 20.Lg5 Ld4 21.Lxf6+ Kxf6 22.f4 Sc4 23.Lxc4 bxc4 24.f5 c5 25.fxg6+ Kxg6 26.Sxf7 Tf8 27.Sd5 Dxb2 28.Se7+ Kg7 29.Sf5+ Kg6 30.Se7+ Kg7 31.Sf5+ Kg6 32.Se7+ ½-½"
+
+# Partie 16 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 16
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Levon Aronian"
+turnier = "Kandidatenturnier Moskau 2016, 4. Runde, 15. März 2016 · ECO A22"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.g3 Lb4 4.Lg2 0-0 5.e4 Lxc3 6.bxc3 c6 7.Sf3 Sxe4 8.0-0 d6 9.Sxe5 Sc5 10.Sg4 f5 11.Se3 f4 12.d4 fxe3 13.dxc5 exf2+ 14.Txf2 Txf2 15.Kxf2 Df8+ 16.Df3 Dxf3+ 17.Lxf3 dxc5 18.Lf4 Sd7 19.Ld6 Sb6 20.Te1 Ld7 21.Lxc5 Te8 22.Tb1 Le6 23.Lxb6 axb6 24.Txb6 Lc8 25.Tb4 Te5 26.Ta4 Kf7 27.Ta8 Lf5 28.Le2 Te7 29.c5 Kf6 30.a4 Te5 31.Tf8+ Kg6 32.Tb8 Txc5 33.Txb7 Txc3 34.a5 Ld3 35.Lxd3+ Txd3 36.a6 c5 37.a7 Ta3 38.Ke2 c4 39.Kd2 h5 40.Kc2 c3 41.h4 ½-½"
+
+# Partie 17 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 17
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Hikaru Nakamura"
+turnier = "Kandidatenturnier Moskau 2016, 5. Runde, 16. März 2016 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.0-0 Sd4 6.Sxd4 Lxd4 7.Sd2 a6 8.La4 b5 9.Lb3 d6 10.a4 Lb6 11.axb5 Lg4 12.Sf3 axb5 13.Txa8 Dxa8 14.h3 Le6 15.Lxe6 fxe6 16.Sh2 0-0 17.Sg4 De8 18.Le3 Lxe3 19.Sxe3 Dc6 20.Dd2 d5 21.f3 d4 22.Sg4 Sxg4 23.hxg4 h6 24.g5 hxg5 25.Dxg5 Dxc2 26.Dxe5 Dxd3 27.Dxe6+ Kh7 28.Dh3+ Kg8 29.De6+ Kh7 30.Dh3+ Kg8 ½-½"
+
+# Partie 18 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 18
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Fabiano Caruana"
+turnier = "Kandidatenturnier Moskau 2016, 5. Runde, 16. März 2016 · ECO A77"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 c5 4.d5 d6 5.Sc3 exd5 6.cxd5 g6 7.e4 Lg7 8.Le2 0-0 9.0-0 Te8 10.Sd2 Sbd7 11.Dc2 Se5 12.b3 Lg4 13.Lxg4 Sfxg4 14.Lb2 a6 15.h3 Sf6 16.f4 Sed7 17.Sc4 Sb6 18.Tae1 Sxc4 19.bxc4 Sd7 20.e5 dxe5 21.f5 b5 22.Se4 Sb6 23.Lc1 Sxc4 24.d6 gxf5 25.Txf5 Sxd6 26.Lg5 Da5 27.Ld2 Dd8 28.Lg5 Da5 29.Ld2 Dd8 30.Lg5 ½-½"
+
+# Partie 19 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 19
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Peter Svidler"
+turnier = "Kandidatenturnier Moskau 2016, 5. Runde, 16. März 2016 · ECO D73"
+loesung = "1.Sf3 d5 2.g3 g6 3.Lg2 Lg7 4.d4 Sf6 5.c4 c6 6.Db3 0-0 7.0-0 a5 8.cxd5 a4 9.Dd1 cxd5 10.Sc3 Se4 11.Sd2 Sxc3 12.bxc3 Da5 13.Dc2 Lf5 14.e4 dxe4 15.Sxe4 Sd7 16.Tb1 Dc7 17.De2 Tfe8 18.Le3 Tab8 19.Tb4 e5 20.Tc4 Db6 21.Tb4 Dc7 22.dxe5 Sxe5 23.Lf4 Ld7 24.Td1 Lc6 25.Tbd4 Te6 26.Sg5 Tee8 27.Se4 Te6 28.Sg5 Tee8 29.Se4 Te6 30.Sg5 Tee8 ½-½"
+
+# Partie 20 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 20
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Sergey Karjakin"
+turnier = "Kandidatenturnier Moskau 2016, 5. Runde, 16. März 2016 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Sc3 d5 8.cxd5 exd5 9.Lg2 0-0 10.0-0 Te8 11.Tb1 c5 12.dxc5 bxc5 13.Se5 Lb7 14.Lf4 Lf8 15.Tb2 Ld6 16.Sd3 Sa6 17.Lxd6 Dxd6 18.Sf4 De5 19.Tc2 Tad8 20.Sa4 c4 21.Dd2 g5 22.Sh3 h6 23.f4 gxf4 24.Dxf4 cxb3 25.axb3 Kg7 26.Dxe5 Txe5 27.Sf4 Te7 28.Sd3 Sg4 29.Tf4 Se3 30.Td2 d4 31.Lh3 Le4 32.Sac5 Sxc5 33.Sxc5 f5 34.g4 fxg4 35.Lxg4 Sxg4 36.Txg4+ Lg6 37.Kf2 Te5 38.Sd3 Tf5+ 39.Ke1 h5 40.Tg1 a5 41.Tc2 ½-½"
+
+# Partie 21 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 21
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Peter Svidler"
+turnier = "Kandidatenturnier Moskau 2016, 6. Runde, 17. März 2016 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 Lb7 9.d3 Te8 10.Sbd2 Lf8 11.c3 Sa5 12.Lc2 c5 13.d4 exd4 14.cxd4 d5 15.e5 Se4 16.axb5 axb5 17.Sxe4 dxe4 18.Txe4 Sb3 19.Txa8 Lxa8 20.Sg5 Sxc1 21.Dh5 h6 22.Dxf7+ Kh8 23.Tg4 Da5 24.h4 1-0"
+
+# Partie 22 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 22
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Anish Giri"
+turnier = "Kandidatenturnier Moskau 2016, 6. Runde, 17. März 2016 · ECO E60"
+loesung = "1.d4 Sf6 2.c4 g6 3.h4 c5 4.d5 b5 5.cxb5 a6 6.bxa6 Lg7 7.Sc3 0-0 8.e4 d6 9.Sf3 Da5 10.Ld2 Lxa6 11.Dc2 Sbd7 12.Se2 Db6 13.Lc3 h5 14.Sg3 Sg4 15.Lxg7 Kxg7 16.Lxa6 Dxa6 17.Se2 Sge5 18.Sxe5 Sxe5 19.0-0 Dd3 20.Dxd3 Sxd3 21.b3 Tfb8 22.Tfd1 Se5 23.f3 Ta3 24.Kh2 Tba8 25.Sc1 f5 26.exf5 gxf5 27.Tb1 Tb8 28.Tb2 Tb4 29.Kh3 c4 30.Te2 cxb3 31.Sxb3 Sg6 32.Kg3 Taa4 33.Ted2 Kf6 34.Kf2 Tb5 35.Th1 Txh4 36.Txh4 Sxh4 37.f4 Sg6 38.g3 h4 39.Td3 hxg3+ 40.Kxg3 Sf8 41.Kf3 Sd7 42.a4 Tb4 43.a5 Sf8 44.Sd4 Sg6 45.a6 Ta4 46.Se2 Txa6 47.Sd4 Sf8 48.Sc2 Sd7 49.Se3 Ta2 50.Td1 Th2 51.Tg1 Th3+ 52.Tg3 Txg3+ 53.Kxg3 Sc5 54.Kf3 e6 55.dxe6 Kxe6 56.Sc2 Kd5 57.Se3+ Ke6 58.Sc2 Sb3 59.Se3 Sd4+ 60.Kf2 Sc6 61.Ke2 Sb4 62.Kd2 Sd5 63.Sg2 Se7 64.Kd3 Sc6 65.Sh4 Sb4+ 66.Kd4 Sc6+ 67.Kc4 Sb8 68.Sxf5 ½-½"
+
+# Partie 23 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 23
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Hikaru Nakamura"
+turnier = "Kandidatenturnier Moskau 2016, 6. Runde, 17. März 2016 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.Dc2 c5 6.d5 exd5 7.cxd5 Lb7 8.Lg2 Sxd5 9.0-0 Sc6 10.Td1 Le7 11.Da4 Sf6 12.Sh4 0-0 13.Sc3 g6 14.Lg5 Tb8 15.Lf4 Tc8 16.Lh6 Te8 17.Df4 Sa5 18.Sf5 Lxg2 19.Sxe7+ Dxe7 20.Kxg2 De5 21.e3 d5 22.Lg5 Se4 23.Txd5 Dxf4 24.gxf4 Sxc3 25.bxc3 Kg7 26.Td7 h6 27.Le7 Sc4 28.Tad1 a5 29.T1d5 Tc6 30.Ta7 Te6 31.Tdd7 Kg8 32.h4 Kg7 33.Ld8 Kg8 34.Le7 Kg7 35.Tab7 Kg8 36.Tbc7 Sa3 37.Ld8 Sc4 38.Le7 Sa3 39.Tb7 Sc4 40.Kf3 a4 41.Tbc7 Sd2+ 42.Txd2 T6xe7 43.Tc6 Te6 44.Txe6 Txe6 45.c4 Kg7 46.e4 Te8 47.e5 Tb8 48.Td7 Kf8 49.f5 gxf5 50.Kf4 b5 51.cxb5 Txb5 52.Kxf5 a3 53.f4 Tb4 54.Ta7 c4 55.Txa3 Tb2 56.Ta6 Kg7 57.a4 c3 58.Ta7 c2 59.Tc7 Tb4 60.a5 Ta4 61.Txc2 Txa5 62.Tc4 Ta1 63.Tc7 Kf8 64.Td7 Ta4 65.Td3 Tc4 66.Te3 Ke7 67.Te4 Tc1 68.Tb4 Kf8 69.Tb6 Kg7 70.Tb7 Kf8 71.Tb8+ Kg7 72.Tb4 Ta1 73.Td4 Ta2 74.Td7 Kf8 75.Kf6 Ta6+ 76.Td6 Ta8 77.h5 Kg8 78.f5 Tb8 79.Td7 Tb6+ 80.Ke7 Tb5 81.Td8+ Kh7 82.Kf6 Tb6+ 83.Td6 Tb7 1-0"
+
+# Partie 24 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 24
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Sergey Karjakin"
+turnier = "Kandidatenturnier Moskau 2016, 6. Runde, 17. März 2016 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Sc3 d5 8.cxd5 exd5 9.Lg2 0-0 10.0-0 Te8 11.a3 c5 12.dxc5 bxc5 13.Se5 Lb7 14.Lf4 Sbd7 15.Sc4 Sb6 16.Sa5 La6 17.b4 cxb4 18.axb4 Lxb4 19.Sc6 Lxc3 20.Sxd8 Lxe2 21.Db3 Lxa1 22.Txa1 Taxd8 23.Txa7 Sc4 24.h3 Lh5 25.Lg5 Lg6 26.Lxf6 gxf6 27.g4 Kg7 28.Dc3 d4 29.Dxc4 d3 30.g5 d2 31.gxf6+ Kh8 32.Lf3 Le4 33.Kh2 Ld5 34.Dg4 Tg8 35.Ld1 Txg4 36.hxg4 h6 ½-½"
+
+# Partie 25 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 25
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Fabiano Caruana"
+turnier = "Kandidatenturnier Moskau 2016, 7. Runde, 19. März 2016 · ECO A35"
+loesung = "1.c4 c5 2.Sf3 Sf6 3.Sc3 Sc6 4.g3 d5 5.cxd5 Sxd5 6.Lg2 g6 7.Sg5 e6 8.d3 Lg7 9.Sge4 0-0 10.h4 b6 11.h5 Lb7 12.hxg6 hxg6 13.Lh6 Sxc3 14.bxc3 f5 15.Dc1 fxe4 16.Lxg7 Kxg7 17.Dh6+ Kf6 18.dxe4 Th8 19.e5+ Kf7 20.Df4+ Kg7 21.Txh8 Dxh8 22.0-0-0 Kg8 23.Td7 Tf8 24.Dg4 Dh6+ 25.f4 Te8 26.Txb7 Sxe5 27.Dh3 Dxh3 28.Lxh3 Sc4 29.Txa7 e5 30.Lg2 Se3 31.Lc6 Te6 32.Lb5 exf4 33.gxf4 Tf6 34.Kd2 Sf1+ 35.Kd3 Txf4 36.e4 Sg3 37.e5 Tf3+ 38.Kc4 Se4 39.Lc6 Txc3+ 40.Kb5 Te3 41.Kxb6 c4 42.Ld5+ Kh8 43.e6 c3 44.Tc7 g5 45.Lxe4 ½-½"
+
+# Partie 26 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 26
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Levon Aronian"
+turnier = "Kandidatenturnier Moskau 2016, 7. Runde, 19. März 2016 · ECO A05"
+loesung = "1.Sf3 Sf6 2.g3 d5 3.Lg2 e6 4.0-0 Le7 5.d3 0-0 6.Sbd2 a5 7.e4 a4 8.a3 c5 9.Te1 Sc6 10.h4 dxe4 11.Sxe4 Sxe4 12.Txe4 b5 13.Sg5 Ta6 14.Dh5 h6 15.Sf3 f5 16.Te1 Ld7 17.Se5 Sxe5 18.Txe5 Ld6 19.Te1 Df6 20.Tb1 f4 21.Lxf4 Lxf4 22.gxf4 Dxf4 23.Dxc5 Tf5 24.De3 Dxh4 25.Dg3 Dh5 26.Dc7 Df7 27.Db7 Td6 28.Db8+ Df8 29.Dxf8+ Kxf8 30.Te3 Lc6 31.Tbe1 ½-½"
+
+# Partie 27 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 27
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Veselin Topalov"
+turnier = "Kandidatenturnier Moskau 2016, 7. Runde, 19. März 2016 · ECO D12"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.e3 Lf5 5.Sc3 e6 6.Sh4 Lg6 7.Sxg6 hxg6 8.Tb1 Sbd7 9.c5 a5 10.a3 Le7 11.g3 e5 12.Lg2 e4 13.b4 axb4 14.axb4 Sf8 15.b5 Se6 16.Ld2 0-0 17.Sa4 Sg5 18.h4 Sf3+ 19.Lxf3 exf3 20.bxc6 bxc6 21.Sc3 Lxc5 22.dxc5 d4 23.exd4 Dxd4 24.0-0 Dg4 25.Te1 Tfd8 26.Tb2 Td4 27.Te7 Tad8 28.Db3 Tf8 29.Dd1 Tfd8 30.Db3 Tf8 31.Sd1 Sd5 32.Te5 Kh7 33.Kh2 Sf6 34.Le3 Tb8 35.Dxb8 Txd1 36.Tb1 Dd7 37.Tg5 Se4 38.Txd1 Dxd1 39.Df4 1-0"
+
+# Partie 28 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 28
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Viswanathan Anand"
+turnier = "Kandidatenturnier Moskau 2016, 7. Runde, 19. März 2016 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Sbd7 5.Dc2 Lb4 6.a3 Lxc3+ 7.Dxc3 0-0 8.Lg5 h6 9.Lh4 c5 10.e3 cxd4 11.Dxd4 Te8 12.Lxf6 Sxf6 13.cxd5 Sxd5 14.Le2 Sf6 15.Dxd8 Txd8 16.0-0 Ld7 17.Tfc1 Tac8 18.Kf1 Kf8 19.Ke1 Ke7 20.Se5 Txc1+ 21.Txc1 Tc8 22.Txc8 Lxc8 23.f4 Sd7 24.Sxd7 Lxd7 25.Kd2 Kd6 26.Kc3 e5 27.g3 b6 28.Lc4 f6 29.b4 g5 30.h4 gxh4 31.gxh4 ½-½"
+
+# Partie 29 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 29
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Sergey Karjakin"
+turnier = "Kandidatenturnier Moskau 2016, 8. Runde, 20. März 2016 · ECO A29"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.g3 Lb4 5.Lg2 0-0 6.0-0 e4 7.Sg5 Lxc3 8.bxc3 Te8 9.f3 e3 10.d3 d5 11.Da4 h6 12.cxd5 Sxd5 13.Se4 f5 14.Sc5 f4 15.Lb2 Tb8 16.c4 Sde7 17.g4 b6 18.Se4 Le6 19.g5 h5 20.Tfd1 Sd4 21.Lxd4 Dxd4 22.Dxa7 Dd7 23.Da3 h4 24.Dc3 Lf5 25.h3 Lxh3 26.De5 Sg6 27.Dd5+ Le6 28.Dxd7 Lxd7 29.Kh2 Ta8 30.Lh3 Lxh3 31.Kxh3 Ta3 32.Tdc1 Tea8 33.Tc2 Kf7 34.d4 Td8 35.d5 Se5 36.Tb1 Kg6 37.d6 cxd6 38.Txb6 Kh5 39.Sxd6 Tda8 40.Tb5 Sc6 41.g6+ Kxg6 42.Tc1 Kh7 43.Tg1 T3a7 44.Tg4 Kg8 45.Th5 Se7 46.Tgxh4 Sg6 47.Tg4 Sf8 48.Txf4 Txa2 49.Tfh4 g6 50.Te5 ½-½"
+
+# Partie 30 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 30
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Hikaru Nakamura"
+turnier = "Kandidatenturnier Moskau 2016, 8. Runde, 20. März 2016 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lxc6 dxc6 6.Sbd2 0-0 7.De2 Te8 8.Sc4 Sd7 9.Ld2 Ld6 10.0-0-0 b5 11.Se3 a5 12.Sf5 a4 13.Lg5 f6 14.Le3 Sc5 15.g4 Le6 16.Kb1 b4 17.g5 b3 18.Thg1 bxa2+ 19.Ka1 Lxf5 20.exf5 a3 21.b3 Sa6 22.c3 Lf8 23.Sd2 fxg5 24.Txg5 Sc5 25.Tg3 e4 26.Lxc5 Lxc5 27.Sxe4 Ld6 28.Th3 Le5 29.d4 Lf6 30.Tg1 Tb8 31.Kxa2 Lh4 32.Tg4 Dd5 33.c4 1-0"
+
+# Partie 31 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 31
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Anish Giri"
+turnier = "Kandidatenturnier Moskau 2016, 8. Runde, 20. März 2016 · ECO D43"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 c6 4.Sc3 e6 5.Lg5 h6 6.Lxf6 Dxf6 7.Db3 dxc4 8.Dxc4 Sd7 9.e3 g6 10.Se4 De7 11.Se5 Db4+ 12.Dxb4 Lxb4+ 13.Ke2 Le7 14.f3 Tg8 15.Tc1 f5 16.Sxd7 Kxd7 17.Sd2 b6 18.Kf2 Lb7 19.h4 Tac8 20.f4 Lf6 21.b4 Tg7 22.Le2 g5 23.hxg5 hxg5 24.fxg5 Lxg5 25.Lf3 La6 26.Sc4 Lxc4 27.Txc4 f4 28.e4 Le7 29.a3 e5 30.dxe5 Ke6 31.Ke2 Kxe5 32.Th5+ Lg5 33.Lg4 Td8 34.Txc6 Kxe4 35.Te6+ Kd4 36.Th3 Kc4 37.Te5 Kd4 38.Te6 Kc4 39.Lf5 Te7 40.Txe7 Lxe7 41.Th7 Ld6 42.Txa7 Te8+ ½-½"
+
+# Partie 32 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 32
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Viswanathan Anand"
+turnier = "Kandidatenturnier Moskau 2016, 8. Runde, 20. März 2016 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Sbd7 5.Dc2 Lb4 6.cxd5 exd5 7.a3 Lxc3+ 8.Dxc3 Se4 9.Dc2 0-0 10.e3 Te8 11.b3 c6 12.Ld3 Sf8 13.Lb2 Lf5 14.0-0 Df6 15.Se5 Sd6 16.Tae1 Lxd3 17.Sxd3 Dg6 18.f3 f6 19.a4 Se6 20.Dd2 h5 21.La3 Sf5 22.Sf4 Sxf4 23.exf4 Txe1 24.Txe1 Te8 25.Txe8+ Dxe8 26.Kf2 Sh6 27.Dd3 b6 28.Lb4 De6 29.Dc2 Kf7 30.La3 Dd7 31.Lb4 Sf5 32.Dd3 g6 33.g3 Sg7 34.De3 Kg8 35.Dd3 Kh7 36.Kg2 Df5 37.Dc3 De6 38.Dd3 a5 39.Ld2 Df5 40.Dc3 De6 41.Dd3 Df5 42.Dc3 h4 43.g4 Db1 44.Le3 Dd1 45.Lf2 De2 46.De3 Dxe3 47.Lxe3 Se6 48.Kh3 g5 49.f5 Sf4+ 50.Lxf4 gxf4 51.Kg2 ½-½"
+
+# Partie 33 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 33
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Peter Svidler"
+turnier = "Kandidatenturnier Moskau 2016, 9. Runde, 21. März 2016 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 b4 9.d3 h6 10.Sbd2 d6 11.c3 Tb8 12.h3 Te8 13.d4 Lf8 14.a5 bxc3 15.bxc3 exd4 16.cxd4 Sb4 17.La3 d5 18.Se5 Lb7 19.Df3 La8 20.Sxf7 Kxf7 21.e5 Kg8 22.exf6 Dxf6 23.Txe8 Txe8 24.Dc3 c5 25.Sf3 Tb8 26.Se5 cxd4 27.Dxd4 Ld6 28.Lb2 Dxe5 29.Dxe5 Lxe5 30.Lxe5 Tb5 31.Ld1 Sd3 32.Ld4 Lc6 33.Lc2 Sf4 34.Le5 Tc5 35.Ld1 Sd3 36.Ld6 Tc3 37.Lg4 Kf7 38.Ta2 Lb5 39.Te2 Tc6 40.Lb8 Sc5 41.Te5 d4 42.Lf3 Tc8 43.Ld6 Se6 44.Lh5+ Kf6 45.Lg4 Tc1+ 46.Kh2 Lc4 47.Tf5+ ½-½"
+
+# Partie 34 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 34
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Levon Aronian"
+turnier = "Kandidatenturnier Moskau 2016, 9. Runde, 21. März 2016 · ECO C50"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.0-0 d6 5.d3 Sf6 6.c3 a6 7.a4 La7 8.Sa3 Se7 9.Sc2 Sg6 10.Le3 0-0 11.Lxa7 Txa7 12.Se3 Sg4 13.Dd2 a5 14.d4 Ta8 15.dxe5 S4xe5 16.Sxe5 Sxe5 17.Lb3 Sd7 18.Lc2 Te8 19.f3 b6 20.Tfd1 Sc5 21.b4 Sd7 22.Lb3 Sf6 23.Dd4 De7 24.Sd5 Sxd5 25.Lxd5 Ta7 26.b5 Lb7 27.c4 De5 28.Tac1 Dxd4+ 29.Txd4 Kf8 30.Kf2 Ke7 31.f4 f6 32.Tc3 Kd7 33.Th3 h6 34.Tg3 Te7 35.Tg6 Lxd5 36.cxd5 Ta8 37.Kf3 Tae8 38.Kg4 Txe4 39.Txg7+ Kc8 40.Td2 Kb8 41.Tc2 Tc8 42.Ta2 Td4 43.Kf5 Txd5+ 44.Kxf6 Tf8+ 45.Tf7 Txf7+ 46.Kxf7 Tf5+ 47.Kg6 Txf4 48.g3 Tc4 49.Kxh6 d5 50.Kh5 d4 51.g4 d3 52.h4 Td4 53.Td2 Kc8 54.g5 Kd7 55.Kg6 Txh4 56.Txd3+ Ke8 57.Ta3 Tc4 58.Kg7 Kd7 59.g6 c6 60.Kf6 cxb5 61.g7 Tg4 62.axb5 Tg1 63.Td3+ Ke8 64.Te3+ Kd7 65.Te5 Txg7 66.Td5+ 1-0"
+
+# Partie 35 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 35
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Fabiano Caruana"
+turnier = "Kandidatenturnier Moskau 2016, 9. Runde, 21. März 2016 · ECO D70"
+loesung = "1.d4 Sf6 2.c4 g6 3.f3 d5 4.cxd5 Sxd5 5.e4 Sb6 6.Sc3 Lg7 7.Le3 0-0 8.Dd2 e5 9.d5 c6 10.h4 cxd5 11.exd5 Sa6 12.h5 Sb4 13.hxg6 Lf5 14.gxh7+ Kh8 15.Td1 Sc2+ 16.Kf2 Sxe3 17.Dxe3 Ld7 18.Sh3 f5 19.f4 Tc8 20.g3 Sc4 21.Lxc4 Txc4 22.fxe5 f4 23.Sxf4 Dg5 24.Td4 Txd4 25.Dxd4 Lxe5 26.Db4 Tf7 27.Se2 Lg4 28.De4 Df6 29.Th4 Lf5 30.De3 b6 31.b3 Te7 32.Dd2 Tc7 33.d6 Lxd6 34.Dd5 Tf7 35.Kg2 Lc5 36.Th5 Lg4 37.Th6 Dxh6 38.Dxf7 Dc6+ 39.Sd5 Le6 40.Df6+ Kxh7 41.Dh4+ Kg7 42.Dg5+ Kf8 43.Df6+ Kg8 44.Dg6+ Kf8 45.Dh6+ Kg8 46.Dg5+ Kf8 47.Sf4 Lf7 48.De5 Kg8 49.Kh3 Dd6 50.Sf6+ Kf8 51.Df5 Ke7 52.S6d5+ Kf8 53.Kg4 Ld4 54.Sc7 Le5 55.Scd5 a5 56.Dc8+ Kg7 57.Se3 Kh7 58.Db7 Kg8 59.Da8+ Db8 60.De4 Dd6 61.Sf5 Dd1+ 62.Se2 Lg7 63.Sxg7 Kxg7 64.De5+ Kg6 65.Kf3 Dd3+ 66.Kf2 Dc2 67.Dd6+ Kg7 68.Dd4+ Kg8 69.Dg4+ Kf8 70.Da4 Le8 71.Da3+ Kg8 72.De7 Lf7 73.Dd8+ Kg7 74.Dd4+ Kg8 75.Da4 Dd2 76.Dg4+ Kf8 77.Dc8+ Ke7 78.Dc7+ Kf8 79.a3 Lxb3 80.Db8+ Kf7 81.Db7+ Kg8 82.Dxb6 Da2 83.Dd8+ Kf7 84.Dd7+ Kg8 85.De8+ Kg7 86.De7+ Lf7 87.g4 Dd2 88.Dc5 Le6 89.De5+ Kf7 90.g5 Da2 91.Df6+ Ke8 92.Dh8+ Ke7 93.Dh7+ Kf8 94.Dh8+ Ke7 95.Dg7+ Ke8 96.Dh8+ ½-½"
+
+# Partie 36 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 36
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Sergey Karjakin"
+turnier = "Kandidatenturnier Moskau 2016, 9. Runde, 21. März 2016 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Sc3 d5 8.cxd5 exd5 9.Lg2 0-0 10.0-0 Te8 11.Tb1 Sbd7 12.b4 Lc4 13.Lf4 Se4 14.Sxe4 dxe4 15.Sd2 Lxa2 16.Lxe4 Lxb1 17.Dxb1 Sf6 18.Lxa8 Dxa8 19.e4 Td8 20.Le3 Sg4 21.h3 Sxe3 22.fxe3 a5 23.bxa5 Dxa5 24.Dc2 Dg5 25.Tf3 c5 26.Db3 cxd4 27.Dxf7+ Kh8 28.h4 De5 29.Sc4 Dxe4 30.Tf4 Db1+ 31.Kh2 Tg8 32.exd4 b5 33.Se5 Ld6 34.Dd5 Dc2+ 35.Kg1 Lxe5 36.dxe5 De2 37.Tf2 De3 38.Kg2 b4 39.e6 h6 40.Dd7 De4+ 41.Kh2 Kh7 42.e7 Ta8 43.Tg2 b3 44.Db5 Dxe7 ½-½"
+
+# Partie 37 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 37
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Hikaru Nakamura"
+turnier = "Kandidatenturnier Moskau 2016, 10. Runde, 23. März 2016 · ECO A29"
+loesung = "1.c4 e5 2.Sc3 Sf6 3.Sf3 Sc6 4.g3 Lb4 5.Lg2 0-0 6.0-0 d6 7.d3 h6 8.Sa4 a5 9.b3 Te8 10.Lb2 Lf5 11.e3 De7 12.a3 Lc5 13.Sc3 Dd7 14.Sd5 Sxd5 15.cxd5 Se7 16.d4 exd4 17.Sxd4 Lh3 18.e4 c6 19.dxc6 Sxc6 20.Lxh3 Dxh3 21.Sxc6 bxc6 22.b4 Lb6 23.Dxd6 Txe4 24.Dxc6 Tae8 25.Dxb6 Th4 26.gxh4 Dg4+ 27.Kh1 Df3+ 28.Kg1 Dg4+ 29.Kh1 Df3+ 30.Kg1 Dg4+ ½-½"
+
+# Partie 38 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 38
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Anish Giri"
+turnier = "Kandidatenturnier Moskau 2016, 10. Runde, 23. März 2016 · ECO D45"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 c6 4.Sc3 e6 5.e3 Sbd7 6.Dc2 Ld6 7.Le2 0-0 8.0-0 dxc4 9.Lxc4 b5 10.Ld3 Lb7 11.a3 Tc8 12.b4 a5 13.Db3 e5 14.Se4 Sxe4 15.Lxe4 g6 16.dxe5 Sxe5 17.Sxe5 Lxe5 18.Lb2 a4 19.Dc2 Lxb2 20.Dxb2 De7 21.Dc2 Tfe8 22.Lf3 c5 23.Lxb7 Dxb7 24.bxc5 Te5 25.Tfc1 Dc6 26.Tab1 Txc5 27.Dxc5 Dxc5 28.Txc5 Txc5 29.Kf1 h5 30.Ke2 Tc2+ 31.Kf3 Tc5 32.Ke4 ½-½"
+
+# Partie 39 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 39
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Viswanathan Anand"
+turnier = "Kandidatenturnier Moskau 2016, 10. Runde, 23. März 2016 · ECO A29"
+loesung = "1.c4 e5 2.Sc3 Sf6 3.Sf3 Sc6 4.g3 Lb4 5.Lg2 0-0 6.0-0 e4 7.Sg5 Lxc3 8.bxc3 Te8 9.f3 exf3 10.Sxf3 d5 11.d4 dxc4 12.Dc2 h6 13.Lf4 Se4 14.Tad1 Lf5 15.Se5 Sd6 16.e4 Lh7 17.De2 Se7 18.Lxh6 gxh6 19.Dh5 Sef5 20.exf5 Dg5 21.Dxg5+ hxg5 22.f6 Se4 23.Tfe1 Sxc3 24.Tc1 Sb5 25.Lxb7 Tad8 26.Lc6 Sxd4 27.Lxe8 Txe8 28.Kf2 Sc2 29.Ted1 Le4 30.Sxc4 Te6 31.Td8+ Kh7 32.Kg1 Txf6 33.Tf1 1-0"
+
+# Partie 40 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 40
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Veselin Topalov"
+turnier = "Kandidatenturnier Moskau 2016, 10. Runde, 23. März 2016 · ECO A29"
+loesung = "1.c4 e5 2.Sc3 Sf6 3.Sf3 Sc6 4.g3 Lb4 5.Lg2 0-0 6.0-0 d6 7.d3 h6 8.Sa4 a5 9.b3 De7 10.Lb2 Lc5 11.e3 La7 12.Sc3 Te8 13.Sh4 Dd8 14.Dd2 Se7 15.Tad1 c6 16.Se2 Sf5 17.Sxf5 Lxf5 18.d4 Dc8 19.Sc3 exd4 20.exd4 Se4 21.Sxe4 Lxe4 22.Lxe4 Txe4 23.Tfe1 Txe1+ 24.Txe1 Df5 25.Te7 Tb8 26.Kg2 Lb6 27.De2 d5 28.c5 Ld8 29.Te8+ Kh7 30.Lc3 Tc8 31.Tf8 Lc7 32.Txc8 Dxc8 33.De7 Kg8 34.h4 h5 35.Ld2 Dd8 36.De2 g6 37.De1 Kg7 38.a3 Df6 39.b4 axb4 40.axb4 Df5 41.Dd1 f6 42.Le1 Kf7 43.f3 g5 44.Lf2 Dg6 45.Kf1 Df5 46.Kg2 g4 47.f4 De4+ 48.Kg1 Ke6 49.Db3 De2 50.Db1 f5 51.Da1 Da6 52.De1+ Kf7 53.Db1 Kf6 54.De1 Da8 55.De2 Dc8 56.b5 De6 57.Dxe6+ Kxe6 58.b6 Ld8 ½-½"
+
+# Partie 41 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 41
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Peter Svidler"
+turnier = "Kandidatenturnier Moskau 2016, 11. Runde, 24. März 2016 · ECO D16"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 e6 6.e3 c5 7.Lxc4 Sc6 8.0-0 cxd4 9.exd4 Le7 10.Le3 0-0 11.De2 Sb4 12.Se5 Ld7 13.Tad1 Sbd5 14.Lc1 Lc6 15.Td3 Sxc3 16.bxc3 Ld5 17.Tg3 Lxc4 18.Sxc4 g6 19.Se5 Sd7 20.Lh6 Te8 21.f4 Lf8 22.Lg5 Le7 23.Sg4 h5 24.Lxe7 Dxe7 25.Se5 Kh7 26.Dc2 Tg8 27.Tg5 Kh8 28.Tf3 Sxe5 29.Txe5 Dd6 30.Dd2 Kg7 31.Tg3 Th8 32.Db2 Tac8 33.Dxb7 Tb8 34.De4 Thc8 35.Tb5 Txb5 36.axb5 Da3 37.Dc2 Tb8 38.De2 Dc1+ 39.Kf2 Dxf4+ 40.Kg1 Dc1+ 41.Kf2 Df4+ 42.Kg1 Kg8 43.Db2 a6 44.c4 axb5 45.c5 De4 46.Dd2 Db1+ 47.Kf2 Ta8 48.De1 Db2+ 0-1"
+
+# Partie 42 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 42
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Fabiano Caruana"
+turnier = "Kandidatenturnier Moskau 2016, 11. Runde, 24. März 2016 · ECO A33"
+loesung = "1.c4 c5 2.Sf3 Sf6 3.d4 cxd4 4.Sxd4 Sc6 5.Sc3 e6 6.g3 Db6 7.Sdb5 Se5 8.Lf4 Sfg4 9.e3 a6 10.Da4 Ta7 11.h3 axb5 12.Dxb5 Dc6 13.hxg4 Dxh1 14.Lxe5 Dc6 15.Ld4 Ta8 16.a3 Le7 17.Dh5 Kf8 18.0-0-0 b6 19.Kb1 La6 20.Sb5 Td8 21.Lc3 Lxb5 22.cxb5 Df3 23.Td2 Lf6 24.Lb4+ Kg8 25.Ld6 Tc8 26.Dh3 De4+ 27.Ld3 Dd5 28.Lb4 Df3 29.Lf1 h5 30.Lg2 Dxg4 31.Dxg4 hxg4 32.Ld6 Tc4 33.Ka2 Th2 34.Lf1 Tc1 35.Ld3 Lg5 36.Lf4 Le7 37.e4 Lc5 38.e5 Te1 39.Tc2 g5 40.Lxg5 Txe5 41.Lf6 Td5 ½-½"
+
+# Partie 43 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 43
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Sergey Karjakin"
+turnier = "Kandidatenturnier Moskau 2016, 11. Runde, 24. März 2016 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.c3 0-0 6.0-0 d6 7.h3 Se7 8.d4 Lb6 9.Ld3 d5 10.Sxe5 Sxe4 11.Sd2 Sd6 12.Sb3 c6 13.Sc5 Sg6 14.Dh5 Lxc5 15.dxc5 Se4 16.Lxe4 dxe4 17.Td1 De7 18.Sxg6 hxg6 19.Dg5 Dxg5 20.Lxg5 f6 21.Le3 g5 22.Td6 Te8 23.Tad1 Le6 24.b3 Kf7 25.T1d4 Lf5 26.a4 Te7 27.g4 Lh7 28.b4 Lg8 29.b5 Tc8 30.Td7 Te8 31.b6 a6 32.Tc7 Kf8 33.c4 Le6 34.Txe4 Kf7 35.f4 Txc7 36.bxc7 Tc8 37.f5 Ld7 38.h4 g6 39.Td4 Txc7 40.hxg5 fxg5 41.Lxg5 Le8 42.f6 Kf8 43.Lf4 Th7 44.Kg2 Ld7 45.Lg5 Le6 46.Td8+ Kf7 47.Tb8 Lxc4 48.Txb7+ Kg8 49.Tb8+ Kf7 50.Kg3 Ke6 51.Te8+ Kf7 52.Tc8 Ld5 53.Kf4 Ke6 54.Te8+ Kd7 55.Ta8 Ke6 56.Te8+ Kd7 57.Te3 a5 58.Kg3 Tf7 59.Kf4 Th7 60.Te1 Kc8 61.Kg3 Tf7 62.Te8+ Kd7 63.Ta8 Kc7 64.Kf4 Td7 65.Lh4 Kb7 66.Te8 Lf7 67.Te4 Ld5 68.Te3 Lf7 69.Kg5 Ka6 70.Te7 1-0"
+
+# Partie 44 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 44
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Hikaru Nakamura"
+turnier = "Kandidatenturnier Moskau 2016, 11. Runde, 24. März 2016 · ECO C50"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.0-0 Sf6 5.d3 d6 6.c3 a6 7.a4 0-0 8.Te1 La7 9.h3 h6 10.Sbd2 Se7 11.Sf1 Sg6 12.Sg3 c6 13.La2 Le6 14.Lxe6 fxe6 15.d4 exd4 16.cxd4 d5 17.exd5 exd5 18.Dd3 Se7 19.Ld2 Lb8 20.Lb4 Ld6 21.Lxd6 Dxd6 22.Te3 Tae8 23.Se5 Dc7 24.b4 Sc8 25.Tc1 Dd8 26.b5 axb5 27.axb5 cxb5 28.Dxb5 Sd6 29.Db3 b5 30.Tce1 Da5 31.Db1 Db6 32.Dg6 Dc7 33.Dd3 Te6 34.Se2 Tfe8 35.Sf4 T6e7 36.Sfg6 Te6 37.Db1 Db7 38.Db4 Sf5 39.Tf3 Se7 40.Sf4 Sc6 41.Db2 T6e7 42.Tfe3 Sa7 43.Db3 Sc8 44.Db4 Sd7 45.h4 Sxe5 46.dxe5 Tf7 47.Sh5 De7 48.Dd4 Tef8 49.e6 Tf5 50.Sxg7 Dxg7 51.Tg3 Tg5 52.Txg5 hxg5 53.Dxd5 ½-½"
+
+# Partie 45 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 45
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Anish Giri"
+turnier = "Kandidatenturnier Moskau 2016, 12. Runde, 25. März 2016 · ECO A29"
+loesung = "1.c4 e5 2.Sc3 Sf6 3.Sf3 Sc6 4.g3 d5 5.cxd5 Sxd5 6.Lg2 Sb6 7.0-0 Le7 8.a3 0-0 9.b4 Le6 10.Tb1 f6 11.d3 a5 12.b5 Sd4 13.Sd2 Dc8 14.e3 Sf5 15.Dc2 a4 16.Td1 Sd6 17.Sde4 Sxe4 18.Sxe4 Ld5 19.Sc5 Lxg2 20.Kxg2 Lxc5 21.Dxc5 De6 22.Lb2 Tf7 23.Lc3 Td7 24.Lb4 Tad8 25.e4 f5 26.exf5 Dxf5 27.Te1 Sd5 28.Dc4 Tf7 29.Tb2 h6 30.De4 Dd7 31.Dxe5 Dxb5 32.De4 Dd7 33.De6 Dxe6 34.Txe6 Sxb4 35.Txb4 Txd3 36.f4 Txa3 37.Txb7 Ta2+ 38.Kh3 Tc2 39.Ta6 Tf5 40.Txa4 Th5+ 41.Kg4 Thxh2 42.Ta8+ Kh7 43.Tbb8 Tc4 44.Tf8 Kg6 45.Tae8 h5+ 46.Kf3 Tcc2 47.Te6+ Kh7 48.Te3 Thf2+ 49.Ke4 Tc6 50.Tf5 Kh6 51.Td5 h4 52.gxh4 Tc4+ 53.Kd3 Tfxf4 54.Te6+ Kh7 55.Th5+ Kg8 56.Te7 Tfd4+ 57.Ke3 Td1 58.Ke2 Tg1 59.Tg5 Txg5 60.hxg5 Kh7 61.Ke3 Kg6 62.Td7 Tc5 63.Te7 Tc1 64.Kd2 Tc6 65.Ke2 Tc3 66.Kd2 Tc4 67.Kd3 Tc5 68.Ke3 c6 69.Tc7 Te5+ 70.Kf4 Tf5+ 71.Ke4 Tf1 72.Ke3 Te1+ 73.Kf3 Tc1 74.Kg4 Tc3 75.Kf4 Tc4+ 76.Kf3 Tc2 77.Kg4 Tc1 78.Kf4 c5 79.Kg4 c4 80.Tc6+ Kf7 81.Kf5 Tf1+ 82.Ke5 Te1+ 83.Kf5 g6+ 84.Kf4 Tf1+ 85.Ke4 ½-½"
+
+# Partie 46 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 46
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Viswanathan Anand"
+turnier = "Kandidatenturnier Moskau 2016, 12. Runde, 25. März 2016 · ECO A29"
+loesung = "1.c4 e5 2.Sc3 Sf6 3.Sf3 Sc6 4.g3 Lb4 5.Sd5 e4 6.Sh4 0-0 7.Lg2 d6 8.a3 Lc5 9.0-0 Te8 10.e3 g5 11.b4 Lb6 12.Lb2 Sxd5 13.cxd5 Sd4 14.d3 gxh4 15.dxe4 Se6 16.dxe6 Txe6 17.e5 hxg3 18.hxg3 Dg5 19.exd6 Txd6 20.Db3 h5 21.Tad1 Th6 22.Td5 De7 23.Dc4 Lg4 24.Df4 Tg6 25.Te5 Dd6 26.Le4 1-0"
+
+# Partie 47 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 47
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Veselin Topalov"
+turnier = "Kandidatenturnier Moskau 2016, 12. Runde, 25. März 2016 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.h3 e6 7.g4 Sfd7 8.Le3 Le7 9.g5 b5 10.a3 Lb7 11.h4 0-0 12.Dd2 Sb6 13.h5 S8d7 14.g6 Se5 15.0-0-0 Sbc4 16.Lxc4 Sxc4 17.De2 Tc8 18.h6 fxg6 19.Sxe6 Dd7 20.Sxf8 Lxf8 21.hxg7 Lxg7 22.Ld4 a5 23.Lxg7 Dxg7 24.Dg4 Te8 25.Dg5 Lc6 26.Dh6 Dh8 27.b3 Sxa3 28.Th3 Ld7 29.Tg3 Df6 30.Th1 Te7 31.Dh4 Dg7 32.Sd5 Tf7 33.Dd8+ Df8 34.Dxa5 Sxc2 35.Dc3 1-0"
+
+# Partie 48 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 48
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Levon Aronian"
+turnier = "Kandidatenturnier Moskau 2016, 12. Runde, 25. März 2016 · ECO C84"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.d3 b5 7.Lb3 0-0 8.Sc3 d6 9.a3 Sa5 10.La2 Le6 11.b4 Lxa2 12.Txa2 Sc6 13.Lg5 Sd7 14.Le3 Sf6 15.Db1 d5 16.Lg5 d4 17.Lxf6 dxc3 18.Lxe5 Sxe5 19.Sxe5 Dd6 20.Sg4 a5 21.Se3 c6 22.a4 axb4 23.axb5 cxb5 24.Sd5 Tfb8 25.Sxe7+ Dxe7 26.Db3 h5 27.Tfa1 Txa2 28.Dxa2 Dc5 29.Tb1 Td8 30.h3 g6 31.Db3 Td4 32.Te1 Da7 33.Kf1 Kg7 34.Ke2 h4 35.Td1 Da5 36.Tb1 Da6 37.Kf1 Dd6 38.Ta1 Dc5 39.Tb1 Da7 40.Ke2 g5 41.Tg1 Dd7 42.Ta1 De7 43.Ta6 Dc7 44.Ta8 Df4 45.Ta1 g4 46.hxg4 Dxg4+ 47.Ke3 Td6 48.Dxb4 Dg5+ 49.Ke2 Tf6 50.Dxc3 Dxg2 51.Dd4 h3 52.De3 Dg4+ 53.Kd2 Dg2 54.Ke2 Dg4+ 55.Kd2 h2 56.Th1 Dg2 57.Dg3+ Dxg3 58.fxg3 Tf2+ 59.Kc3 Kf6 60.d4 Kg5 61.d5 Kf6 62.g4 Ke5 63.g5 b4+ 64.Kxb4 Txc2 65.Kb5 Kd6 66.Kb4 Ke5 67.Kb5 ½-½"
+
+# Partie 49 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 49
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Peter Svidler"
+turnier = "Kandidatenturnier Moskau 2016, 13. Runde, 27. März 2016 · ECO C84"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.d3 b5 7.Lb3 d6 8.a4 Ld7 9.c3 0-0 10.Lc2 b4 11.Te1 Te8 12.Sbd2 Lf8 13.a5 g6 14.Lb3 Le6 15.La4 Ld7 16.Sf1 h6 17.Sg3 bxc3 18.bxc3 Lg7 19.h3 d5 20.exd5 Sxd5 21.Se4 Sb8 22.Lb3 Le6 23.Ld2 Sd7 24.La4 f5 25.Sg3 c5 26.Lb3 Dc7 27.h4 S5f6 28.Lxe6+ Txe6 29.h5 f4 30.Se4 Sxh5 31.d4 Dc6 32.Db3 c4 33.Da4 Dd5 34.Tad1 Tae8 35.dxe5 Sxe5 36.Sxe5 Txe5 37.Lxf4 Db5 38.Dxb5 Txb5 39.Ld6 Kh8 40.g4 Sf6 41.Sxf6 Txe1+ 42.Txe1 Lxf6 43.Te8+ Kg7 44.Lb4 Te5 45.Tc8 Te6 46.Tc7+ Kg8 47.Txc4 h5 48.Kg2 Kf7 49.Tc5 hxg4 50.Tc7+ Ke8 51.Tc4 Kd7 52.Txg4 Le5 53.c4 Lc7 54.Kf3 Tf6+ 55.Ke3 Te6+ 56.Kd3 Tf6 57.Ke3 Te6+ 58.Kd3 Tf6 59.Tg5 Txf2 60.Txg6 Tf3+ 61.Kc2 Tf5 62.Txa6 Kc8 63.Kd3 Th5 64.c5 Kb7 65.Tg6 Lxa5 66.Lxa5 Txc5 67.Lb4 Tc6 68.Ld6 Kc8 69.Kd4 Tb6 70.Kd5 Tb7 71.Tg8+ Kd7 72.Lc5 Kc7 73.Tg6 Kd7 74.Th6 Kc7 75.Tc6+ Kd7 76.Lb6 Ke8 77.Ld4 Kd7 78.Td6+ Kc8 79.Ke6 Kc7 80.Ta6 Tb5 81.Ta1 Kc6 82.Tc1+ Kb7 83.Kd6 Ka6 84.Tc6+ Ka5 85.Lc5 Tb7 86.Kd5 Kb5 87.Ld6 Ka4 88.Ta6+ Kb5 89.Ta1 Kb6 90.Tc1 Kb5 91.Tc6 Ka4 92.Lc5 Kb5 93.Td6 Ka4 94.Kc6 Tb8 95.Td3 Tc8+ 96.Kd5 Td8+ 97.Ld6 Tc8 98.Ta3+ Kb5 99.Tb3+ Ka4 100.Tb4+ Ka5 101.Lc5 Th8 102.Tb7 Ka4 103.Kc4 Th4+ 104.Ld4 Th5 105.Lf2 Tg5 106.Th7 Tg4+ 107.Ld4 Tg5 108.Th8 Tb5 109.Ta8+ Ta5 110.Tb8 Th5 111.Lf6 Ka5 112.Lc3+ Ka6 113.Ld4 Th6 114.Le3 Te6 115.Tb3 Tc6+ 116.Kd5 ½-½"
+
+# Partie 50 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 50
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Sergey Karjakin"
+turnier = "Kandidatenturnier Moskau 2016, 13. Runde, 27. März 2016 · ECO A29"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.g3 d5 5.cxd5 Sxd5 6.Lg2 Sb6 7.0-0 Le7 8.d3 0-0 9.a3 Le6 10.Le3 Dd7 11.b4 f6 12.Se4 Sd5 13.Ld2 a5 14.Sc5 Lxc5 15.bxc5 a4 16.Tb1 Tfb8 17.Dc2 Sde7 18.Tb2 Lb3 19.Db1 Kh8 20.Tc1 Sa7 21.Lb4 Sb5 22.Sd2 Lf7 23.e3 Lg6 24.Se4 Sd5 25.Le1 Sxa3 26.c6 De7 27.Da2 bxc6 28.Txc6 Lf7 29.Tc5 Sxe3 30.Dxa3 Txb2 31.Dxb2 Sxg2 32.Kxg2 a3 33.Db7 Dd8 34.Dxc7 Dxc7 35.Txc7 Ld5 36.Tc5 a2 37.Lc3 Lg8 38.La1 Tb8 39.Ta5 Tb1 40.Lc3 Td1 41.Kf3 Txd3+ 42.Ke2 Td8 43.f4 Lc4+ 44.Kf2 exf4 45.gxf4 Kg8 46.Sd2 Lf7 47.Ke3 h5 48.f5 Tc8 49.Se4 Ld5 50.Tc5 Td8 51.Sd2 Lf7 52.Ta5 Tc8 53.Se4 Ld5 54.Sc5 Te8+ 55.Kd3 Td8 56.Ld4 Te8 57.Kd2 Ta8 58.Txa8+ Lxa8 59.Ke3 Kh7 60.Kf4 Kh6 61.Se6 Kh7 62.Sf8+ Kg8 63.Sg6 Kf7 64.Ke3 Lc6 65.Lb2 Ld7 66.Ke4 Lc6+ 67.Kd4 Ld7 68.Sh4 La4 69.Sg2 Lc2 70.Se3 Lb1 71.Kc3 Kg8 72.Sc2 Kh7 73.Sd4 Kh6 74.Lc1+ Kh7 75.Kb2 Kg8 76.Ld2 Kh7 77.Lb4 Kg8 78.Lc3 Kh7 79.Kc1 Kh6 80.h4 Kh7 81.Kd2 Kg8 82.Ke3 Kh7 83.Kf4 Ld3 84.Sc6 Kg8 85.Sb4 Lb1 86.Sa6 Kf7 87.Sc5 Lc2 88.Se4 Ld1 89.Sg3 Kg8 90.Ke3 Lc2 91.Lb2 Kh7 92.Kf4 Ld1 93.Se4 Lc2 94.Sd6 Kg8 95.Ke3 Kf8 96.Kd4 Ke7 97.Kc5 Kd7 98.Lc3 Ld3 99.Kd5 Lc2 100.Se4 Lxe4+ 101.Kxe4 Kd6 ½-½"
+
+# Partie 51 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 51
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Hikaru Nakamura"
+turnier = "Kandidatenturnier Moskau 2016, 13. Runde, 27. März 2016 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lf4 0-0 6.a3 c5 7.dxc5 Lxc5 8.e3 Sc6 9.cxd5 exd5 10.b4 d4 11.exd4 Lxd4 12.Sxd4 Sxd4 13.Le3 Sf5 14.Dxd8 Txd8 15.Le2 Sxe3 16.fxe3 Sg4 17.e4 Le6 18.0-0 Se3 19.Tfc1 Td2 20.Lf3 Tad8 21.e5 b6 22.Se4 Tb2 23.Te1 Sc4 24.Sg5 h6 25.Sxe6 fxe6 26.Tac1 Td4 27.h3 b5 28.Tc3 Tdd2 29.a4 a6 30.Lb7 Sb6 31.axb5 axb5 32.Le4 Sc4 33.Tg3 Te2 34.Ta1 Sxe5 35.Ta8+ Kf7 36.Lh7 g5 37.Lg8+ Kf6 38.Tf8+ Kg7 39.Te8 Sg6 40.Lxe6 Sf4 0-1"
+
+# Partie 52 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 52
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Anish Giri"
+turnier = "Kandidatenturnier Moskau 2016, 13. Runde, 27. März 2016 · ECO C50"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.0-0 Sf6 5.d3 d6 6.c3 a6 7.a4 La7 8.Sa3 Se7 9.Lg5 c6 10.Sc2 0-0 11.Sh4 d5 12.exd5 Sexd5 13.Sf3 Dd6 14.Te1 Lg4 15.Lh4 Tae8 16.h3 Lh5 17.Lg3 Sf4 18.Lxf4 exf4 19.d4 c5 20.Le2 cxd4 21.Scxd4 Te4 22.Dc2 Tc8 23.Tad1 Lxf3 24.Sxf3 Lxf2+ 25.Kxf2 Db6+ 26.Kf1 Sh5 27.g4 fxg3 28.Ld3 Txe1+ 29.Txe1 Sf4 30.Sd4 g6 31.Le4 Df6 32.Lf3 g2+ 33.Lxg2 Sd3+ 34.Sf3 Sxe1 35.Kxe1 b5 36.axb5 axb5 37.De4 Tb8 38.Dd4 De6+ 39.Kf2 Db3 40.Se5 Dxb2+ 41.Kg1 Tc8 42.Df4 Da2 43.c4 Da7+ 44.Kh2 bxc4 45.Ld5 Tf8 46.Df6 Da2+ 47.Kg3 Da7 48.Kg2 Da2+ 49.Kf3 Da3+ 50.Kg4 Da7 51.Kf3 Da3+ 52.Kg4 ½-½"
+
+# Partie 53 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 53
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Viswanathan Anand"
+turnier = "Kandidatenturnier Moskau 2016, 14. Runde, 28. März 2016 · ECO A29"
+loesung = "1.c4 e5 2.Sc3 Sf6 3.Sf3 Sc6 4.g3 Lb4 5.Lg2 0-0 6.0-0 Te8 7.Se1 d6 8.Sc2 Lc5 9.Tb1 a5 10.a3 Le6 11.d3 d5 12.cxd5 Sxd5 13.Se3 Sce7 14.Scxd5 Sxd5 15.Sc4 Ld6 16.d4 exd4 17.Sxd6 Dxd6 18.Dxd4 De7 19.e4 c5 20.Dd1 Sc7 21.Le3 b6 22.f4 Tad8 23.Dc2 Ld5 24.Tbe1 Lxe4 25.Lxc5 Lxc2 26.Lxe7 Td7 27.Lh4 Txe1 28.Txe1 f6 29.g4 Sd5 30.Lg3 f5 31.gxf5 Sf6 32.Lf2 Td6 33.Te6 Td1+ 34.Te1 Td6 35.Te6 ½-½"
+
+# Partie 54 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 54
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anish Giri – Veselin Topalov"
+turnier = "Kandidatenturnier Moskau 2016, 14. Runde, 28. März 2016 · ECO E06"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.Sf3 0-0 6.Sc3 dxc4 7.Se5 c5 8.dxc5 Dxd1+ 9.Sxd1 Lxc5 10.Sc3 Sc6 11.Sxc4 Td8 12.Le3 Lxe3 13.Sxe3 Tb8 14.f4 e5 15.f5 Sd4 16.g4 b6 17.Tc1 Lb7 18.Lxb7 Txb7 19.Kf2 h6 20.h4 g5 21.fxg6 fxg6 22.Thg1 Se6 23.g5 hxg5 24.hxg5 Sh7 25.Se4 Kg7 26.Tc6 Sd4 27.Tc3 Se6 28.Tc6 Sd4 29.Tc3 Se6 ½-½"
+
+# Partie 55 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 55
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Levon Aronian"
+turnier = "Kandidatenturnier Moskau 2016, 14. Runde, 28. März 2016 · ECO D38"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Lb4 5.Da4+ Sc6 6.e3 0-0 7.Dc2 Te8 8.Ld2 a6 9.a3 Ld6 10.h3 h6 11.Td1 dxc4 12.Lxc4 e5 13.0-0 Ld7 14.dxe5 Sxe5 15.Sxe5 Txe5 16.f4 Lf5 17.Db3 Te7 18.Dxb7 Lc2 19.Tc1 Tb8 20.Dxa6 Txb2 21.Sd1 Tb6 22.Da5 Lb3 23.Sf2 Db8 24.Lxb3 Txb3 25.a4 Db7 26.Df5 Lb4 27.Lxb4 Dxb4 28.e4 Sxe4 29.Sxe4 Dxe4 30.Dxe4 Txe4 31.Txc7 Txa4 32.Kh2 Tb2 33.Tf3 ½-½"
+
+# Partie 56 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: TWIC
+[[aufgabe]]
+nr = 56
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Fabiano Caruana"
+turnier = "Kandidatenturnier Moskau 2016, 14. Runde, 28. März 2016 · ECO B67"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 d6 6.Lg5 e6 7.Dd2 a6 8.0-0-0 Ld7 9.f4 h6 10.Lh4 b5 11.Lxf6 gxf6 12.f5 Db6 13.fxe6 fxe6 14.Sxc6 Dxc6 15.Ld3 h5 16.Kb1 b4 17.Se2 Dc5 18.Thf1 Lh6 19.De1 a5 20.b3 Tg8 21.g3 Ke7 22.Lc4 Le3 23.Tf3 Tg4 24.Df1 Tf8 25.Sf4 Lxf4 26.Txf4 a4 27.bxa4 Lxa4 28.Dd3 Lc6 29.Lb3 Tg5 30.e5 Txe5 31.Tc4 Td5 32.De2 Db6 33.Th4 Te5 34.Dd3 Lg2 35.Td4 d5 36.Dd2 Te4 37.Txd5 exd5 38.Dxd5 Dc7 39.Df5 Tf7 40.Lxf7 De5 41.Td7+ Kf8 42.Td8+ 1-0"
