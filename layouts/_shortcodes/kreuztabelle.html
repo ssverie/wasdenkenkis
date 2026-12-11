@@ -4,7 +4,11 @@
        Reihenfolge: Punkte, dann SB, dann Siege (Toronto 2024: Nakamura vor Nepomniachtchi, beide 8,5/56,00 – eindeutiger
        Schlüssel, weil Hugos sort nicht stabil ist). Je Gegner ein Feld mit zwei Kästchen: weiß = Partie mit Weiß, schwarz = mit Schwarz
        (Ergebnis aus Sicht der Zeile). Spaltenköpfe = Initialen (erster und letzter Namensteil). Rechnung in halben Punkten,
-       SB in Viertelpunkten. */ -}}
+       SB in Viertelpunkten.
+       Seit 2026-12-11 (Jekaterinburg 2020/21): wertung="direkt" ordnet bei Punktgleichheit zuerst nach dem direkten Vergleich
+       (Punkte gegen die punktgleichen Spieler), dann Siege, dann SB – so die FIDE-Regeln 2020/21 (Ding vor Grischuk, beide 7).
+       Gleiche Initialen (Anish Giri, Alexander Grischuk) → für diese Spieler die ersten drei Buchstaben des Nachnamens (GIR, GRI). */ -}}
+{{- $wertung := .Get "wertung" | default "sb" }}
 {{- $spiele := partial "turnier-spiele.html" (.Get "daten") }}
 {{- $namen := slice }}
 {{- range $spiele }}{{ $namen = $namen | append .w .s }}{{ end }}
@@ -25,19 +29,32 @@
 {{- /* Sonneborn-Berger in Viertelpunkten, Sortierschlüssel */}}
 {{- $zeilen := slice }}
 {{- range $stand }}
-  {{- $name := .name }}{{ $sb := 0 }}
+  {{- $name := .name }}{{ $p := .p }}{{ $sb := 0 }}{{ $dv := 0 }}
   {{- range $spiele }}
     {{- if or (eq .w $name) (eq .s $name) }}
       {{- $h := cond (eq .w $name) .hw (sub 2 .hw) }}
       {{- $gegner := cond (eq .w $name) .s .w }}
       {{- $pg := (index (where $stand "name" $gegner) 0).p }}
       {{- $sb = add $sb (mul $h $pg) }}
+      {{- if eq $pg $p }}{{ $dv = add $dv $h }}{{ end }}
     {{- end }}
   {{- end }}
   {{- $n := split $name " " }}
   {{- $kurz := upper (printf "%s%s" (substr (index $n 0) 0 1) (substr (index $n (sub (len $n) 1)) 0 1)) }}
-  {{- $zeilen = $zeilen | append (merge . (dict "sb" $sb "kurz" $kurz "schluessel" (add (mul .p 10000000) (mul $sb 100) .sieg))) }}
+  {{- $schluessel := add (mul .p 1000000000) (mul $sb 1000) .sieg }}
+  {{- if eq $wertung "direkt" }}{{ $schluessel = add (mul .p 1000000000) (mul $dv 10000000) (mul .sieg 100000) $sb }}{{ end }}
+  {{- $zeilen = $zeilen | append (merge . (dict "sb" $sb "kurz" $kurz "nachname" (index $n (sub (len $n) 1)) "schluessel" $schluessel)) }}
 {{- end }}
+{{- /* doppelte Initialen auflösen */}}
+{{- $alle := slice }}{{ range $zeilen }}{{ $alle = $alle | append .kurz }}{{ end }}
+{{- $neu := slice }}
+{{- range $zeilen }}
+  {{- $z := . }}{{ $zahl := 0 }}
+  {{- range $alle }}{{ if eq . $z.kurz }}{{ $zahl = add $zahl 1 }}{{ end }}{{ end }}
+  {{- if gt $zahl 1 }}{{ $z = merge $z (dict "kurz" (upper (substr $z.nachname 0 3))) }}{{ end }}
+  {{- $neu = $neu | append $z }}
+{{- end }}
+{{- $zeilen = $neu }}
 {{- $zeilen = sort $zeilen "schluessel" "desc" }}
 <div class="wm-tabelle kreuztabelle">
 <table>
