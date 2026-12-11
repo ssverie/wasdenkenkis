@@ -1,0 +1,588 @@
+# Kandidatenturnier Berlin 2018, 10.–27.3.2018: Doppelrundenturnier, 8 Spieler, 14 Runden, 56 Partien; Sieger Fabiano Caruana
+# (9 aus 14) – Herausforderer in der WM 2018 gegen Carlsen.
+# Angezeigt auf /schach/partien/kandidaten/2018-berlin/ per {{< kreuztabelle daten="kt-2018" wertung="direkt" >}},
+# {{< rundenuebersicht daten="kt-2018" >}} und {{< schachaufgaben daten="kt-2018" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-11: „ok, dann das davor“). Feinwertung 2018: direkter Vergleich, Siege, SB (en-Wikipedia, Standings).
+# Kapitel = Runde (Titel mit Datum aus den Einzelrundenergebnissen der de-Wikipedia), Partien 1–56 in der Reihenfolge dieser Übersicht.
+# Paarungen, Farben, Ergebnisse, Daten: de-Wikipedia „Kandidatenturnier Berlin 2018“ (action=raw, abgerufen 11.12.2026).
+# Namen international wie auf den WM-Seiten (nicht Wladimir Kramnik, Lewon Aronjan, Şəhriyar Məmmədyarov, Sergei Karjakin).
+# Züge und ECO: Runden 1–3 aus TWIC 1218 (theweekinchess.com/zips/twic1218g.zip, Sven: „TWIC laden“) – Lichess hat keine Übertragung
+# der Runden 1–2; Runden 4–14 aus den Lichess-Übertragungen „Candidates 2018 - Rd 4“ … „Rd 14“, abgerufen 11.12.2026.
+# Runde 3 in beiden Quellen: gleich bis auf Aronian – Kramnik, wo Lichess nach 27…g2+ noch 28.Kh2 g1=D+ 29.Kxg1 f2+ 30.Kg2 fxe1=D#
+# anhängt; die de-Wikipedia zeigt die Schlussstellung nach 27…g2+ – TWIC genommen. Jede Partie passt in Runde, Farben und Ergebnis
+# zur Wikipedia-Paarung (bauen.pl, 0 Abweichungen).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/kt-2018.toml und perl skripte/loesung-nachspielen.pl data/schach/kt-2018.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "1. Runde, 10. März 2018"
+slug = "runde-1"
+
+[[kapitel]]
+nr = 2
+titel = "2. Runde, 11. März 2018"
+slug = "runde-2"
+
+[[kapitel]]
+nr = 3
+titel = "3. Runde, 12. März 2018"
+slug = "runde-3"
+
+[[kapitel]]
+nr = 4
+titel = "4. Runde, 14. März 2018"
+slug = "runde-4"
+
+[[kapitel]]
+nr = 5
+titel = "5. Runde, 15. März 2018"
+slug = "runde-5"
+
+[[kapitel]]
+nr = 6
+titel = "6. Runde, 16. März 2018"
+slug = "runde-6"
+
+[[kapitel]]
+nr = 7
+titel = "7. Runde, 18. März 2018"
+slug = "runde-7"
+
+[[kapitel]]
+nr = 8
+titel = "8. Runde, 19. März 2018"
+slug = "runde-8"
+
+[[kapitel]]
+nr = 9
+titel = "9. Runde, 20. März 2018"
+slug = "runde-9"
+
+[[kapitel]]
+nr = 10
+titel = "10. Runde, 22. März 2018"
+slug = "runde-10"
+
+[[kapitel]]
+nr = 11
+titel = "11. Runde, 23. März 2018"
+slug = "runde-11"
+
+[[kapitel]]
+nr = 12
+titel = "12. Runde, 24. März 2018"
+slug = "runde-12"
+
+[[kapitel]]
+nr = 13
+titel = "13. Runde, 26. März 2018"
+slug = "runde-13"
+
+[[kapitel]]
+nr = 14
+titel = "14. Runde, 27. März 2018"
+slug = "runde-14"
+
+# Partie 1 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Alexander Grischuk"
+turnier = "Kandidatenturnier Berlin 2018, 1. Runde, 10. März 2018 · ECO A48"
+loesung = "1.d4 Sf6 2.Sf3 g6 3.b3 c5 4.dxc5 Da5+ 5.Sbd2 Dxc5 6.Lb2 Lg7 7.e3 0-0 8.c4 b6 9.Le2 Lb7 10.0-0 Dc7 11.Tc1 d6 12.Sb1 Sbd7 13.Sc3 Tac8 14.Tc2 Db8 15.Da1 a6 16.Td2 Tfe8 17.Tfd1 La8 18.Sg5 Tc5 19.Sh3 b5 20.Sf4 bxc4 21.Lxc4 Tg5 22.Scd5 Se5 23.Le2 Se4 24.Td4 Sc5 25.h4 Tf5 26.e4 Txf4 27.Sxf4 Sxe4 28.Sd5 Sc5 29.Tb4 Da7 30.Se3 a5 31.Tb5 Se6 32.Txe5 dxe5 33.Lxe5 Dc5 34.Lxg7 Sxg7 35.Dd4 Dxd4 36.Txd4 Lc6 37.Td2 Tb8 38.Tc2 Le8 39.Tc7 Kf8 40.Ta7 a4 41.bxa4 Tb1+ 42.Kh2 Tb4 43.a5 Txh4+ 44.Kg1 Ta4 45.Lc4 Lc6 46.Tc7 Le8 47.a6 Sh5 48.Sd5 1-0"
+
+# Partie 2 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Shakhriyar Mamedyarov"
+turnier = "Kandidatenturnier Berlin 2018, 1. Runde, 10. März 2018 · ECO C60"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 g6 4.c3 a6 5.Lxc6 dxc6 6.d4 exd4 7.cxd4 Lg4 8.Db3 Lxf3 9.gxf3 Lg7 10.Le3 Se7 11.Sc3 Lxd4 12.Lxd4 Dxd4 13.Dxb7 0-0 14.Dxc7 Tab8 15.0-0 Txb2 16.Dxe7 Dxc3 17.Kg2 Tc2 18.Tad1 Txa2 19.Tc1 Tc2 20.Txc2 Dxc2 21.Ta1 Dc4 22.Db7 Db5 23.Dxa6 Dg5+ 24.Kf1 Df6 25.Kg2 Tb8 26.Ta5 Tb3 27.Dc8+ Kg7 28.Dg4 Tb5 29.Txb5 cxb5 30.Dd7 Dg5+ 31.Kf1 De5 32.h4 b4 33.Db7 Dc3 34.e5 b3 35.Kg2 Dc4 36.Db6 h6 37.Kg3 Dd5 38.f4 Kh7 39.Db8 Dc4 40.f3 Dc3 41.Df8 Dc4 42.Db8 Kg7 43.Db6 Dd5 44.Db8 Dd1 45.Db7 Dg1+ 46.Kh3 De3 47.Kg2 De2+ 48.Kg3 De1+ 49.Kg2 De3 50.Db4 g5 51.hxg5 hxg5 52.fxg5 De2+ 53.Kg3 Dxe5+ 54.Kf2 Dh2+ 55.Ke3 Dg1+ 56.Kf4 Dc1+ 57.Kg4 De3 58.Kg3 Dxg5+ 59.Kf2 Dd5 60.Ke3 Kg6 61.Ke2 Kf6 62.Ke3 Ke6 63.Db6+ Kd7 64.Da7+ Kc6 65.Da6+ Kc5 66.Da4 Dc4 67.Da5+ Kc6 68.Da1 Kb5 69.Db2 Kb4 70.Kd2 Df4+ 71.Ke1 Dh4+ 0-1"
+
+# Partie 3 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Ding Liren"
+turnier = "Kandidatenturnier Berlin 2018, 1. Runde, 10. März 2018 · ECO A18"
+loesung = "1.c4 Sf6 2.Sc3 e6 3.e4 d5 4.e5 d4 5.exf6 dxc3 6.bxc3 Dxf6 7.d4 b6 8.h4 Lb7 9.Lg5 Df5 10.Ld3 Da5 11.Kf1 Sc6 12.Tb1 f6 13.Ld2 0-0-0 14.a4 e5 15.c5 Lxc5 16.Tb5 Da6 17.Th3 Lxd4 18.Le2 Td6 19.Tb1 Da5 20.Tb5 Da6 21.Tb1 Da5 22.Tb5 ½-½"
+
+# Partie 4 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Wesley So"
+turnier = "Kandidatenturnier Berlin 2018, 1. Runde, 10. März 2018 · ECO E00"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 Lb4+ 4.Ld2 Le7 5.Lg2 d5 6.Sf3 0-0 7.0-0 c6 8.Db3 Sbd7 9.Lf4 a5 10.Td1 Sh5 11.Lc1 Shf6 12.Sbd2 b5 13.c5 b4 14.Dc2 a4 15.Te1 e5 16.Sxe5 Sxe5 17.dxe5 Sd7 18.Sf3 Lxc5 19.Sg5 g6 20.Lf4 Db6 21.e4 b3 22.axb3 axb3 23.De2 La6 24.Df3 Lc4 25.Txa8 Txa8 26.e6 dxe4 27.exf7+ Lxf7 28.Sxe4 Ld4 29.Sd6 Ld5 30.De2 Sf8 31.Lxd5+ cxd5 32.Df3 Da5 33.Te7 1-0"
+
+# Partie 5 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 5
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Wesley So"
+turnier = "Kandidatenturnier Berlin 2018, 2. Runde, 11. März 2018 · ECO C84"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.d3 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.Sbd2 Te8 11.Sg5 Tf8 12.Te1 d5 13.exd5 Sxd5 14.Sdf3 Dd7 15.d4 exd4 16.cxd4 h6 17.Se4 Tfe8 18.Ld2 Sf6 19.Tc1 Sxe4 20.Txe4 Lf6 21.Tg4 Kh8 22.Tc5 Tad8 23.Dc1 Sxd4 24.Sxd4 Te4 25.Txc7 Dxd4 26.Le3 Txg4 27.hxg4 De4 28.f3 Db4 29.Txb7 Lxb2 30.Df1 f6 31.Df2 Le5 32.f4 Ld6 33.g5 De4 34.Df3 Db1+ 35.Df1 De4 36.Df3 Db1+ 37.Kf2 Lb4 38.De2 De4 39.Df3 Db1 40.Kg3 fxg5 41.Kh2 Df5 42.Tf7 Dg6 43.fxg5 Ld6+ 44.Kh3 1-0"
+
+# Partie 6 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 6
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Fabiano Caruana"
+turnier = "Kandidatenturnier Berlin 2018, 2. Runde, 11. März 2018 · ECO E06"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 Le7 5.Lg2 0-0 6.0-0 dxc4 7.Dc2 b6 8.Se5 Dxd4 9.Lxa8 Dxe5 10.Lf3 Sd5 11.Dxc4 La6 12.Db3 Sc6 13.Da4 Lb7 14.Sc3 Sd4 15.Lxd5 exd5 16.Lf4 Df6 17.Tad1 c5 18.Le3 Sf3+ 19.exf3 d4 20.f4 dxc3 21.bxc3 Lf3 22.Td3 Lc6 23.Db3 Df5 24.c4 Le4 25.Td2 Dh5 26.f3 Lxf3 27.f5 Lc6 28.Dd1 Dh3 29.Tff2 h6 30.Df1 Dg4 31.Tf4 Dg5 32.Td3 Df6 33.Ld2 La8 34.h4 Dc6 35.Kh2 Ld6 36.Tf2 Le5 37.Lc3 Lxc3 38.Txc3 Te8 39.f6 g6 40.Tcc2 Te4 41.Tfe2 De6 42.Txe4 Lxe4 43.Tf2 Lf5 44.Dc1 Kh7 45.Dc3 h5 46.a3 ½-½"
+
+# Partie 7 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 7
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Shakhriyar Mamedyarov – Levon Aronian"
+turnier = "Kandidatenturnier Berlin 2018, 2. Runde, 11. März 2018 · ECO E32"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 0-0 5.a3 Lxc3+ 6.Dxc3 d5 7.Lg5 h6 8.Lxf6 Dxf6 9.Sf3 c6 10.g3 Sd7 11.Lh3 b6 12.cxd5 cxd5 13.Dc6 Tb8 14.0-0 Td8 15.Tfc1 La6 16.Lf1 Lc4 17.Da4 a5 18.b3 b5 19.Dxa5 Lxb3 20.Tc7 Lc4 21.Da7 Ta8 22.Db7 Tab8 23.Da7 Ta8 24.Db7 Tab8 ½-½"
+
+# Partie 8 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 8
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Sergey Karjakin"
+turnier = "Kandidatenturnier Berlin 2018, 2. Runde, 11. März 2018 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Sd6 6.Lxc6 dxc6 7.dxe5 Sf5 8.Dxd8+ Kxd8 9.h3 Ke8 10.Sc3 h5 11.Lf4 Le7 12.Tad1 Le6 13.Sg5 Th6 14.Tfe1 Lb4 15.a3 Lxc3 16.bxc3 Se7 17.Sf3 Th8 18.Lg5 c5 19.Sd2 Kf8 20.Sf1 Sf5 21.g3 Se7 22.Kg2 Sd5 23.c4 Sb6 24.Se3 Sxc4 25.Sxc4 Lxc4 26.g4 hxg4 27.hxg4 Lb5 28.Kg3 Te8 29.f4 b6 30.f5 La4 31.Tc1 Kg8 32.c4 Lc6 33.Tcd1 La4 34.Tc1 Lc6 35.Lh4 La4 36.Tc3 Lc6 37.Tce3 Th6 38.Lg5 Th7 39.T3e2 La4 40.Te3 Th8 41.Lh4 Th6 42.e6 fxe6 43.g5 Th8 44.Txe6 Tf8 45.T6e5 Lc2 46.f6 gxf6 47.gxf6 Th7 48.Tg5+ Kh8 49.Te7 Tg8 50.Txh7+ Kxh7 51.Txg8 Kxg8 52.Kf2 Lb3 53.Lg3 Lxc4 54.Lxc7 Ld5 55.Lb8 ½-½"
+
+# Partie 9 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 9
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Alexander Grischuk"
+turnier = "Kandidatenturnier Berlin 2018, 3. Runde, 12. März 2018 · ECO C50"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.d3 Sf6 5.Sc3 h6 6.h3 d6 7.Sa4 Lb6 8.a3 Se7 9.b4 Sg6 10.0-0 0-0 11.c3 c6 12.Sxb6 axb6 13.Lb3 Te8 14.Te1 Le6 15.Lc2 d5 16.exd5 Sxd5 17.Ld2 Lf5 18.d4 Lxc2 19.Dxc2 exd4 20.Txe8+ Dxe8 21.Sxd4 b5 22.a4 bxa4 23.Txa4 Txa4 24.Dxa4 Sgf4 25.Dd1 De4 26.Df1 Se6 27.f3 Dg6 28.Sxe6 Dxe6 29.Dd3 b5 30.c4 bxc4 ½-½"
+
+# Partie 10 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 10
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Vladimir Kramnik"
+turnier = "Kandidatenturnier Berlin 2018, 3. Runde, 12. März 2018 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lxc6 dxc6 6.0-0 De7 7.h3 Tg8 8.Kh1 Sh5 9.c3 g5 10.Sxe5 g4 11.d4 Ld6 12.g3 Lxe5 13.dxe5 Dxe5 14.Dd4 De7 15.h4 c5 16.Dc4 Le6 17.Db5+ c6 18.Da4 f5 19.Lg5 Txg5 20.hxg5 f4 21.Dd1 Td8 22.Dc1 fxg3 23.Sa3 Td3 24.Td1 Ld5 25.f3 gxf3 26.exd5 De2 27.Te1 g2+ 0-1"
+
+# Partie 11 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 11
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Shakhriyar Mamedyarov"
+turnier = "Kandidatenturnier Berlin 2018, 3. Runde, 12. März 2018 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.f3 e5 7.Sb3 Le6 8.Le3 Le7 9.Dd2 Sbd7 10.g4 0-0 11.g5 Sh5 12.0-0-0 b5 13.Sd5 Lxd5 14.exd5 f6 15.gxf6 Lxf6 16.Kb1 Sf4 17.Tg1 Kh8 18.Ld3 Lg5 19.Sa5 Lh6 20.Sc6 Dh4 21.Db4 Tf6 22.a4 Dxh2 23.Le4 De2 24.Lxf4 Lxf4 25.Da5 Sc5 26.Dc7 Lh6 27.Sd8 Sxe4 28.fxe4 Tf8 29.Sf7+ Txf7 30.Dxf7 Tc8 31.Tc1 Dxe4 32.Tgf1 Lf4 33.Tg1 Lh6 34.Tgf1 Tg8 35.Tcd1 bxa4 36.De7 Dg6 37.Tf8 Lg5 38.Txg8+ Kxg8 39.Dd7 h5 40.Tg1 e4 41.Dxa4 e3 42.Dxa6 Df5 43.Da8+ Kh7 44.De8 Lf4 45.De6 g6 46.Tf1 Kg7 47.Dxf5 gxf5 48.c4 Lg3 49.Tg1 h4 ½-½"
+
+# Partie 12 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: TWIC 1218 (theweekinchess.com)
+[[aufgabe]]
+nr = 12
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wesley So – Ding Liren"
+turnier = "Kandidatenturnier Berlin 2018, 3. Runde, 12. März 2018 · ECO C89"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.c3 d5 9.exd5 Sxd5 10.Sxe5 Sxe5 11.Txe5 c6 12.Te1 Ld6 13.d3 Lf5 14.Df3 Dh4 15.g3 Dh3 16.Le3 Lxd3 17.Sd2 Df5 18.Ld4 Tfd8 19.a4 h6 20.h4 Tac8 21.axb5 axb5 22.Lxd5 cxd5 23.Dxf5 Lxf5 24.Ta5 b4 25.Txd5 Le6 26.Ta5 bxc3 27.Lxc3 Tb8 28.Sf1 Lb4 29.Taa1 Lc5 30.Se3 Td3 31.Ted1 Tbd8 32.Txd3 Txd3 33.Td1 Txd1+ 34.Sxd1 Lb3 35.Se3 Lxe3 36.fxe3 Kf8 37.Kf2 ½-½"
+
+# Partie 13 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-4/-/4gpEBHLN/IHwadoy2)
+[[aufgabe]]
+nr = 13
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Ding Liren"
+turnier = "Kandidatenturnier Berlin 2018, 4. Runde, 14. März 2018 · ECO D43"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 c6 5.Lg5 h6 6.Lh4 dxc4 7.e4 g5 8.Lg3 b5 9.Le2 Lb7 10.0-0 Sbd7 11.Se5 Lg7 12.Sxf7 Kxf7 13.e5 Sd5 14.Se4 Db6 15.Sd6+ Ke7 16.a4 Taf8 17.Lf3 a6 18.Lxd5 cxd5 19.axb5 axb5 20.Kh1 Lc6 21.f4 gxf4 22.Txf4 Txf4 23.Lxf4 Kd8 24.Dg4 Tf8 25.Ld2 Kc7 26.h3 b4 27.Dxg7 Dxd4 28.Lxb4 Dxb2 29.La5+ Kb8 30.Tg1 c3 31.De7 c2 32.Ld2 Dxe5 33.Lxh6 Tg8 34.Sf7 Dc3 35.Dd6+ Kb7 36.Dxe6 d4 37.Sd6+ Kb6 38.Se4 Sc5 39.Dxg8 Sxe4 40.Kh2 d3 41.Le3+ Kb5 42.Db8+ Kc4 43.Dc7 Df6 44.Tf1 Dd6+ 45.Dxd6 Sxd6 46.Tf6 Kd5 47.Txd6+ Kxd6 48.Kg3 Kd5 49.Kf2 Kc4 50.Ld2 Kb3 51.Ke3 Lxg2 ½-½"
+
+# Partie 14 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-4/-/4gpEBHLN/SMhmOKk1)
+[[aufgabe]]
+nr = 14
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Shakhriyar Mamedyarov – Wesley So"
+turnier = "Kandidatenturnier Berlin 2018, 4. Runde, 14. März 2018 · ECO E37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 d5 5.a3 Lxc3+ 6.Dxc3 Se4 7.Dc2 c5 8.dxc5 Sc6 9.cxd5 exd5 10.Sf3 Df6 11.e3 Lg4 12.Le2 0-0 13.0-0 Tfe8 14.Ld2 d4 15.Tad1 Sxd2 16.Txd2 dxe3 17.Td6 Te6 18.fxe3 Txd6 19.cxd6 Lxf3 20.Lxf3 Dxd6 21.Db3 De7 22.Ld5 Sd8 23.Tc1 Dd7 24.Dc4 Se6 25.Lxe6 fxe6 26.Dd4 Dxd4 27.exd4 Tf8 28.Tc7 Tf7 29.Tc8+ Tf8 30.Tc7 Tf7 31.Tc8+ Tf8 ½-½"
+
+# Partie 15 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-4/-/4gpEBHLN/x5wC9EGM)
+[[aufgabe]]
+nr = 15
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Fabiano Caruana"
+turnier = "Kandidatenturnier Berlin 2018, 4. Runde, 14. März 2018 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.De2 De7 6.Sc3 Sxc3 7.dxc3 Dxe2+ 8.Lxe2 Sc6 9.Le3 Le7 10.0-0-0 0-0 11.The1 Lf6 12.Sd2 Te8 13.Lf3 Se5 14.Lf4 Kf8 15.Ld5 c6 16.Lb3 Lf5 17.h3 g5 18.Lh2 Kg7 19.c4 g4 20.Se4 Lxe4 21.Txe4 Lg5+ 22.Kb1 gxh3 23.c5 f5 24.Tb4 hxg2 25.Txb7+ Kh8 26.cxd6 Sf3 27.La4 Sxh2 28.Lxc6 Tad8 29.d7 Te2 30.Lxg2 Txf2 31.Lc6 Sg4 32.Txa7 Se3 33.Tg1 h6 34.Tc7 Kg7 35.a4 Kf7 36.Lb5 Ke7 37.a5 Tf4 38.c3 Kd6 39.Tb7 Tg4 40.Te1 f4 41.a6 h5 42.a7 Ta8 43.b4 h4 44.c4 h3 45.c5+ Ke5 46.Tb8 Txa7 47.Tg8 Lf6 48.d8=D Lxd8 49.Txg4 Lf6 50.Tg6 Tb7 51.Le2 Txb4+ 52.Ka2 Sc2 53.Tc1 Sd4 54.Ld3 Ta4+ 55.Kb1 Sb3 56.Te1+ Kd5 57.Kc2 Sd4+ 58.Kb1 Sf3 59.Td1 Ta1+ 60.Kc2 Txd1 61.La6 Td2+ 62.Kc1 Lb2+ 63.Kb1 Kxc5 64.Lb7 Se5 65.Tf6 f3 66.Tf5 f2 0-1"
+
+# Partie 16 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-4/-/4gpEBHLN/LDn9ykLo)
+[[aufgabe]]
+nr = 16
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Levon Aronian"
+turnier = "Kandidatenturnier Berlin 2018, 4. Runde, 14. März 2018 · ECO D39"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Lb4 5.Lg5 dxc4 6.e4 c5 7.Lxc4 cxd4 8.Sxd4 Lxc3+ 9.bxc3 Da5 10.Lb5+ Sbd7 11.Lxf6 Dxc3+ 12.Kf1 gxf6 13.h4 Db4 14.Tb1 Dd6 15.Th3 a6 16.Le2 Sc5 17.Tc3 Sxe4 18.Td3 0-0 19.Dc1 De5 20.Lf3 f5 21.Dh6 Df6 22.Dxf6 Sxf6 23.Lxb7 Lxb7 24.Txb7 Tac8 25.Tg3+ Kh8 26.Tgb3 Se4 27.Tb2 Tfd8 28.Sb3 Td1+ 29.Ke2 Sc3+ 30.Ke3 Kg7 31.g3 Kf6 32.Ta7 Tc6 33.Kf3 Sb5 34.Ta8 e5 35.Kg2 e4 36.a4 Sa3 37.Td2 Txd2 38.Sxd2 e3 39.Sf3 Tc2 40.Txa6+ Kg7 41.Sd4 Txf2+ 42.Kg1 Sc2 43.Sxc2 Txc2 44.Kf1 Tf2+ 45.Ke1 Tg2 46.Tb6 Txg3 47.Tb4 Tg2 48.Tf4 Kg6 49.Tf3 Tg4 50.Txe3 Txa4 51.Kf2 Txh4 52.Te8 Tg4 53.Kf3 Kg7 54.Te5 Kf6 55.Te8 h5 56.Th8 Kg6 57.Kf2 Tg5 58.Kf3 Kg7 59.Ta8 h4 60.Kf2 h3 61.Ta3 Th5 62.Kg1 Kg6 63.Kh2 f4 64.Ta7 f3 65.Ta1 f2 66.Tf1 Tf5 67.Kxh3 Kg5 68.Kg3 Tf4 0-1"
+
+# Partie 17 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-5/-/JTREphYI/u92kgBMY)
+[[aufgabe]]
+nr = 17
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Alexander Grischuk"
+turnier = "Kandidatenturnier Berlin 2018, 5. Runde, 15. März 2018 · ECO A65"
+loesung = "1.d4 Sf6 2.c4 g6 3.f3 c5 4.d5 d6 5.e4 e6 6.Sc3 exd5 7.cxd5 Lg7 8.Sge2 Sbd7 9.Sg3 h5 10.Le2 Sh7 11.Lf4 De7 12.Dd2 h4 13.Sf1 g5 14.Le3 Se5 15.g3 Ld7 16.gxh4 gxh4 17.Tg1 f5 18.f4 Sg4 19.e5 dxe5 20.d6 De6 21.Sb5 Tc8 22.Sc7+ Txc7 23.dxc7 exf4 24.Td1 Sg5 25.c8=D+ Lxc8 26.Dd8+ Kf7 27.Dc7+ Kg8 28.Td6 Df7 29.Dd8+ Df8 30.Lxf4 Se6 31.Lc4 Dxd8 32.Txd8+ Kh7 33.Txh8+ Lxh8 34.Ld6 Sg5 35.Tg2 Se4 36.Lb8 Ld4 37.h3 Se5 38.Ld5 Sd3+ 39.Ke2 Sc1+ 40.Kd1 Sd3 41.Sd2 Sf6 42.Lf3 b6 43.b3 Sf2+ 44.Ke1 Sd3+ 45.Kf1 La6 46.Sc4 Se4 47.Lxe4 fxe4 48.Tg4 Sb2 49.Txh4+ ½-½"
+
+# Partie 18 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-5/-/JTREphYI/8YQTjmfb)
+[[aufgabe]]
+nr = 18
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Sergey Karjakin"
+turnier = "Kandidatenturnier Berlin 2018, 5. Runde, 15. März 2018 · ECO E06"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.Sf3 0-0 6.Db3 c6 7.0-0 dxc4 8.Dxc4 b5 9.Dc2 Lb7 10.Sbd2 c5 11.dxc5 Sa6 12.Sb3 Le4 13.Dc3 Tc8 14.Le3 Sd5 15.Dd2 Lxf3 16.Lxf3 Sxe3 17.Dxe3 Sxc5 18.Sxc5 Lxc5 19.Db3 Db6 20.e3 Le7 21.Tfd1 Tc7 22.Tac1 Tfc8 23.Txc7 Txc7 24.Kg2 g6 25.Td2 Kg7 26.Tc2 Txc2 27.Dxc2 Dc5 28.Dxc5 Lxc5 29.b3 f5 30.a4 bxa4 31.bxa4 ½-½"
+
+# Partie 19 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-5/-/JTREphYI/Mxhpb32A)
+[[aufgabe]]
+nr = 19
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wesley So – Vladimir Kramnik"
+turnier = "Kandidatenturnier Berlin 2018, 5. Runde, 15. März 2018 · ECO D41"
+loesung = "1.c4 e6 2.Sf3 d5 3.d4 Sf6 4.Sc3 c5 5.cxd5 Sxd5 6.e4 Sxc3 7.bxc3 cxd4 8.cxd4 Lb4+ 9.Ld2 Lxd2+ 10.Dxd2 0-0 11.Lc4 Sd7 12.0-0 b6 13.Tad1 Lb7 14.Tfe1 Tc8 15.Lb3 Te8 16.h3 Sf6 17.Df4 Sh5 18.De5 Sf6 19.Df4 Sh5 20.Dh2 h6 21.d5 exd5 22.exd5 Txe1+ 23.Sxe1 Df6 24.Sd3 La6 25.De5 Lxd3 26.Dxh5 Lc2 27.Tc1 Lf5 28.Txc8+ Lxc8 29.d6 g5 30.Dd1 Ld7 31.Dd5 Kg7 32.Db7 Da1+ 33.Kh2 De5+ 34.Kg1 Dxd6 35.Dxa7 h5 36.Db7 h4 37.Df3 De7 38.Dc3+ f6 39.Dc4 De8 40.Db4 b5 41.a3 De5 42.Ld1 Lc6 43.Lf3 Le8 44.Kf1 Lf7 45.Le2 Le8 46.Lf3 f5 47.Kg1 Lf7 48.Dd2 Kg6 49.Dc1 Le6 50.Dc6 Kf6 51.De8 Da1+ 52.Kh2 Dxa3 53.Dd8+ De7 54.Dh8+ Dg7 55.Dd8+ Kg6 56.De8+ Df7 57.Dxb5 Dc7+ ½-½"
+
+# Partie 20 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-5/-/JTREphYI/fa7csZ83)
+[[aufgabe]]
+nr = 20
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Shakhriyar Mamedyarov"
+turnier = "Kandidatenturnier Berlin 2018, 5. Runde, 15. März 2018 · ECO E05"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 Le7 5.Lg2 0-0 6.0-0 dxc4 7.Dc2 a6 8.a4 Ld7 9.Dxc4 Lc6 10.Lf4 Ld6 11.Lg5 Sbd7 12.Sc3 h6 13.Lc1 a5 14.b3 De7 15.Lb2 Tfd8 16.Tac1 La3 17.Lxa3 Dxa3 18.Sb5 De7 19.Dc2 Lxf3 20.Lxf3 c6 21.Sc3 Sb6 22.e3 e5 23.dxe5 Dxe5 24.Tfd1 g6 25.Td2 Td7 26.Txd7 Sbxd7 27.Td1 h5 28.Td4 Sc5 29.h4 Kg7 30.Kg2 Se6 31.Td1 ½-½"
+
+# Partie 21 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-6/-/uaQHfJqi/8B030HMF)
+[[aufgabe]]
+nr = 21
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Alexander Grischuk"
+turnier = "Kandidatenturnier Berlin 2018, 6. Runde, 16. März 2018 · ECO E60"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sf3 Lg7 4.e3 0-0 5.Le2 c5 6.d5 e6 7.Sc3 exd5 8.cxd5 d6 9.Sd2 Sa6 10.0-0 Sc7 11.e4 Te8 12.a4 Tb8 13.f3 a6 14.a5 Ld7 15.Sc4 Lb5 16.Lg5 Lxc4 17.Lxc4 b5 18.axb6 Txb6 19.Sa4 Tb4 20.b3 Dc8 21.Lf4 Dd7 22.Ta2 Sh5 23.Le3 Tbb8 24.Dd2 Sb5 25.g4 Sf6 26.Sb2 Dc8 27.Lf4 Sd7 28.Lxb5 axb5 29.Lxd6 Tb6 30.Lg3 c4 31.bxc4 bxc4 32.De2 Tb4 33.Ld6 Tb6 34.Lg3 Tb4 35.Ld6 Tb6 36.Lg3 ½-½"
+
+# Partie 22 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-6/-/uaQHfJqi/oD0yTpVo)
+[[aufgabe]]
+nr = 22
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wesley So – Levon Aronian"
+turnier = "Kandidatenturnier Berlin 2018, 6. Runde, 16. März 2018 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 b4 9.a5 d6 10.d3 Le6 11.Lxe6 fxe6 12.Sbd2 Tb8 13.Sb3 Dc8 14.h3 Sd8 15.Le3 c5 16.Sbd2 Sc6 17.c3 Tb5 18.d4 exd4 19.cxd4 Sxa5 20.dxc5 dxc5 21.Ta2 Db7 22.b3 Kh8 23.Dc2 Sd7 24.Tea1 Ld8 25.Sc4 Sxc4 26.Dxc4 Lf6 27.Td1 Dc6 28.Tad2 Sb6 29.Dc2 Dc7 30.e5 Le7 31.Sd4 Tc8 32.Sxe6 Dxe5 33.Sf4 Tf8 34.Te2 Dc3 35.Db1 Df6 36.Lc1 c4 37.bxc4 Sxc4 38.Te6 Dg5 39.Sg6+ Dxg6 40.Txg6 hxg6 41.De4 Lf6 42.Dxc4 b3 43.La3 Tfb8 44.Tb1 b2 45.h4 Ta5 46.Dd3 Td8 47.Db3 Tc8 48.Db7 Td8 49.Db3 Tc8 50.Db4 Tb5 51.Dg4 Tc3 52.Lxb2 Txb2 53.Txb2 Tc1+ 54.Kh2 Lxb2 55.Dxg6 Ta1 56.g4 a5 57.Dh5+ Kg8 58.Db5 La3 59.De5 Td1 60.De6+ Kh7 61.De4+ Kh8 62.Da8+ Kh7 63.Dxa5 Ld6+ 64.Kg2 Td4 65.Df5+ Kh8 66.Dh5+ Kg8 67.g5 Kf8 68.Dg6 Le7 69.Df5+ Ke8 70.Kh3 Td6 71.Dh7 Kf7 72.f4 Td4 73.Df5+ Ke8 74.De5 Tb4 75.Kg4 Kf8 76.Df5+ Ke8 77.De6 Td4 78.De5 1-0"
+
+# Partie 23 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-6/-/uaQHfJqi/EWQc7vX3)
+[[aufgabe]]
+nr = 23
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Sergey Karjakin"
+turnier = "Kandidatenturnier Berlin 2018, 6. Runde, 16. März 2018 · ECO D77"
+loesung = "1.Sf3 d5 2.g3 g6 3.d4 Lg7 4.Lg2 Sf6 5.c4 dxc4 6.0-0 0-0 7.Sa3 c5 8.dxc5 c3 9.Sb5 Sa6 10.Sxc3 Sxc5 11.Sd4 Db6 12.Le3 Dxb2 13.Scb5 Se6 14.Tb1 Dxa2 15.Ta1 Db2 16.Tb1 Da2 17.Ta1 Db2 18.Tb1 ½-½"
+
+# Partie 24 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-6/-/uaQHfJqi/iWSYRmxE)
+[[aufgabe]]
+nr = 24
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Shakhriyar Mamedyarov – Vladimir Kramnik"
+turnier = "Kandidatenturnier Berlin 2018, 6. Runde, 16. März 2018 · ECO D35"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 c5 7.Tb1 Le7 8.Lb5+ Ld7 9.Ld3 cxd4 10.cxd4 Sc6 11.Le2 Tc8 12.Sf3 Da5+ 13.Ld2 Lb4 14.Tb2 Lxd2+ 15.Dxd2 Dxd2+ 16.Kxd2 Sa5 17.Tbb1 Ke7 18.Thc1 f6 19.h4 Thd8 20.Ld3 a6 21.Ke3 b5 22.g4 Le8 23.Sg1 Sc6 24.Se2 Td6 25.Td1 Tcd8 26.Lc2 Sa5 27.Ld3 Sc6 28.Lc2 h5 29.g5 fxg5 30.e5 T6d7 31.hxg5 h4 32.g6 Sa5 33.Tbc1 Tc7 34.Ld3 Tdc8 35.Txc7+ Txc7 36.Th1 Sc4+ 37.Kf4 Sb2 38.Le4 b4 39.Txh4 Sd1 40.f3 Sc3 41.Sxc3 bxc3 42.Th2 Tc8 43.Ke3 Lb5 44.f4 Lc4 45.Th7 Tg8 46.a3 a5 47.Lc2 Kd7 48.d5 Lxd5 49.Kd4 La2 50.Kxc3 Kc6 51.Th2 Kc5 52.Td2 Th8 53.Td7 Th3+ 54.Kb2 Ld5 55.Txg7 Kd4 56.Th7 Tg3 57.Th5 Tg2 58.Tg5 Tf2 59.g7 Le4 60.g8=D Txc2+ 61.Kb3 Tc3+ 62.Ka4 Tc5 63.Tg2 Lf3 64.Dd8+ 1-0"
+
+# Partie 25 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-7/-/Ezr8pMvz/GONMNSYe)
+[[aufgabe]]
+nr = 25
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Shakhriyar Mamedyarov"
+turnier = "Kandidatenturnier Berlin 2018, 7. Runde, 18. März 2018 · ECO D38"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Lb4 5.Lg5 h6 6.Lh4 g5 7.Lg3 Se4 8.Dc2 h5 9.h3 Sc6 10.e3 Lxc3+ 11.bxc3 Sxg3 12.fxg3 Dd6 13.Df2 Da3 14.Dc2 Dd6 15.Df2 Da3 16.Dc2 ½-½"
+
+# Partie 26 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-7/-/Ezr8pMvz/26onPsHB)
+[[aufgabe]]
+nr = 26
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Ding Liren"
+turnier = "Kandidatenturnier Berlin 2018, 7. Runde, 18. März 2018 · ECO A28"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.d3 g6 5.g3 Lg7 6.Lg2 0-0 7.0-0 d6 8.b3 Sd4 9.Sd2 c6 10.e3 Se6 11.Lb2 Sc5 12.Dc2 a5 13.Tae1 Te8 14.h3 Lf5 15.e4 Ld7 16.Se2 b5 17.d4 exd4 18.Sxd4 Tc8 19.S4f3 d5 20.exd5 Txe1 21.Txe1 cxd5 22.cxb5 Lf5 23.Dd1 Sd3 24.Ld4 Tc1 25.Dxc1 Sxc1 26.Txc1 Se4 27.Sf1 Lxd4 28.Sxd4 Db6 29.Lxe4 dxe4 30.Sxf5 gxf5 31.a4 De6 32.Se3 Dxb3 33.Tc4 h5 34.h4 Kh7 35.Kg2 f6 36.Td4 Kg6 37.Tc4 Kf7 38.Kh2 Kg6 39.Kg1 Db1+ 40.Kg2 Db3 41.Td4 Kf7 42.Td5 Dxa4 43.Txf5 Kg6 44.b6 Db3 45.Txa5 Dxb6 46.Td5 Db2 47.Tf5 Da2 48.Tc5 De2 49.Tc4 Da2 50.Tb4 Da5 51.Tb8 Da2 52.Td8 Da5 53.Td5 Da2 54.Tf5 De6 55.Td5 Da6 56.g4 hxg4 57.h5+ Kf7 58.Td7+ Ke6 59.Tg7 De2 60.h6 Df3+ 61.Kg1 g3 62.Txg3 Dh5 63.Tg7 f5 64.h7 f4 65.Sg4 Dh3 66.Tg6+ Kf5 67.Tg7 Ke6 68.Tg6+ Kf5 69.Sh6+ Kxg6 70.h8=D Dxh6 71.De8+ Kf5 72.Db5+ Kg4 73.De2+ Kf5 74.Db5+ ½-½"
+
+# Partie 27 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-7/-/Ezr8pMvz/8NPt0FsI)
+[[aufgabe]]
+nr = 27
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Wesley So"
+turnier = "Kandidatenturnier Berlin 2018, 7. Runde, 18. März 2018 · ECO E51"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Sf3 d5 6.Ld2 c5 7.a3 cxd4 8.axb4 dxc3 9.Lxc3 dxc4 10.Lxc4 Dxd1+ 11.Kxd1 Ld7 12.Ke2 Tc8 13.Ld3 Sd5 14.Se5 Le8 15.Ld2 f6 16.Sc4 Td8 17.Thc1 Sc6 18.Le4 Sdxb4 19.Lxb4 Sxb4 20.Lxb7 Tab8 21.Txa7 Td7 22.Sa5 Sd3 23.Td1 Sxb2 24.Txd7 Lxd7 25.Lc6 Lxc6 26.Sxc6 Te8 27.e4 Sc4 28.Kd3 Sd6 29.f4 Kf8 30.e5 fxe5 31.fxe5 Sf5 32.g4 Sh4 33.Kc4 Sf3 34.Ta2 Tc8 35.Kb5 Ke8 36.Kb6 g5 37.h3 Sxe5 38.Sxe5 Tc3 39.Th2 Ke7 40.Kb5 Te3 1-0"
+
+# Partie 28 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-7/-/Ezr8pMvz/S1mnnc3F)
+[[aufgabe]]
+nr = 28
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Fabiano Caruana"
+turnier = "Kandidatenturnier Berlin 2018, 7. Runde, 18. März 2018 · ECO D24"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 dxc4 5.e4 Lb4 6.Lg5 h6 7.Lxf6 Dxf6 8.Lxc4 c5 9.0-0 cxd4 10.e5 Dd8 11.Se4 0-0 12.De2 Le7 13.Tad1 Dc7 14.Ld3 Sd7 15.Tc1 Da5 16.g4 Sxe5 17.Sxe5 Dxe5 18.f4 Da5 19.g5 Dd8 20.h4 Ld7 21.gxh6 g6 22.h5 Kh8 23.Kh2 Lc6 24.Tf3 Ld6 25.Df2 Lc7 26.Kh3 De7 27.Sg5 e5 28.Txc6 bxc6 29.Sxf7+ Txf7 30.hxg6 Tf6 31.g7+ Kg8 32.Lc4+ Kh7 33.Dh4 e4 34.Tg3 Lxf4 35.g8=D+ Txg8 36.Lxg8+ Kh8 37.Tg7 Df8 0-1"
+
+# Partie 29 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-8/-/rRgdMZEp/kRMvvhBh)
+[[aufgabe]]
+nr = 29
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Vladimir Kramnik"
+turnier = "Kandidatenturnier Berlin 2018, 8. Runde, 19. März 2018 · ECO D40"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Sf6 4.Sf3 c5 5.e3 dxc4 6.Lxc4 a6 7.Lb3 b5 8.e4 cxd4 9.Sxd4 Lb7 10.e5 Se4 11.0-0 Sxc3 12.bxc3 Sc6 13.a4 Lc5 14.axb5 axb5 15.Txa8 Lxa8 16.Sxb5 0-0 17.Dxd8 Txd8 18.Lf4 h6 19.h4 Se7 20.Td1 Tb8 21.Lc4 Lc6 22.Sd4 Le4 23.h5 Sd5 24.Lxd5 Lxd5 25.Le3 Tc8 26.Te1 Lc4 27.Sf3 La3 28.Ld4 Ld3 29.Sd2 Lb2 30.Sf1 Tc4 31.Te3 Lf5 32.Sg3 Lh7 33.Kh2 Lc1 34.Te2 Lf4 35.Kh3 Ta4 36.Kg4 Lc1 37.Kf3 Ld3 38.Te1 Lb2 39.Ke3 Lc2 40.Kd2 Lb3 41.Tb1 Ta2 42.Kd3 La4 43.Se4 La3 44.Ke3 Lc2 45.Te1 Lb3 46.g4 Ld5 47.Kd3 Le7 48.Tb1 Ta8 49.f4 Lh4 50.Th1 Ld8 51.Tb1 Lc7 52.Ke3 Kh7 53.Sd6 Kg8 54.Tb5 Lc6 55.Tb4 Ld8 56.Lb6 Lh4 57.Ld4 Lg2 58.Tb2 Lc6 59.Tb6 Lg2 60.Tb2 Lc6 61.Tb3 Lg3 62.c4 Lh2 63.f5 exf5 64.Sxf5 Kh7 65.Lb2 Te8 66.Sd6 Te7 67.Tb8 f6 68.Tc8 Lh1 69.Sf5 Tb7 70.exf6 Tb3+ 71.Lc3 gxf6 72.Kd2 Lf4+ 73.Kc2 Tb8 74.Txb8 Lxb8 75.Se7 Le4+ 76.Kd2 Lf4+ 77.Ke2 Kg7 78.Sf5+ Kf7 79.Ld2 Le5 80.Lxh6 Ke6 81.Le3 Lxf5 82.gxf5+ Kxf5 83.h6 Kg6 84.c5 f5 85.Kf3 Kf7 86.Lf4 Ld4 87.c6 Ke7 88.c7 Kd7 89.h7 Kc8 90.Ke2 Kd7 91.Kd3 1-0"
+
+# Partie 30 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-8/-/rRgdMZEp/GBHMkz3u)
+[[aufgabe]]
+nr = 30
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Shakhriyar Mamedyarov – Sergey Karjakin"
+turnier = "Kandidatenturnier Berlin 2018, 8. Runde, 19. März 2018 · ECO E05"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 Le7 5.Lg2 0-0 6.0-0 dxc4 7.Dc2 c6 8.a4 b6 9.Sbd2 Lb7 10.Sxc4 c5 11.Td1 Sbd7 12.b3 Tc8 13.dxc5 Lxc5 14.Sfe5 Lxg2 15.Kxg2 Dc7 16.Sxd7 Sxd7 17.De4 Sf6 18.Df3 Dc6 19.Dxc6 Txc6 20.f3 Tfc8 21.e4 Kf8 22.Lf4 Le7 23.Td3 Td8 24.Txd8+ Lxd8 25.Td1 Le7 26.Se5 Tc2+ 27.Td2 Tc3 28.Td3 Tc2+ 29.Td2 Tc3 30.Td3 Tc2+ ½-½"
+
+# Partie 31 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-8/-/rRgdMZEp/SGPetTKU)
+[[aufgabe]]
+nr = 31
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Levon Aronian"
+turnier = "Kandidatenturnier Berlin 2018, 8. Runde, 19. März 2018 · ECO A13"
+loesung = "1.c4 Sf6 2.g3 e6 3.Lg2 d5 4.Sf3 dxc4 5.Da4+ Ld7 6.Dxc4 c5 7.d4 Lc6 8.dxc5 Sbd7 9.Le3 Ld5 10.Dc2 Le4 11.Dc1 Sg4 12.b4 a5 13.Lg5 f6 14.Ld2 axb4 15.Lxb4 Sxc5 16.Lxc5 Tc8 17.Dc4 Lxc5 18.Dxe6+ Kf8 19.Dxg4 Lb4+ 20.Sbd2 Lxd2+ 21.Sxd2 Lxg2 22.Tg1 Ld5 23.Td1 Dc7 24.Se4 Td8 25.f3 De5 26.Df4 Dxf4 27.gxf4 Kf7 28.Sc3 Lc4 29.a4 Txd1+ 30.Kxd1 Td8+ 31.Kc2 Tc8 32.Kd2 La6 33.Se4 Kf8 34.f5 Td8+ 35.Ke3 Td5 36.Tc1 Txf5 37.Tc8+ Ke7 38.Tc7+ Kf8 39.Tc8+ Ke7 40.Tc7+ Kf8 41.Tc8+ ½-½"
+
+# Partie 32 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-8/-/rRgdMZEp/xppVTXQr)
+[[aufgabe]]
+nr = 32
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wesley So – Fabiano Caruana"
+turnier = "Kandidatenturnier Berlin 2018, 8. Runde, 19. März 2018 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.De2 De7 6.d3 Sf6 7.Sc3 Dxe2+ 8.Lxe2 g6 9.Lg5 Lg7 10.0-0-0 0-0 11.The1 h6 12.Lh4 Sc6 13.d4 a6 14.a3 Ld7 15.d5 Sa7 16.Sd4 Sc8 17.Sb3 g5 18.Lg3 Te8 19.Sa5 b5 20.f3 Sh5 21.Lf2 Sf4 22.Lf1 Sb6 23.Txe8+ Txe8 24.Lxb6 cxb6 25.Sb7 Le5 26.Se4 Tb8 27.Sexd6 Sg6 28.g3 Se7 29.a4 Sf5 30.Sxf5 Lxf5 31.Te1 f6 32.Txe5 fxe5 33.Sd6 Ld7 34.axb5 axb5 35.Lxb5 Lxb5 36.Sxb5 Tf8 37.Kd2 Txf3 38.Ke2 g4 39.Sd6 h5 40.Sc4 b5 41.Sxe5 Tf5 42.Sg6 Kf7 43.Sf4 h4 44.Sg2 hxg3 45.hxg3 Tf3 46.Se3 Txg3 47.c4 bxc4 48.d6 Ke6 49.Sxc4 Tf3 50.d7 Tf8 51.Se3 g3 52.d8=D Txd8 53.Kf3 Td3 54.Kf4 Tb3 55.Sg2 Kd5 56.Sh4 Kc4 57.Kg4 Td3 58.b4 Tb3 59.b5 Kd5 60.b6 Ke4 61.b7 Txb7 62.Kxg3 Tg7+ 63.Kf2 Tg4 64.Sg2 Txg2+ 65.Kxg2 Ke5 ½-½"
+
+# Partie 33 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-9/-/yM3INay9/XMFc7meD)
+[[aufgabe]]
+nr = 33
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wesley So – Alexander Grischuk"
+turnier = "Kandidatenturnier Berlin 2018, 9. Runde, 20. März 2018 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.Te1 Sd6 6.Sxe5 Le7 7.Lf1 Sxe5 8.Txe5 0-0 9.d4 Lf6 10.Te1 Te8 11.Lf4 Txe1 12.Dxe1 Se8 13.c3 d5 14.Ld3 g6 15.De2 c6 16.Sd2 Sg7 17.Te1 Lf5 18.Lxf5 Sxf5 19.Sf3 Sg7 20.Le5 Se6 21.Lxf6 Dxf6 22.Se5 Te8 23.g3 Sg7 24.Kg2 Te6 25.Dd1 De7 26.Sd3 Txe1 27.Dxe1 Dxe1 28.Sxe1 Sf5 29.Sd3 Kf8 30.g4 Sd6 31.h4 h6 32.f3 Ke7 33.Kf2 g5 34.hxg5 hxg5 ½-½"
+
+# Partie 34 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-9/-/yM3INay9/wPucciYI)
+[[aufgabe]]
+nr = 34
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Ding Liren"
+turnier = "Kandidatenturnier Berlin 2018, 9. Runde, 20. März 2018 · ECO E11"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 Lb4+ 4.Ld2 Le7 5.Lg2 d5 6.Sf3 0-0 7.0-0 c6 8.Db3 b6 9.Sc3 La6 10.cxd5 cxd5 11.Se5 Lb7 12.Tfc1 Sc6 13.Sxd5 Sxd4 14.Sxe7+ Dxe7 15.Dc4 Lxg2 16.Dxd4 Tfd8 17.Df4 Lb7 18.Lb4 De8 19.Tc7 Sd5 20.Dxf7+ Dxf7 21.Txf7 La6 22.La3 Lxe2 23.Tc1 Lh5 24.Tb7 Le8 25.Kg2 a5 26.h4 Tdb8 27.Txb8 Txb8 28.g4 b5 29.b3 b4 30.Lb2 a4 31.h5 Ta8 32.Kg3 Kf8 33.Sf3 Ld7 34.Tc4 Kg8 35.Se5 Lb5 36.Tc5 Le8 37.Sc4 Ld7 38.Se5 Le8 39.Ld4 Kf8 40.f3 Ke7 41.Kh4 Kf8 42.Kg5 h6+ 43.Kh4 Kg8 44.Kg3 Kh7 45.Sd3 Kg8 46.Tc1 axb3 47.axb3 Kh7 48.Sc5 Lf7 49.Te1 Se7 50.Lb2 Sc6 51.f4 Ta2 52.Sd3 e5 53.fxe5 Lxb3 54.e6 Ta7 55.Sc5 Lc4 56.Sd7 Lb5 57.Sf8+ Kg8 58.Sg6 Se7 59.Ta1 Sc6 60.Td1 Kh7 61.Td5 La4 62.Kf4 Lc2 63.Tc5 La4 64.g5 hxg5+ 65.Txg5 Sd8 66.Te5 Le8 67.e7 ½-½"
+
+# Partie 35 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-9/-/yM3INay9/bwjSQvnN)
+[[aufgabe]]
+nr = 35
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Shakhriyar Mamedyarov"
+turnier = "Kandidatenturnier Berlin 2018, 9. Runde, 20. März 2018 · ECO E05"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 Le7 5.Lg2 0-0 6.0-0 dxc4 7.Dc2 b6 8.Dxc4 Lb7 9.Sc3 c5 10.Td1 Sbd7 11.Se5 Lxg2 12.Kxg2 Dc8 13.Sxd7 Dxd7 14.dxc5 Dc6+ 15.f3 Dxc5 16.Dxc5 Lxc5 17.Lf4 Tfd8 18.e4 Se8 19.Kf1 Kf8 20.Ke2 Ke7 21.Sb5 Tdc8 22.Tac1 a6 23.Sc3 b5 24.a4 Ld6 25.Le3 Tab8 26.axb5 axb5 27.La7 Tb7 28.Ld4 Tc4 29.e5 Lc5 30.Sd5+ exd5 31.Lxc5+ Ke6 32.b3 Txc1 33.Txc1 Kxe5 34.Kd3 Ke6 35.Lb4 Kd7 36.Kd4 Sc7 37.La5 Se6+ 38.Kxd5 Ta7 39.b4 Ta6 40.f4 Td6+ 41.Ke4 Td4+ ½-½"
+
+# Partie 36 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-9/-/yM3INay9/XShJ7adD)
+[[aufgabe]]
+nr = 36
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Vladimir Kramnik"
+turnier = "Kandidatenturnier Berlin 2018, 9. Runde, 20. März 2018 · ECO D35"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Sf6 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 c5 7.Tb1 Le7 8.Sf3 0-0 9.h4 cxd4 10.cxd4 Sc6 11.h5 f5 12.exf5 Da5+ 13.Ld2 Dxf5 14.Lc3 h6 15.Ld3 Dg4 16.Kf1 e5 17.d5 e4 18.dxc6 exf3 19.gxf3 Txf3 20.Le2 Txf2+ 21.Kxf2 Lc5+ 22.Kf1 Df4+ 23.Lf3 bxc6 24.Le1 Le6 25.Lh4 Tf8 26.Kg2 Kh8 27.Tc1 Tf5 28.Tc3 Td5 29.Lxd5 Lxd5+ 30.Tf3 Dg4+ 31.Lg3 Ld6 32.Th3 Le7 33.De2 Le4 34.Df2 a5 35.a4 c5 36.Th1 Lf6 37.Te1 Lc6 38.Te3 c4 39.De2 Dxh5 40.Dxc4 Ld7 41.Td3 1-0"
+
+# Partie 37 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-10/-/xVblIxkn/9cezgG04)
+[[aufgabe]]
+nr = 37
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Sergey Karjakin"
+turnier = "Kandidatenturnier Berlin 2018, 10. Runde, 22. März 2018 · ECO E11"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 Lb4+ 4.Ld2 Le7 5.Lg2 d5 6.Sf3 0-0 7.0-0 Sbd7 8.Dc2 c6 9.Tc1 b6 10.a4 Se4 11.Le1 a5 12.Sbd2 Sxd2 13.Sxd2 Lf6 14.cxd5 cxd5 15.e4 Lxd4 16.Sb3 Lf6 17.exd5 exd5 18.Lxd5 Ta7 19.Lg2 h6 20.Lc3 Tc7 21.Lxf6 Txc2 22.Lxd8 Txc1+ 23.Txc1 Txd8 24.Td1 Kf8 25.f4 Ke7 26.Te1+ Kf8 27.Td1 Ke7 28.Te1+ Kf8 ½-½"
+
+# Partie 38 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-10/-/xVblIxkn/mf5gKeJu)
+[[aufgabe]]
+nr = 38
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Levon Aronian"
+turnier = "Kandidatenturnier Berlin 2018, 10. Runde, 22. März 2018 · ECO C50"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.Sc3 Sf6 5.d3 a6 6.Sd5 Sxd5 7.Lxd5 d6 8.Le3 Lxe3 9.fxe3 0-0 10.0-0 Sb8 11.b4 Sd7 12.Dd2 c6 13.Lb3 a5 14.a3 Sf6 15.h3 h6 16.Tab1 b5 17.Dc3 Ld7 18.Tf2 Db6 19.Te1 Tfe8 20.Sh4 c5 21.Tef1 cxb4 22.De1 d5 23.axb4 dxe4 24.bxa5 Txa5 25.Sg6 Le6 26.Sxe5 exd3 27.Txf6 gxf6 28.Txf6 d2 29.Dg3+ Kf8 30.Tf1 Ta7 31.Sg6+ Kg7 32.Sf4+ Kh8 33.Sh5 f6 34.Sxf6 Tf8 35.Df4 Th7 36.De5 Dc7 37.Se8+ 1-0"
+
+# Partie 39 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-10/-/xVblIxkn/AMjp4jGg)
+[[aufgabe]]
+nr = 39
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Shakhriyar Mamedyarov – Fabiano Caruana"
+turnier = "Kandidatenturnier Berlin 2018, 10. Runde, 22. März 2018 · ECO E04"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 dxc4 5.Lg2 Sc6 6.0-0 Tb8 7.e3 Le7 8.Sfd2 e5 9.Lxc6+ bxc6 10.dxe5 Sg4 11.Sxc4 Le6 12.Sbd2 h5 13.f3 Dd3 14.fxg4 Lxc4 15.Sxc4 Dxc4 16.gxh5 De6 17.Df3 Tb5 18.Df5 Txe5 19.Dxe6 Txe6 20.Tf5 Td6 21.Kg2 Td1 22.b3 g6 23.Te5 c5 24.hxg6 fxg6 25.e4 Th7 26.h4 Tf7 27.Kh3 Tff1 28.Lg5 Txa1 29.Txe7+ Kf8 30.Txc7 Txa2 31.Le7+ Kg8 32.Tc8+ Kg7 33.Lxc5 Te2 34.e5 Td1 35.Te8 Td5 36.Ld6 Te3 37.Te7+ Kg8 38.Te8+ Kf7 39.Te7+ Kg8 40.b4 Tdd3 41.Kg4 Txg3+ 42.Kf4 Tgf3+ 43.Ke4 Tfe3+ 44.Kf4 Tf3+ 45.Kg5 Tf7 46.e6 Td5+ 47.Kxg6 Txd6 48.Txf7 Txe6+ 49.Tf6 Te4 50.b5 Txh4 51.Ta6 Th7 52.b6 Tg7+ 53.Kh6 Th7+ 54.Kg5 Tg7+ 55.Kf5 axb6 56.Txb6 Tf7+ 57.Tf6 Txf6+ 58.Kxf6 ½-½"
+
+# Partie 40 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-10/-/xVblIxkn/psG4sXDo)
+[[aufgabe]]
+nr = 40
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Wesley So"
+turnier = "Kandidatenturnier Berlin 2018, 10. Runde, 22. März 2018 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.Sf3 Sf6 5.Lf4 0-0 6.e3 b6 7.cxd5 Sxd5 8.Sxd5 Dxd5 9.Le2 Lb7 10.Lxc7 Da5+ 11.Kf1 Sd7 12.h4 Tac8 13.Lf4 Tfd8 14.Kg1 Lxf3 15.Lxf3 e5 16.Lg5 Lxg5 17.hxg5 exd4 18.Dxd4 Dxg5 19.Th5 Df6 20.Td5 Dxd4 21.Txd4 Se5 22.Ld5 Sc6 23.Tdd1 Kf8 24.Lxc6 Txd1+ 25.Txd1 Txc6 26.Td7 Tc2 27.Txa7 Txb2 28.a4 Ta2 29.Tb7 Ta1+ 30.Kh2 Txa4 31.Txb6 ½-½"
+
+# Partie 41 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-11/-/jdo8Oiqa/MWYCVw4O)
+[[aufgabe]]
+nr = 41
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Alexander Grischuk"
+turnier = "Kandidatenturnier Berlin 2018, 11. Runde, 23. März 2018 · ECO D32"
+loesung = "1.c4 c5 2.Sf3 Sf6 3.Sc3 Sc6 4.e3 e6 5.d4 d5 6.a3 dxc4 7.Lxc4 a6 8.0-0 b5 9.La2 Lb7 10.De2 Dc7 11.Ld2 Le7 12.Tac1 c4 13.e4 Td8 14.Le3 Sg4 15.e5 Sa5 16.Lf4 Db6 17.Tcd1 h5 18.h3 Sh6 19.Lb1 Sb3 20.Le3 Dc7 21.Tfe1 Kf8 22.d5 exd5 23.e6 fxe6 24.Sg5 Dd7 25.Lg6 Lf6 26.Lb6 Tc8 27.Sxe6+ Kg8 28.Sxd5 Lxd5 29.Sf4 Sc1 30.Dxh5 Sd3 31.Sxd5 Sf7 32.De2 Sfe5 33.Le4 Th4 34.f4 Txf4 35.Sxf4 Sxf4 36.Lh7+ Kh8 37.De4 Dc6 38.Ld4 Sxh3+ 39.Kh2 Sg5 40.Dxc6 Txc6 41.Lc2 Sgf7 42.Lxe5 Sxe5 43.Td5 Te6 44.Kh3 Kg8 45.b3 Kf7 46.bxc4 Sxc4 47.Td7+ Le7 48.Txe6 Kxe6 49.Ta7 Sxa3 50.Txa6+ Kd5 51.Lh7 Sc4 52.Kg4 Lf6 53.Ta7 Kd4 54.Lg8 Sd6 55.Kf3 Kc5 56.Ta8 b4 57.Ke2 Lc3 58.Kd3 Kb6 59.Ke3 Kc6 60.Kf4 Sb7 61.Kf5 Sc5 62.g4 Kb5 63.g5 b3 64.Kg6 Kb4 65.Ld5 Ld4 66.Kh7 Kc3 67.g6 b2 68.La2 Kc2 69.Tb8 Se4 70.Tb4 Sc3 71.Le6 Kc1 72.Lf5 Le5 73.Tb7 b1=D 74.Lxb1 Sxb1 75.Txg7 Sc3 76.Te7 Ld4 77.Td7 Le5 78.Kh6 Kc2 79.Kg5 Kb3 80.Kf5 Lh8 81.Tb7+ Kc2 82.Th7 Ld4 83.Ke6 Kb3 84.Td7 Lh8 85.Td8 Lg7 86.Kf7 Le5 87.Te8 Ld4 88.Tb8+ Kc2 89.Tb7 Le5 90.Tb6 Ld4 91.Tf6 Lxf6 92.Kxf6 Sd5+ 93.Kf7 Se3 94.Kf6 Sd5+ 95.Kf7 Se3 96.g7 Sf5 ½-½"
+
+# Partie 42 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-11/-/jdo8Oiqa/Sd7bQAX6)
+[[aufgabe]]
+nr = 42
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wesley So – Shakhriyar Mamedyarov"
+turnier = "Kandidatenturnier Berlin 2018, 11. Runde, 23. März 2018 · ECO E05"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 Le7 5.Lg2 0-0 6.0-0 dxc4 7.Dc2 c6 8.Dxc4 b5 9.Dc2 Lb7 10.Sc3 Sbd7 11.Td1 Db6 12.Se5 Tfd8 13.Le3 Sd5 14.Sxd5 cxd5 15.Tac1 Tac8 16.Dd3 b4 17.Txc8 Lxc8 18.Dc2 Sxe5 19.dxe5 d4 20.Lxd4 Txd4 21.Dxc8+ Td8 22.Txd8+ Dxd8 23.Dxd8+ Lxd8 24.b3 Lc7 25.f4 Lb6+ 26.Kf1 Le3 27.h4 h5 28.Lh3 Kf8 29.Kg2 Ke7 30.Kf3 Ld2 31.e3 Le1 32.f5 exf5 33.Lxf5 g6 34.Ld3 Lc3 35.Kf4 Le1 36.Lc4 Lf2 37.Ld5 Le1 38.g4 hxg4 39.Kxg4 Lc3 40.Kf4 Le1 41.Kg4 ½-½"
+
+# Partie 43 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-11/-/jdo8Oiqa/php78BZR)
+[[aufgabe]]
+nr = 43
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Vladimir Kramnik"
+turnier = "Kandidatenturnier Berlin 2018, 11. Runde, 23. März 2018 · ECO D31"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 c6 4.e4 dxe4 5.Sxe4 c5 6.Sxc5 Sc6 7.Sf3 Sxd4 8.Dxd4 Dxd4 9.Sxd4 Lxc5 10.Sb5 Ke7 11.Ld2 Ld7 12.b4 Lxb5 13.cxb5 Ld6 14.g3 Tc8 15.Lg2 b6 16.Ke2 Sh6 17.Tac1 Sf5 18.Lc3 f6 19.f4 h5 20.Lc6 Tcd8 21.a4 h4 22.Kf3 hxg3 23.hxg3 Txh1 24.Txh1 Lb8 25.Le4 Kf7 26.Tc1 Se7 27.Le1 f5 28.Lb1 Td4 29.Lc3 Tc4 30.La2 Tc8 31.Lb2 Td8 32.Lc4 Tc8 33.Lb3 Txc1 34.Lxc1 Ld6 35.Ld2 Sd5 36.Lxd5 exd5 37.Lc3 Le7 38.a5 Lf6 39.Lxf6 Kxf6 40.Ke3 d4+ 41.Kxd4 ½-½"
+
+# Partie 44 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-11/-/jdo8Oiqa/MxLv58D1)
+[[aufgabe]]
+nr = 44
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Sergey Karjakin"
+turnier = "Kandidatenturnier Berlin 2018, 11. Runde, 23. März 2018 · ECO A13"
+loesung = "1.c4 Sf6 2.Sf3 e6 3.g3 d5 4.Lg2 dxc4 5.Da4+ c6 6.Dxc4 b5 7.Db3 Lb7 8.0-0 Le7 9.d4 0-0 10.Td1 Sbd7 11.Se5 Sxe5 12.dxe5 Sd7 13.Lf4 Dc7 14.Sd2 Tfd8 15.Tac1 a6 16.De3 c5 17.Lxb7 Dxb7 18.Se4 c4 19.h4 h6 20.Td4 Sf8 21.b3 Txd4 22.Dxd4 Td8 23.Sd6 Lxd6 24.exd6 f6 25.Le3 e5 26.Db2 Dc6 27.bxc4 bxc4 28.Db4 Tc8 29.f3 h5 30.Kf2 Kf7 31.Td1 Sd7 32.Db1 g6 33.g4 Th8 34.g5 f5 35.Dc2 Tc8 36.Dc3 Ke6 37.Kg2 Da4 38.Dd2 Db5 39.a4 Dc6 40.Dc2 Tb8 41.Ld2 Tb3 42.Lc3 Dxa4 43.Ta1 Dc6 44.Ta5 Tb5 45.Da4 Sb6 46.Da1 Txa5 47.Dxa5 Db5 48.d7 Kxd7 49.Da3 Sd5 50.Lxe5 Dc6 51.Df8 De6 52.Db8 c3 53.Db7+ Ke8 54.Db8+ Kf7 55.Db7+ Se7 56.Lxc3 Dxe2+ 57.Kh3 Db5 58.Dc7 Dc6 59.De5 Dxf3+ 60.Kh2 Df2+ 61.Kh1 Dxh4+ 62.Kg1 Dxg5+ 63.Kh2 Dh4+ 64.Kg1 De4 65.Dg7+ Ke6 66.Lf6 Sd5 67.Lb2 f4 68.Kh2 Kf5 69.Df8+ Kg5 70.Dd8+ Kg4 71.Dc8+ Kh4 72.Lg7 De2+ 73.Kh1 Df3+ 74.Kh2 Dg3+ 0-1"
+
+# Partie 45 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-12/-/3B5DKeJ3/CNJKhXXY)
+[[aufgabe]]
+nr = 45
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Levon Aronian"
+turnier = "Kandidatenturnier Berlin 2018, 12. Runde, 24. März 2018 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.d3 d6 9.Ld2 Kh8 10.h3 Sd7 11.Sc3 Sa5 12.Sd5 Sxb3 13.axb3 Lb7 14.c4 f5 15.La5 Tc8 16.Tc1 bxc4 17.bxc4 fxe4 18.dxe4 Sc5 19.Lc3 De8 20.b4 Se6 21.Ld2 c6 22.Sxe7 Dxe7 23.Le3 c5 24.bxc5 Sxc5 25.Lxc5 Txc5 26.Sd2 Lc8 27.Sf1 Le6 28.Se3 Tc6 29.Da4 Tfc8 30.Tb1 h6 31.Tb8 Txc4 32.Txc8+ Txc8 33.Dxa6 Dc7 34.Td1 Td8 35.Dd3 Dc5 36.Kh2 Dc7 37.Kg1 Dc5 38.Td2 Dc7 39.Da3 De7 40.Td1 Kh7 41.Db4 Dc7 42.Td3 Kg8 43.Dd2 De7 44.Kh2 Df8 45.Kg1 De7 46.Dd1 Kh7 47.Td2 Df8 48.Td3 De7 49.Td2 Df8 50.Sf1 Td7 51.Sg3 Db8 52.Kh2 Df8 53.Kg1 Db8 54.Kh2 Df8 ½-½"
+
+# Partie 46 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-12/-/3B5DKeJ3/hY50S8fo)
+[[aufgabe]]
+nr = 46
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Fabiano Caruana"
+turnier = "Kandidatenturnier Berlin 2018, 12. Runde, 24. März 2018 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.Sc3 Sxc3 6.dxc3 Sc6 7.Le3 Le7 8.Dd2 Le6 9.0-0-0 Dd7 10.a3 h6 11.Sd4 Sxd4 12.Lxd4 Tg8 13.Le2 c5 14.Le3 d5 15.f4 0-0-0 16.Lf3 Lg4 17.Lxd5 Lxd1 18.Txd1 Dc7 19.c4 Tge8 20.Df2 b6 21.g4 Lf6 22.Kb1 Td7 23.Td3 g5 24.Ka2 Tee7 25.Df3 Kd8 26.Ld2 Kc8 27.Df1 Td6 28.fxg5 Lxg5 29.Lxg5 hxg5 30.Df5+ Tdd7 31.Dxg5 De5 32.Dh6 Kd8 33.g5 Dd6 34.Dh8+ Te8 35.Dh4 Dg6 36.Dg4 Te5 37.h4 Ke7 38.Td2 b5 39.Lxf7 Df5 40.Txd7+ Kxd7 41.Dxf5+ Txf5 42.g6 Ke7 43.cxb5 Th5 44.c4 Txh4 45.a4 Tg4 46.a5 Kd6 47.a6 Kc7 48.Kb3 1-0"
+
+# Partie 47 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-12/-/3B5DKeJ3/DZg0O4K7)
+[[aufgabe]]
+nr = 47
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Wesley So"
+turnier = "Kandidatenturnier Berlin 2018, 12. Runde, 24. März 2018 · ECO D31"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.cxd5 exd5 5.Lf4 c6 6.e3 Lf5 7.g4 Le6 8.Db3 Db6 9.f3 g5 10.Le5 f6 11.Lg3 Dxb3 12.axb3 h5 13.gxh5 Txh5 14.Ld3 Kf7 15.h4 f5 16.Sh3 f4 17.exf4 Lxh3 18.fxg5 Ld7 19.Kf2 Sa6 20.Lxa6 bxa6 21.Se2 Ld8 22.Le5 Se7 23.Sf4 Th7 24.h5 Kg8 25.Tag1 Sf5 26.h6 Le8 27.g6 Txh6 28.Txh6 Sxh6 29.Th1 Lg5 30.Se6 Lxg6 31.Sxg5 Sf7 32.Se6 Sxe5 33.dxe5 Te8 34.Sf4 Lc2 35.Tg1+ Kf7 36.e6+ Kf6 37.Sh5+ Ke5 38.f4+ Kd6 39.Sg7 Tf8 40.Ke3 d4+ 41.Kf3 Ke7 42.b4 Kf6 ½-½"
+
+# Partie 48 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-12/-/3B5DKeJ3/U8DF2HLQ)
+[[aufgabe]]
+nr = 48
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Shakhriyar Mamedyarov – Ding Liren"
+turnier = "Kandidatenturnier Berlin 2018, 12. Runde, 24. März 2018 · ECO D41"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 c5 5.cxd5 Sxd5 6.e4 Sxc3 7.bxc3 cxd4 8.cxd4 Lb4+ 9.Ld2 Lxd2+ 10.Dxd2 0-0 11.Lc4 Sd7 12.0-0 b6 13.Tad1 Lb7 14.Tfe1 Tc8 15.Lb3 Te8 16.h3 Sf6 17.Df4 Sh5 18.Dh2 h6 19.Se5 Sf6 20.Df4 b5 21.Te3 Tc7 22.Sd3 Tc3 23.Sc5 Txe3 24.Dxe3 Lc6 25.Tc1 Db6 26.f3 Td8 27.Kf2 a5 28.g4 a4 29.Lc2 Sd7 30.Ld3 Sxc5 31.Txc5 b4 32.Lc4 Ld7 33.g5 hxg5 34.Dxg5 Le8 35.De7 b3 36.axb3 a3 37.b4 Ta8 38.d5 a2 39.dxe6 a1=D 40.exf7+ Lxf7 41.Lxf7+ Kh7 42.Dh4+ Dh6 43.Th5 Da7+ 0-1"
+
+# Partie 49 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-13/-/SD2nnvaB/nspsYjIb)
+[[aufgabe]]
+nr = 49
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Shakhriyar Mamedyarov – Alexander Grischuk"
+turnier = "Kandidatenturnier Berlin 2018, 13. Runde, 26. März 2018 · ECO D77"
+loesung = "1.d4 Sf6 2.Sf3 g6 3.g3 Lg7 4.Lg2 0-0 5.0-0 d5 6.c4 dxc4 7.Sa3 c3 8.bxc3 c5 9.Te1 Sc6 10.Lb2 Sd5 11.Dc2 cxd4 12.Sxd4 Sf6 13.Sxc6 bxc6 14.c4 Lf5 15.Dc1 Dc7 16.Sc2 Tab8 17.Lc3 Lxc2 18.Dxc2 Se8 19.h4 c5 20.Ted1 Lxc3 21.Dxc3 Sf6 22.Lf3 h5 23.Tab1 Txb1 24.Txb1 Tb8 25.Tb5 Se8 26.De3 Txb5 27.cxb5 Sd6 28.a4 c4 29.Kg2 c3 30.Lc6 Da5 31.Dc5 a6 32.e4 axb5 33.axb5 Kh7 34.e5 Sxb5 35.e6 Da3 36.Dxb5 c2 37.exf7 Kg7 38.Le4 c1=D 39.De8 1-0"
+
+# Partie 50 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-13/-/SD2nnvaB/QZJXA7C5)
+[[aufgabe]]
+nr = 50
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Vladimir Kramnik"
+turnier = "Kandidatenturnier Berlin 2018, 13. Runde, 26. März 2018 · ECO A13"
+loesung = "1.c4 e6 2.Sc3 c5 3.Sf3 Sf6 4.g3 b6 5.e4 Lb7 6.d3 d6 7.Lg2 g6 8.0-0 Lg7 9.Te1 0-0 10.d4 cxd4 11.Sxd4 a6 12.b3 Sbd7 13.La3 Sc5 14.b4 Scd7 15.b5 Se8 16.Tc1 Se5 17.De2 axb5 18.Sdxb5 g5 19.h3 f5 20.exf5 Lxg2 21.Kxg2 Txa3 22.Sxa3 Da8+ 23.De4 Dxa3 24.fxe6 Sf6 25.De2 Da8+ 26.f3 h5 27.e7 Te8 28.Se4 g4 29.hxg4 hxg4 30.fxg4 Sfxg4 31.Dd1 Lh6 32.Tc3 Txe7 33.Dd5+ Dxd5 34.cxd5 Ta7 35.Te2 Sf7 36.Kh3 Sge5 37.Sxd6 Sxd6 38.Txe5 Lg7 39.Tg5 Se4 40.Tc8+ Kh7 41.Th5+ Kg6 42.Th4 Sg5+ 43.Kg2 Txa2+ 44.Kf1 Ta1+ 45.Ke2 Ta2+ 46.Kf1 Ta1+ 47.Ke2 Ta2+ ½-½"
+
+# Partie 51 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-13/-/SD2nnvaB/TbZ5KOmg)
+[[aufgabe]]
+nr = 51
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wesley So – Sergey Karjakin"
+turnier = "Kandidatenturnier Berlin 2018, 13. Runde, 26. März 2018 · ECO E37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 d5 5.a3 Lxc3+ 6.Dxc3 Se4 7.Dc2 c5 8.dxc5 Sc6 9.Sf3 Da5+ 10.Ld2 Dxc5 11.e3 Sxd2 12.Sxd2 dxc4 13.b4 Df5 14.Dxf5 exf5 15.Lxc4 Ke7 16.Sf3 Le6 17.Lxe6 fxe6 18.Ke2 Thc8 19.Thc1 Sd8 20.Se5 Sf7 21.Sxf7 Kxf7 22.e4 Kf6 23.Ke3 g5 24.g3 h5 25.h3 g4 26.hxg4 hxg4 27.f3 gxf3 28.Kxf3 Ke5 29.exf5 exf5 30.Te1+ Kf6 31.Tac1 Txc1 32.Txc1 Td8 33.Tc7 Td3+ 34.Kf4 Txa3 35.Txb7 Ta4 36.Tb5 a5 37.Txf5+ Kg7 38.Tg5+ Kf6 39.Tf5+ ½-½"
+
+# Partie 52 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-13/-/SD2nnvaB/wRCw1cLJ)
+[[aufgabe]]
+nr = 52
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Levon Aronian"
+turnier = "Kandidatenturnier Berlin 2018, 13. Runde, 26. März 2018 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.d3 d6 9.Ld2 Lg4 10.c3 d5 11.h3 Lh5 12.De2 Tb8 13.Lg5 dxe4 14.dxe4 h6 15.Lc1 Lg6 16.Sbd2 Sh5 17.Sf1 Lc5 18.g3 Kh7 19.Kg2 De7 20.Lc2 Tfd8 21.b4 Lb6 22.a4 Sf6 23.Sh4 De6 24.Ld3 Lh5 25.g4 Lxg4 26.hxg4 Sxg4 27.Sf5 Sxf2 28.Lc2 g6 29.S1e3 gxf5 30.exf5 Df6 31.Dxf2 e4 32.Th1 Td6 33.Lxe4 Tg8+ 34.Kf1 Se5 35.Df4 c6 36.axb5 Tg5 37.bxa6 Dd8 38.f6+ Sg6 39.Txh6+ 1-0"
+
+# Partie 53 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-14/-/U9VscnKQ/fAUT5cDc)
+[[aufgabe]]
+nr = 53
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Fabiano Caruana"
+turnier = "Kandidatenturnier Berlin 2018, 14. Runde, 27. März 2018 · ECO C43"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.d4 Sxe4 4.dxe5 d5 5.Sbd2 Sxd2 6.Lxd2 Le7 7.Ld3 c5 8.c3 Sc6 9.0-0 Lg4 10.Te1 Dd7 11.h3 Lh5 12.Lf4 De6 13.a3 0-0 14.b4 h6 15.Lg3 b6 16.Sd4 Lxd1 17.Sxe6 fxe6 18.Taxd1 c4 19.Lc2 b5 20.a4 a6 21.f3 Lg5 22.Lf2 Lf4 23.Lc5 Tfd8 24.Ld6 Lg3 25.Te2 g5 26.Kf1 Kf7 27.Lc7 Te8 28.Ld6 Tac8 29.Ta1 Ted8 30.Lb1 Td7 31.Ta3 d4 32.axb5 axb5 33.cxd4 Sxd4 34.Tea2 Sc6 35.Le4 Lxe5 36.Lxc6 Txd6 37.Lxb5 Td1+ 38.Ke2 Tg1 39.Ke3 Tb1 40.Ta7+ Kf6 41.Ld7 Lf4+ 42.Ke2 Td8 43.Tc2 Txb4 44.Lc6 c3 45.Td7 Tc8 46.Le4 h5 47.Kd3 Tb2 48.Ke2 h4 49.Td1 Ke5 50.Ta1 Td8 51.Td1 Tdb8 52.Ta1 Ld2 53.Ta6 Td8 54.Tc6 Tb1 55.Kf2 Ta1 56.Tc4 Td4 57.Tc8 Tb4 58.Ke2 Kf4 59.Kf2 Tbb1 60.Tf8+ Ke5 61.Ld3 Tb2 62.Ke2 Te1+ 63.Kf2 Tc1 64.Txb2 cxb2 65.Tb8 Lc3 66.Le4 Ld4+ 67.Ke2 Kf4 68.Tb4 e5 69.Tb7 Kg3 0-1"
+
+# Partie 54 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-14/-/U9VscnKQ/j7FSPcf9)
+[[aufgabe]]
+nr = 54
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Wesley So"
+turnier = "Kandidatenturnier Berlin 2018, 14. Runde, 27. März 2018 · ECO A30"
+loesung = "1.c4 c5 2.Sf3 Sc6 3.Sc3 g6 4.e3 Sf6 5.d4 cxd4 6.exd4 d5 7.cxd5 Sxd5 8.Db3 Sxc3 9.Lc4 e6 10.bxc3 Ld7 11.Le2 Sa5 12.Dc2 Lg7 13.La3 Lf8 14.Lb2 Lg7 15.La3 Lf8 16.Lb2 Lg7 17.La3 ½-½"
+
+# Partie 55 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-14/-/U9VscnKQ/XxzzBfRl)
+[[aufgabe]]
+nr = 55
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sergey Karjakin – Ding Liren"
+turnier = "Kandidatenturnier Berlin 2018, 14. Runde, 27. März 2018 · ECO C84"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.d3 b5 7.Lb3 d6 8.a3 0-0 9.Sc3 Lg4 10.Le3 Sd4 11.Lxd4 exd4 12.Sd5 c5 13.a4 Le6 14.Sxf6+ Lxf6 15.Lxe6 fxe6 16.De2 Dd7 17.b3 e5 18.Ta2 b4 19.Sd2 Tae8 20.Taa1 Ld8 21.g3 g5 22.Sc4 Te6 23.a5 Tef6 24.f3 h5 25.Sb6 Df7 26.Kg2 h4 27.Sd5 h3+ 28.Kg1 Txf3 29.g4 Kg7 30.Txf3 Dxf3 31.Dxf3 Txf3 32.Tf1 Txf1+ 33.Kxf1 Lxa5 34.Se7 Kf6 35.Sf5 Ke6 36.Sg3 Ld8 37.Sh1 a5 38.Ke2 d5 39.Sf2 Kd6 40.exd5 Kxd5 41.Se4 Kc6 42.Kd2 Le7 43.Kc1 Kb5 44.Kb2 a4 45.Ka2 a3 ½-½"
+
+# Partie 56 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/candidates-2018-rd-14/-/U9VscnKQ/udZ0e93y)
+[[aufgabe]]
+nr = 56
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Shakhriyar Mamedyarov"
+turnier = "Kandidatenturnier Berlin 2018, 14. Runde, 27. März 2018 · ECO E05"
+loesung = "1.d4 Sf6 2.Sf3 e6 3.c4 d5 4.g3 Le7 5.Lg2 0-0 6.0-0 dxc4 7.Se5 Dd6 8.Sa3 Td8 9.Saxc4 Da6 10.Dc2 Txd4 11.Lg5 Sbd7 12.Tfd1 Txd1+ 13.Txd1 Sxe5 14.Sxe5 Da5 15.Lf4 Sd5 16.Le4 g6 17.Lh6 Dc5 18.Dd2 Db4 19.Dc2 Dc5 20.Dd3 Dd6 21.Sc4 Dc5 22.Df3 c6 23.Ld3 Sf6 24.e4 e5 25.Le3 Db4 26.Sxe5 Dxb2 27.Lf4 Le6 28.Tb1 Dxa2 29.Txb7 Lc5 30.Kg2 Te8 31.h3 Lxf2 32.Dxf2 Lxh3+ 33.Kg1 Dxf2+ 34.Kxf2 Txe5 35.Lxe5 Sg4+ 36.Kg1 Sxe5 37.Le2 Kg7 38.Txa7 Kf6 39.Ta5 Ld7 40.Kf2 Ke6 41.Ke3 Kd6 42.Ta1 h5 43.Td1+ Ke7 44.Kd4 f6 45.Kc5 Lh3 46.Ta1 Lg2 47.Ta4 Ke6 48.Td4 Sf3 49.Td8 Sg5 50.Lc4+ Ke7 51.Tg8 Sxe4+ 52.Kxc6 Sd6+ 53.Kc5 Sxc4 54.Kxc4 Kf7 ½-½"
