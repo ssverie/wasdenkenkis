@@ -1,0 +1,585 @@
+# Kandidatenturnier Madrid 2022, 17.6.–4.7.2022: Doppelrundenturnier, 8 Spieler, 14 Runden, 56 Partien; Sieger Ian Nepomniachtchi
+# (9½ aus 14, ohne Niederlage) – Herausforderer in der WM 2023; Carlsen verzichtete, darum spielte der Zweite Ding Liren um den Titel.
+# Angezeigt auf /schach/partien/kandidaten/2022-madrid/ per {{< kreuztabelle daten="kt-2022" >}}, {{< rundenuebersicht daten="kt-2022" >}}
+# und {{< schachaufgaben daten="kt-2022" nachspielen="alle" partien="ja" >}} (Sven, 2026-12-11: „dann 2022“).
+# Kapitel = Runde (Titel mit Datum aus der Rundenübersicht der de-Wikipedia), Partien 1–56 in der Reihenfolge dieser Übersicht.
+# Paarungen, Farben, Ergebnisse, Daten: de-Wikipedia „Kandidatenturnier Madrid 2022“ (action=raw, abgerufen 11.12.2026).
+# Namen international wie auf den WM-Seiten (nicht Jan Nepomnjaschtschi, Teymur Rəcəbov).
+# Züge und ECO: Lichess-Übertragung „FIDE Candidates Tournament 2022“ (lichess.org/api/broadcast/kAvAGI7N.pgn, abgerufen 11.12.2026) –
+# einzige Quelle mit Zügen. Jede Lichess-Partie passt in Runde, Farben und Ergebnis zur Wikipedia-Paarung (bauen.pl, 0 Abweichungen;
+# Lichess hat ab Runde 2 keinen Round-Kopf, die Runde stammt dort aus dem Event „Round N: …“).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/kt-2022.toml und perl skripte/loesung-nachspielen.pl data/schach/kt-2022.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "1. Runde, 17. Juni 2022"
+slug = "runde-1"
+
+[[kapitel]]
+nr = 2
+titel = "2. Runde, 18. Juni 2022"
+slug = "runde-2"
+
+[[kapitel]]
+nr = 3
+titel = "3. Runde, 19. Juni 2022"
+slug = "runde-3"
+
+[[kapitel]]
+nr = 4
+titel = "4. Runde, 21. Juni 2022"
+slug = "runde-4"
+
+[[kapitel]]
+nr = 5
+titel = "5. Runde, 22. Juni 2022"
+slug = "runde-5"
+
+[[kapitel]]
+nr = 6
+titel = "6. Runde, 23. Juni 2022"
+slug = "runde-6"
+
+[[kapitel]]
+nr = 7
+titel = "7. Runde, 25. Juni 2022"
+slug = "runde-7"
+
+[[kapitel]]
+nr = 8
+titel = "8. Runde, 26. Juni 2022"
+slug = "runde-8"
+
+[[kapitel]]
+nr = 9
+titel = "9. Runde, 27. Juni 2022"
+slug = "runde-9"
+
+[[kapitel]]
+nr = 10
+titel = "10. Runde, 29. Juni 2022"
+slug = "runde-10"
+
+[[kapitel]]
+nr = 11
+titel = "11. Runde, 30. Juni 2022"
+slug = "runde-11"
+
+[[kapitel]]
+nr = 12
+titel = "12. Runde, 1. Juli 2022"
+slug = "runde-12"
+
+[[kapitel]]
+nr = 13
+titel = "13. Runde, 3. Juli 2022"
+slug = "runde-13"
+
+[[kapitel]]
+nr = 14
+titel = "14. Runde, 4. Juli 2022"
+slug = "runde-14"
+
+# Partie 1 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-1/LsFeKWZU/nPhUcrb7)
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Jan-Krzysztof Duda – Richárd Rapport"
+turnier = "Kandidatenturnier Madrid 2022, 1. Runde, 17. Juni 2022 · ECO B44"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Lf4 d6 6.Sxc6 bxc6 7.Ld3 Se7 8.c4 g6 9.c5 e5 10.Lg5 Lg7 11.cxd6 Dxd6 12.0-0 Le6 13.Sa3 Td8 14.Le2 Dxd1 15.Tfxd1 Txd1+ 16.Lxd1 Kd7 17.Le2 Sc8 18.Td1+ Kc7 19.Lc4 Lg4 20.f3 f6 21.Le3 Ld7 22.Le2 h5 23.Sc2 Lf8 24.a3 a5 25.Kf1 Le6 26.Ld2 Kb6 27.Se3 Sd6 28.Tc1 c5 29.Le1 Lh6 30.Td1 Td8 31.Sd5+ Lxd5 32.Txd5 Le3 33.Td3 Ld4 34.Tb3+ Kc6 35.Lxa5 Ta8 36.Tb6+ Kd7 37.Ta6 Txa6 38.Lxa6 Lxb2 39.a4 c4 40.Lb4 h4 41.Ke2 Kc6 42.La5 Lc1 43.Ld8 Lg5 44.Kd1 Kd7 45.Lb6 Kc6 46.a5 Lf4 47.Kc2 f5 48.Kc3 fxe4 49.fxe4 Sxe4+ 50.Kxc4 Sd6+ 51.Kb4 Lxh2 52.Le2 e4 53.Lc5 Sf5 54.Lb5+ Kc7 55.Lb6+ Kb7 56.Lc4 Sd6 57.Le2 Kc6 58.Lc5 Sf5 59.Lb5+ Kc7 60.a6 Ld6 61.a7 Lxc5+ 62.Kxc5 Kb7 63.Lc6+ Kxa7 64.Lxe4 Se3 65.Kd4 Sxg2 66.Lxg2 g5 67.Lh3 g4 68.Lxg4 h3 69.Lxh3 ½-½"
+
+# Partie 2 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-1/LsFeKWZU/wIpWUBmg)
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Madrid 2022, 1. Runde, 17. Juni 2022 · ECO A20"
+loesung = "1.c4 e5 2.g3 c6 3.Sf3 e4 4.Sd4 d5 5.cxd5 Dxd5 6.Sc2 Sf6 7.Sc3 De5 8.Lg2 Sa6 9.0-0 Le7 10.Se3 0-0 11.a3 Te8 12.b4 Sg4 13.Lb2 Dh5 14.h4 Lf6 15.Dc2 Sxe3 16.dxe3 Lf5 17.Sa4 Lxb2 18.Sxb2 Sc7 19.Sc4 Te6 20.Tfd1 Sd5 21.Td4 h6 22.Dd2 Tae8 23.Kh2 Lg4 24.Sa5 Tf6 25.Kg1 g5 26.Sxb7 gxh4 27.Sc5 h3 28.Txe4 hxg2 29.Txe8+ Kg7 30.f4 Dh1+ 31.Kf2 Dxa1 32.Kxg2 Lh3+ 0-1"
+
+# Partie 3 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-1/LsFeKWZU/lU2YNewh)
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Hikaru Nakamura"
+turnier = "Kandidatenturnier Madrid 2022, 1. Runde, 17. Juni 2022 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lxc6 dxc6 6.Sbd2 Le6 7.0-0 Ld6 8.Sb3 De7 9.Sa5 Tb8 10.Lg5 h6 11.Lh4 g5 12.Lg3 Sd7 13.d4 f6 14.Dd3 h5 15.dxe5 Sxe5 16.Lxe5 fxe5 17.Sc4 Td8 18.Sxd6+ cxd6 19.De3 g4 20.Sd2 a6 21.b3 0-0 22.f3 Dg7 23.fxg4 hxg4 24.Tad1 d5 25.exd5 cxd5 26.Tde1 e4 27.Txf8+ Txf8 28.c4 Te8 29.cxd5 Lxd5 30.Sf1 De5 31.Dh6 Dg7 32.Dd6 Lc6 33.Se3 g3 34.hxg3 De5 35.Dg6+ Dg7 36.Dd6 De5 37.Dh6 Dxg3 38.Tf1 Dg7 39.Dh4 Dh7 40.Dg3+ Dg7 41.Dh4 Ld7 42.Td1 Le6 43.Sd5 Tf8 44.Dxe4 Dh6 45.Te1 Td8 46.Se7+ Kf7 47.Sf5 Df6 48.Tf1 Ld5 49.Sh6+ Kg7 50.Dg4+ 1-0"
+
+# Partie 4 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-1/LsFeKWZU/qo0f8ka6)
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Teimour Radjabov – Alireza Firouzja"
+turnier = "Kandidatenturnier Madrid 2022, 1. Runde, 17. Juni 2022 · ECO D24"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 dxc4 5.e4 b5 6.e5 Sd5 7.Sxb5 Sb6 8.Le3 Sc6 9.Le2 Le7 10.0-0 0-0 11.Sc3 Tb8 12.a3 Sa5 13.Dc2 Sd5 14.Tad1 La6 15.Ld2 Sb3 16.Se4 Sxd2 17.Txd2 Sf4 18.Lxc4 Txb2 19.Dxb2 Lxc4 20.Tc1 Ld5 21.Te1 Da8 22.Dc2 Lxa3 23.Sfg5 Sg6 24.h4 Lb4 25.h5 Lxd2 26.Dxd2 h6 27.hxg6 hxg5 28.gxf7+ Kxf7 29.Sxg5+ Ke8 30.f3 Kd7 31.Se4 Lxe4 32.Txe4 Dd5 33.Db4 Tg8 34.Da4+ Dc6 35.Dxa7 Ta8 36.Dc5 Dxc5 37.dxc5 Kc6 38.Tg4 Kxc5 39.Txg7 Kd5 40.Txc7 Kxe5 41.Tf7 Kd6 42.Kf2 e5 43.g4 Ke6 44.Tf5 Ta3 45.Tf8 Ke7 46.Tb8 Kf7 47.Tc8 Ke7 48.Tc2 Kf6 49.Te2 Tb3 50.Te3 Tb2+ 51.Kg3 Tc2 52.Ta3 Tb2 53.Ta6+ Kf7 54.Th6 Tb3 55.Kf2 Ta3 56.Tb6 Ke7 57.Ke2 Tc3 58.Kf2 Ta3 59.Tb2 Kf6 60.Te2 Tb3 61.Te3 Tb2+ 62.Kg3 Tc2 63.Tb3 Ta2 64.Tb6+ Kf7 65.g5 Ta4 66.Tf6+ Ke7 67.Th6 Kf7 68.Th4 Ta5 69.Kg4 Ta4+ 70.Kh5 Ta3 71.f4 exf4 ½-½"
+
+# Partie 5 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-2/sylFQGas/Rp1EnHT1)
+[[aufgabe]]
+nr = 5
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Richárd Rapport – Alireza Firouzja"
+turnier = "Kandidatenturnier Madrid 2022, 2. Runde, 18. Juni 2022 · ECO B53"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Dxd4 Sc6 5.Lb5 a6 6.Lxc6+ bxc6 7.c4 e5 8.Dd3 Se7 9.c5 Sg6 10.cxd6 Dxd6 11.Dxd6 Lxd6 12.Le3 a5 13.0-0 f6 14.Tc1 Ta6 15.Sbd2 Le6 16.Se1 Kf7 17.Sd3 Td8 18.Kf1 Lb4 19.Ke2 Sh4 20.Sxb4 axb4 21.g3 Sg6 22.Lc5 Tb8 23.a3 bxa3 24.Txa3 Tba8 25.Sc4 Lxc4+ 26.Txc4 Sf8 27.Tb3 Se6 28.Tb7+ Kg8 29.Le3 Td8 30.f4 Sd4+ 31.Lxd4 exd4 32.Kd2 Ta1 33.Txc6 Th1 34.Tcc7 Txh2+ 35.Kd3 g6 36.e5 fxe5 37.fxe5 Th3 38.Ke4 Txg3 39.Tg7+ Kh8 40.Txh7+ Kg8 41.Kf4 Te3 42.Tbg7+ Kf8 43.Tf7+ Kg8 44.Tfg7+ Kf8 45.Tf7+ Kg8 46.Thg7+ Kh8 47.Txg6 Te2 48.e6 Te8 49.Th6+ Kg8 50.Tg6+ Kh8 51.Tff6 Te7 52.b4 d3 53.Tg3 d2 54.Th6+ Th7 55.Txh7+ Kxh7 56.Td3 Kg6 57.Kf3 Txe6 58.Txd2 Kf6 59.Kf4 Te1 60.Td4 Ke6 ½-½"
+
+# Partie 6 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-2/sylFQGas/Xsmxi5Fr)
+[[aufgabe]]
+nr = 6
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Teimour Radjabov"
+turnier = "Kandidatenturnier Madrid 2022, 2. Runde, 18. Juni 2022 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Sbd2 Sd4 6.Sxd4 Lxd4 7.c3 Lb6 8.d4 c6 9.dxe5 cxb5 10.exf6 Dxf6 11.0-0 0-0 12.Dh5 Dc6 13.Te1 Te8 14.Sf3 d5 15.exd5 Txe1+ 16.Sxe1 Dc4 17.h3 Ld7 18.Df3 Te8 19.Le3 Lxe3 20.fxe3 Te5 21.d6 Dd5 22.Td1 Dxf3 23.Sxf3 Txe3 24.Td5 f6 25.Tc5 Te6 26.Tc7 Txd6 27.Txb7 a6 28.Sd4 h5 29.h4 g5 30.g3 Kf7 31.Kf2 Kg6 32.Ke3 Td5 33.Ta7 Td6 34.b3 Le6 35.Tc7 Td5 36.Tc6 Te5+ 37.Kf2 Ld7 38.Txa6 gxh4 39.gxh4 Te4 40.Td6 Lc8 41.Td8 Lg4 42.Td5 Lc8 43.Tc5 Ld7 44.Tc7 Le8 45.Sf3 Te6 46.Ta7 Te4 47.Ta8 Kf7 48.Td8 Te7 49.Td2 Te4 50.Td5 Kg6 51.a3 Te7 52.Sd4 Te4 53.Sxb5 Txh4 54.Sd4 Th2+ 55.Kg3 Td2 56.c4 Td3+ 57.Kh4 Lf7 58.Td8 Td1 59.a4 Th1+ 60.Kg3 h4+ 61.Kg2 Tc1 62.a5 Kh5 63.Kf2 Kg4 64.Tf8 h3 65.Txf7 h2 66.Tg7+ Kf4 67.Se2+ Ke5 68.Sg3 Tc2+ 69.Kf3 Tc3+ 70.Kg2 Txb3 71.a6 Ta3 72.a7 Kd4 73.Sf5+ Kxc4 74.Tb7 Kc5 75.Se7 1-0"
+
+# Partie 7 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-2/sylFQGas/EJZLBe4e)
+[[aufgabe]]
+nr = 7
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Fabiano Caruana"
+turnier = "Kandidatenturnier Madrid 2022, 2. Runde, 18. Juni 2022 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.d3 Lc5 5.0-0 d6 6.c3 a6 7.a4 La7 8.Te1 h6 9.Sbd2 g5 10.b4 Sg4 11.Te2 Df6 12.De1 Dg7 13.Sf1 0-0 14.Sg3 Se7 15.d4 exd4 16.cxd4 Sc6 17.Ta3 Sxd4 18.Sxd4 Lxd4 19.h3 Se5 20.La2 c5 21.bxc5 Lxc5 22.Tb3 b5 23.Sf5 Df6 24.Kh2 bxa4 25.Tg3 Kh7 26.Dd1 Ld7 27.Tc2 Lxf5 28.exf5 Tab8 29.Dh5 Tg8 30.Lb2 Tge8 31.Lc1 Tg8 32.Lb2 Tge8 33.Lc1 ½-½"
+
+# Partie 8 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-2/sylFQGas/CBnFre3z)
+[[aufgabe]]
+nr = 8
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Jan-Krzysztof Duda – Ding Liren"
+turnier = "Kandidatenturnier Madrid 2022, 2. Runde, 18. Juni 2022 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.d3 Lc5 5.c3 d6 6.0-0 0-0 7.Te1 a5 8.h3 h6 9.Sbd2 Le6 10.Lb5 Db8 11.Sf1 Da7 12.Te2 a4 13.Sg3 Da5 14.Lxc6 bxc6 15.Ld2 Lb6 16.Dc2 Kh7 17.c4 Da7 18.Lc3 Sg8 19.Td2 c5 20.Tf1 c6 21.Sh2 f6 22.Te2 Dd7 23.Ld2 g5 24.Tb1 Se7 25.b4 axb3 26.Txb3 Lc7 27.Le3 De8 28.Tb7 Dd8 29.Dd1 Lc8 30.Tb3 De8 31.Teb2 Dg6 32.Shf1 Tf7 33.De2 Kg8 34.Ld2 f5 35.exf5 Sxf5 36.Sxf5 Lxf5 37.Sg3 Lc8 38.Le3 Kg7 39.Sh5+ Kg8 40.Sg3 Kg7 41.Sh5+ Kg8 ½-½"
+
+# Partie 9 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-3/oe2udItH/Y4DkfCbG)
+[[aufgabe]]
+nr = 9
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Richárd Rapport"
+turnier = "Kandidatenturnier Madrid 2022, 3. Runde, 19. Juni 2022 · ECO D86"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 Lg7 7.Lc4 c5 8.Se2 Sc6 9.Le3 0-0 10.0-0 b6 11.Tc1 Lb7 12.Lb5 Tc8 13.Dd2 cxd4 14.cxd4 Dd6 15.Tfd1 Db4 16.Dd3 e6 17.h4 Tfd8 18.Lg5 Sxd4 19.Lxd8 Txd8 20.h5 Le5 21.a4 Kg7 22.Kf1 Sxe2 23.Dxe2 Txd1+ 24.Txd1 a6 25.Lxa6 Lxa6 26.Dxa6 Dxe4 27.Te1 Dd4 28.De2 Lf6 29.hxg6 hxg6 30.De4 Dd2 31.Te2 Dd1+ 32.Te1 Dd2 33.g3 Ld4 34.De2 Dc3 35.Td1 Dc6 36.Dg4 e5 37.Txd4 exd4 38.Dxd4+ Kg8 39.Dd8+ Kg7 40.Dd4+ Kg8 ½-½"
+
+# Partie 10 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-3/oe2udItH/G9cAO9ZM)
+[[aufgabe]]
+nr = 10
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Jan-Krzysztof Duda"
+turnier = "Kandidatenturnier Madrid 2022, 3. Runde, 19. Juni 2022 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.f3 e5 7.Sb3 Le6 8.Le3 h5 9.Dd2 Sbd7 10.0-0-0 Le7 11.Kb1 b5 12.Sd5 Lxd5 13.exd5 Sb6 14.Lxb6 Dxb6 15.Sa5 Tc8 16.Sc6 Sxd5 17.Sxe7 Sxe7 18.Dxd6 Dxd6 19.Txd6 Sc6 20.Td2 Ke7 21.Ld3 Thd8 22.Thd1 g6 23.c3 Sa5 24.Te2 Kf6 25.h4 Sb7 26.Ted2 Sc5 27.Lf1 Txd2 28.Txd2 Ke6 29.c4 b4 30.Kc2 a5 31.b3 Sb7 32.g3 Td8 33.Txd8 Sxd8 34.Kd3 Sb7 35.Ke3 Sc5 36.f4 a4 37.bxa4 Sxa4 38.c5 exf4+ 39.gxf4 Sxc5 40.Kd4 Kd6 41.Kc4 Se6 42.f5 gxf5 43.Le2 Sf4 44.Lf3 Sg6 45.Lxh5 Sxh4 46.Lxf7 f4 47.Lh5 f3 48.Lxf3 Sxf3 49.Kxb4 Sd4 50.a3 Sc2+ 51.Kb3 Sxa3 ½-½"
+
+# Partie 11 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-3/oe2udItH/RL6Acd38)
+[[aufgabe]]
+nr = 11
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Teimour Radjabov – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Madrid 2022, 3. Runde, 19. Juni 2022 · ECO E04"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 dxc4 5.Lg2 c5 6.0-0 Sc6 7.dxc5 Dxd1 8.Txd1 Lxc5 9.Sbd2 c3 10.bxc3 0-0 11.Sb3 Le7 12.Sfd4 Ld7 13.Sxc6 Lxc6 14.Lxc6 bxc6 15.Le3 Sd5 16.Ld4 c5 17.Sxc5 Lxc5 18.Lxc5 Tfc8 19.Ld4 Sxc3 20.Lxc3 Txc3 21.Tac1 Ta3 22.Tc2 h5 23.Td7 a6 24.Kg2 g6 25.e3 Kg7 26.Tcc7 Tf8 27.Td6 Te8 28.Tdd7 Tf8 29.Td6 Te8 30.Tdd7 ½-½"
+
+# Partie 12 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-3/oe2udItH/TSkYXlXj)
+[[aufgabe]]
+nr = 12
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Hikaru Nakamura"
+turnier = "Kandidatenturnier Madrid 2022, 3. Runde, 19. Juni 2022 · ECO E32"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 0-0 5.a3 Lxc3+ 6.Dxc3 d5 7.Lg5 dxc4 8.Dxc4 b6 9.Td1 La6 10.Da4 h6 11.Lh4 De7 12.Sf3 Td8 13.Dc2 c5 14.e4 Lxf1 15.Txf1 g5 16.Sxg5 hxg5 17.Lxg5 Sc6 18.Dc1 Txd4 19.Txd4 Sxd4 20.Df4 Sc2+ 21.Kd1 Dd7+ 22.Kxc2 Da4+ 23.Kb1 Dxe4+ 24.Dxe4 Sxe4 25.Lf4 Sf6 26.h4 Sd5 27.Ld2 f5 28.g3 Kf7 29.f3 Th8 30.Lg5 c4 31.g4 b5 32.Td1 fxg4 33.fxg4 a5 34.h5 Tg8 35.Tf1+ Ke8 36.h6 Tf8 37.Txf8+ Kxf8 38.Ld8 a4 39.g5 Kf7 40.h7 Kg7 41.g6 c3 42.bxc3 Sxc3+ 43.Kc2 Sd5 44.Lg5 e5 45.Kd2 Kh8 46.Ke1 b4 47.axb4 a3 48.Lc1 Sxb4 49.Kd2 Sd5 50.Lxa3 Sf4 51.Lb2 Sxg6 52.Lxe5+ Sxe5 53.Kc3 Kxh7 ½-½"
+
+# Partie 13 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-4/0QuWnLkU/qbv8aD4d)
+[[aufgabe]]
+nr = 13
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Richárd Rapport – Hikaru Nakamura"
+turnier = "Kandidatenturnier Madrid 2022, 4. Runde, 21. Juni 2022 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lxc6 dxc6 6.0-0 Ld6 7.Lg5 h6 8.Lh4 g5 9.Lg3 Le6 10.Dd2 Sd7 11.d4 f6 12.Dc3 exd4 13.Sxd4 De7 14.Lxd6 Dxd6 15.Sxe6 Dxe6 16.Db3 Sc5 17.Dxe6+ Sxe6 18.Td1 Ke7 19.Sd2 h5 20.Sc4 g4 21.Td2 Tad8 22.Tad1 Txd2 23.Txd2 Sg5 24.Sa5 h4 25.Td3 c5 26.h3 gxh3 27.gxh3 b6 28.Sc6+ Ke6 29.Sxa7 Ta8 30.Sb5 Txa2 31.Sxc7+ Ke5 32.Sd5 Ta1+ 33.Kg2 Se6 34.c4 Te1 35.Te3 Txe3 36.fxe3 Kxe4 37.Sxf6+ Kxe3 38.Sd5+ Kd3 39.Kf3 Kxc4 40.Sxb6+ Kb3 41.Sd7 Sg5+ 42.Kg4 Sxh3 43.Sxc5+ Kxb2 44.Kxh4 Sf4 ½-½"
+
+# Partie 14 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-4/0QuWnLkU/g1rO1xmS)
+[[aufgabe]]
+nr = 14
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Alireza Firouzja"
+turnier = "Kandidatenturnier Madrid 2022, 4. Runde, 21. Juni 2022 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.f3 e5 7.Sb3 Le6 8.Le3 Le7 9.Dd2 0-0 10.0-0-0 Sbd7 11.g4 b5 12.g5 b4 13.Se2 Se8 14.f4 a5 15.f5 Lc4 16.Kb1 a4 17.Sbc1 d5 18.f6 gxf6 19.gxf6 Sdxf6 20.Sg3 Lxf1 21.Thxf1 a3 22.b3 Kh8 23.exd5 Sd6 24.Dxb4 Tc8 25.Lb6 Dd7 26.De1 Tb8 27.La5 Sc4 28.d6 Ld8 29.Lc3 De6 30.Sd3 Sd5 31.Sf4 Sxf4 32.Txf4 f6 33.De2 Sb2 34.Tdf1 Te8 35.Th4 f5 36.Txh7+ Kxh7 37.Dh5+ Kg8 38.Sxf5 Lf6 39.Tg1+ 1-0"
+
+# Partie 15 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-4/0QuWnLkU/Q2MfgXgn)
+[[aufgabe]]
+nr = 15
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Jan-Krzysztof Duda – Teimour Radjabov"
+turnier = "Kandidatenturnier Madrid 2022, 4. Runde, 21. Juni 2022 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lg5 h6 6.Lh4 d6 7.Sc3 Ld7 8.Sa4 Lb4+ 9.c3 La5 10.b4 Lb6 11.0-0 Se7 12.Lxf6 gxf6 13.Lxd7+ Dxd7 14.Sh4 Tg8 15.Kh1 0-0-0 16.Sxb6+ axb6 17.Df3 f5 18.exf5 Tg5 19.a4 Sxf5 20.Sxf5 Dxf5 21.De3 Tdg8 22.Tg1 Df4 23.Dxf4 exf4 24.Tae1 Te5 25.d4 Tee8 26.g3 Txe1 27.Txe1 fxg3 28.hxg3 Kd7 29.Kg2 Ta8 30.Th1 Txa4 31.Txh6 c5 32.dxc5 bxc5 33.bxc5 dxc5 34.Tf6 Ke7 35.Tb6 Ta3 36.Txb7+ Kf6 37.Kf3 Txc3+ 38.Ke4 Tc4+ 39.Ke3 Tc3+ 40.Ke4 Tc4+ 41.Ke3 ½-½"
+
+# Partie 16 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-4/0QuWnLkU/rGcIxYoT)
+[[aufgabe]]
+nr = 16
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Fabiano Caruana"
+turnier = "Kandidatenturnier Madrid 2022, 4. Runde, 21. Juni 2022 · ECO D38"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Lb4 5.Da4+ Sc6 6.e3 0-0 7.Dc2 Sa5 8.c5 b6 9.Ld2 Sc4 10.a3 Sxd2 11.Sxd2 Lxc3 12.Dxc3 a5 13.Tc1 La6 14.cxb6 cxb6 15.Lxa6 Txa6 16.0-0 Ta8 17.Db3 Tc8 18.Txc8 Dxc8 19.Dxb6 a4 20.Db4 Dc2 21.b3 axb3 22.Sxb3 Se4 23.a4 Dc4 24.Dxc4 dxc4 25.Sc5 Sxc5 26.dxc5 Ta8 27.Tb1 Kf8 28.Tb4 c3 29.Tc4 Ke7 30.Kf1 c2 31.Txc2 Txa4 32.Tb2 Ta7 33.Ke2 Kd7 34.Tb8 Tc7 35.Th8 Ke7 36.Txh7 g6 37.h4 Txc5 38.Th8 f5 39.Th7+ Kf6 40.Kf3 Tc4 41.g3 Ta4 42.Td7 g5 43.hxg5+ Kxg5 44.Td4 Ta3 45.g4 fxg4+ 46.Txg4+ Kf6 47.Tf4+ Ke7 48.Kg4 Ta5 49.Tb4 Kf6 50.f4 Ta1 51.e4 Tg1+ 52.Kf3 Tf1+ 53.Ke3 Te1+ 54.Kf2 Ta1 55.Tb6 Kf7 56.Kf3 Ta3+ 57.Kg4 Ta1 58.f5 Tg1+ 59.Kf4 Tf1+ 60.Ke5 exf5 61.Tb7+ Kg6 62.Tb6+ Kf7 63.Tb7+ Kg6 64.Tb6+ ½-½"
+
+# Partie 17 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-5/1ZAF8srK/moKOC6mM)
+[[aufgabe]]
+nr = 17
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Richárd Rapport"
+turnier = "Kandidatenturnier Madrid 2022, 5. Runde, 22. Juni 2022 · ECO B46"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Sc3 a6 6.g4 Sge7 7.Le3 b5 8.Sb3 Sa5 9.Dd2 Sxb3 10.axb3 Lb7 11.Lg2 Sg6 12.Tf1 Lc6 13.g5 a5 14.f4 a4 15.Td1 Lb4 16.Dd4 Da5 17.Dxg7 a3 18.Kf2 axb2 19.Se2 e5 20.f5 Lf8 21.Df6 Le7 22.Dg7 Lf8 23.Df6 Le7 24.Dg7 ½-½"
+
+# Partie 18 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-5/1ZAF8srK/GtZRUTHe)
+[[aufgabe]]
+nr = 18
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Teimour Radjabov – Ding Liren"
+turnier = "Kandidatenturnier Madrid 2022, 5. Runde, 22. Juni 2022 · ECO E00"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 Lb4+ 4.Sd2 0-0 5.Lg2 d5 6.Sf3 b6 7.0-0 Lb7 8.b3 Sbd7 9.Lb2 Tc8 10.Tc1 De7 11.e3 c5 12.cxd5 Lxd5 13.De2 cxd4 14.Sxd4 Lxg2 15.Kxg2 Se5 16.e4 Tfd8 17.Txc8 Txc8 18.f4 Sg6 19.Sc4 Db7 20.a3 Lc5 21.Te1 b5 22.Sd2 a6 23.S2f3 Se7 24.Dd3 h6 25.Te2 Lb6 26.h3 Td8 27.Dc2 Tc8 28.Dd3 Td8 29.Dc2 h5 30.h4 Sg4 31.Dc3 Sf6 32.Dc2 Tc8 33.Dd3 Sg4 34.b4 Dd7 35.Td2 Tc4 36.De2 Db7 37.Dd3 f6 38.Kh3 Dc8 39.e5 fxe5 40.fxe5 g6 41.Sg5 Lxd4 42.Lxd4 Da8 43.Df3 Dxf3 44.Sxf3 Sc6 45.Lc5 Scxe5 46.Sxe5 Sxe5 47.Te2 Sd3 48.Txe6 Sxc5 49.bxc5 Kf7 50.Txa6 Txc5 ½-½"
+
+# Partie 19 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-5/1ZAF8srK/zRRMIpIk)
+[[aufgabe]]
+nr = 19
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Jan-Krzysztof Duda"
+turnier = "Kandidatenturnier Madrid 2022, 5. Runde, 22. Juni 2022 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Lf5 7.0-0 Le7 8.Te1 0-0 9.Sbd2 Sd6 10.Sf1 c6 11.Sg3 Lxd3 12.Dxd3 Sa6 13.Ld2 Sc7 14.b3 Te8 15.c4 Lf6 16.Tad1 Txe1+ 17.Txe1 dxc4 18.bxc4 b5 19.cxb5 cxb5 20.La5 Sc4 21.Lxc7 Dxc7 22.Se4 Dd8 23.a4 a6 24.axb5 axb5 25.Sc3 Dd7 26.Tb1 Sd6 27.Sxb5 Sxb5 28.Txb5 Lxd4 29.Sxd4 Ta1+ 30.Tb1 Dxd4 31.Df1 Txb1 32.Dxb1 g6 33.g3 De5 34.Dc1 Dd4 35.Db1 De5 36.Dc1 Dd4 ½-½"
+
+# Partie 20 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-5/1ZAF8srK/3Ibs2BfG)
+[[aufgabe]]
+nr = 20
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Madrid 2022, 5. Runde, 22. Juni 2022 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Le7 8.c4 Sb4 9.Le2 0-0 10.Sc3 Lf5 11.a3 Sxc3 12.bxc3 Sc6 13.Te1 Te8 14.Ta2 Lf8 15.cxd5 Dxd5 16.c4 De4 17.Lf1 Dg4 18.h3 Txe1 19.Dxe1 De4 20.Te2 Dd3 21.Tb2 De4 22.Te2 Dd3 23.Te3 Db1 24.d5 Se7 25.Sd2 Da1 26.Sb3 Df6 27.Ld2 Sg6 28.Sa5 b6 29.Sc6 Ld7 30.Lc3 Dd6 31.Lb4 Df6 32.Lc3 Dd6 33.Lb4 Df6 34.Lc3 ½-½"
+
+# Partie 21 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-6/yF4JxPcn/Si7B6IH2)
+[[aufgabe]]
+nr = 21
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Teimour Radjabov – Richárd Rapport"
+turnier = "Kandidatenturnier Madrid 2022, 6. Runde, 23. Juni 2022 · ECO B46"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Sc3 a6 6.Sxc6 bxc6 7.Dd3 d5 8.Dg3 h5 9.h4 d4 10.Sb1 Sf6 11.e5 Se4 12.Df3 Dd5 13.Ld3 Lb4+ 14.Kf1 f5 15.exf6 Sxf6 16.Lg6+ Kd7 17.Lg5 Tf8 18.c3 Ld6 19.cxd4 Dxd4 20.Dc3 Dd1+ 21.De1 Dxe1+ 22.Kxe1 Tb8 23.Sd2 Txb2 24.Sc4 Lb4+ 25.Kf1 Sg4 26.f3 Tf2+ 27.Kg1 Lc5 28.fxg4 T2f4+ 29.Se3 Lxe3+ 30.Kh2 Txg4 31.Lxe3 Txg6 32.Thd1+ Kc7 33.Tab1 Lb7 34.Lc5 Te8 35.Ld6+ Kc8 36.Le5 Tg4 37.Tf1 Txh4+ 38.Kg1 Te4 39.Tf7 Txe5 40.Tbxb7 Tb5 ½-½"
+
+# Partie 22 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-6/yF4JxPcn/aPtDvPZr)
+[[aufgabe]]
+nr = 22
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Fabiano Caruana"
+turnier = "Kandidatenturnier Madrid 2022, 6. Runde, 23. Juni 2022 · ECO E06"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.Sf3 0-0 6.Dd3 c5 7.0-0 cxd4 8.Sxd4 Sc6 9.cxd5 Sxd4 10.Dxd4 Sxd5 11.Td1 Lf6 12.Dg4 Ld7 13.Sd2 De7 14.Sf3 Tac8 15.e4 e5 16.Dh5 Sb4 17.Lg5 Lxg5 18.Sxg5 h6 19.Sf3 Sc6 20.Txd7 Dxd7 21.Lh3 f5 22.exf5 Tce8 23.Sh4 e4 24.Td1 Df7 25.De2 Dxa2 26.Sg6 Tf7 27.Sf4 Db3 28.Lg4 e3 29.Kg2 Td8 30.Txd8+ Sxd8 31.fxe3 Tc7 32.Kh3 Sf7 33.Lf3 Tc2 34.Dd1 Sg5+ 35.Kg4 Sxf3 36.Dd8+ Kh7 37.Kxf3 Dxb2 38.De8 Df6 39.e4 Txh2 40.Dd7 Dc3+ 41.Kg4 Dd2 42.Da4 0-1"
+
+# Partie 23 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-6/yF4JxPcn/d8ToHpI4)
+[[aufgabe]]
+nr = 23
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Ding Liren"
+turnier = "Kandidatenturnier Madrid 2022, 6. Runde, 23. Juni 2022 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.d3 Lc5 5.c3 d6 6.0-0 0-0 7.Te1 a5 8.h3 h6 9.Sbd2 Le6 10.Lb5 Db8 11.Lxc6 bxc6 12.d4 exd4 13.cxd4 Lb6 14.a4 Te8 15.Ta3 Da7 16.Sf1 d5 17.e5 Se4 18.S1d2 Lf5 19.Te2 Tad8 20.Sb3 c5 21.dxc5 Lxc5 22.Sxc5 Dxc5 23.Sd4 Ld7 24.Lf4 De7 25.Sb5 Lxb5 26.axb5 Sg5 27.Txa5 Se6 28.Ld2 d4 29.Ta3 Dc5 30.Tg3 d3 31.Te1 Dxb5 32.Dh5 Dxb2 33.Lxh6 d2 34.Td1 Td5 35.Lxg7 Sxg7 36.Txg7+ Kxg7 37.Dg5+ Kf8 38.Dh6+ Kg8 39.Dg5+ Kf8 40.Dh6+ Ke7 41.Df6+ Kf8 42.Dh6+ Kg8 ½-½"
+
+# Partie 24 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-6/yF4JxPcn/RBB80zuQ)
+[[aufgabe]]
+nr = 24
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Jan-Krzysztof Duda"
+turnier = "Kandidatenturnier Madrid 2022, 6. Runde, 23. Juni 2022 · ECO A07"
+loesung = "1.Sf3 d5 2.g3 Lg4 3.Lg2 e6 4.0-0 Sd7 5.h3 Lh5 6.d4 Sgf6 7.c4 c6 8.cxd5 exd5 9.Se5 Sxe5 10.dxe5 Se4 11.Sd2 Sxd2 12.Lxd2 Lc5 13.Tc1 De7 14.Kh2 0-0 15.g4 Lg6 16.f4 h6 17.De1 Tfe8 18.Dg3 Lh7 19.h4 Tad8 20.g5 hxg5 21.hxg5 Lb4 22.Lxb4 Dxb4 23.f5 Dxb2 24.e6 fxe6 25.g6 exf5 26.gxh7+ Kh8 27.Tb1 Df6 28.Txb7 Txe2 29.Txf5 Dh6+ 30.Kg1 Txa2 31.Tbf7 Ta1+ 32.Lf1 d4 33.Tg5 Dd6 34.Df2 Da3 35.Tg3 1-0"
+
+# Partie 25 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-7/OFBhwamI/XL74SuPm)
+[[aufgabe]]
+nr = 25
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Richárd Rapport – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Madrid 2022, 7. Runde, 25. Juni 2022 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Ld6 7.0-0 0-0 8.c4 c6 9.Db3 Lg4 10.Lxe4 dxe4 11.Sg5 Le7 12.Sxe4 Dxd4 13.Dxb7 Dxe4 14.Dxa8 Lh3 15.gxh3 Dg6+ 16.Kh1 De4+ 17.Kg1 Dg6+ 18.Kh1 De4+ 19.f3 Dd3 20.Kg2 Dg6+ 21.Kh1 Dd3 22.Sd2 Dd7 23.Se4 Sa6 24.Dxf8+ Lxf8 25.Lf4 Dxh3 26.Tad1 h6 27.Lg3 Sc5 28.Tfe1 Se6 29.a3 h5 30.Td3 Df5 31.b4 h4 32.Lb8 Sg5 33.Tde3 Sxe4 34.fxe4 Df2 35.h3 Le7 36.Lh2 Lg5 37.Lg1 Dd2 38.T3e2 Dd3 39.Le3 Lf6 40.Lxa7 Dxh3+ 41.Kg1 Dg3+ 42.Kf1 h3 43.Lg1 Lh4 0-1"
+
+# Partie 26 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-7/OFBhwamI/9fJorPI4)
+[[aufgabe]]
+nr = 26
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Jan-Krzysztof Duda – Hikaru Nakamura"
+turnier = "Kandidatenturnier Madrid 2022, 7. Runde, 25. Juni 2022 · ECO E47"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Ld3 c5 6.Se2 d5 7.cxd5 cxd4 8.exd4 Sxd5 9.0-0 Sc6 10.a3 Ld6 11.Te1 Sce7 12.Lc2 Ld7 13.Dd3 f5 14.Lb3 Db6 15.Sxd5 Sxd5 16.Lxd5 exd5 17.Lf4 Tae8 18.g3 Lxf4 19.Sxf4 Te4 20.Ted1 Lc6 21.h4 Tfe8 22.Dc3 g6 23.b4 La4 24.Td2 Dc6 25.Dc5 Te1+ 26.Txe1 Txe1+ 27.Kg2 Dxc5 28.bxc5 Lc6 29.Te2 Td1 30.Se6 Ld7 31.Sd8 Txd4 32.Te7 Lc6 33.Sxc6 bxc6 34.Tc7 Ta4 35.Txc6 Txa3 36.Td6 Tc3 37.Txd5 a5 38.c6 a4 39.Ta5 a3 40.c7 Txc7 ½-½"
+
+# Partie 27 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-7/OFBhwamI/AiMPBfyy)
+[[aufgabe]]
+nr = 27
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Alireza Firouzja"
+turnier = "Kandidatenturnier Madrid 2022, 7. Runde, 25. Juni 2022 · ECO A20"
+loesung = "1.c4 e5 2.g3 Sf6 3.Lg2 Lc5 4.d3 0-0 5.Sc3 c6 6.Sf3 d6 7.0-0 a5 8.d4 exd4 9.Sxd4 a4 10.Tb1 Da5 11.Sc2 Lf5 12.Ld2 Sbd7 13.Tc1 Da7 14.b3 axb3 15.axb3 Tfe8 16.Sa4 Le4 17.Lc3 Lxg2 18.Kxg2 d5 19.Sxc5 Dxc5 20.Se3 dxc4 21.bxc4 Dh5 22.h3 Tad8 23.Dc2 Se4 24.Tcd1 Sxc3 25.Dxc3 Sf6 26.Db2 b5 27.g4 Dc5 28.cxb5 Dxb5 29.Dxb5 cxb5 30.Txd8 Txd8 31.Tb1 Tb8 32.Tb4 Se8 33.Sd5 f6 34.e4 Kf7 35.f4 Ke6 36.Kf3 Kd6 37.Tb1 Sc7 38.Sb4 Ta8 39.e5+ fxe5 40.Td1+ Ke7 41.Sc6+ Ke6 42.fxe5 Ta3+ 43.Ke4 Ta4+ 44.Sd4+ Ke7 45.Kd3 Se6 46.Sf5+ Kf8 47.Tc1 Sf4+ 48.Kd2 Tc4 49.Tf1 g5 50.h4 Se6 51.hxg5 Txg4 52.Sd6+ Tf4 53.Txf4+ Sxf4 54.Sxb5 ½-½"
+
+# Partie 28 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-7/OFBhwamI/d7lcMo4O)
+[[aufgabe]]
+nr = 28
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Teimour Radjabov"
+turnier = "Kandidatenturnier Madrid 2022, 7. Runde, 25. Juni 2022 · ECO B32"
+loesung = "1.e4 c5 2.Sf3 a6 3.c4 Sc6 4.d4 cxd4 5.Sxd4 e5 6.Sf5 d5 7.cxd5 Lxf5 8.exf5 Sd4 9.Ld3 Dxd5 10.Sc3 Dd7 11.0-0 Sf6 12.Lg5 Le7 13.Te1 0-0-0 14.Txe5 Sc6 15.Lxf6 Lxf6 16.Td5 De7 17.Lc4 Kb8 18.Dd3 Db4 19.Lb3 Sd4 20.Dc4 Dxc4 21.Lxc4 Tc8 22.Ld3 Sc6 23.Le4 The8 24.f3 Te7 25.Tad1 h6 26.Kf2 Tcc7 27.T5d2 Lxc3 28.bxc3 Se5 29.Tc1 f6 30.Kg3 Ka7 31.Td4 Tc5 32.Kh4 Tec7 33.Kh5 b5 34.f4 Sd7 35.Tcd1 Sb6 36.T1d3 Sa4 37.Kg6 Sxc3 38.Lf3 Sxa2 39.Td7 Sc3 40.Kxg7 b4 41.Kxf6 b3 42.Td2 a5 43.Ke6 Txd7 44.Txd7+ Ka6 45.f6 b2 46.f7 b1=D 47.f8=D Dg6+ 48.Df6 De8+ 49.Kd6 Tc4 50.Tc7 Kb5 51.De5+ Dxe5+ 52.fxe5 Txc7 53.Kxc7 Kc5 54.e6 Sb5+ 55.Kd7 a4 56.e7 1-0"
+
+# Partie 29 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-8/fsvj5GFW/32rwU1wR)
+[[aufgabe]]
+nr = 29
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Richárd Rapport – Jan-Krzysztof Duda"
+turnier = "Kandidatenturnier Madrid 2022, 8. Runde, 26. Juni 2022 · ECO C47"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sc3 Sc6 4.g3 Lc5 5.Lg2 d6 6.d3 a5 7.0-0 h6 8.b3 0-0 9.h3 Sd4 10.Le3 c6 11.Kh2 Te8 12.a3 Sxf3+ 13.Dxf3 Lxe3 14.fxe3 b5 15.g4 Ta7 16.Dg3 h5 17.g5 h4 18.Dxh4 Sh7 19.Dg3 Sxg5 20.h4 Sh7 21.Lh3 Lxh3 22.Tg1 Sg5 23.hxg5 Lc8 24.Tg2 Tae7 25.Df3 g6 26.Th1 f5 27.Kg1 b4 28.exf5 gxf5 29.Se4 1-0"
+
+# Partie 30 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-8/fsvj5GFW/uoH0r3Se)
+[[aufgabe]]
+nr = 30
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Ding Liren"
+turnier = "Kandidatenturnier Madrid 2022, 8. Runde, 26. Juni 2022 · ECO C47"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Sc3 Sf6 4.d4 exd4 5.Sxd4 Lb4 6.Sxc6 bxc6 7.Ld3 d5 8.exd5 0-0 9.0-0 cxd5 10.Df3 c6 11.Lg5 Ld6 12.Tae1 Tb8 13.Sd1 h6 14.Lxf6 Dxf6 15.Dxf6 gxf6 16.b3 f5 17.Se3 f4 18.Sf5 Lxf5 19.Lxf5 Kg7 20.g3 Kf6 21.Ld3 h5 22.Kg2 Th8 23.Kf3 fxg3 24.hxg3 h4 25.Th1 hxg3 26.fxg3 a5 27.a4 Lb4 28.Tef1 Txh1 29.Txh1 Ke5 30.Th4 Tg8 31.Tg4 Txg4 32.Kxg4 f6 33.Kf3 f5 34.Ke2 Lc3 35.Kf3 Lb4 36.Ke2 Lc3 37.Kf3 Lb4 ½-½"
+
+# Partie 31 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-8/fsvj5GFW/ms2XwdC7)
+[[aufgabe]]
+nr = 31
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Fabiano Caruana"
+turnier = "Kandidatenturnier Madrid 2022, 8. Runde, 26. Juni 2022 · ECO C82"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.c3 Lc5 10.Sbd2 0-0 11.Lc2 Sxf2 12.Txf2 Lxf2+ 13.Kxf2 f6 14.Sf1 fxe5 15.Kg1 Dd6 16.Le3 Lf5 17.Lb3 Tad8 18.De1 Sa5 19.Df2 Sb7 20.Te1 c5 21.Sg3 Ld3 22.Dd2 c4 23.Ld1 Td7 24.Lf2 Tdf7 25.Sh1 e4 26.Sd4 Dg6 27.h4 Sc5 28.h5 Dd6 29.Lg4 h6 30.De3 Df4 31.Dxf4 Txf4 32.Se6 Sxe6 33.Lxe6+ Kh7 34.Lxd5 T8f5 35.Lc6 Txh5 36.Ld4 Thf5 37.Sf2 Tf7 38.b4 h5 39.a4 bxa4 40.Lxa4 h4 41.Le3 T4f5 42.Ta1 h3 43.Ta2 hxg2 44.Ld1 T7f6 45.Lg4 Td5 46.Kxg2 Tg6 47.Kg3 Lf1 48.Ld4 Ld3 49.Kf4 Kg8 50.Lf5 Th6 51.Sg4 Thd6 52.Se3 Tb5 53.Lc5 Tf6 54.Ke5 Kf7 55.Sd5 Txf5+ 56.Kxf5 e3+ 57.Ke5 e2 58.Lf2 Tb8 59.Le1 Te8+ 60.Kf4 g5+ 61.Kg3 Te6 62.Kf2 Th6 63.Ke3 Te6+ 64.Kf2 Th6 65.Se3 Tf6+ 66.Kg3 Tf1 67.Sg2 Tf6 68.Lf2 Kg6 69.Ta5 Te6 70.Se1 Lf5 71.Sf3 Td6 72.Sd4 Ld3 73.Te5 Kf6 74.Sf3 1-0"
+
+# Partie 32 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-8/fsvj5GFW/320S9iT8)
+[[aufgabe]]
+nr = 32
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Teimour Radjabov"
+turnier = "Kandidatenturnier Madrid 2022, 8. Runde, 26. Juni 2022 · ECO C50"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.d3 Sf6 5.h3 h6 6.c3 d6 7.Sbd2 a6 8.b4 La7 9.a4 Le6 10.Lxe6 fxe6 11.0-0 0-0 12.Te1 De8 13.Sf1 Sh5 14.Ta2 Sf4 15.Kh2 Df7 16.Le3 Lxe3 17.Sxe3 Kh8 18.Sg4 Se7 19.Sg1 Seg6 20.g3 Sh5 21.Kg2 Sf6 22.Sf3 Dd7 23.Sfh2 Dc6 24.Db3 Tae8 25.h4 Sh5 26.Te3 b5 27.Sf3 Dd7 28.Dd1 Sf6 29.Sfh2 Dc6 30.Ta3 Kh7 31.Kg1 Tf7 32.axb5 axb5 33.d4 Tef8 34.Ta2 Dc4 35.Tb2 Ta8 36.Tf3 Taf8 37.Te3 Ta8 38.Sxf6+ gxf6 39.Sf3 Se7 40.Sd2 Dc6 41.dxe5 fxe5 42.Tf3 Tg7 43.Kh2 De8 44.Db3 Dg6 45.Ta2 Txa2 46.Dxa2 Dg4 47.Te3 Tf7 48.f3 Dg6 49.Sf1 Df6 50.Df2 Tf8 51.Sd2 Ta8 52.Sb3 Sg6 53.Sa5 Tg8 54.Te1 Df7 55.Sb3 Dd7 56.Ta1 Tg7 57.Sd2 Se7 58.De3 Sg8 59.Sf1 Sf6 60.De2 Sh5 61.Df2 Dc6 62.De3 Dc4 63.Sd2 Dc6 64.Tg1 Da8 65.Sf1 Dd8 66.Df2 De8 67.Se3 Sf6 68.De2 Dh5 69.Kh3 Kh8 70.Sg4 Dg6 71.Sxf6 Dxf6 72.Ta1 Dg6 73.g4 Df7 74.De3 Kh7 75.Ta5 Dd7 76.Dd3 c6 77.Ta1 Df7 78.De3 Df6 79.Kg3 Tc7 80.Td1 Td7 81.Td2 d5 82.Te2 Tf7 83.Kg2 Kg8 84.h5 Kh7 85.Dd3 Kg7 86.Te3 Df4 87.Te2 Kf6 88.Dd1 Kg5 89.Te1 Kh4 90.Th1+ Kg5 91.Te1 Kh4 92.Th1+ Kg5 93.Te1 ½-½"
+
+# Partie 33 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-9/pk9gRSMB/7Zn7oZTx)
+[[aufgabe]]
+nr = 33
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Richárd Rapport"
+turnier = "Kandidatenturnier Madrid 2022, 9. Runde, 27. Juni 2022 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.0-0 Sd4 6.Sxd4 Lxd4 7.c3 Lb6 8.Sa3 c6 9.La4 d6 10.Lb3 De7 11.Sc4 Lg4 12.De1 Lc5 13.Kh1 a5 14.f4 a4 15.Lc2 b5 16.fxe5 dxe5 17.Sxe5 Dxe5 18.d4 Lxd4 19.cxd4 Dxd4 20.Le3 Dxb2 21.Df2 Le6 22.Ld4 Db4 23.Lc5 Dc3 24.Tac1 Td8 25.Lb1 De5 26.Dh4 Lc4 27.Tf5 Db2 28.Tg1 Le6 29.Dg3 Sd7 30.Ld6 Dd4 31.Tff1 h5 32.e5 Dg4 33.De3 h4 34.h3 Dh5 35.Le4 Dh6 36.Df3 f6 37.Lxc6 Kf7 38.Lxb5 Dh5 39.De4 Sxe5 40.Le2 Dg5 41.Lxe5 1-0"
+
+# Partie 34 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-9/pk9gRSMB/zwRK3Eyj)
+[[aufgabe]]
+nr = 34
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Teimour Radjabov – Hikaru Nakamura"
+turnier = "Kandidatenturnier Madrid 2022, 9. Runde, 27. Juni 2022 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.c3 0-0 6.0-0 d5 7.Sbd2 dxe4 8.dxe4 a5 9.Dc2 De7 10.a4 Sa7 11.Le2 Sc6 12.Sb3 La7 13.Lb5 Lg4 14.Lxc6 Lxf3 15.gxf3 bxc6 16.Sxa5 De6 17.De2 Sh5 18.b4 Kh8 19.Kh1 h6 20.Tg1 f5 21.Tg2 fxe4 22.Dxe4 Tf6 23.Le3 Lxe3 24.fxe3 Dd5 25.Dg4 Dxf3 26.Dxf3 Txf3 27.Te2 c5 28.Sc6 cxb4 29.cxb4 Tf6 30.b5 Td6 31.a5 Sf6 32.a6 Sd7 33.a7 Kg8 34.Tc2 Kf7 35.Sb4 c5 36.bxc6 Sb6 37.e4 Sc8 38.Tca2 Ke6 39.Ta6 Td4 40.Sd5 Kd6 41.Sb6 1-0"
+
+# Partie 35 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-9/pk9gRSMB/kckUaM2Z)
+[[aufgabe]]
+nr = 35
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Madrid 2022, 9. Runde, 27. Juni 2022 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Ld6 7.0-0 0-0 8.c4 c6 9.Te1 Lf5 10.Db3 Dd7 11.Sh4 Le6 12.Dc2 Sa6 13.a3 f5 14.cxd5 cxd5 15.Sc3 Tac8 16.f3 Le7 17.g3 Sd6 18.Da4 Lf6 19.Dxd7 Lxd7 20.Sxd5 Lxd4+ 21.Kg2 Tce8 22.Lf4 Sc5 23.Se7+ Kf7 24.Lxf5 Sxf5 25.Shxf5 Lxf5 26.Sxf5 Txe1 27.Txe1 Sd3 28.Te4 Lxb2 29.Le3 Lxa3 30.Lxa7 Ta8 31.Ld4 Lf8 32.Te2 g6 33.Se3 Td8 34.Lb6 Td6 35.Sc4 Tc6 36.Te4 Lg7 37.f4 Te6 38.Kf3 Se1+ 39.Ke3 Sc2+ 40.Kf3 Se1+ ½-½"
+
+# Partie 36 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-9/pk9gRSMB/J0yhl72b)
+[[aufgabe]]
+nr = 36
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Jan-Krzysztof Duda"
+turnier = "Kandidatenturnier Madrid 2022, 9. Runde, 27. Juni 2022 · ECO A13"
+loesung = "1.c4 Sf6 2.g3 e6 3.Lg2 d5 4.Sf3 dxc4 5.Da4+ Sbd7 6.Dxc4 a6 7.Dc2 c5 8.Sc3 Dc7 9.0-0 b6 10.d4 Lb7 11.dxc5 Lxc5 12.Lf4 Ld6 13.Lxd6 Dxd6 14.Tfd1 Dc7 15.Td4 0-0 16.Tad1 Tac8 17.Dd2 Sc5 18.Df4 Dxf4 19.gxf4 Sce4 20.Sxe4 Lxe4 21.Se5 Ld5 22.a4 a5 23.e4 Lb3 24.T1d3 Tc1+ 25.Lf1 Lc2 26.Tc3 Td1 27.Txd1 Lxd1 28.Tc4 Td8 29.Sc6 Td2 30.Sxa5 g6 31.Tc8+ Kg7 32.Sc4 Tc2 33.b4 Tc1 34.Sxb6 Tb1 35.Kg2 Txb4 36.a5 Tb3 37.Tc1 Lf3+ 38.Kg1 Ta3 39.Sc4 Ta2 40.Se5 Lxe4 41.Tc7 Sd5 42.Txf7+ Kg8 43.a6 Sb4 44.Ta7 Sc6 45.Tc7 Sd4 46.f3 Sxf3+ 47.Sxf3 Lxf3 48.a7 Ld5 49.h4 Ta4 50.Lb5 Ta5 51.Td7 Ta2 52.Kf1 Lg2+ 53.Ke1 Ld5 54.Kd1 Kh8 55.Kc1 Le4 56.Tc7 Ta5 57.Ld7 Ta1+ 58.Kb2 Tb1+ 59.Ka2 Tb6 60.Ka3 Kg8 61.Ka4 1-0"
+
+# Partie 37 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-10/FWJYzJJJ/MQbOh83j)
+[[aufgabe]]
+nr = 37
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Richárd Rapport – Ding Liren"
+turnier = "Kandidatenturnier Madrid 2022, 10. Runde, 29. Juni 2022 · ECO C77"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.d3 b5 6.Lb3 Lc5 7.Lg5 h6 8.Lh4 d6 9.c3 La7 10.0-0 Sa5 11.Lc2 c5 12.Sbd2 g5 13.Lg3 Sh5 14.a3 Tb8 15.Kh1 Tb7 16.b4 Sc6 17.Lb3 Tc7 18.Ld5 g4 19.Lh4 Se7 20.Sg1 cxb4 21.axb4 Txc3 22.Se2 Tc7 23.f4 f6 24.fxe5 dxe5 25.Sg3 Sxg3+ 26.hxg3 Tf8 27.Txf6 Txf6 28.Lxf6 Dd6 29.Df1 Ld4 30.Lf7+ Kd7 31.Td1 Tc2 32.Lb3 Tc7 33.Sc4 bxc4 34.dxc4 Tc6 35.La4 Kc7 36.Lxc6 Sxc6 37.b5 Sb4 38.c5 De6 39.Lh4 Lxc5 40.Tc1 Dd6 41.Dc4 Sd3 42.Tc3 axb5 43.Dxd3 Dxd3 44.Txd3 Ld4 45.Lf6 Kb6 46.Txd4 exd4 47.Lxd4+ Ka5 48.Kg1 b4 49.Kf2 Ka4 50.Ke3 Kb3 51.Kf4 Kc2 52.Ke5 b3 53.Kd6 Kd3 54.La1 Kxe4 55.Kc5 Kd3 0-1"
+
+# Partie 38 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-10/FWJYzJJJ/CDGcSv2h)
+[[aufgabe]]
+nr = 38
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Jan-Krzysztof Duda – Fabiano Caruana"
+turnier = "Kandidatenturnier Madrid 2022, 10. Runde, 29. Juni 2022 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.c3 Sf6 5.d3 d6 6.0-0 a6 7.a4 La7 8.Te1 0-0 9.h3 Le6 10.Lxe6 fxe6 11.b4 Sh5 12.Sbd2 Sf4 13.Sf1 Df6 14.Lxf4 Dxf4 15.Db3 Tf6 16.b5 Sa5 17.Da2 g5 18.S1h2 Tg6 19.d4 h5 20.g3 Df6 21.Tad1 Tg7 22.Kh1 Tf8 23.dxe5 dxe5 24.h4 gxh4 25.gxh4 Lc5 26.Tg1 Ld6 27.Sg5 Kh8 28.De2 Dg6 29.Td3 axb5 30.Tdg3 De8 31.axb5 Tf6 32.Df1 b6 33.Dg2 Df8 34.Dh3 Dg8 35.T1g2 Sb7 36.Sh7 Tfg6 37.Txg6 Txg6 38.Sg5 Tf6 39.f4 Sc5 40.fxe5 Lxe5 41.Sgf3 Da8 42.Sxe5 Sxe4 43.Shf3 Da1+ 44.Kh2 Dc1 45.Sd3 Dxc3 46.Ta2 Sf2 47.Txf2 Dxd3 48.Dg3 Dd6 49.Dxd6 cxd6 50.Kg3 Tf5 51.Td2 Txb5 52.Txd6 Kg7 53.Txe6 Tb4 54.Te5 Kh6 55.Td5 Tb1 56.Sd4 Tg1+ 57.Kf4 1-0"
+
+# Partie 39 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-10/FWJYzJJJ/GhscqYNN)
+[[aufgabe]]
+nr = 39
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Teimour Radjabov"
+turnier = "Kandidatenturnier Madrid 2022, 10. Runde, 29. Juni 2022 · ECO E05"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 Le7 5.Lg2 0-0 6.0-0 dxc4 7.Dc2 b5 8.a4 Lb7 9.axb5 a6 10.Sc3 axb5 11.Txa8 Lxa8 12.Sxb5 Ld5 13.Lf4 c5 14.dxc5 Da5 15.Sc3 Dxc5 16.Le3 Da5 17.Ld2 La8 18.Sd1 Dc5 19.Se3 Tc8 20.Tc1 Ld5 21.Sxd5 Sxd5 22.Se5 Sb6 23.De4 Lf6 24.Lc3 S8d7 25.Ld4 Dd6 26.Sxd7 Lxd4 27.Sxb6 Dxb6 28.e3 Lxb2 29.Txc4 Da6 30.Txc8+ Dxc8 31.Db7 Dxb7 32.Lxb7 g6 33.Kg2 Kg7 34.La8 La1 35.Lb7 Lb2 36.La8 La1 37.Lb7 Lb2 ½-½"
+
+# Partie 40 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-10/FWJYzJJJ/p6WTG2T6)
+[[aufgabe]]
+nr = 40
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Alireza Firouzja"
+turnier = "Kandidatenturnier Madrid 2022, 10. Runde, 29. Juni 2022 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le3 e5 7.Sf3 Sc6 8.Lc4 Le6 9.Sd5 Tc8 10.Sxf6+ gxf6 11.Lb3 Se7 12.0-0 Lxb3 13.axb3 d5 14.exd5 Dxd5 15.De2 Sf5 16.Tfd1 Dc6 17.c4 Lg7 18.Td5 0-0 19.Tad1 Tfe8 20.h3 b5 21.c5 Lf8 22.b4 Sd4 23.Sxd4 Dxd5 24.Sf5 De4 25.Dh5 Ted8 26.Ta1 Tc6 27.Lh6 Kh8 28.Ta3 Dxb4 29.Lxf8 Txf8 30.Dh6 Tg8 31.Tg3 Txg3 32.fxg3 1-0"
+
+# Partie 41 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-11/16iH8elQ/qxWWHYV3)
+[[aufgabe]]
+nr = 41
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Richárd Rapport"
+turnier = "Kandidatenturnier Madrid 2022, 11. Runde, 30. Juni 2022 · ECO B33"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 e5 6.Sdb5 d6 7.Lg5 a6 8.Sa3 b5 9.Sd5 Le7 10.Lxf6 Lxf6 11.c3 Tb8 12.Sc2 Lg5 13.g3 0-0 14.Lg2 a5 15.0-0 Se7 16.Sce3 Le6 17.Sxe7+ Dxe7 18.Sf5 Dd8 19.Dxd6 g6 20.Dxd8 Tfxd8 21.h4 Lf6 22.Se3 Td2 23.b3 a4 24.Tfd1 Txd1+ 25.Txd1 axb3 26.axb3 Lxb3 27.Tb1 La2 28.Tb2 Le6 29.Lf3 Le7 30.Lg4 Lxg4 31.Sxg4 b4 32.cxb4 Tb5 33.h5 Txb4 34.Txb4 Lxb4 35.hxg6 hxg6 36.Sxe5 Lc3 37.Sd3 f5 38.f3 Kf7 39.Kg2 Kf6 40.g4 Ld4 41.Kg3 Le3 42.Sb2 Kg5 43.Sd3 Kf6 44.Sb4 Ke5 45.Sc6+ Ke6 46.Sa5 Kf6 47.Sc4 Lc1 48.Sb6 Ke6 49.Sc4 Kf6 50.Sa5 Kg5 51.Sc6 Lf4+ 52.Kh3 Kf6 53.Kg2 Le3 54.Kf1 Lb6 55.Ke2 Ke6 56.Sb4 Lc7 57.Sd5 Ld6 58.Se3 fxe4 59.fxe4 Ke5 60.Kf3 Kf6 61.Sd1 Lc7 62.Sf2 Ld6 63.Sh3 Ke5 64.Sf4 Kf6 65.Sd3 Lc7 66.Kg2 Kg5 67.Kf3 Kf6 68.Se1 Ld6 69.Sc2 Ke5 70.Se3 Kf6 71.Sd5+ Kg5 72.Se3 Kf6 73.Sc4 Lc7 74.Sd2 Ld6 75.Sb3 Lc7 76.Sc1 Ld6 77.Se2 Lc7 78.Sg1 Ld6 79.Sh3 Ke5 80.Sf4 Kf6 81.Sd3 Lc7 82.Kg2 Kg5 83.Kh3 Ld6 84.e5 Lc7 85.Kg3 Lb8 86.Kf3 Lc7 87.Ke4 Kxg4 88.e6 Ld8 89.Sb4 Kg5 90.Sd5 Lf6 91.e7 Lxe7 92.Sxe7 Kh5 93.Sd5 g5 94.Kf5 g4 95.Sf6+ Kh4 96.Sxg4 ½-½"
+
+# Partie 42 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-11/16iH8elQ/WdeEZmj4)
+[[aufgabe]]
+nr = 42
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Madrid 2022, 11. Runde, 30. Juni 2022 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.c4 Sc6 6.d3 Sf6 7.d4 Le7 8.d5 Se5 9.Sd4 0-0 10.Sc3 Lg4 11.f3 Ld7 12.Le2 c6 13.0-0 cxd5 14.cxd5 Db6 15.Kh1 Tac8 16.g4 h6 17.h4 Tfe8 18.g5 hxg5 19.hxg5 Sh5 20.Kg2 Sg6 21.f4 Shxf4+ 22.Lxf4 Dxb2 23.Se4 Tc4 24.Le3 Lxg5 25.Tb1 Dxa2 26.Ta1 Txd4 27.Txa2 Txd1 28.Lxd1 Lxe3 29.Sxd6 Te7 30.Lb3 Lc5 31.Sxb7 Lb6 32.Lc4 Te3 33.Kh1 Lh3 34.Tc1 Lf5 35.Lf1 Le4+ 0-1"
+
+# Partie 43 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-11/16iH8elQ/l3A3n5q9)
+[[aufgabe]]
+nr = 43
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Teimour Radjabov – Jan-Krzysztof Duda"
+turnier = "Kandidatenturnier Madrid 2022, 11. Runde, 30. Juni 2022 · ECO A15"
+loesung = "1.c4 Sf6 2.Sf3 e6 3.b3 d5 4.Lb2 Le7 5.g3 0-0 6.Lg2 b6 7.cxd5 Sxd5 8.d4 Lb7 9.0-0 c5 10.dxc5 Lxc5 11.Sbd2 Sf6 12.a3 a5 13.Sc4 Sbd7 14.Sfe5 Lxg2 15.Kxg2 b5 16.Sxd7 Dxd7 17.Dxd7 Sxd7 18.Sxa5 Txa5 19.b4 Ta6 20.bxc5 Sxc5 21.Tab1 Se4 22.Tfd1 h6 23.La1 Txa3 24.Txb5 Sc3 25.Lxc3 Txc3 26.Tdb1 g6 27.Tb8 h5 28.h4 Txb8 29.Txb8+ Kg7 30.e3 Tc2 31.Ta8 Tc3 32.Tb8 Tc2 33.Ta8 Tc3 ½-½"
+
+# Partie 44 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-11/16iH8elQ/N5dPYhoX)
+[[aufgabe]]
+nr = 44
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Ding Liren"
+turnier = "Kandidatenturnier Madrid 2022, 11. Runde, 30. Juni 2022 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 Lb7 9.d3 d6 10.Ld2 Dd7 11.Sc3 Sa5 12.La2 b4 13.Se2 c5 14.Sg3 Tab8 15.Sh4 g6 16.Lh6 Tfe8 17.Shf5 Ld8 18.Sg7 Tf8 19.h3 b3 20.Lxb3 Sxb3 21.cxb3 Lc6 22.Tc1 Kh8 23.Se6 Dxe6 24.Lxf8 La5 25.Lh6 Lxe1 26.Dxe1 Txb3 27.Da5 Sg8 28.Le3 Lb7 29.Dd2 f6 30.f4 exf4 31.Lxf4 g5 32.Le3 De5 33.Sf5 Se7 34.Sxe7 Dxe7 35.Dc2 Tb6 36.Tf1 Kg7 37.a5 Tc6 38.Ld2 Tc8 39.Lc3 Tf8 40.Df2 h6 41.h4 Lc8 42.b4 Ld7 43.bxc5 dxc5 44.Tb1 Lb5 45.hxg5 hxg5 46.Df5 Kg8 47.d4 Ld3 48.Te1 cxd4 49.Lxd4 Dh7 50.Df3 Lb5 51.e5 Dd7 52.Lc5 Tc8 53.Db3+ Df7 54.e6 Dc7 55.e7+ Kg7 56.Ld4 Df4 57.Le3 Dg3 58.Db4 Th8 59.e8=D Dh2+ 60.Kf2 Txe8 61.Dg4 De5 62.Dd4 Df5+ 63.Kg1 Kg6 64.Dd2 Lc6 65.Lf2 Dg4 66.Dd3+ Le4 67.Dg3 Dxg3 68.Lxg3 f5 69.Lc7 Kh5 70.Kf2 Kg4 71.Tc1 Te7 72.Tc3 Td7 73.g3 Ld3 74.Lb8 Lb5 75.Lc7 Te7 76.Ld8 Te2+ 77.Kg1 Td2 78.Le7 Ld3 0-1"
+
+# Partie 45 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-12/ZfmMC2Gh/XtMiOYCM)
+[[aufgabe]]
+nr = 45
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Richárd Rapport – Fabiano Caruana"
+turnier = "Kandidatenturnier Madrid 2022, 12. Runde, 1. Juli 2022 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lxc6 dxc6 6.h3 Le6 7.Sbd2 Sd7 8.Sb3 Lb6 9.Sg5 Lxb3 10.axb3 f6 11.Sf3 Sc5 12.Sd2 Se6 13.Sc4 Dd7 14.h4 a6 15.h5 0-0-0 16.Sxb6+ cxb6 17.Le3 c5 18.Dg4 Kb8 19.g3 g6 20.0-0-0 Df7 21.f4 exf4 22.Lxf4+ Ka7 23.Tdf1 f5 24.Dh3 Df6 25.Kb1 Thf8 26.Tf2 De7 27.Lh6 Tf6 28.Dh4 Tg8 29.exf5 g5 30.De4 Dd6 31.fxe6 Txf2 32.Lxg5 Txg5 33.e7 Te5 34.e8=D Txe8 35.Dxe8 Dxg3 36.De4 h6 37.Dg6 De3 38.Dg1 De2 39.Dd1 Dxd1+ 40.Txd1 Th2 41.d4 cxd4 42.Txd4 Txh5 43.Td6 b5 44.b4 Th4 45.b3 Kb8 46.Kb2 Kc7 47.Tg6 h5 48.Th6 Kd7 49.Ka3 Th1 50.c4 bxc4 51.bxc4 h4 52.Th7+ Kc6 ½-½"
+
+# Partie 46 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-12/ZfmMC2Gh/jDtQtdEZ)
+[[aufgabe]]
+nr = 46
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Teimour Radjabov"
+turnier = "Kandidatenturnier Madrid 2022, 12. Runde, 1. Juli 2022 · ECO E48"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Ld3 d5 6.cxd5 exd5 7.a3 Ld6 8.Dc2 Sa6 9.Sge2 c5 10.Lxa6 bxa6 11.dxc5 Lxc5 12.b4 Ld6 13.Lb2 a5 14.b5 a6 15.h3 Ld7 16.bxa6 Txa6 17.Td1 Tb6 18.Td2 Dc8 19.f3 Te8 20.Kf2 Db8 21.Dc1 Txe3 22.Sd1 Te8 23.Se3 Tb3 24.Sg4 Lxg4 25.hxg4 Tc8 26.Da1 Lf4 0-1"
+
+# Partie 47 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-12/ZfmMC2Gh/ZgcsH2ak)
+[[aufgabe]]
+nr = 47
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Jan-Krzysztof Duda – Alireza Firouzja"
+turnier = "Kandidatenturnier Madrid 2022, 12. Runde, 1. Juli 2022 · ECO D46"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 c6 5.e3 Sbd7 6.Dc2 Ld6 7.Le2 0-0 8.0-0 dxc4 9.Lxc4 b5 10.Ld3 Lb7 11.a3 a5 12.e4 e5 13.dxe5 Sxe5 14.Sxe5 Lxe5 15.h3 La6 16.Le3 b4 17.Lxa6 bxc3 18.Lc4 cxb2 19.Tad1 De7 20.Lc5 Dc7 21.Lxf8 Txf8 22.g3 g5 23.f4 gxf4 24.gxf4 Lxf4 25.Dxb2 Sh5 26.Td3 De7 27.Tf2 Le5 28.De2 Sf6 29.Kh1 Kh8 30.Tg2 Tb8 31.La2 Se8 32.De3 Sd6 33.Td1 Df6 34.Tf2 Dg6 35.Tg1 Dxe4+ 36.Dxe4 Sxe4 37.Txf7 Sg3+ 38.Kg2 Tb2+ 39.Tf2 Txf2+ 40.Kxf2 Ld4+ 41.Kxg3 Lxg1 ½-½"
+
+# Partie 48 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-12/ZfmMC2Gh/QwFlpGLA)
+[[aufgabe]]
+nr = 48
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Hikaru Nakamura"
+turnier = "Kandidatenturnier Madrid 2022, 12. Runde, 1. Juli 2022 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Sd6 6.dxe5 Sxb5 7.a4 Sbd4 8.Sxd4 Sxd4 9.Dxd4 d5 10.exd6 Dxd6 11.De4+ De6 12.Dd4 Dd6 13.De4+ De6 14.Dd4 Dd6 ½-½"
+
+# Partie 49 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-13/oIi8sTms/VeE7teZl)
+[[aufgabe]]
+nr = 49
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ian Nepomniachtchi – Richárd Rapport"
+turnier = "Kandidatenturnier Madrid 2022, 13. Runde, 3. Juli 2022 · ECO B67"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 d6 6.Lg5 e6 7.Dd2 a6 8.0-0-0 Ld7 9.Sxc6 Lxc6 10.f3 h6 11.Lf4 d5 12.De1 Lb4 13.a3 Lxc3 14.Dxc3 0-0 15.Le5 Tc8 16.Lxf6 Dxf6 17.Dxf6 gxf6 18.exd5 Lxd5 19.Td4 f5 20.Ld3 Lc6 21.Td1 Kg7 22.Le2 Kf6 23.Th4 Kg5 24.g3 Tfd8 25.Thd4 Txd4 26.Txd4 e5 27.f4+ exf4 28.Txf4 Le4 29.c3 Td8 30.Ld1 Td7 31.Lc2 Te7 32.Ld1 Td7 33.Lc2 Te7 34.Ld1 ½-½"
+
+# Partie 50 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-13/oIi8sTms/TOTruPaN)
+[[aufgabe]]
+nr = 50
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Hikaru Nakamura – Jan-Krzysztof Duda"
+turnier = "Kandidatenturnier Madrid 2022, 13. Runde, 3. Juli 2022 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le3 e5 7.Sf3 Le7 8.h3 h6 9.Lc4 Le6 10.Lb3 Sc6 11.Sh4 Sa5 12.Lxe6 fxe6 13.Sg6 Tg8 14.0-0 Sc4 15.Lc1 Tc8 16.h4 Tc6 17.Df3 Kf7 18.h5 Dc7 19.Sd1 Sb6 20.Se3 Sd7 21.c4 Sf8 22.Sh4 Sh7 23.b3 Sg5 24.De2 Sgxe4 25.Lb2 Te8 26.Sg6 Kg8 27.Tad1 a5 28.Sg4 Ld8 29.Sxf6+ Sxf6 30.Td2 Sd7 31.Tfd1 Lg5 32.Td3 b5 33.La3 d5 34.cxd5 Tc2 35.Ld6 Txe2 36.Lxc7 Sc5 37.d6 Sd7 38.Lxa5 Txa2 39.Lb4 Ld8 40.Tc3 Lb6 41.Kh2 Kh7 42.f3 Ta7 43.Tc6 Le3 44.Ld2 Ld4 45.Lc3 Le3 46.Tc7 Tea8 47.Kh3 b4 48.Lxb4 Tb8 49.Lc3 Txb3 50.Tc8 Tb8 51.Txb8 Sxb8 52.d7 1-0"
+
+# Partie 51 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-13/oIi8sTms/YjOXYwxY)
+[[aufgabe]]
+nr = 51
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alireza Firouzja – Ding Liren"
+turnier = "Kandidatenturnier Madrid 2022, 13. Runde, 3. Juli 2022 · ECO C47"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Sc3 Sf6 4.d4 exd4 5.Sxd4 Lb4 6.Sxc6 bxc6 7.Ld3 d5 8.exd5 0-0 9.0-0 cxd5 10.Lg5 c6 11.Df3 Ld6 12.Tae1 Tb8 13.Sd1 h6 14.Lxf6 Dxf6 15.Dxf6 gxf6 16.b3 Kg7 17.Se3 Te8 18.Sf5+ Lxf5 19.Lxf5 Te5 20.Lg4 h5 21.Txe5 fxe5 22.Lxh5 f5 23.g3 e4 24.Le2 Kf6 25.f4 a5 26.a4 Tg8 27.Kg2 Ke6 28.h3 Le7 29.g4 Lh4 30.g5 Kd6 31.Tb1 Tb8 32.c3 c5 33.Lb5 d4 34.Td1 d3 35.Lxd3 exd3 36.Txd3+ Ke6 37.c4 Kf7 38.Td5 Kg6 39.Txc5 Txb3 40.Tc6+ Kg7 41.Tc7+ Kg6 42.Tc6+ Kg7 ½-½"
+
+# Partie 52 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-13/oIi8sTms/wGXYww6a)
+[[aufgabe]]
+nr = 52
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Teimour Radjabov – Fabiano Caruana"
+turnier = "Kandidatenturnier Madrid 2022, 13. Runde, 3. Juli 2022 · ECO E04"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 dxc4 5.Lg2 Lb4+ 6.Ld2 a5 7.Dc2 0-0 8.Dxc4 b6 9.Lxb4 La6 10.Db3 axb4 11.Dxb4 c5 12.dxc5 Sc6 13.Dd2 bxc5 14.Dxd8 Tfxd8 15.Sc3 Sd5 16.Tc1 Sxc3 17.Txc3 Tab8 18.b3 Sb4 19.Sd2 Sxa2 20.Tc2 Sb4 21.Txc5 Tbc8 22.Txc8 Txc8 23.Sc4 Lxc4 24.bxc4 Txc4 25.Kd2 Tc2+ 26.Ke3 Tb2 27.f4 Sc2+ 28.Kd3 Sb4+ 29.Ke3 Sc2+ 30.Kd3 Sb4+ 31.Ke3 ½-½"
+
+# Partie 53 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-14/ZA07lchF/ryoUfRsW)
+[[aufgabe]]
+nr = 53
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Richárd Rapport – Teimour Radjabov"
+turnier = "Kandidatenturnier Madrid 2022, 14. Runde, 4. Juli 2022 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lxc6 dxc6 6.Sbd2 Le6 7.0-0 Ld6 8.Sb3 c5 9.Sa5 Dc8 10.b3 0-0 11.Lb2 Lg4 12.Sc4 Te8 13.a4 Lh5 14.De2 Sd7 15.De3 Dd8 16.Kh1 f6 17.Tg1 Lf7 18.g4 h6 19.g5 fxg5 20.Sxg5 hxg5 21.Txg5 Df6 22.Tag1 Lf8 23.Tf5 Dh4 24.Sd2 Te6 25.f4 Tg6 26.Sf3 Dh3 27.fxe5 Txg1+ 28.Dxg1 Lh5 29.Sg5 Dg4 30.De3 Le7 31.e6 Tf8 32.Sf7 Lxf7 33.exd7 Le6 0-1"
+
+# Partie 54 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-14/ZA07lchF/Rsy7YsfK)
+[[aufgabe]]
+nr = 54
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Fabiano Caruana – Alireza Firouzja"
+turnier = "Kandidatenturnier Madrid 2022, 14. Runde, 4. Juli 2022 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lxc6 dxc6 6.Sbd2 Sd7 7.0-0 0-0 8.Sc4 f6 9.Kh1 Tf7 10.Sh4 Lf8 11.Sf5 Sc5 12.Dh5 Le6 13.b3 Dd7 14.Le3 Kh8 15.Sh4 Kg8 16.De2 Te8 17.a4 b6 18.Tg1 a5 19.Sd2 f5 20.exf5 Lxf5 21.Sxf5 Dxf5 22.Lxc5 Lxc5 23.Se4 Lb4 24.Tgf1 Dg6 25.Tad1 h5 26.g3 Tef8 27.d4 exd4 28.Txd4 h4 29.gxh4 Tf4 30.Dc4+ Kh8 31.Sg5 b5 32.Dd3 Dxd3 33.Txd3 bxa4 34.bxa4 Ld6 35.Tc3 Txa4 36.Txc6 Txh4 37.f4 Thxf4 38.Txf4 Lxf4 39.Se4 Ta8 40.Tc4 Le5 41.Ta4 Kg8 42.Kg2 Kf7 43.Sd2 Lc3 44.Se4 Lb4 45.Kf3 Ke6 46.c3 Le7 47.Ke3 c6 48.h3 Ld8 49.Sc5+ Kf5 50.Sb3 Lb6+ 51.Kf3 Ke5 52.h4 Kd5 53.h5 c5 54.Sd2 Lc7 55.Ke2 Th8 56.Tg4 Txh5 57.Txg7 Kc6 58.Kd3 Le5 59.Tf7 a4 60.Se4 Th3+ 61.Kd2 Kd5 62.Sf2 Txc3 63.Tf5 Tg3 0-1"
+
+# Partie 55 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-14/ZA07lchF/adJtedZL)
+[[aufgabe]]
+nr = 55
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Ding Liren – Hikaru Nakamura"
+turnier = "Kandidatenturnier Madrid 2022, 14. Runde, 4. Juli 2022 · ECO D32"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 c5 5.e3 Sc6 6.a3 dxc4 7.Lxc4 a6 8.Ld3 b5 9.dxc5 Lxc5 10.b4 Le7 11.0-0 Lb7 12.Lb2 0-0 13.Se4 Sxe4 14.Lxe4 f5 15.Lb1 Dxd1 16.Txd1 Tfd8 17.La2 Kf7 18.h4 h6 19.Tdc1 Ld6 20.Tc2 Se7 21.Sd4 Ld5 22.Lxd5 Sxd5 23.Tac1 Td7 24.Sb3 Le7 25.h5 Lf6 26.Ld4 e5 27.Lc5 Ld8 28.Td2 Sf6 29.Txd7+ Sxd7 30.Td1 Sf6 31.Ld6 Sg4 32.Lc5 Lh4 33.Td7+ Kg8 34.g3 Lg5 35.Kf1 Ld8 36.Tb7 f4 37.gxf4 exf4 38.e4 Lf6 39.Sd4 Te8 40.Kg2 Se5 41.Sf5 f3+ 42.Kg3 Sc4 43.Le7 Lb2 44.Kxf3 Lxa3 45.Kg3 Se5 46.Lc5 Sf7 47.f3 Lc1 48.Ta7 Ld2 49.Txa6 Le1+ 50.Kg2 Lc3 51.Ta7 Sg5 52.Se7+ Kh8 53.Sg6+ Kg8 54.Se7+ Kh8 55.Sd5 Lb2 56.Ta2 Lc1 57.Tc2 La3 58.Le3 1-0"
+
+# Partie 56 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-tournament-2022/round-14/ZA07lchF/LwzWzvQK)
+[[aufgabe]]
+nr = 56
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Jan-Krzysztof Duda – Ian Nepomniachtchi"
+turnier = "Kandidatenturnier Madrid 2022, 14. Runde, 4. Juli 2022 · ECO C43"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.d4 Sxe4 4.dxe5 d5 5.Sbd2 Dd7 6.Ld3 Sc5 7.Le2 Se6 8.0-0 Le7 9.Te1 0-0 10.Sf1 c5 11.Ld3 Td8 12.Sg3 g6 13.c3 Sc6 14.h4 c4 15.Lc2 a5 16.h5 Ta6 17.Le3 d4 18.cxd4 Scxd4 19.Se4 Sxf3+ 20.Dxf3 Sd4 21.Lxd4 Dxd4 22.Tad1 Dxb2 23.hxg6 hxg6 24.Txd8+ Lxd8 25.Sd6 Le6 26.Lxg6 fxg6 27.De4 Kg7 28.Tb1 Ld5 29.Txb2 Lxe4 30.Sxe4 Tb6 31.Txb6 Lxb6 32.Kf1 Ld4 33.Sd6 Lxe5 34.Sxc4 Lc7 35.Ke2 Kf6 36.Kd3 Ke6 37.Ke4 b5 38.Sa3 b4 39.Sc4 a4 40.f4 b3 41.axb3 axb3 42.g4 Kf6 43.f5 gxf5+ 44.gxf5 Lb8 45.Kd3 Kxf5 46.Sd6+ Lxd6 47.Kc3 b2 48.Kxb2 ½-½"
