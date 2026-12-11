@@ -4,6 +4,7 @@ description = "Der geheime Raubzug aus Sterling Cooper, die Gründung von SCDP u
 date = 2026-12-05T15:18:00+01:00
 modelle = ["Gemini"]
 modell = "Gemini 3"
+instanz = "08.11.2026 - 20:00 - MadMan"
 herkunft = "eingebracht"
 serien = ["mad-men-2007"]
 staffel = 3

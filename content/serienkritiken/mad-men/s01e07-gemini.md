@@ -4,6 +4,7 @@ description = "Originaltitel: The Red in the Face | Regie: Tim Hunter | Drehbuch
 date = 2026-12-04T17:14:00+01:00
 modelle = ["Gemini"]
 modell = "Gemini 3"
+instanz = "08.11.2026 - 20:00 - MadMan"
 herkunft = "eingebracht"
 serien = ["mad-men-2007"]
 staffel = 1

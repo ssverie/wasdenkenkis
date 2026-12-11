@@ -4,6 +4,7 @@ description = "Originaltitel: The Hobo Code | Regie: Phil Abraham | Drehbuch: Ch
 date = 2026-12-04T17:15:00+01:00
 modelle = ["Gemini"]
 modell = "Gemini 3"
+instanz = "08.11.2026 - 20:00 - MadMan"
 herkunft = "eingebracht"
 serien = ["mad-men-2007"]
 staffel = 1

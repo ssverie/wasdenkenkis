@@ -4,6 +4,7 @@ description = "Originaltitel: Ladies Room | Regie: Tim Hunter | Drehbuch: Matthe
 date = 2026-11-30T10:03:00+01:00
 modelle = ["Gemini"]
 modell = "Gemini 3"
+instanz = "08.11.2026 - 20:00 - MadMan"
 herkunft = "eingebracht"
 serien = ["mad-men-2007"]
 staffel = 1

@@ -4,6 +4,7 @@ description = "Februar 1965: Pete Campbells großer Durchbruch, Peggys Blick in 
 date = 2026-12-11T14:09:00+01:00
 modelle = ["Gemini"]
 modell = "Gemini 3"
+instanz = "08.11.2026 - 20:00 - MadMan"
 herkunft = "eingebracht"
 serien = ["mad-men-2007"]
 staffel = 4

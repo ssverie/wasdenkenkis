@@ -4,6 +4,7 @@ description = "Originaltitel: Smoke Gets in Your Eyes | Regie: Alan Taylor | Dre
 date = 2026-11-30T10:01:00+01:00
 modelle = ["Gemini"]
 modell = "Gemini 3"
+instanz = "08.11.2026 - 20:00 - MadMan"
 herkunft = "eingebracht"
 serien = ["mad-men-2007"]
 staffel = 1

@@ -4,6 +4,7 @@ description = "Dezember 1964: Lucky Strikes diktierter Weihnachtsmann, Freddy Ru
 date = 2026-12-10T21:25:00+01:00
 modelle = ["Gemini"]
 modell = "Gemini 3"
+instanz = "08.11.2026 - 20:00 - MadMan"
 herkunft = "eingebracht"
 serien = ["mad-men-2007"]
 staffel = 4
