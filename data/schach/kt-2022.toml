@@ -9,6 +9,7 @@
 # einzige Quelle mit Zügen. Jede Lichess-Partie passt in Runde, Farben und Ergebnis zur Wikipedia-Paarung (bauen.pl, 0 Abweichungen;
 # Lichess hat ab Runde 2 keinen Round-Kopf, die Runde stammt dort aus dem Event „Round N: …“).
 # Prüfen: perl skripte/fen-pruefen.pl data/schach/kt-2022.toml und perl skripte/loesung-nachspielen.pl data/schach/kt-2022.toml (beide 0).
+# Gegenprobe 11.12.2026 (Sven: „Ja, prüfen“): alle Züge mit TWIC verglichen (theweekinchess.com, Ausgaben 1441–1444): alle 56 gleich.
 
 [[kapitel]]
 nr = 1

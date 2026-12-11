@@ -9,6 +9,7 @@
 # einzige Quelle mit Zügen (en- und de-Wikipedia haben keine Notation). Jede Lichess-Partie passt in Runde, Farben und Ergebnis
 # zur Wikipedia-Paarung (Wegwerf-Skript bauen.pl, 0 Abweichungen).
 # Prüfen: perl skripte/fen-pruefen.pl data/schach/kt-2026.toml und perl skripte/loesung-nachspielen.pl data/schach/kt-2026.toml (beide 0).
+# Gegenprobe 11.12.2026 (Sven: „Ja, prüfen“): alle Züge mit TWIC verglichen (theweekinchess.com, Ausgaben 1638–1642): 55 von 56 gleich; bei 16 hat Lichess am Ende einen Halbzug mehr, bei der Partie vermerkt.
 
 [[kapitel]]
 nr = 1
@@ -216,6 +217,7 @@ turnier = "Kandidatenturnier Pegia 2026, 4. Runde, 1. April 2026 · ECO D26"
 loesung = "1.d4 d5 2.c4 e6 3.Sf3 dxc4 4.e3 Sf6 5.Lxc4 c5 6.0-0 Sc6 7.De2 a6 8.Sc3 b5 9.Ld3 Lb7 10.a4 b4 11.Se4 Sa5 12.Sxf6+ gxf6 13.dxc5 Sb3 14.c6 Lxc6 15.Sd4 Sxd4 16.exd4 Tg8 17.g3 f5 18.Lc4 Tg4 19.Le3 Ld5 20.Tac1 Le7 21.Lxa6 Kf8 22.Lb5 Lf6 23.Tfd1 Kg7 24.Lc6 Ta5 25.Lxd5 Txd5 26.Tc5 Td7 27.d5 exd5 28.Df3 Lxb2 29.Tcxd5 Txd5 30.Txd5 De8 31.Txf5 Tg6 32.h4 Lc3 33.h5 Ta6 34.Dg4+ Kh8 35.Ld4+ f6 36.Tc5 1-0"
 
 # Partie 16 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2026-open/round-4/97di6JjX/QH9KXWpV)
+# TWIC endet nach 37.Ke5 (ohne 37…Lh3, mit dem die Stellung zum dritten Mal entsteht) – Lichess gelassen (Sven, 11.12.2026: „Lichess lassen“).
 [[aufgabe]]
 nr = 16
 kapitel = 4

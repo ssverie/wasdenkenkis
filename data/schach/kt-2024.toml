@@ -9,6 +9,7 @@
 # Züge und ECO: Lichess-Übertragung „FIDE Candidates 2024 | Open“ (lichess.org/api/broadcast/wEuVhT9c.pgn, abgerufen 10.12.2026) –
 # einzige Quelle mit Zügen. Jede Lichess-Partie passt in Runde, Farben und Ergebnis zur Wikipedia-Paarung (bauen.pl, 0 Abweichungen).
 # Prüfen: perl skripte/fen-pruefen.pl data/schach/kt-2024.toml und perl skripte/loesung-nachspielen.pl data/schach/kt-2024.toml (beide 0).
+# Gegenprobe 11.12.2026 (Sven: „Ja, prüfen“): alle Züge mit TWIC verglichen (theweekinchess.com, Ausgaben 1535–1538): 55 von 56 gleich; bei 55 hat Lichess am Ende zwei Halbzüge mehr, bei der Partie vermerkt.
 
 [[kapitel]]
 nr = 1
@@ -567,6 +568,7 @@ turnier = "Kandidatenturnier Toronto 2024, 14. Runde, 21. April 2024 · ECO C67"
 loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Sd6 6.dxe5 Sxb5 7.a4 Sbd4 8.Sxd4 d5 9.exd6 Sxd4 10.Dxd4 Dxd6 11.De4+ De6 12.Dd4 Dd6 13.De4+ De6 14.Dd4 Dd6 ½-½"
 
 # Partie 55 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/fide-candidates-2024-open/round-14/S4zisI6M/w3YijTju)
+# TWIC endet nach 52…Th3 (ohne 53.Kd4 Kf6) – Lichess gelassen (Sven, 11.12.2026: „Lichess lassen“).
 [[aufgabe]]
 nr = 55
 kapitel = 14

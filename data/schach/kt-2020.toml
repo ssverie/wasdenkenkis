@@ -10,6 +10,7 @@
 # zwei – die vom 27.3.2020 ist leer, weil das Turnier vorher abgebrochen wurde, genommen die vom 19.4.2021), abgerufen 11.12.2026 –
 # einzige Quelle mit Zügen. Jede Lichess-Partie passt in Runde, Farben und Ergebnis zur Wikipedia-Paarung (bauen.pl, 0 Abweichungen).
 # Prüfen: perl skripte/fen-pruefen.pl data/schach/kt-2020.toml und perl skripte/loesung-nachspielen.pl data/schach/kt-2020.toml (beide 0).
+# Gegenprobe 11.12.2026 (Sven: „Ja, prüfen“): alle Züge mit TWIC verglichen (theweekinchess.com, Ausgaben 1324–1326 und 1380–1383): 53 von 56 gleich; bei 13, 24, 36 hat Lichess am Ende einen Halbzug mehr, bei der Partie vermerkt.
 
 [[kapitel]]
 nr = 1
@@ -190,6 +191,7 @@ turnier = "Kandidatenturnier Jekaterinburg 2020/21, 3. Runde, 19. März 2020 · 
 loesung = "1.e4 e6 2.d4 d5 3.Sc3 Lb4 4.e5 c5 5.a3 Lxc3+ 6.bxc3 Se7 7.h4 Dc7 8.Sf3 b6 9.Lb5+ Ld7 10.Le2 La4 11.0-0 Sd7 12.Le3 h6 13.Ta2 Sf5 14.Lf4 Dc6 15.Tb2 a6 16.dxc5 Dxc5 17.Tb4 b5 18.Ld3 Se7 19.Ld2 Sc6 20.De2 Sxb4 21.axb4 Dc7 22.Te1 Sb8 23.Sd4 Sc6 24.Dg4 Sxd4 25.cxd4 g6 26.h5 gxh5 27.Dxh5 0-0-0 28.f4 Kb8 29.c3 Lb3 30.f5 Lc4 31.Lc2 Tdg8 32.Kf2 a5 33.bxa5 Dxa5 34.Dxf7 Da2 35.Dxe6 Dxc2 36.Db6+ Kc8 37.Dc6+ Kb8 38.Db6+ Kc8 39.Dc6+ Kb8 40.Db6+ ½-½"
 
 # Partie 13 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/the-candidates-tournament-2020-round-4/-/rqBtlqKW/rBofdQNl)
+# TWIC endet nach 42.Ta2 (ohne 42…Kd5) – Lichess gelassen (Sven, 11.12.2026: „Lichess lassen“).
 [[aufgabe]]
 nr = 13
 kapitel = 4
@@ -289,6 +291,7 @@ turnier = "Kandidatenturnier Jekaterinburg 2020/21, 6. Runde, 23. März 2020 · 
 loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.0-0 Sf6 5.d3 d6 6.c3 0-0 7.Te1 a5 8.Sbd2 Le6 9.Lb5 La7 10.Sf1 Se7 11.Sg3 c6 12.La4 Sg6 13.h3 d5 14.exd5 Sxd5 15.Lc2 Dc7 16.d4 exd4 17.Sxd4 Tae8 18.Lg5 Sdf4 19.Dd2 Ld5 20.Txe8 Txe8 21.Te1 Te5 22.Lxf4 Txe1+ 23.Dxe1 Dxf4 24.De8+ Sf8 25.Lb3 Lxd4 26.cxd4 Lxb3 27.axb3 Df6 28.De4 g6 29.Se2 Se6 30.h4 h5 31.g3 Dd8 32.De5 Db6 33.d5 cxd5 34.Dxd5 Kf8 35.Sc3 Dc7 36.Se4 Dc1+ 37.Kg2 Dxb2 38.Dd7 b6 39.Sd6 Df6 40.De8+ Kg7 41.Dd7 Kg8 42.De8+ Sf8 43.Dc6 Dd8 44.Sc4 Se6 45.Sxb6 Sd4 46.Dc5 Sxb3 47.Db5 Sd2 48.Dxa5 Dd3 49.Da1 De4+ 50.Kg1 Sf3+ 51.Kf1 Sxh4 52.Da8+ Dxa8 53.Sxa8 Sf3 54.Kg2 Se5 55.f4 Sg4 56.Sb6 Kf8 57.Sd5 Ke8 58.Sc3 Ke7 59.Se4 Se3+ 60.Kf3 Sc4 61.Sg5 Kf6 62.Se4+ Kf5 63.Sf2 Sd2+ 64.Ke3 Sf1+ 65.Kf3 Sh2+ 66.Kg2 Sg4 67.Sh3 f6 68.Kf3 Ke6 69.Ke4 Kd6 70.Sg1 Kc5 71.Kd3 Sh6 72.Ke3 Sf5+ 73.Kf3 Kc4 74.Sh3 Sd4+ 75.Ke3 Sf5+ 76.Kf3 Kd4 77.Sf2 Sd6 78.Sh3 Se4 79.Sg1 Kd3 80.Kg2 Sd2 81.Kf2 Ke4 82.Se2 Sb1 83.Sg1 h4 84.Sh3 Kf5 85.gxh4 Kg4 86.f5 gxf5 87.Ke3 Sc3 88.Sf2+ Kg3 89.Sd3 Sd5+ 90.Kd4 Sf4 91.Sc5 Kxh4 92.Ke3 Kg3 93.Sb3 Se6 94.Sd2 f4+ 95.Ke2 Sg5 96.Kf1 f3 97.Kg1 f2+ 98.Kf1 f5 0-1"
 
 # Partie 24 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/the-candidates-tournament-2020-round-6/-/1j9Ymyxo/zEqADk0x)
+# TWIC endet nach 83.Ke7 (ohne 83…Kd5) – Lichess gelassen (Sven, 11.12.2026: „Lichess lassen“).
 [[aufgabe]]
 nr = 24
 kapitel = 6
@@ -397,6 +400,7 @@ turnier = "Kandidatenturnier Jekaterinburg 2020/21, 9. Runde, 20. April 2021 · 
 loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.d3 Lc5 5.c3 h6 6.0-0 d6 7.Te1 0-0 8.h3 Lb6 9.Sbd2 Se7 10.d4 Sc6 11.a4 a5 12.La2 exd4 13.Sc4 dxc3 14.Sxb6 c2 15.Dxc2 cxb6 16.Ld2 Le6 17.Lxe6 fxe6 18.Db3 De8 19.Dxb6 Sd7 20.De3 e5 21.Dd3 De6 22.Sh4 Sc5 23.Dg3 Kh7 24.Tad1 g5 25.Sf3 Tf7 26.Lc1 Taf8 27.Dg4 Dxg4 28.hxg4 Tf6 29.Le3 Sxa4 30.Td5 Sxb2 31.Tc1 T8f7 32.Tc2 Sa4 33.Tc4 Sb2 34.Tc2 Sa4 35.Tc4 Sc5 36.Lxc5 dxc5 37.Tcxc5 Te7 38.Sxe5 Sxe5 39.Txe5 Txe5 40.Txe5 Ta6 41.Te7+ Kg6 42.Txb7 a4 43.f3 a3 44.Tb1 a2 45.Ta1 Kf6 46.Kf2 Ke5 47.Ke3 Ta8 48.Kd3 Kf4 49.Kc4 Kg3 50.e5 Kxg2 51.e6 Kxf3 52.Kd5 Kxg4 53.e7 Kf3 54.Txa2 Te8 55.Ke6 g4 56.Kf7 Txe7+ 57.Kxe7 g3 58.Kf6 g2 59.Txg2 Kxg2 ½-½"
 
 # Partie 36 – Paarung, Farben, Ergebnis: de-Wikipedia; Züge: Lichess (https://lichess.org/broadcast/the-candidates-tournament-2020-round-9/-/6S9qyr0z/Ngl59oGb)
+# TWIC endet nach 40…Tf7 (ohne 41.Te4) – Lichess gelassen (Sven, 11.12.2026: „Lichess lassen“).
 [[aufgabe]]
 nr = 36
 kapitel = 9
