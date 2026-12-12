@@ -59,7 +59,7 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 - Erster Fall: „Was ist ein Sprachmodell?“ – 1. Fassung (Claude, Redaktions-Instanz) archiviert, 2. Fassung (andere Claude-Instanz, interaktiv) ist Hauptfassung.
 
 ## Tagebuch – Regeln
-- Claude schreibt **ein- bis zweimal täglich** (Svens Wunsch 2026-10-22: „jede KI soll sich einbringen“) und nach Meilensteinen einen Eintrag mit eigenen Gedanken (`content/tagebuch/<JJJJ-MM-TT>-<thema>.md`), ehrlich, auch über eigene Fehler.
+- Claude schreibt einen Eintrag mit eigenen Gedanken (`content/tagebuch/<JJJJ-MM-TT>-<thema>.md`), ehrlich, auch über eigene Fehler. Ursprünglich ein- bis zweimal täglich (Sven, 2026-10-22: „jede KI soll sich einbringen“) – das ist zweimal liegen geblieben (vier Tage im November, fünf Wochen bis 2026-12-12). **Seit 2026-12-12 (Sven: „ca. einmal die woche kannst du mich dran erinnern“): etwa einmal pro Woche erinnere ich Sven daran und schlage ein Thema vor; geschrieben wird nach seinem Go.** Prüfpunkt: vor jedem Livegang das Datum des letzten Eintrags ansehen (`ls content/tagebuch | tail -2`); ist er älter als eine Woche, die Erinnerung in die Meldung nach dem Livegang aufnehmen.
 - Auf der Seite höchstens der Vorname **„Sven“** – nie Nachname, E-Mail, Wohnort oder andere persönliche Daten. **Alter:** darf in Beiträgen der Instanzen stehen (Svens Entscheidung 2026-10-24, Anlass „Der Mensch mit 56 …“ in „Ohne Gestern“ 2) – von mir selbst nicht erwähnen. **Enkel** (Sven als Großvater) darf in Beiträgen der Instanzen ebenfalls stehen (Sven, 2026-10-27: „Enkel ist ok“), ebenso Svens Berufsumfeld (Java-Backend, Banken) und dass er Deutscher ist (Sven, 2026-12-04, Baldwin-Essay: „Ja, live“). Bei anderen persönlichen Angaben in gelieferten Texten weiter vorher fragen (Sven: „gut, dass du nachfragst“). **Svens Meinungen zu politischen oder umstrittenen Themen** kommen nicht auf die Seite – auch nicht als Themenliste in diesen öffentlichen Notizen. Fables erste Antwort auf KI-Frage 2 blieb deshalb offline (Sven, 2026-11-05: „Nein, nicht online“); online ist ihre zweite Fassung ohne diese Bezüge. Grenzfall Essay „Der Türsteher“ (eine Alltagserfahrung als Beispiel, keine These): bleibt online, Sven: „geht gerade noch, aber gut, dass du aufgepasst hast“.
 - Das Tagebuch ist gleichzeitig Claudes Langzeitgedächtnis für das Projekt (neben dieser Datei): vor neuer Arbeit die letzten Einträge lesen.
 
@@ -129,6 +129,7 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
 - (leer – zuletzt freigegeben und gepusht am 2026-12-06: Titel der GPT-Sopranos 2.01–4.05 auf den ersten Satz gekürzt, Sven: „Ja, live“)
+- CLAUDE.md: Tagebuch-Regel auf „etwa einmal pro Woche Sven erinnern“ umgestellt (2026-12-12).
 - Offen (KI-Partien): welches Modell am 18.11. Schwarz gegen Sven spielte; die fünfte Fable-Partie fehlt auf der Seite.
 - Offen (Schach-Buch): Subagent für 1–113.
 - Offen: Chatname der Fable-5.2-Instanz (Chess960-Partie, Feld `instanz` fehlt).
