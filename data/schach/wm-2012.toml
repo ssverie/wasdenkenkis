@@ -1,0 +1,167 @@
+# Weltmeisterschaftskampf 2012 in Moskau: Viswanathan Anand – Boris Gelfand, 11.–30.5.2012. 12 klassische Partien 6 : 6
+# (Partie 7 Gelfand, Partie 8 Anand), Stichkampf im Schnellschach (Partien 13–16) 2½ : 1½ für Anand, der den Titel verteidigt.
+# Angezeigt auf /schach/partien/wm/2012-anand-gelfand/ per {{< schachaufgaben daten="wm-2012" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-14: „Ja, 2012“). Kapitel 1 = klassische Partien, Kapitel 2 = Stichkampf; Nummern wie bei Wikipedia (13–16).
+# Züge, Ergebnisse, ECO: englische Wikipedia „World Chess Championship 2012“ (action=raw, abgerufen 14.12.2026). Lichess hat für 2012
+# keine Übertragung, und die TWIC-Wochenausgaben vor Nr. 920 gibt es nicht mehr zum Herunterladen; zweite Quelle darum die Partiedatei
+# von PGN Mentor (pgnmentor.com/events/WorldChamp2012.pgn, TWIC-Fassung mit allen 16 Partien; die klassischen 12 gleich der TWIC-Datei
+# theweekinchess.com/assets/files/pgn/wch12.pgn), dritte Quelle bei Abweichungen die deutsche Wikipedia „Schachweltmeisterschaft 2012“.
+# Ergebnis: 13 Partien gleich; Partie 1 und 15 nach PGN Mentor und de-Wikipedia (en-Wikipedia mit Zugumstellung bzw. fehlerhaftem
+# Schluss, Einzelheiten an der Partie); Partie 16 nur Schreibweise.
+# ECO von Wikipedia, außer Partie 16: B51 statt B50 (1.e4 c5 2.Sf3 d6 3.Lb5+ ist B51; Wikipedia nennt selbst Canal–Sokolsky);
+# Partie 8 E60 (Zeile bei Wikipedia vom Skript nicht erkannt, Wert gleich TWIC); Partie 13 D46 (TWIC D45, Wikipedia nach 7.Ld3).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-2012.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-2012.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Klassische Partien"
+slug = "klassisch"
+
+[[kapitel]]
+nr = 2
+titel = "Stichkampf (Schnellschach)"
+slug = "stichkampf"
+
+# Partie 1 – Züge aus PGN Mentor (TWIC-Fassung), gleich der de-Wikipedia; en-Wikipedia stellt die Züge 4–7 um (4.cxd5 … 7.Sf3 statt 4.Sf3 Lg7 5.cxd5), Stellung nach 7…c5 gleich
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Boris Gelfand"
+turnier = "WM-Kampf Moskau 2012, Partie 1, 11.5.2012 · ECO D85"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.cxd5 Sxd5 6.e4 Sxc3 7.bxc3 c5 8.Lb5+ Sc6 9.d5 Da5 10.Tb1 a6 11.Lxc6+ bxc6 12.0-0 Dxa2 13.Tb2 Da5 14.d6 Ta7 15.Lg5 exd6 16.Dxd6 Td7 17.Dxc6 Dc7 18.Dxc7 Txc7 19.Lf4 Tb7 20.Tc2 0-0 21.Ld6 Te8 22.Sd2 f5 23.f3 fxe4 24.Sxe4 Lf5 ½-½"
+
+# Partie 2 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 2): gleich
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Viswanathan Anand"
+turnier = "WM-Kampf Moskau 2012, Partie 2, 12.5.2012 · ECO D45"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.e3 e6 5.Sf3 a6 6.b3 Lb4 7.Ld2 Sbd7 8.Ld3 0-0 9.0-0 Ld6 10.Tc1 e5 11.cxd5 cxd5 12.e4 dxe4 13.Sxe4 Sxe4 14.Lxe4 Sf6 15.dxe5 Sxe4 16.exd6 Dxd6 17.Le3 Lf5 18.Dxd6 Sxd6 19.Sd4 Tfe8 20.Sxf5 Sxf5 21.Lc5 h5 22.Tfd1 Tac8 23.Kf1 f6 24.Lb4 Kh7 25.Tc5 ½-½"
+
+# Partie 3 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 3): gleich
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Boris Gelfand"
+turnier = "WM-Kampf Moskau 2012, Partie 3, 14.5.2012 · ECO D70"
+loesung = "1.d4 Sf6 2.c4 g6 3.f3 d5 4.cxd5 Sxd5 5.e4 Sb6 6.Sc3 Lg7 7.Le3 0-0 8.Dd2 e5 9.d5 c6 10.h4 cxd5 11.exd5 S8d7 12.h5 Sf6 13.hxg6 fxg6 14.0-0-0 Ld7 15.Kb1 Tc8 16.Ka1 e4 17.Ld4 Sa4 18.Sge2 Da5 19.Sxe4 Dxd2 20.Sxf6+ Txf6 21.Txd2 Tf5 22.Lxg7 Kxg7 23.d6 Tfc5 24.Td1 a5 25.Th4 Tc2 26.b3 Sb2 27.Tb1 Sd3 28.Sd4 Td2 29.Lxd3 Txd3 30.Te1 Td2 31.Kb1 Lf5+ 32.Sxf5+ gxf5 33.Te7+ Kg6 34.Tc7 Te8 35.Th1 Tee2 36.d7 Tb2+ 37.Kc1 Txa2 ½-½"
+
+# Partie 4 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 4): gleich
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Viswanathan Anand"
+turnier = "WM-Kampf Moskau 2012, Partie 4, 15.5.2012 · ECO D45"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.e3 e6 5.Sf3 a6 6.b3 Lb4 7.Ld2 Sbd7 8.Ld3 0-0 9.0-0 Ld6 10.Dc2 e5 11.cxd5 cxd5 12.e4 exd4 13.Sxd5 Sxd5 14.exd5 Sf6 15.h3 Ld7 16.Tad1 Te8 17.Sxd4 Tc8 18.Db1 h6 19.Sf5 Lxf5 20.Lxf5 Tc5 21.Tfe1 Txd5 22.Lc3 Txe1+ 23.Txe1 Lc5 24.Dc2 Ld4 25.Lxd4 Txd4 26.Dc8 g6 27.Lg4 h5 28.Dxd8+ Txd8 29.Lf3 b6 30.Tc1 Td6 31.Kf1 a5 32.Ke2 Sd5 33.g3 Se7 34.Le4 Kg7 ½-½"
+
+# Partie 5 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 5): gleich
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Boris Gelfand"
+turnier = "WM-Kampf Moskau 2012, Partie 5, 17.5.2012 · ECO B33"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 e5 6.Sdb5 d6 7.Lg5 a6 8.Sa3 b5 9.Sd5 Le7 10.Lxf6 Lxf6 11.c4 b4 12.Sc2 0-0 13.g3 a5 14.Lg2 Lg5 15.0-0 Le6 16.Dd3 Lxd5 17.cxd5 Sb8 18.a3 Sa6 19.axb4 Sxb4 20.Sxb4 axb4 21.h4 Lh6 22.Lh3 Db6 23.Ld7 b3 24.Lc6 Ta2 25.Txa2 bxa2 26.Da3 Tb8 27.Dxa2 ½-½"
+
+# Partie 6 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 6): gleich
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Viswanathan Anand"
+turnier = "WM-Kampf Moskau 2012, Partie 6, 18.5.2012 · ECO D45"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.e3 e6 5.Sf3 a6 6.Dc2 c5 7.cxd5 exd5 8.Le2 Le6 9.0-0 Sc6 10.Td1 cxd4 11.Sxd4 Sxd4 12.Txd4 Lc5 13.Td1 De7 14.Lf3 0-0 15.Sxd5 Lxd5 16.Lxd5 Sxd5 17.Txd5 Tac8 18.Ld2 Lxe3 19.Lc3 Lb6 20.Df5 De6 21.Df3 f6 22.h4 Dc6 23.h5 Tfd8 24.Txd8+ Txd8 25.Dxc6 bxc6 26.Te1 Kf7 27.g4 Ld4 28.Tc1 Lxc3 29.Txc3 Td4 ½-½"
+
+# Partie 7 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 7): gleich
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Viswanathan Anand"
+turnier = "WM-Kampf Moskau 2012, Partie 7, 20.5.2012 · ECO D45"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.e3 e6 5.Sf3 a6 6.c5 Sbd7 7.Dc2 b6 8.cxb6 Sxb6 9.Ld2 c5 10.Tc1 cxd4 11.exd4 Ld6 12.Lg5 0-0 13.Ld3 h6 14.Lh4 Lb7 15.0-0 Db8 16.Lg3 Tc8 17.De2 Lxg3 18.hxg3 Dd6 19.Tc2 Sbd7 20.Tfc1 Tab8 21.Sa4 Se4 22.Txc8+ Lxc8 23.Dc2 g5 24.Dc7 Dxc7 25.Txc7 f6 26.Lxe4 dxe4 27.Sd2 f5 28.Sc4 Sf6 29.Sc5 Sd5 30.Ta7 Sb4 31.Se5 Sc2 32.Sc6 Txb2 33.Tc7 Tb1+ 34.Kh2 e3 35.Txc8+ Kh7 36.Tc7+ Kh8 37.Se5 e2 38.Sxe6 1-0"
+
+# Partie 8 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 8): gleich
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Boris Gelfand"
+turnier = "WM-Kampf Moskau 2012, Partie 8, 21.5.2012 · ECO E60"
+loesung = "1.d4 Sf6 2.c4 g6 3.f3 c5 4.d5 d6 5.e4 Lg7 6.Se2 0-0 7.Sec3 Sh5 8.Lg5 Lf6 9.Lxf6 exf6 10.Dd2 f5 11.exf5 Lxf5 12.g4 Te8+ 13.Kd1 Lxb1 14.Txb1 Df6 15.gxh5 Dxf3+ 16.Kc2 Dxh1 17.Df2 1-0"
+
+# Partie 9 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 9): gleich
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Viswanathan Anand"
+turnier = "WM-Kampf Moskau 2012, Partie 9, 23.5.2012 · ECO E54"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Ld3 d5 6.Sf3 c5 7.0-0 dxc4 8.Lxc4 cxd4 9.exd4 b6 10.Lg5 Lb7 11.De2 Sbd7 12.Tac1 Tc8 13.Ld3 Lxc3 14.bxc3 Dc7 15.c4 Lxf3 16.Dxf3 Tfe8 17.Tfd1 h6 18.Lh4 Dd6 19.c5 bxc5 20.dxc5 Txc5 21.Lh7+ Kxh7 22.Txd6 Txc1+ 23.Td1 Tec8 24.h3 Se5 25.De2 Sg6 26.Lxf6 gxf6 27.Txc1 Txc1+ 28.Kh2 Tc7 29.Db2 Kg7 30.a4 Se7 31.a5 Sd5 32.a6 Kh7 33.Dd4 f5 34.f4 Td7 35.Kg3 Kg6 36.Dh8 Sf6 37.Db8 h5 38.Kh4 Kh6 39.Db2 Kg6 40.Dc3 Se4 41.Dc8 Sf6 42.Db8 Te7 43.g4 hxg4 44.hxg4 fxg4 45.De5 Sg8 46.Dg5+ Kh7 47.Dxg4 f6 48.Dg2 Kh8 49.De4 Kg7 ½-½"
+
+# Partie 10 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 10): gleich
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Boris Gelfand"
+turnier = "WM-Kampf Moskau 2012, Partie 10, 24.5.2012 · ECO B30"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.Lb5 e6 4.Lxc6 bxc6 5.b3 e5 6.Sxe5 De7 7.Lb2 d6 8.Sc4 d5 9.Se3 d4 10.Sc4 Dxe4+ 11.De2 Dxe2+ 12.Kxe2 Le6 13.d3 Sf6 14.Sbd2 0-0-0 15.The1 Le7 16.Kf1 The8 17.La3 Sd5 18.Se4 Sb4 19.Te2 Lxc4 20.bxc4 f5 21.Lxb4 cxb4 22.Sd2 Ld6 23.Txe8 Txe8 24.Sb3 c5 25.a3 ½-½"
+
+# Partie 11 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 11): gleich
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Viswanathan Anand"
+turnier = "WM-Kampf Moskau 2012, Partie 11, 26.5.2012 · ECO E54"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Ld3 d5 6.Sf3 c5 7.0-0 dxc4 8.Lxc4 Ld7 9.a3 La5 10.De2 Lc6 11.Td1 Lxc3 12.bxc3 Sbd7 13.Ld3 Da5 14.c4 cxd4 15.exd4 Dh5 16.Lf4 Tac8 17.Se5 Dxe2 18.Lxe2 Sxe5 19.Lxe5 Tfd8 20.a4 Se4 21.Td3 f6 22.Lf4 Le8 23.Tb3 Txd4 24.Le3 Td7 ½-½"
+
+# Partie 12 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh 2012“, Runde 12): gleich
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Boris Gelfand"
+turnier = "WM-Kampf Moskau 2012, Partie 12, 28.5.2012 · ECO B30"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.Lb5 e6 4.Lxc6 bxc6 5.d3 Se7 6.b3 d6 7.e5 Sg6 8.h4 Sxe5 9.Sxe5 dxe5 10.Sd2 c4 11.Sxc4 La6 12.Df3 Dd5 13.Dxd5 cxd5 14.Sxe5 f6 15.Sf3 e5 16.0-0 Kf7 17.c4 Le7 18.Le3 Lb7 19.cxd5 Lxd5 20.Tfc1 a5 21.Lc5 Thd8 22.Lxe7 ½-½"
+
+# Partie 13 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh Rapid Tiebreak“, Runde 1): gleich
+[[aufgabe]]
+nr = 13
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Viswanathan Anand"
+turnier = "WM-Kampf Moskau 2012, Stichkampf (Schnellschach), Partie 13, 30.5.2012 · ECO D46"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.e3 e6 5.Sf3 Sbd7 6.Dc2 Ld6 7.Ld3 0-0 8.0-0 e5 9.cxd5 cxd5 10.e4 exd4 11.Sxd5 Sxd5 12.exd5 h6 13.b3 Se5 14.Sxe5 Lxe5 15.Te1 Te8 16.Lb2 Ld7 17.Dd2 Df6 18.g3 Tac8 19.a4 Df3 20.Le4 Dxb3 21.Teb1 Lxg3 22.Ta3 Db6 23.Lxd4 Lxh2+ 24.Kxh2 Dd6+ 25.Tg3 Txe4 26.Lxg7 Kh7 27.Txb7 Tg8 28.Dxh6+ Dxh6+ 29.Lxh6 Txg3 30.Kxg3 Lc8 31.Tc7 Kxh6 32.Txc8 Txa4 ½-½"
+
+# Partie 14 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh Rapid Tiebreak“, Runde 2): gleich
+[[aufgabe]]
+nr = 14
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Boris Gelfand"
+turnier = "WM-Kampf Moskau 2012, Stichkampf (Schnellschach), Partie 14, 30.5.2012 · ECO B30"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.Lb5 e6 4.Lxc6 bxc6 5.b3 e5 6.Sxe5 De7 7.d4 d6 8.Sxc6 Dxe4+ 9.De2 Dxe2+ 10.Kxe2 Lb7 11.Sa5 Lxg2 12.Tg1 Lh3 13.dxc5 dxc5 14.Sc3 0-0-0 15.Lf4 Ld6 16.Lxd6 Txd6 17.Tg5 Sf6 18.Txc5+ Kb8 19.Sc4 Te8+ 20.Se3 Sg4 21.Sd5 Sxe3 22.Sxe3 Lg4+ 23.f3 Lc8 24.Te1 Th6 25.Th1 The6 26.Tc3 f5 27.Kd2 f4 28.Sd5 g5 29.Td3 Te2+ 30.Kc1 Tf2 31.h4 Tee2 32.Tc3 Lb7 33.Td1 gxh4 34.Sxf4 Te8 35.Th1 Tc8 36.Txc8+ Lxc8 37.Txh4 Lf5 38.Th5 Lxc2 39.Tb5+ Ka8 40.Sd5 a6 41.Ta5 Kb7 42.Sb4 Lg6 43.Sxa6 Txf3 44.Sc5+ Kb6 45.b4 Tf4 46.a3 Tg4 47.Kd2 h5 48.Sd7+ Kb7 49.Se5 Tg2+ 50.Kc3 Le8 51.Sd3 h4 52.Te5 Lg6 53.Sf4 Tg3+ 54.Kd4 Lc2 55.Th5 Txa3 56.Txh4 Tg3 57.Sd5 Tg5 58.b5 Lf5 59.Th6 Lg4 60.Tf6 Tf5 61.Tb6+ Ka7 62.Tg6 Lf3 63.Tg7+ Kb8 64.Sc3 Lb7 65.Kc4 Lf3 66.Kb4 Ld5 67.Sa4 Tf7 68.Tg5 Lf3 69.Sc5 Kc7 70.Tg6 Kd8 71.Ka5 Tf5 72.Se6+ Kc8 73.Sd4 Tf8 74.Sxf3 Txf3 75.Kb6 Tb3 76.Tg8+ Kd7 77.Tb8 1-0"
+
+# Partie 15 – Züge aus PGN Mentor (TWIC-Fassung), gleich der de-Wikipedia bis auf die Zugumstellung 15.Tb1 g5 16.b4 dort (en-Wikipedia wie PGN Mentor 15.b4 g5 16.Tb1); en-Wikipedia weicht ab Zug 47 ab und endet nach 59…Kd6 – fehlerhaft; 29…Tcf7 wie beide Wikipedias (PGN Mentor ungenau „Rf7“)
+[[aufgabe]]
+nr = 15
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Viswanathan Anand"
+turnier = "WM-Kampf Moskau 2012, Stichkampf (Schnellschach), Partie 15, 30.5.2012 · ECO D12"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.e3 Lf5 5.Sc3 e6 6.Sh4 Lg6 7.Sxg6 hxg6 8.Ld3 Sbd7 9.0-0 Ld6 10.h3 0-0 11.Dc2 De7 12.Td1 Tac8 13.c5 Lb8 14.f4 Se8 15.b4 g5 16.Tb1 f5 17.b5 gxf4 18.exf4 Sef6 19.bxc6 bxc6 20.La6 Tc7 21.Le3 Se4 22.Tb2 g5 23.Tdb1 gxf4 24.Lxf4 e5 25.Lxe5 Sxe5 26.Txb8 Sg6 27.Sxe4 fxe4 28.Df2 Dg7 29.Kh2 Tcf7 30.Dg3 Sf4 31.T8b3 Dxg3+ 32.Txg3+ Kh7 33.Td1 Se6 34.Le2 Tf2 35.Lg4 Sf4 36.Tb1 Tf7 37.Tb8 Txa2 38.Tc8 e3 39.Txe3 Txg2+ 40.Kh1 Td2 41.Txc6 Se6 42.Tf3 Txf3 43.Lxf3 Sxd4 44.Tc7+ Kh6 45.Lxd5 Tc2 46.Le4 Tc3 47.Kh2 Kg5 48.Td7 Sf3+ 49.Lxf3 Txf3 50.Txa7 Tc3 51.Tc7 Kf5 52.c6 Ke6 53.h4 Kd6 54.Tc8 Ta3 55.Kg2 Te3 56.Kh2 Ta3 57.Kg2 Te3 58.h5 Te5 59.h6 Th5 60.Th8 Kxc6 61.Th7 Kd6 62.Kg3 Ke6 63.Kg4 Th1 ½-½"
+
+# Partie 16 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh Rapid Tiebreak“, Runde 4): gleich (PGN Mentor schreibt 4…Nf6 ohne Angabe des Springers, en- und de-Wikipedia 4…Sgf6)
+[[aufgabe]]
+nr = 16
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Boris Gelfand"
+turnier = "WM-Kampf Moskau 2012, Stichkampf (Schnellschach), Partie 16, 30.5.2012 · ECO B51"
+loesung = "1.e4 c5 2.Sf3 d6 3.Lb5+ Sd7 4.d4 Sgf6 5.e5 Da5+ 6.Sc3 Se4 7.Ld2 Sxc3 8.Lxd7+ Lxd7 9.Lxc3 Da6 10.exd6 exd6 11.De2+ Dxe2+ 12.Kxe2 f6 13.b3 Lb5+ 14.Kd2 Lc6 15.Tad1 Kf7 16.Kc1 Le7 17.d5 Ld7 18.Lb2 b5 19.Sd2 a5 20.The1 The8 21.Te3 f5 22.Tde1 g5 23.c4 b4 24.g3 Lf8 25.Txe8 Lxe8 26.Sf3 Kg6 27.Te6+ Kh5 28.h3 Lf7 29.Tf6 Lg6 30.Te6 Te8 31.Lf6 g4 32.hxg4+ Kxg4 33.Sh2+ Kh3 34.Sf3 f4 35.gxf4 Kg4 36.Sg5 Ta8 37.Te3 Kf5 38.Lb2 a4 39.Se6 Lh6 40.Th3 Lxf4+ 41.Sxf4 Kxf4 42.Lf6 Ta7 43.Te3 Le4 44.Lh4 axb3 45.Lg3+ Kf5 46.axb3 Ta1+ 47.Kd2 Ta2+ 48.Ke1 Ta6 49.f3 Lb1 50.Kd2 h5 51.Kc1 h4 52.Lxh4 Kf4 53.Lg5+ Kxg5 54.Kxb1 Kf4 55.Te6 Kxf3 56.Kb2 ½-½"
