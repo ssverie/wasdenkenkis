@@ -1,0 +1,305 @@
+# Weltmeisterschaftskampf 1978: Anatoly Karpov – Viktor Korchnoi, Baguio City (Philippinen), 18.7.–18.10.1978. Gespielt auf sechs Siege;
+# nach 32 Partien 6 : 5 Siege (21 Remis) für Karpov. Karpov führte nach 27 Partien 5 : 2, Korchnoi glich mit drei Siegen in vier Partien
+# (28, 29, 31) aus, Karpov gewann Partie 32. Angezeigt auf /schach/partien/wm/1978-karpov-korchnoi/ (Sven, 2026-12-14: „Ja, 1978“).
+# Züge: PGN Mentor (pgnmentor.com/events/WorldChamp1978.pgn, ohne Daten). Geprüft gegen die en-Wikipedia („World Chess Championship 1978“,
+# alle 32 Partien mit Datum, Ergebnis und Zügen: alle gleich, nur dreimal schreibt sie die Linie des Springers oder Turms überflüssig mit,
+# z. B. Nge2) und die de-Wikipedia („Schachweltmeisterschaft 1978“, Partien 8, 11, 13, 14, 17, 21, 27, 28, 29, 31, 32 mit Zügen: neun gleich;
+# Partie 14 dort 43…Ta7 statt Ta2, Partie 28 ohne den letzten Zug 61…Kb8 – beide Male en = PGN Mentor genommen). Ergebnisse und Farben
+# gegen beide Ergebnistabellen: gleich. Daten aus der en-Wikipedia, bei Hängepartien alle Spieltage (die de-Wikipedia nennt nur den ersten).
+# ECO bei den elf de-Partien nach der de-Wikipedia, sonst PGN Mentor; Partie 11 aber B20 wie PGN Mentor (de A07; die en-Wikipedia nennt
+# „Sicilian Defense“), Partie 32 B08 (PGN Mentor A43; en „Pirc Defense“), Partien 13 D37 und 31 D35 nach de (PGN D53, D36).
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-14\schach\wm-1978\); danach der ECO von Partie 11 von Hand.
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1978.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1978.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Karpov – Korchnoi, Baguio 1978"
+slug = "1978-karpov-korchnoi"
+
+# Partie 1 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 1, 18.7.1978 · ECO D58"
+loesung = "1.c4 Sf6 2.Sc3 e6 3.Sf3 d5 4.d4 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Tc1 Lb7 9.Ld3 dxc4 10.Lxc4 Sbd7 11.0-0 c5 12.dxc5 Sxc5 13.De2 a6 14.Tfd1 De8 15.a3 Sfe4 16.Sxe4 Sxe4 17.Lxe7 Dxe7 18.Sd4 Tfc8 ½-½"
+
+# Partie 2 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 2, 20.7.1978 · ECO C82"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.c3 Lc5 10.Sbd2 0-0 11.Lc2 Lf5 12.Sb3 Lg4 13.Sxc5 Sxc5 14.Te1 d4 15.h3 Lh5 16.cxd4 Lxf3 17.Dxf3 Sxd4 18.Dc3 Dd5 19.Le3 Sxc2 20.Dxc2 Sd3 21.Ted1 Tfd8 22.Dxc7 Dxe5 23.Dxe5 Sxe5 24.b3 f6 25.Lb6 Txd1+ 26.Txd1 Tc8 27.Td2 h5 28.Le3 Kf7 29.f4 ½-½"
+
+# Partie 3 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 3, 22.7.1978 · ECO E42"
+loesung = "1.c4 Sf6 2.d4 e6 3.Sc3 Lb4 4.e3 c5 5.Se2 cxd4 6.exd4 d5 7.c5 Se4 8.Ld2 Sxd2 9.Dxd2 a5 10.a3 Lxc3 11.Sxc3 Ld7 12.Ld3 a4 13.0-0 0-0 14.f4 g6 15.Kh1 Sc6 16.Lc2 Se7 17.Tae1 b6 18.Tf3 Te8 19.Tfe3 Lc6 20.cxb6 Dxb6 21.g4 Dc7 22.f5 exf5 23.gxf5 Dd6 24.Th3 Sxf5 25.Lxf5 gxf5 26.Tg1+ Kh8 27.Th6 Te6 28.Txe6 Dxe6 29.Dg5 Dg6 30.Dh4 De6 ½-½"
+
+# Partie 4 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 4, 25.7.1978 · ECO C82"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.c3 Lc5 10.Sbd2 0-0 11.Lc2 Lf5 12.Sb3 Lg4 13.Sxc5 Sxc5 14.Te1 Lh5 15.h3 Te8 16.Lf4 Se6 17.Ld2 Sc5 18.Lf4 Se6 19.Ld2 ½-½"
+
+# Partie 5 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 5, 27./28./30.7.1978 · ECO E42"
+loesung = "1.c4 Sf6 2.d4 e6 3.Sc3 Lb4 4.e3 c5 5.Se2 d5 6.a3 Lxc3+ 7.Sxc3 cxd4 8.exd4 dxc4 9.Lxc4 Sc6 10.Le3 0-0 11.0-0 b6 12.Dd3 Lb7 13.Tad1 h6 14.f3 Se7 15.Lf2 Sfd5 16.La2 Sf4 17.Dd2 Sfg6 18.Lb1 Dd7 19.h4 Tfd8 20.h5 Sf8 21.Lh4 f6 22.Se4 Sd5 23.g4 Tac8 24.Lg3 La6 25.Tfe1 Tc6 26.Tc1 Se7 27.Txc6 Dxc6 28.La2 Dd7 29.Sd6 Lb7 30.Sxb7 Dxb7 31.De3 Kh8 32.Tc1 Sd5 33.De4 Dd7 34.Lb1 Db5 35.b4 Dd7 36.Dd3 De7 37.Kf2 f5 38.gxf5 exf5 39.Te1 Df6 40.Le5 Dh4+ 41.Lg3 Df6 42.Th1 Sh7 43.Le5 Dg5 44.Dxf5 Dd2+ 45.Kg3 Shf6 46.Tg1 Te8 47.Le4 Se7 48.Dh3 Tc8 49.Kh4 Tc1 50.Dg3 Txg1 51.Dxg1 Kg8 52.Dg3 Kf7 53.Lg6+ Ke6 54.Dh3+ Kd5 55.Le4+ Sxe4 56.fxe4+ Kxe4 57.Dg4+ Kd3 58.Df3+ De3 59.Kg4 Dxf3+ 60.Kxf3 g6 61.Ld6 Sf5 62.Kf4 Sh4 63.Kg4 gxh5+ 64.Kxh4 Kxd4 65.Lb8 a5 66.Ld6 Kc4 67.Kxh5 a4 68.Kxh6 Kb3 69.b5 Kc4 70.Kg5 Kxb5 71.Kf5 Ka6 72.Ke6 Ka7 73.Kd7 Kb7 74.Le7 Ka7 75.Kc7 Ka8 76.Ld6 Ka7 77.Kc8 Ka6 78.Kb8 b5 79.Lb4 Kb6 80.Kc8 Kc6 81.Kd8 Kd5 82.Ke7 Ke5 83.Kf7 Kd5 84.Kf6 Kd4 85.Ke6 Ke4 86.Lf8 Kd4 87.Kd6 Ke4 88.Lg7 Kf4 89.Ke6 Kf3 90.Ke5 Kg4 91.Lf6 Kh5 92.Kf5 Kh6 93.Ld4 Kh7 94.Kf6 Kh6 95.Le3+ Kh5 96.Kf5 Kh4 97.Ld2 Kg3 98.Lg5 Kf3 99.Lf4 Kg2 100.Ld6 Kf3 101.Lh2 Kg2 102.Lc7 Kf3 103.Ld6 Ke3 104.Ke5 Kf3 105.Kd5 Kg4 106.Kc5 Kf5 107.Kxb5 Ke6 108.Kc6 Kf6 109.Kd7 Kg7 110.Le7 Kg8 111.Ke6 Kg7 112.Lc5 Kg8 113.Kf6 Kh7 114.Kf7 Kh8 115.Ld4+ Kh7 116.Lb2 Kh6 117.Kg8 Kg6 118.Lg7 Kf5 119.Kf7 Kg5 120.Lb2 Kh6 121.Lc1+ Kh7 122.Ld2 Kh8 123.Lc3+ Kh7 124.Lg7 ½-½"
+
+# Partie 6 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 6, 29.7.1978 · ECO A29"
+loesung = "1.c4 e5 2.Sc3 Sf6 3.Sf3 Sc6 4.g3 Lb4 5.Lg2 0-0 6.0-0 e4 7.Se1 Lxc3 8.dxc3 h6 9.Sc2 Te8 10.Se3 d6 11.Dc2 a5 12.a4 De7 13.Sd5 Sxd5 14.cxd5 Sb8 15.Le3 Lf5 16.h3 Sd7 17.c4 b6 18.Dc3 Sc5 19.b3 Dd7 20.Kh2 Te7 21.Ld4 f6 22.Tac1 De8 23.De3 ½-½"
+
+# Partie 7 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 7, 1./2.8.1978 · ECO E47"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Ld3 c5 6.d5 b5 7.dxe6 fxe6 8.cxb5 Lb7 9.Sf3 d5 10.0-0 Sbd7 11.Se2 De8 12.Sg3 e5 13.Lf5 g6 14.Lh3 a6 15.Sg5 axb5 16.Se6 c4 17.Ld2 Lc5 18.Sc7 De7 19.Sxa8 Txa8 20.a3 Sb6 21.Dc2 Lc8 22.Lxc8 Txc8 23.La5 Sbd7 24.Dd2 Ld6 25.Lb4 Sc5 26.Lxc5 Lxc5 27.Kh1 Dd6 28.Tad1 Kh8 29.Dc2 De6 30.Se2 Dc6 31.h3 Te8 32.b4 Lb6 33.Db2 Kg8 34.Tfe1 Kf7 35.Dc2 d4 36.Sg3 Td8 37.exd4 exd4 38.Dd2 d3 39.Dh6 c3 40.Se4 Sxe4 41.Dxh7+ Kf8 42.Dh8+ ½-½"
+
+# Partie 8 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 8, 3.8.1978 · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.Sbd2 Sc5 10.c3 g6 11.De2 Lg7 12.Sd4 Sxe5 13.f4 Sc4 14.f5 gxf5 15.Sxf5 Tg8 16.Sxc4 dxc4 17.Lc2 Sd3 18.Lh6 Lf8 19.Tad1 Dd5 20.Lxd3 cxd3 21.Txd3 Dc6 22.Lxf8 Db6+ 23.Kh1 Kxf8 24.Df3 Te8 25.Sh6 Tg7 26.Td7 Tb8 27.Sxf7 Lxd7 28.Sd8+ 1-0"
+
+# Partie 9 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 9, 5.8.1978 · ECO D37"
+loesung = "1.c4 Sf6 2.Sc3 e6 3.Sf3 d5 4.d4 Le7 5.Lf4 0-0 6.e3 c5 7.dxc5 Lxc5 8.Dc2 Sc6 9.Td1 Da5 10.a3 Le7 11.Sd2 e5 12.Lg5 d4 13.Sb3 Dd8 14.Le2 h6 15.Lxf6 Lxf6 16.0-0 Le6 17.Sc5 De7 18.Sxe6 Dxe6 19.Sd5 Tad8 20.Ld3 Se7 21.Sxf6+ Dxf6 22.exd4 exd4 23.Tfe1 Td7 24.Te4 Sc6 25.De2 g6 26.Te1 Kg7 27.b4 b6 28.Dg4 Tfd8 29.h4 h5 30.Dg3 Dd6 31.f4 Te7 32.Txe7 Sxe7 33.Te5 a5 34.Txh5 axb4 35.axb4 Dxb4 36.Tb5 Dd2 37.Kh2 De3 38.Txb6 Ta8 39.Dxe3 dxe3 40.Tb2 Ta3 41.Le4 Tc3 ½-½"
+
+# Partie 10 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 10, 8.8.1978 · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.Sbd2 Sc5 10.c3 d4 11.Sg5 dxc3 12.Sxe6 fxe6 13.bxc3 Dd3 14.Sf3 Dxd1 15.Lxd1 Le7 16.Le3 Sd3 17.Lb3 Kf7 18.Tad1 Sdxe5 19.Sxe5+ Sxe5 20.Lf4 Sc4 21.Lxc4 bxc4 22.Td4 Ld6 23.Le3 Thb8 24.Txc4 Tb2 25.a4 Ta2 26.g3 Tb8 27.Td1 Tbb2 28.Tdd4 Tb1+ 29.Kg2 Tba1 30.Th4 h6 31.Lc5 e5 32.La7 Ke6 33.Tcg4 Le7 34.Th5 Lf6 35.Tc4 Kd7 36.Lb8 c6 37.Te4 Txa4 38.c4 Ta5 39.Lxe5 Lxe5 40.Thxe5 Txe5 41.Txe5 Ta4 42.Te4 Ta5 43.h4 h5 44.Tf4 ½-½"
+
+# Partie 11 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 11, 10.8.1978 · ECO B20"
+loesung = "1.g3 c5 2.Lg2 Sc6 3.e4 g6 4.d3 Lg7 5.f4 d6 6.Sf3 Sf6 7.0-0 0-0 8.c3 Tb8 9.De2 Se8 10.Le3 Sc7 11.d4 cxd4 12.cxd4 Lg4 13.Td1 d5 14.e5 Dd7 15.Sc3 Tfc8 16.Df1 b5 17.h3 Lxf3 18.Lxf3 b4 19.Lg4 e6 20.Sa4 Sa5 21.Sc5 De8 22.Le2 Sb7 23.Sxb7 Txb7 24.Tdc1 Dd7 25.Tc2 b3 26.axb3 Txb3 27.Dc1 Tb7 28.La6 Tcb8 29.Lxb7 Txb7 30.Ta3 h6 31.Tac3 Sb5 32.Tc8+ Kh7 33.T2c6 f6 34.Kg2 Df7 35.Dc2 a5 36.g4 fxe5 37.fxe5 a4 38.Ta8 Sa7 39.Ta6 De7 40.Txa4 Tc7 41.Db3 Sc6 42.Ta1 Sb4 43.Tc1 Tc4 44.Tb8 Txc1 45.Lxc1 Dc7 46.Txb4 Dxc1 47.Dd3 h5 48.Tb6 Lh6 49.gxh5 Dg5+ 50.Dg3 Dd2+ 1-0"
+
+# Partie 12 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 12, 15.8.1978 · ECO C81"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.De2 Le7 10.Td1 0-0 11.c4 bxc4 12.Lxc4 Lc5 13.Le3 Lxe3 14.Dxe3 Db8 15.Lb3 Sa5 16.Se1 Db6 17.Dxb6 cxb6 18.f3 Sxb3 19.axb3 Sc5 20.b4 Sd7 21.Sd3 g5 22.Sc3 Tfc8 23.Sf2 d4 24.Se2 d3 25.Sxd3 Lc4 26.Sg3 Lxd3 27.Txd3 Sxe5 28.Td5 Sg6 29.Txg5 Tc2 30.b3 Tb2 31.Sf5 Txb3 32.h4 Kf8 33.h5 Se7 34.Sxe7 Kxe7 35.Te1+ Kf8 36.Te4 a5 37.Teg4 Ke7 38.bxa5 Txa5 39.h6 Txg5 40.Txg5 b5 41.Tg7 Tb1+ 42.Kh2 Td1 43.Txh7 Td8 44.Tg7 Th8 ½-½"
+
+# Partie 13 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 13, 17./20.8.1978 · ECO D37"
+loesung = "1.c4 Sf6 2.Sc3 e6 3.Sf3 d5 4.d4 Le7 5.Lg5 h6 6.Lh4 0-0 7.Tc1 b6 8.Lxf6 Lxf6 9.cxd5 exd5 10.g3 c6 11.Lg2 Lf5 12.0-0 Dd6 13.e3 Sd7 14.Se1 Tfe8 15.Sd3 g6 16.Sf4 Lg7 17.g4 Le6 18.h3 Sf8 19.Sxe6 Sxe6 20.Dd3 Tad8 21.Tc2 Sc7 22.Sa4 Dd7 23.b3 Te6 24.Sc3 Td6 25.b4 Lf8 26.Se2 b5 27.Db3 Sa8 28.a4 bxa4 29.Dxa4 Sb6 30.Db3 Tb8 31.Sf4 Sc4 32.Da4 f5 33.gxf5 Dxf5 34.Dxa7 Txb4 35.Ta2 Dc8 36.Tc1 Tb7 37.Da4 Tf7 38.Txc4 dxc4 39.Dxc4 Df5 40.Sd3 Lg7 41.Ta7 Tf6 42.Txf7 Txf7 43.d5 Le5 44.dxc6 Kg7 45.Le4 Dg5+ 46.Kf1 Ld6 47.Ld5 Te7 48.Lf3 h5 49.Ld1 Df5 50.Ke2 Te4 51.Dc3+ Df6 52.Db3 Df5 53.Db7+ Te7 54.Db2+ Kh7 55.Dd4 Lc7 56.Dh4 Te4 57.f4 Lb6 58.Lc2 Txe3+ 59.Kd2 Da5+ 60.Kd1 Da1+ 61.Kd2 Te4 0-1"
+
+# Partie 14 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 14, 19./20.8.1978 · ECO C82"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.c3 Lc5 10.Sbd2 0-0 11.Lc2 Lf5 12.Sb3 Lg4 13.h3 Lh5 14.g4 Lg6 15.Lxe4 dxe4 16.Sxc5 exf3 17.Lf4 Dxd1 18.Taxd1 Sd8 19.Td7 Se6 20.Sxe6 fxe6 21.Le3 Tac8 22.Tfd1 Le4 23.Lc5 Tfe8 24.T7d4 Ld5 25.b3 a5 26.Kh2 Ta8 27.Kg3 Ta6 28.h4 Tc6 29.Txd5 exd5 30.Txd5 Tce6 31.Ld4 c6 32.Tc5 Tf8 33.a4 bxa4 34.bxa4 g6 35.Txa5 Tee8 36.Ta7 Tf7 37.Ta6 Tc7 38.Lc5 Tcc8 39.Ld6 Ta8 40.Txc6 Txa4 41.Kxf3 h5 42.gxh5 gxh5 43.c4 Ta2 44.Tb6 Kf7 45.c5 Ta4 46.c6 Ke6 47.c7 Kd7 48.Tb8 Tc8 49.Ke3 Txh4 50.e6+ 1-0"
+
+# Partie 15 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 15, 22.8.1978 · ECO E05"
+loesung = "1.c4 Sf6 2.Sc3 e6 3.Sf3 d5 4.d4 Le7 5.g3 0-0 6.Lg2 dxc4 7.Se5 Sc6 8.Lxc6 bxc6 9.Sxc6 De8 10.Sxe7+ Dxe7 11.Da4 c5 12.Dxc4 cxd4 13.Dxd4 e5 14.Dh4 Tb8 15.Lg5 Txb2 16.0-0 De6 17.Lxf6 Dxf6 18.Dxf6 gxf6 19.Tab1 Txb1 20.Txb1 Le6 21.f3 Tc8 22.Tc1 Tb8 23.Tc2 Tc8 24.Kf2 Lxa2 25.Txa2 ½-½"
+
+# Partie 16 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 16, 24.8.1978 · ECO C08"
+loesung = "1.e4 e6 2.d4 d5 3.Sd2 c5 4.exd5 exd5 5.Lb5+ Ld7 6.De2+ De7 7.Lxd7+ Sxd7 8.dxc5 Sxc5 9.Sb3 Dxe2+ 10.Sxe2 Sxb3 11.axb3 Lc5 12.Ld2 Se7 13.Sf4 0-0 14.0-0 Tfd8 15.Sd3 Lb6 16.c3 f6 17.Tfd1 Kf7 18.Kf1 Sf5 19.Le1 Se7 20.Sb4 Td7 21.Td3 Tad8 22.Tad1 Ke6 23.Ld2 Sc6 24.Sxc6 bxc6 25.b4 Kf7 26.Le3 Lxe3 27.Txe3 Tb8 28.Te2 Tb5 29.Ta1 Tdb7 30.Td2 Ke6 31.Ta6 T5b6 32.Ta2 Kd6 33.Ke2 Te7+ 34.Kd3 a6 35.Td1 Kc7 36.Taa1 Kd8 37.f3 Te5 38.Kd4 Kc7 39.Te1 Kd6 40.f4 Txe1 41.Txe1 a5 42.bxa5 Txb2 ½-½"
+
+# Partie 17 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 17, 26.8.1978 · ECO E47"
+loesung = "1.c4 Sf6 2.Sc3 e6 3.d4 Lb4 4.e3 0-0 5.Ld3 c5 6.d5 b5 7.dxe6 fxe6 8.cxb5 a6 9.Se2 d5 10.0-0 e5 11.a3 axb5 12.Lxb5 Lxc3 13.bxc3 La6 14.Tb1 Dd6 15.c4 d4 16.Sg3 Sc6 17.a4 Sa5 18.Dd3 De6 19.exd4 cxd4 20.c5 Tfc8 21.f4 Txc5 22.Lxa6 Dxa6 23.Dxa6 Txa6 24.La3 Td5 25.Sf5 Kf7 26.fxe5 Txe5 27.Tb5 Sc4 28.Tb7+ Ke6 29.Sxd4+ Kd5 30.Sf3 Sxa3 31.Sxe5 Kxe5 32.Te7+ Kd4 33.Txg7 Sc4 34.Tf4+ Se4 35.Td7+ Ke3 36.Tf3+ Ke2 37.Txh7 Scd2 38.Ta3 Tc6 39.Ta1 Sf3+ 0-1"
+
+# Partie 18 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 18, 2./3.9.1978 · ECO B08"
+loesung = "1.e4 d6 2.d4 Sf6 3.Sc3 g6 4.Sf3 Lg7 5.Le2 0-0 6.0-0 Lg4 7.Le3 Sc6 8.Dd3 e5 9.d5 Sb4 10.Dd2 a5 11.h3 Ld7 12.Lg5 De8 13.Sh2 Kh8 14.a3 Sa6 15.Lh6 Lxh6 16.Dxh6 Sg8 17.De3 f5 18.exf5 Lxf5 19.Tac1 Sf6 20.g4 Ld7 21.f4 exf4 22.Dxf4 Sc5 23.Tce1 Sfe4 24.De3 De5 25.Sxe4 Sxe4 26.Lf3 Sg5 27.Dxe5+ dxe5 28.Lg2 Txf1+ 29.Sxf1 Te8 30.Sd2 a4 31.Te3 Kg7 32.Kf2 Te7 33.c4 b6 34.Tc3 h5 35.Kg3 hxg4 36.hxg4 Le8 37.c5 bxc5 38.Se4 Sxe4+ 39.Lxe4 Kf6 40.Txc5 Kg5 41.Ld3 Tf7 42.Le2 Th7 43.Lf3 Tf7 44.Tc4 Th7 45.Tb4 Te7 46.Kf2 Ld7 47.Kg3 Le8 48.Kf2 Ld7 49.Ke3 e4 50.Lxe4 Kxg4 51.Kf2 Kg5 52.Lc2 Te5 53.Lxa4 Lxa4 54.Txa4 Txd5 55.Ke3 Tb5 56.b4 Te5+ 57.Kd4 Kf4 58.Ta8 g5 59.Tc8 Te4+ 60.Kd5 Te5+ 61.Kc6 g4 62.Txc7 g3 63.Kb6 g2 64.Tc1 Kf3 ½-½"
+
+# Partie 19 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 19, 7.9.1978 · ECO E06"
+loesung = "1.c4 Sf6 2.g3 e6 3.Lg2 d5 4.Sf3 Le7 5.d4 0-0 6.Sbd2 b6 7.0-0 Lb7 8.cxd5 exd5 9.Se5 Sbd7 10.Sdf3 c5 11.b3 a5 12.Lb2 Se4 13.Tc1 Te8 14.Sxd7 Dxd7 15.Se5 De6 16.Sd3 Ld6 17.dxc5 bxc5 18.e3 a4 19.bxa4 La6 20.Te1 Lxd3 21.Dxd3 Txa4 22.Db3 Taa8 23.Lxe4 dxe4 24.Dxe6 Txe6 25.a3 Ta4 26.Ted1 f6 27.Kf1 Kf7 28.Tc2 Le7 29.Td7 Tb6 30.g4 Ke6 31.Tc7 Ta8 32.Td2 g6 33.Kg2 f5 34.g5 Td6 35.Tc2 Tda6 36.h4 T8a7 37.Tc8 Ta8 38.Tc7 T8a7 39.Tc8 ½-½"
+
+# Partie 20 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 20, 9./10.9.1978 · ECO B15"
+loesung = "1.e4 c6 2.d4 d5 3.Sd2 dxe4 4.Sxe4 Sf6 5.Sxf6+ exf6 6.Lc4 Sd7 7.Se2 Ld6 8.0-0 0-0 9.Lf4 Sb6 10.Ld3 Le6 11.c3 Sd5 12.Lxd6 Dxd6 13.Dd2 Tad8 14.Tfe1 g6 15.Tad1 Kg7 16.Le4 Sc7 17.b3 Tfe8 18.Lb1 Lg4 19.h3 Lxe2 20.Txe2 Txe2 21.Dxe2 Sd5 22.Dd2 Sf4 23.Le4 f5 24.Lf3 h6 25.h4 Se6 26.De3 Sc7 27.c4 f4 28.Dc3 Df6 29.Da5 Se6 30.d5 cxd5 31.cxd5 b6 32.Da4 Sc5 33.Dxa7 Sd7 34.d6 Dxh4 35.Dc7 Df6 36.b4 h5 37.a4 Kh6 38.b5 g5 39.Lc6 Sc5 40.d7 Kg7 41.Te1 Se6 42.Dd6 g4 43.Kf1 g3 44.De5 h4 45.a5 bxa5 46.b6 Dxe5 47.Txe5 Tb8 48.b7 Sd8 49.Te8 Kf6 50.fxg3 fxg3 51.Ke2 Kg7 52.Lf3 a4 53.Te4 Kf6 54.Txa4 Ke7 55.Txh4 Kxd7 56.Tf4 Kd6 57.Tb4 Kc7 58.Tc4+ Kd7 59.Lg4+ Ke8 60.Te4+ Kf8 61.Ld7 Txb7 62.Te8+ Kg7 63.Txd8 Tb2+ ½-½"
+
+# Partie 21 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 21, 12./13.9.1978 · ECO D37"
+loesung = "1.c4 Sf6 2.Sc3 e6 3.Sf3 d5 4.d4 Le7 5.Lf4 0-0 6.e3 c5 7.dxc5 Lxc5 8.Dc2 Sc6 9.Td1 Da5 10.a3 Te8 11.Sd2 e5 12.Lg5 Sd4 13.Db1 Lf5 14.Ld3 e4 15.Lc2 Sxc2+ 16.Dxc2 Da6 17.Lxf6 Dxf6 18.Sb3 Ld6 19.Txd5 Te5 20.Sd4 Tc8 21.Txe5 Dxe5 22.Sxf5 Dxf5 23.0-0 Txc4 24.Td1 De5 25.g3 a6 26.Db3 b5 27.a4 Tb4 28.Dd5 Dxd5 29.Txd5 Lf8 30.axb5 a5 31.Td8 Txb2 32.Ta8 f5 33.Txa5 Lb4 34.Ta8+ Kf7 35.Sa4 Tb1+ 36.Kg2 Ld6 37.Ta7+ Kf6 38.b6 Lb8 39.Ta8 Le5 40.Sc5 Ld6 41.b7 Ke7 42.Tg8 Le5 43.f4 exf3+ 44.Kxf3 Kf7 45.Tc8 Ke7 46.h3 h5 47.Tg8 Kf7 48.Td8 g5 49.g4 hxg4+ 50.hxg4 Ke7 51.Tg8 fxg4+ 52.Kxg4 Kf7 53.Tc8 Ld6 54.e4 Tg1+ 55.Kf5 g4 56.e5 Tf1+ 57.Ke4 Te1+ 58.Kd5 Td1+ 59.Sd3 Txd3+ 60.Kc4 1-0"
+
+# Partie 22 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 22, 14.9.1978 · ECO C08"
+loesung = "1.e4 e6 2.d4 d5 3.Sd2 c5 4.exd5 exd5 5.Lb5+ Ld7 6.De2+ Le7 7.dxc5 Sf6 8.Sb3 0-0 9.Le3 Te8 10.Sf3 Lxc5 11.Sxc5 Da5+ 12.Dd2 Dxb5 13.0-0-0 b6 14.Sxd7 Sbxd7 15.Kb1 Se4 16.Dd3 Dxd3 17.Txd3 Sdf6 18.h3 Sc5 19.Tdd1 Se6 20.c3 b5 21.Sd4 a6 22.Sc2 a5 23.Td3 Tab8 24.Thd1 h6 25.f4 Tbc8 26.g4 d4 27.cxd4 Sd5 28.Tf1 b4 29.Ld2 Te7 30.f5 Sg5 31.Se3 Sf6 32.d5 Sxh3 33.d6 Td7 34.Sd5 Sxd5 35.Txd5 Ta8 36.Le3 Sg5 37.Lb6 Se4 38.Tfd1 a4 39.T5d4 Te8 40.Txb4 Txd6 41.Txd6 Sxd6 42.Lc7 Te1+ 43.Kc2 Se8 44.La5 a3 45.Tb8 Te7 46.Lb4 Te2+ 47.Kd3 axb2 48.Ld2 Te7 49.a4 Td7+ 50.Kc2 Kh7 51.Txb2 h5 52.gxh5 Sd6 53.Ta2 Sxf5 54.a5 Sd4+ 55.Kc3 Sc6 56.a6 Td5 57.Lf4 Tf5 58.Ld6 Td5 59.Lg3 Tg5 60.Lf2 Txh5 61.Kc4 Sa5+ 62.Kc3 Sc6 63.Ta4 Kg8 64.Kc4 Sa5+ ½-½"
+
+# Partie 23 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 23, 16.9.1978 · ECO D37"
+loesung = "1.c4 Sf6 2.Sc3 e6 3.Sf3 d5 4.d4 Le7 5.Lf4 0-0 6.e3 c5 7.dxc5 Lxc5 8.Dc2 Sc6 9.Td1 Da5 10.a3 Le7 11.Sd2 e5 12.Lg5 d4 13.Sb3 Db6 14.Lxf6 Lxf6 15.Sd5 Dd8 16.Ld3 g6 17.exd4 Sxd4 18.Sxd4 exd4 19.Sxf6+ Dxf6 20.0-0 Le6 21.Tfe1 Tac8 22.b3 Tfd8 23.Le4 Tc7 24.Dd2 Lg4 25.f3 Le6 26.a4 b6 27.a5 b5 28.cxb5 Lxb3 29.Tb1 Ld5 30.b6 axb6 31.Txb6 Tc6 32.Txc6 Lxc6 33.Ld3 Ld7 34.a6 Lf5 35.Df4 Kg7 36.Lxf5 Dxf5 37.Dxf5 gxf5 38.Ta1 d3 39.Kf2 Te8 40.Ta2 Te7 41.Td2 Te6 42.a7 ½-½"
+
+# Partie 24 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 24
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 24, 19./20.9.1978 · ECO C83"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.c3 Le7 10.Lc2 Sc5 11.h3 0-0 12.Te1 Dd7 13.Sd4 Sxd4 14.cxd4 Sb7 15.Sd2 c5 16.dxc5 Sxc5 17.Sf3 Lf5 18.Le3 Tac8 19.Tc1 Lxc2 20.Txc2 Se6 21.Td2 Tfd8 22.Db3 Tc4 23.Ted1 Db7 24.a3 g6 25.Da2 a5 26.b3 Tc3 27.a4 bxa4 28.bxa4 Tc4 29.Td3 Kg7 30.Dd2 Txa4 31.Lh6+ Kg8 32.Txd5 Txd5 33.Dxd5 Dxd5 34.Txd5 Lf8 35.Lxf8 Kxf8 36.g3 Ke7 37.Tb5 Sc7 38.Tc5 Se6 39.Tb5 Sd8 40.Kg2 h6 41.Sd2 Ta1 42.Sc4 Sc6 43.Tc5 Kd7 44.Sb6+ Kc7 45.Sc8 Kxc8 ½-½"
+
+# Partie 25 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 25
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 25, 23./24.9.1978 · ECO A22"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.g3 Lb4 4.Db3 Sc6 5.Sd5 Lc5 6.e3 0-0 7.Lg2 Sxd5 8.cxd5 Se7 9.Se2 d6 10.0-0 c6 11.d4 exd4 12.exd4 Lb6 13.Lg5 Ld7 14.a4 h6 15.Lxe7 Dxe7 16.Lf3 Tab8 17.a5 Lc7 18.Dc3 Tfc8 19.Sf4 Ld8 20.Tfe1 Df8 21.Db3 Lg5 22.Se2 Lf6 23.Tad1 c5 24.Le4 Dd8 25.Da2 Lg4 26.dxc5 Txc5 27.b4 Tc7 28.Db3 Tbc8 29.f3 Ld7 30.De3 a6 31.Ld3 Lb2 32.Kg2 Df6 33.Tb1 La4 34.Sf4 g6 35.Te2 Lc1 36.De4 Kf8 37.b5 axb5 38.Db4 Tc5 39.Txc1 Txc1 40.Sxg6+ Kg7 41.Se7 T1c4 42.Lxc4 Txc4 43.Dxd6 Tc3 44.f4 Dxd6 45.Sf5+ Kg6 46.Sxd6 Lb3 47.f5+ Kg7 48.Se8+ Kf8 49.Sf6 Kg7 50.Sh5+ Kf8 51.Sf4 Lc4 52.Te5 Ta3 53.d6 Ta2+ 54.Kf3 Td2 55.Te7 Txd6 56.Txb7 Ta6 57.Tb6 Txa5 58.Txh6 b4 59.Tc6 Lb5 60.Tc1 b3 61.Tb1 Lc4 62.Ke4 Ta2 63.Kd4 Tc2 64.Sd3 Lxd3 65.Kxd3 Txh2 66.Txb3 Kg7 67.Ke4 Ta2 68.Kf4 Ta4+ 69.Kg5 Ta5 70.g4 Tc5 71.Kh5 Ta5 72.Tf3 Tb5 73.g5 Tb1 74.f6+ Kh7 75.Th3 Tg1 76.Th2 Tg3 77.Th1 Tg2 78.Ta1 Th2+ 79.Kg4 Kg6 80.Ta8 Tg2+ ½-½"
+
+# Partie 26 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 26
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 26, 26.9.1978 · ECO A21"
+loesung = "1.c4 e5 2.Sc3 d6 3.g3 f5 4.Lg2 Sc6 5.d3 Sf6 6.e3 Le7 7.Sge2 0-0 8.0-0 De8 9.f4 Ld8 10.a3 Tb8 11.b4 Le6 12.Sd5 b5 13.Lb2 bxc4 14.dxc4 e4 15.Sxf6+ Lxf6 16.Lxf6 Txf6 17.Tc1 a5 18.b5 Sd8 19.Tf2 Sb7 20.Lf1 Sc5 21.Sc3 Lf7 22.Sd5 Lxd5 23.cxd5 Sd3 24.Lxd3 exd3 25.Dxd3 Dxb5 26.Dxb5 Txb5 27.Txc7 Tf7 ½-½"
+
+# Partie 27 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 27
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 27, 28.9.1978 · ECO A29"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.g3 Lb4 5.Sd5 Sxd5 6.cxd5 Sd4 7.Sxd4 exd4 8.Dc2 De7 9.Lg2 Lc5 10.0-0 0-0 11.e3 Lb6 12.a4 dxe3 13.dxe3 a5 14.Ld2 Lc5 15.Lc3 d6 16.Dd2 b6 17.Tfe1 Ld7 18.e4 Tfe8 19.Kh1 c6 20.e5 cxd5 21.Lxd5 Tad8 22.Df4 Df8 23.Df3 dxe5 24.Lxe5 Lg4 25.Dxg4 Txd5 26.Lc3 Ted8 27.Kg2 Ld4 28.Tac1 g6 29.De2 Dd6 30.Lxd4 Txd4 31.Db5 Tb4 32.Te8+ Kg7 33.Txd8 Dxd8 34.De2 Dd5+ 35.f3 Txa4 36.Tc2 Td4 37.De3 b5 38.h4 h5 39.De2 a4 40.De3 b4 41.Tf2 0-1"
+
+# Partie 28 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 28
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 28, 30.9./1.10.1978 · ECO C82"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.c3 Sc5 10.Lc2 Lg4 11.Te1 Le7 12.Sbd2 Dd7 13.Sb3 Se6 14.h3 Lh5 15.Lf5 Scd8 16.Le3 a5 17.Lc5 a4 18.Lxe7 Dxe7 19.Sbd2 c6 20.b4 Sg5 21.De2 g6 22.Lg4 Lxg4 23.hxg4 Sde6 24.De3 h5 25.Sxg5 Dxg5 26.Dxg5 Sxg5 27.gxh5 Txh5 28.Sf1 Th4 29.Tad1 Ke7 30.f3 Se6 31.Se3 Td8 32.Sg4 Sg5 33.Se3 Se6 34.Sg4 Sg7 35.Se3 Sf5 36.Sc2 Tc4 37.Td3 d4 38.g4 Sg7 39.Sxd4 Se6 40.Ted1 Sxd4 41.cxd4 Txb4 42.Kf2 c5 43.d5 Tb2+ 44.Kg3 Txa2 45.Te3 b4 46.e6 Ta3 47.Te2 fxe6 48.Txe6+ Kf7 49.Tde1 Td7 50.Tb6 Td3 51.Tee6 T3xd5 52.Txg6 a3 53.Tbf6+ Ke7 54.Te6+ Kf8 55.Tef6+ Ke7 56.Te6+ Kd8 57.Ta6 Tb7 58.Tg8+ Kc7 59.Tg7+ Td7 60.Tg5 b3 61.Txc5+ Kb8 0-1"
+
+# Partie 29 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 29
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 29, 7./8.10.1978 · ECO A19"
+loesung = "1.c4 Sf6 2.Sc3 e6 3.e4 c5 4.e5 Sg8 5.d4 cxd4 6.Dxd4 Sc6 7.De4 d6 8.Sf3 dxe5 9.Sxe5 Sf6 10.Sxc6 Db6 11.Df3 bxc6 12.Le2 Lb7 13.0-0 c5 14.Dh3 Le7 15.Lf3 0-0 16.b3 Tfd8 17.Le3 Lc6 18.Sa4 Dc7 19.Lxc6 Dxc6 20.Tad1 Tac8 21.Dg3 Ld6 22.Dh4 Le7 23.f3 Kf8 24.Df2 Txd1 25.Txd1 Dc7 26.Dg3 Dxg3 27.hxg3 h5 28.Kf2 Ke8 29.Ke2 g6 30.Sc3 a6 31.Sa4 Tc6 32.Th1 Ld6 33.Lf2 Sd7 34.g4 hxg4 35.Th8+ Ke7 36.fxg4 g5 37.Le3 f6 38.Sc3 Kf7 39.Th7+ Ke8 40.Se4 Le7 41.Th6 Kf7 42.Th7+ Kf8 43.Th8+ Kf7 44.Ld2 Sf8 45.Th1 Kg6 46.Td1 f5 47.Sf2 Ld6 48.Lc3 Sd7 49.gxf5+ exf5 50.g4 Sb6 51.Kf3 Le7 52.La5 Tf6 53.Kg2 fxg4 54.Sxg4 Te6 55.Kf3 Lf6 56.Sxf6 Txf6+ 57.Kg4 Sc8 58.Ld8 Tf4+ 59.Kg3 Tf5 60.a4 Kf7 61.Td3 Te5 62.Kg4 Kg6 63.a5 Te4+ 64.Kf3 Tf4+ 65.Ke3 Th4 66.Td5 Th3+ 67.Kd2 Txb3 68.Txc5 Tb8 69.Tc6+ Kf5 70.Txa6 g4 71.Tf6+ Ke4 72.Lc7 Tb2+ 73.Kc3 Tb7 74.Lh2 Th7 75.Lb8 Tb7 76.Lg3 Tb1 77.Tf4+ Ke3 78.Tf8 Se7 79.a6 1-0"
+
+# Partie 30 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft; Datum en-Wikipedia
+[[aufgabe]]
+nr = 30
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 30, 10.10.1978 · ECO A34"
+loesung = "1.c4 Sf6 2.Sc3 d5 3.cxd5 Sxd5 4.g3 g6 5.Lg2 Sxc3 6.bxc3 Lg7 7.Sf3 0-0 8.0-0 c5 9.Tb1 Sc6 10.Da4 Sa5 11.d3 b6 12.Dh4 Lb7 13.Lh6 Lxh6 14.Dxh6 Lxf3 15.Lxf3 Tc8 16.Lg2 Dd7 17.Tbe1 b5 18.Tb1 Tb8 19.De3 Dd6 20.Tfd1 a6 21.Td2 Tfc8 22.Tdb2 Sc6 23.Dd2 Se5 24.Df4 Sd7 25.Dxd6 exd6 26.Lh3 Td8 27.a4 bxa4 28.Lxd7 Txb2 29.Txb2 Txd7 30.Ta2 Kf8 31.Txa4 Ta7 32.Kf1 Ke8 33.Ke1 Kd7 34.Kd2 h5 35.Kc2 Ta8 36.Tf4 Ke6 37.h4 Tb8 38.Te4+ Kd7 39.Ta4 Ta8 40.Tf4 Ke6 41.Tc4 Ta7 ½-½"
+
+# Partie 31 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 31
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Baguio 1978, Partie 31, 12./13.10.1978 · ECO D35"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Sf6 4.cxd5 exd5 5.Lg5 Le7 6.e3 0-0 7.Ld3 Sbd7 8.Sf3 Te8 9.Dc2 c6 10.0-0 Sf8 11.Lxf6 Lxf6 12.b4 Lg4 13.Sd2 Tc8 14.Lf5 Lxf5 15.Dxf5 Dd7 16.Dxd7 Sxd7 17.a4 Le7 18.Tfb1 Sf6 19.a5 a6 20.Sa4 Lf8 21.Sc5 Te7 22.Kf1 Se8 23.Ke2 Sd6 24.Kd3 Tce8 25.Te1 g6 26.Te2 f6 27.Tae1 Lh6 28.Sdb3 Lf8 29.Sd2 Lh6 30.h3 Kf7 31.g4 Lf8 32.f3 Td8 33.Sdb3 Sb5 34.Tf1 Lh6 35.f4 Lf8 36.Sd2 Sd6 37.Tfe1 h6 38.Tf1 Tb8 39.Ta1 Tbe8 40.Tae1 Tb8 41.e4 dxe4+ 42.Sdxe4 Sb5 43.Sc3 Txe2 44.Txe2 Lxc5 45.bxc5 Td8 46.Sxb5 axb5 47.f5 gxf5 48.gxf5 Tg8 49.Kc3 Te8 50.Td2 Te4 51.Kb4 Ke8 52.a6 bxa6 53.Ka5 Kd7 54.Kb6 b4 55.d5 cxd5 56.Txd5+ Kc8 57.Td3 a5 58.Tg3 b3 59.Kc6 Kb8 60.Txb3+ Ka7 61.Tb7+ Ka6 62.Tb6+ Ka7 63.Kb5 a4 64.Txf6 Tf4 65.Txh6 a3 66.Ta6+ Kb8 67.Txa3 Txf5 68.Tg3 Tf6 69.Tg8+ Kc7 70.Tg7+ Kc8 71.Th7 1-0"
+
+# Partie 32 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum en-Wikipedia, ECO de-Wikipedia
+[[aufgabe]]
+nr = 32
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Baguio 1978, Partie 32, 17./18.10.1978 · ECO B08"
+loesung = "1.e4 d6 2.d4 Sf6 3.Sc3 g6 4.Sf3 Lg7 5.Le2 0-0 6.0-0 c5 7.d5 Sa6 8.Lf4 Sc7 9.a4 b6 10.Te1 Lb7 11.Lc4 Sh5 12.Lg5 Sf6 13.Dd3 a6 14.Tad1 Tb8 15.h3 Sd7 16.De3 La8 17.Lh6 b5 18.Lxg7 Kxg7 19.Lf1 Sf6 20.axb5 axb5 21.Se2 Lb7 22.Sg3 Ta8 23.c3 Ta4 24.Ld3 Da8 25.e5 dxe5 26.Dxe5 Sxd5 27.Lxb5 Ta7 28.Sh4 Lc8 29.Le2 Le6 30.c4 Sb4 31.Dxc5 Db8 32.Lf1 Tc8 33.Dg5 Kh8 34.Td2 Sc6 35.Dh6 Tg8 36.Sf3 Df8 37.De3 Kg7 38.Sg5 Ld7 39.b4 Da8 40.b5 Sa5 41.b6 Tb7 1-0"
