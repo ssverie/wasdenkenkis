@@ -1,0 +1,207 @@
+# Weltmeisterschaftskampf 1972: Boris Spassky – Bobby Fischer, Reykjavík (Laugardalshöll), 11.7.–1.9.1972. 24 Partien angesetzt, nach 21
+# Partien 12½ : 8½ für Fischer (Spassky gab die abgebrochene 21. Partie am 1.9. auf). Spassky gewann Partie 1 und Partie 2 kampflos;
+# Fischer gewann dann sieben der folgenden 19 Partien, Spassky noch eine (11).
+# Angezeigt auf /schach/partien/wm/1972-spassky-fischer/ (Sven, 2026-12-14: „Ja, 1972“).
+# Drei Quellen mit allen 20 gespielten Partien (abgerufen 14.12.2026): PGN Mentor (WorldChamp1972.pgn), en-Wikipedia („World Chess
+# Championship 1972“) und de-Wikipedia („Schachweltmeisterschaft 1972“; Partie 20 dort ohne Züge). Ergebnisse und Farben gegen die
+# Ergebnistabelle der en-Wikipedia: gleich. Züge in allen Partien gleich bis auf Partie 14: die en-Wikipedia vertauscht 31.Kf1 und
+# 32.Txc6 – de = PGN Mentor genommen. Daten aus der de-Wikipedia, mit Tag der Hängepartie.
+# ECO nach der de-Wikipedia; Partien 3 A77 und 12 D66 nach en-Wikipedia = PGN Mentor (de A61, D55).
+# Partie 2 kampflos (Fischer nicht erschienen): loesung = "0-1" mit hinweis; PGN Mentor hat dort einen Scheinzug 1.d4.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-14\schach\wm-1972\).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1972.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1972.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Spassky – Fischer, Reykjavík 1972"
+slug = "1972-spassky-fischer"
+
+# Partie 1 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 1, 11./12.7.1972 · ECO E56"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Lb4 5.e3 0-0 6.Ld3 c5 7.0-0 Sc6 8.a3 La5 9.Se2 dxc4 10.Lxc4 Lb6 11.dxc5 Dxd1 12.Txd1 Lxc5 13.b4 Le7 14.Lb2 Ld7 15.Tac1 Tfd8 16.Sed4 Sxd4 17.Sxd4 La4 18.Lb3 Lxb3 19.Sxb3 Txd1+ 20.Txd1 Tc8 21.Kf1 Kf8 22.Ke2 Se4 23.Tc1 Txc1 24.Lxc1 f6 25.Sa5 Sd6 26.Kd3 Ld8 27.Sc4 Lc7 28.Sxd6 Lxd6 29.b5 Lxh2 30.g3 h5 31.Ke2 h4 32.Kf3 Ke7 33.Kg2 hxg3 34.fxg3 Lxg3 35.Kxg3 Kd6 36.a4 Kd5 37.La3 Ke4 38.Lc5 a6 39.b6 f5 40.Kh4 f4 41.exf4 Kxf4 42.Kh5 Kf5 43.Le3 Ke4 44.Lf2 Kf5 45.Lh4 e5 46.Lg5 e4 47.Le3 Kf6 48.Kg4 Ke5 49.Kg5 Kd5 50.Kf5 a5 51.Lf2 g5 52.Kxg5 Kc4 53.Kf5 Kb4 54.Kxe4 Kxa4 55.Kd5 Kb5 56.Kd6 1-0"
+
+# Partie 2 – kampflos für Spassky (Fischer nicht erschienen); PGN Mentor mit Scheinzug 1.d4 und 0-1, die Wikipedia ohne Züge
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Bobby Fischer – Boris Spassky"
+turnier = "WM-Kampf Reykjavík 1972, Partie 2, 13.7.1972"
+loesung = "0-1"
+hinweis = "Nicht gespielt. Fischer verlangte, alle Kameras aus dem Saal zu entfernen, und kam nicht. Schiedsrichter Lothar Schmid setzte zu Beginn Fischers Uhr in Gang und erklärte die Partie nach einer Stunde für verloren. Spassky führte damit 2 : 0."
+
+# Partie 3 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 3, 16./17.7.1972 · ECO A77"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 c5 4.d5 exd5 5.cxd5 d6 6.Sc3 g6 7.Sd2 Sbd7 8.e4 Lg7 9.Le2 0-0 10.0-0 Te8 11.Dc2 Sh5 12.Lxh5 gxh5 13.Sc4 Se5 14.Se3 Dh4 15.Ld2 Sg4 16.Sxg4 hxg4 17.Lf4 Df6 18.g3 Ld7 19.a4 b6 20.Tfe1 a6 21.Te2 b5 22.Tae1 Dg6 23.b3 Te7 24.Dd3 Tb8 25.axb5 axb5 26.b4 c4 27.Dd2 Tbe8 28.Te3 h5 29.T3e2 Kh7 30.Te3 Kg8 31.T3e2 Lxc3 32.Dxc3 Txe4 33.Txe4 Txe4 34.Txe4 Dxe4 35.Lh6 Dg6 36.Lc1 Db1 37.Kf1 Lf5 38.Ke2 De4+ 39.De3 Dc2+ 40.Dd2 Db3 41.Dd4 Ld3+ 0-1"
+
+# Partie 4 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Bobby Fischer – Boris Spassky"
+turnier = "WM-Kampf Reykjavík 1972, Partie 4, 18./19.7.1972 · ECO B88"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 Sc6 6.Lc4 e6 7.Lb3 Le7 8.Le3 0-0 9.0-0 a6 10.f4 Sxd4 11.Lxd4 b5 12.a3 Lb7 13.Dd3 a5 14.e5 dxe5 15.fxe5 Sd7 16.Sxb5 Sc5 17.Lxc5 Lxc5+ 18.Kh1 Dg5 19.De2 Tad8 20.Tad1 Txd1 21.Txd1 h5 22.Sd6 La8 23.Lc4 h4 24.h3 Le3 25.Dg4 Dxe5 26.Dxh4 g5 27.Dg4 Lc5 28.Sb5 Kg7 29.Sd4 Th8 30.Sf3 Lxf3 31.Dxf3 Ld6 32.Dc3 Dxc3 33.bxc3 Le5 34.Td7 Kf6 35.Kg1 Lxc3 36.Le2 Le5 37.Kf1 Tc8 38.Lh5 Tc7 39.Txc7 Lxc7 40.a4 Ke7 41.Ke2 f5 42.Kd3 Le5 43.c4 Kd6 44.Lf7 Lg3 45.c5+ ½-½"
+
+# Partie 5 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 5, 20.7.1972 · ECO E41"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Sf3 c5 5.e3 Sc6 6.Ld3 Lxc3+ 7.bxc3 d6 8.e4 e5 9.d5 Se7 10.Sh4 h6 11.f4 Sg6 12.Sxg6 fxg6 13.fxe5 dxe5 14.Le3 b6 15.0-0 0-0 16.a4 a5 17.Tb1 Ld7 18.Tb2 Tb8 19.Tbf2 De7 20.Lc2 g5 21.Ld2 De8 22.Le1 Dg6 23.Dd3 Sh5 24.Txf8+ Txf8 25.Txf8+ Kxf8 26.Ld1 Sf4 27.Dc2 Lxa4 0-1"
+
+# Partie 6 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Bobby Fischer – Boris Spassky"
+turnier = "WM-Kampf Reykjavík 1972, Partie 6, 23.7.1972 · ECO D59"
+loesung = "1.c4 e6 2.Sf3 d5 3.d4 Sf6 4.Sc3 Le7 5.Lg5 0-0 6.e3 h6 7.Lh4 b6 8.cxd5 Sxd5 9.Lxe7 Dxe7 10.Sxd5 exd5 11.Tc1 Le6 12.Da4 c5 13.Da3 Tc8 14.Lb5 a6 15.dxc5 bxc5 16.0-0 Ta7 17.Le2 Sd7 18.Sd4 Df8 19.Sxe6 fxe6 20.e4 d4 21.f4 De7 22.e5 Tb8 23.Lc4 Kh8 24.Dh3 Sf8 25.b3 a5 26.f5 exf5 27.Txf5 Sh7 28.Tcf1 Dd8 29.Dg3 Te7 30.h4 Tbb7 31.e6 Tbc7 32.De5 De8 33.a4 Dd8 34.T1f2 De8 35.T2f3 Dd8 36.Ld3 De8 37.De4 Sf6 38.Txf6 gxf6 39.Txf6 Kg8 40.Lc4 Kh8 41.Df4 1-0"
+
+# Partie 7 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 7, 25./26.7.1972 · ECO B97"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Lg5 e6 7.f4 Db6 8.Dd2 Dxb2 9.Sb3 Da3 10.Ld3 Le7 11.0-0 h6 12.Lh4 Sxe4 13.Sxe4 Lxh4 14.f5 exf5 15.Lb5+ axb5 16.Sxd6+ Kf8 17.Sxc8 Sc6 18.Sd6 Td8 19.Sxb5 De7 20.Df4 g6 21.a4 Lg5 22.Dc4 Le3+ 23.Kh1 f4 24.g3 g5 25.Tae1 Db4 26.Dxb4+ Sxb4 27.Te2 Kg7 28.Sa5 b6 29.Sc4 Sd5 30.Scd6 Lc5 31.Sb7 Tc8 32.c4 Se3 33.Tf3 Sxc4 34.gxf4 g4 35.Td3 h5 36.h3 Sa5 37.S7d6 Lxd6 38.Sxd6 Tc1+ 39.Kg2 Sc4 40.Se8+ Kg6 41.h4 f6 42.Te6 Tc2+ 43.Kg1 Kf5 44.Sg7+ Kxf4 45.Td4+ Kg3 46.Sf5+ Kf3 47.Tee4 Tc1+ 48.Kh2 Tc2+ 49.Kg1 ½-½"
+
+# Partie 8 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Bobby Fischer – Boris Spassky"
+turnier = "WM-Kampf Reykjavík 1972, Partie 8, 27.7.1972 · ECO A39"
+loesung = "1.c4 c5 2.Sc3 Sc6 3.Sf3 Sf6 4.g3 g6 5.Lg2 Lg7 6.0-0 0-0 7.d4 cxd4 8.Sxd4 Sxd4 9.Dxd4 d6 10.Lg5 Le6 11.Df4 Da5 12.Tac1 Tab8 13.b3 Tfc8 14.Dd2 a6 15.Le3 b5 16.La7 bxc4 17.Lxb8 Txb8 18.bxc4 Lxc4 19.Tfd1 Sd7 20.Sd5 Dxd2 21.Sxe7+ Kf8 22.Txd2 Kxe7 23.Txc4 Tb1+ 24.Lf1 Sc5 25.Kg2 a5 26.e4 La1 27.f4 f6 28.Te2 Ke6 29.Tec2 Lb2 30.Le2 h5 31.Td2 La3 32.f5+ gxf5 33.exf5+ Ke5 34.Tcd4 Kxf5 35.Td5+ Ke6 36.Txd6+ Ke7 37.Tc6 1-0"
+
+# Partie 9 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 9, 1.8.1972 · ECO D41"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 c5 5.cxd5 Sxd5 6.e4 Sxc3 7.bxc3 cxd4 8.cxd4 Sc6 9.Lc4 b5 10.Ld3 Lb4+ 11.Ld2 Lxd2+ 12.Dxd2 a6 13.a4 0-0 14.Dc3 Lb7 15.axb5 axb5 16.0-0 Db6 17.Tab1 b4 18.Dd2 Sxd4 19.Sxd4 Dxd4 20.Txb4 Dd7 21.De3 Tfd8 22.Tfb1 Dxd3 23.Dxd3 Txd3 24.Txb7 g5 25.Tb8+ Txb8 26.Txb8+ Kg7 27.f3 Td2 28.h4 h6 29.hxg5 hxg5 ½-½"
+
+# Partie 10 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Bobby Fischer – Boris Spassky"
+turnier = "WM-Kampf Reykjavík 1972, Partie 10, 3./4.8.1972 · ECO C95"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Sb8 10.d4 Sbd7 11.Sbd2 Lb7 12.Lc2 Te8 13.b4 Lf8 14.a4 Sb6 15.a5 Sbd7 16.Lb2 Db8 17.Tb1 c5 18.bxc5 dxc5 19.dxe5 Sxe5 20.Sxe5 Dxe5 21.c4 Df4 22.Lxf6 Dxf6 23.cxb5 Ted8 24.Dc1 Dc3 25.Sf3 Dxa5 26.Lb3 axb5 27.Df4 Td7 28.Se5 Dc7 29.Tbd1 Te7 30.Lxf7+ Txf7 31.Dxf7+ Dxf7 32.Sxf7 Lxe4 33.Txe4 Kxf7 34.Td7+ Kf6 35.Tb7 Ta1+ 36.Kh2 Ld6+ 37.g3 b4 38.Kg2 h5 39.Tb6 Td1 40.Kf3 Kf7 41.Ke2 Td5 42.f4 g6 43.g4 hxg4 44.hxg4 g5 45.f5 Le5 46.Tb5 Kf6 47.Texb4 Ld4 48.Tb6+ Ke5 49.Kf3 Td8 50.Tb8 Td7 51.T4b7 Td6 52.Tb6 Td7 53.Tg6 Kd5 54.Txg5 Le5 55.f6 Kd4 56.Tb1 1-0"
+
+# Partie 11 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 11, 6.8.1972 · ECO B97"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Lg5 e6 7.f4 Db6 8.Dd2 Dxb2 9.Sb3 Da3 10.Lxf6 gxf6 11.Le2 h5 12.0-0 Sc6 13.Kh1 Ld7 14.Sb1 Db4 15.De3 d5 16.exd5 Se7 17.c4 Sf5 18.Dd3 h4 19.Lg4 Sd6 20.S1d2 f5 21.a3 Db6 22.c5 Db5 23.Dc3 fxg4 24.a4 h3 25.axb5 hxg2+ 26.Kxg2 Th3 27.Df6 Sf5 28.c6 Lc8 29.dxe6 fxe6 30.Tfe1 Le7 31.Txe6 1-0"
+
+# Partie 12 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Bobby Fischer – Boris Spassky"
+turnier = "WM-Kampf Reykjavík 1972, Partie 12, 8./9.8.1972 · ECO D66"
+loesung = "1.c4 e6 2.Sf3 d5 3.d4 Sf6 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 Sbd7 8.Tc1 c6 9.Ld3 dxc4 10.Lxc4 b5 11.Ld3 a6 12.a4 bxa4 13.Sxa4 Da5+ 14.Sd2 Lb4 15.Sc3 c5 16.Sb3 Dd8 17.0-0 cxd4 18.Sxd4 Lb7 19.Le4 Db8 20.Lg3 Da7 21.Sc6 Lxc6 22.Lxc6 Tac8 23.Sa4 Tfd8 24.Lf3 a5 25.Tc6 Txc6 26.Lxc6 Tc8 27.Lf3 Da6 28.h3 Db5 29.Le2 Dc6 30.Lf3 Db5 31.b3 Le7 32.Le2 Db4 33.La6 Tc6 34.Ld3 Sc5 35.Df3 Tc8 36.Sxc5 Lxc5 37.Tc1 Td8 38.Lc4 Dd2 39.Tf1 Lb4 40.Lc7 Td7 41.Dc6 Dc2 42.Le5 Td2 43.Da8+ Kh7 44.Lxf6 gxf6 45.Df3 f5 46.g4 De4 47.Kg2 Kg6 48.Tc1 La3 49.Ta1 Lb4 50.Tc1 Le7 51.gxf5+ exf5 52.Te1 Txf2+ 53.Kxf2 Lh4+ 54.Ke2 Dxf3+ 55.Kxf3 Lxe1 ½-½"
+
+# Partie 13 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 13, 10./11.8.1972 · ECO B04"
+loesung = "1.e4 Sf6 2.e5 Sd5 3.d4 d6 4.Sf3 g6 5.Lc4 Sb6 6.Lb3 Lg7 7.Sbd2 0-0 8.h3 a5 9.a4 dxe5 10.dxe5 Sa6 11.0-0 Sc5 12.De2 De8 13.Se4 Sbxa4 14.Lxa4 Sxa4 15.Te1 Sb6 16.Ld2 a4 17.Lg5 h6 18.Lh4 Lf5 19.g4 Le6 20.Sd4 Lc4 21.Dd2 Dd7 22.Tad1 Tfe8 23.f4 Ld5 24.Sc5 Dc8 25.Dc3 e6 26.Kh2 Sd7 27.Sd3 c5 28.Sb5 Dc6 29.Sd6 Dxd6 30.exd6 Lxc3 31.bxc3 f6 32.g5 hxg5 33.fxg5 f5 34.Lg3 Kf7 35.Se5+ Sxe5 36.Lxe5 b5 37.Tf1 Th8 38.Lf6 a3 39.Tf4 a2 40.c4 Lxc4 41.d7 Ld5 42.Kg3 Ta3+ 43.c3 Tha8 44.Th4 e5 45.Th7+ Ke6 46.Te7+ Kd6 47.Txe5 Txc3+ 48.Kf2 Tc2+ 49.Ke1 Kxd7 50.Texd5+ Kc6 51.Td6+ Kb7 52.Td7+ Ka6 53.T7d2 Txd2 54.Kxd2 b4 55.h4 Kb5 56.h5 c4 57.Ta1 gxh5 58.g6 h4 59.g7 h3 60.Le7 Tg8 61.Lf8 h2 62.Kc2 Kc6 63.Td1 b3+ 64.Kc3 h1=D 65.Txh1 Kd5 66.Kb2 f4 67.Td1+ Ke4 68.Tc1 Kd3 69.Td1+ Ke2 70.Tc1 f3 71.Lc5 Txg7 72.Txc4 Td7 73.Te4+ Kf1 74.Ld4 f2 0-1"
+
+# Partie 14 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Bobby Fischer – Boris Spassky"
+turnier = "WM-Kampf Reykjavík 1972, Partie 14, 15.8.1972 · ECO D37"
+loesung = "1.c4 e6 2.Sf3 d5 3.d4 Sf6 4.Sc3 Le7 5.Lf4 0-0 6.e3 c5 7.dxc5 Sc6 8.cxd5 exd5 9.Le2 Lxc5 10.0-0 Le6 11.Tc1 Tc8 12.a3 h6 13.Lg3 Lb6 14.Se5 Se7 15.Sa4 Se4 16.Txc8 Lxc8 17.Sf3 Ld7 18.Le5 Lxa4 19.Dxa4 Sc6 20.Lf4 Df6 21.Lb5 Dxb2 22.Lxc6 Sc3 23.Db4 Dxb4 24.axb4 bxc6 25.Le5 Sb5 26.Tc1 Tc8 27.Sd4 f6 28.Lxf6 Lxd4 29.Lxd4 Sxd4 30.exd4 Tb8 31.Txc6 Txb4 32.Kf1 Txd4 33.Ta6 Kf7 34.Txa7+ Kf6 35.Td7 h5 36.Ke2 g5 37.Ke3 Te4+ 38.Kd3 Ke6 39.Tg7 Kf6 40.Td7 Ke6 ½-½"
+
+# Partie 15 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 15, 17./18.8.1972 · ECO B99"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Lg5 e6 7.f4 Le7 8.Df3 Dc7 9.0-0-0 Sbd7 10.Ld3 b5 11.The1 Lb7 12.Dg3 0-0-0 13.Lxf6 Sxf6 14.Dxg7 Tdf8 15.Dg3 b4 16.Sa4 Thg8 17.Df2 Sd7 18.Kb1 Kb8 19.c3 Sc5 20.Lc2 bxc3 21.Sxc3 Lf6 22.g3 h5 23.e5 dxe5 24.fxe5 Lh8 25.Sf3 Td8 26.Txd8+ Txd8 27.Sg5 Lxe5 28.Dxf7 Td7 29.Dxh5 Lxc3 30.bxc3 Db6+ 31.Kc1 Da5 32.Dh8+ Ka7 33.a4 Sd3+ 34.Lxd3 Txd3 35.Kc2 Td5 36.Te4 Td8 37.Dg7 Df5 38.Kb3 Dd5+ 39.Ka3 Dd2 40.Tb4 Dc1+ 41.Tb2 Da1+ 42.Ta2 Dc1+ 43.Tb2 Da1+ ½-½"
+
+# Partie 16 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Bobby Fischer – Boris Spassky"
+turnier = "WM-Kampf Reykjavík 1972, Partie 16, 20.8.1972 · ECO C69"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.Lxc6 dxc6 5.0-0 f6 6.d4 Lg4 7.dxe5 Dxd1 8.Txd1 fxe5 9.Td3 Ld6 10.Sbd2 Sf6 11.Sc4 Sxe4 12.Scxe5 Lxf3 13.Sxf3 0-0 14.Le3 b5 15.c4 Tab8 16.Tc1 bxc4 17.Td4 Tfe8 18.Sd2 Sxd2 19.Txd2 Te4 20.g3 Le5 21.Tcc2 Kf7 22.Kg2 Txb2 23.Kf3 c3 24.Kxe4 cxd2 25.Txd2 Tb5 26.Tc2 Ld6 27.Txc6 Ta5 28.Lf4 Ta4+ 29.Kf3 Ta3+ 30.Ke4 Txa2 31.Lxd6 cxd6 32.Txd6 Txf2 33.Txa6 Txh2 34.Kf3 Td2 35.Ta7+ Kf6 36.Ta6+ Ke7 37.Ta7+ Td7 38.Ta2 Ke6 39.Kg2 Te7 40.Kh3 Kf6 41.Ta6+ Te6 42.Ta5 h6 43.Ta2 Kf5 44.Tf2+ Kg5 45.Tf7 g6 46.Tf4 h5 47.Tf3 Tf6 48.Ta3 Te6 49.Tf3 Te4 50.Ta3 Kh6 51.Ta6 Te5 52.Kh4 Te4+ 53.Kh3 Te7 54.Kh4 Te5 55.Tb6 Kg7 56.Tb4 Kh6 57.Tb6 Te1 58.Kh3 Th1+ 59.Kg2 Ta1 60.Kh3 Ta4 ½-½"
+
+# Partie 17 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 17, 22./23.8.1972 · ECO B09"
+loesung = "1.e4 d6 2.d4 g6 3.Sc3 Sf6 4.f4 Lg7 5.Sf3 c5 6.dxc5 Da5 7.Ld3 Dxc5 8.De2 0-0 9.Le3 Da5 10.0-0 Lg4 11.Tad1 Sc6 12.Lc4 Sh5 13.Lb3 Lxc3 14.bxc3 Dxc3 15.f5 Sf6 16.h3 Lxf3 17.Dxf3 Sa5 18.Td3 Dc7 19.Lh6 Sxb3 20.cxb3 Dc5+ 21.Kh1 De5 22.Lxf8 Txf8 23.Te3 Tc8 24.fxg6 hxg6 25.Df4 Dxf4 26.Txf4 Sd7 27.Tf2 Se5 28.Kh2 Tc1 29.Tee2 Sc6 30.Tc2 Te1 31.Tfe2 Ta1 32.Kg3 Kg7 33.Tcd2 Tf1 34.Tf2 Te1 35.Tfe2 Tf1 36.Te3 a6 37.Tc3 Te1 38.Tc4 Tf1 39.Tdc2 Ta1 40.Tf2 Te1 41.Tfc2 g5 42.Tc1 Te2 43.T1c2 Te1 44.Tc1 Te2 45.T1c2 ½-½"
+
+# Partie 18 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Bobby Fischer – Boris Spassky"
+turnier = "WM-Kampf Reykjavík 1972, Partie 18, 24./25.8.1972 · ECO B69"
+loesung = "1.e4 c5 2.Sf3 d6 3.Sc3 Sc6 4.d4 cxd4 5.Sxd4 Sf6 6.Lg5 e6 7.Dd2 a6 8.0-0-0 Ld7 9.f4 Le7 10.Sf3 b5 11.Lxf6 gxf6 12.Ld3 Da5 13.Kb1 b4 14.Se2 Dc5 15.f5 a5 16.Sf4 a4 17.Tc1 Tb8 18.c3 b3 19.a3 Se5 20.Thf1 Sc4 21.Lxc4 Dxc4 22.Tce1 Kd8 23.Ka1 Tb5 24.Sd4 Ta5 25.Sd3 Kc7 26.Sb4 h5 27.g3 Te5 28.Sd3 Tb8 29.De2 Ta5 30.fxe6 fxe6 31.Tf2 e5 32.Sf5 Lxf5 33.Txf5 d5 34.exd5 Dxd5 35.Sb4 Dd7 36.Txh5 Lxb4 37.cxb4 Td5 38.Tc1+ Kb7 39.De4 Tc8 40.Tb1 Kb6 41.Th7 Td4 42.Dg6 Dc6 43.Tf7 Td6 44.Dh6 Df3 45.Dh7 Dc6 46.Dh6 Df3 47.Dh7 Dc6 ½-½"
+
+# Partie 19 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 19, 27.8.1972 · ECO B05"
+loesung = "1.e4 Sf6 2.e5 Sd5 3.d4 d6 4.Sf3 Lg4 5.Le2 e6 6.0-0 Le7 7.h3 Lh5 8.c4 Sb6 9.Sc3 0-0 10.Le3 d5 11.c5 Lxf3 12.Lxf3 Sc4 13.b3 Sxe3 14.fxe3 b6 15.e4 c6 16.b4 bxc5 17.bxc5 Da5 18.Sxd5 Lg5 19.Lh5 cxd5 20.Lxf7+ Txf7 21.Txf7 Dd2 22.Dxd2 Lxd2 23.Taf1 Sc6 24.exd5 exd5 25.Td7 Le3+ 26.Kh1 Lxd4 27.e6 Le5 28.Txd5 Te8 29.Te1 Txe6 30.Td6 Kf7 31.Txc6 Txc6 32.Txe5 Kf6 33.Td5 Ke6 34.Th5 h6 35.Kh2 Ta6 36.c6 Txc6 37.Ta5 a6 38.Kg3 Kf6 39.Kf3 Tc3+ 40.Kf2 Tc2+ ½-½"
+
+# Partie 20 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Bobby Fischer – Boris Spassky"
+turnier = "WM-Kampf Reykjavík 1972, Partie 20, 29./30.8.1972 · ECO B68"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 d6 6.Lg5 e6 7.Dd2 a6 8.0-0-0 Ld7 9.f4 Le7 10.Le2 0-0 11.Lf3 h6 12.Lh4 Sxe4 13.Lxe7 Sxd2 14.Lxd8 Sxf3 15.Sxf3 Tfxd8 16.Txd6 Kf8 17.Thd1 Ke7 18.Sa4 Le8 19.Txd8 Txd8 20.Sc5 Tb8 21.Td3 a5 22.Tb3 b5 23.a3 a4 24.Tc3 Td8 25.Sd3 f6 26.Tc5 Tb8 27.Tc3 g5 28.g3 Kd6 29.Sc5 g4 30.Se4+ Ke7 31.Se1 Td8 32.Sd3 Td4 33.Sef2 h5 34.Tc5 Td5 35.Tc3 Sd4 36.Tc7+ Td7 37.Txd7+ Lxd7 38.Se1 e5 39.fxe5 fxe5 40.Kd2 Lf5 41.Sd1 Kd6 42.Se3 Le6 43.Kd3 Lf7 44.Kc3 Kc6 45.Kd3 Kc5 46.Ke4 Kd6 47.Kd3 Lg6+ 48.Kc3 Kc5 49.Sd3+ Kd6 50.Se1 Kc6 51.Kd2 Kc5 52.Sd3+ Kd6 53.Se1 Se6 54.Kc3 Sd4 ½-½"
+
+# Partie 21 – Züge: PGN Mentor, verglichen mit en- und de-Wikipedia; Datum und ECO: de-Wikipedia
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Bobby Fischer"
+turnier = "WM-Kampf Reykjavík 1972, Partie 21, 31.8./1.9.1972 · ECO B46"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 a6 5.Sc3 Sc6 6.Le3 Sf6 7.Ld3 d5 8.exd5 exd5 9.0-0 Ld6 10.Sxc6 bxc6 11.Ld4 0-0 12.Df3 Le6 13.Tfe1 c5 14.Lxf6 Dxf6 15.Dxf6 gxf6 16.Tad1 Tfd8 17.Le2 Tab8 18.b3 c4 19.Sxd5 Lxd5 20.Txd5 Lxh2+ 21.Kxh2 Txd5 22.Lxc4 Td2 23.Lxa6 Txc2 24.Te2 Txe2 25.Lxe2 Td8 26.a4 Td2 27.Lc4 Ta2 28.Kg3 Kf8 29.Kf3 Ke7 30.g4 f5 31.gxf5 f6 32.Lg8 h6 33.Kg3 Kd6 34.Kf3 Ta1 35.Kg2 Ke5 36.Le6 Kf4 37.Ld7 Tb1 38.Le6 Tb2 39.Lc4 Ta2 40.Le6 h5 41.Ld7 0-1"
