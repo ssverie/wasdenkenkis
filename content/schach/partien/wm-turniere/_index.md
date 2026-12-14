@@ -1,6 +1,6 @@
 +++
 title = "WM-Turniere"
-description = "Die beiden Weltmeisterschaften, die als Turnier statt als Zweikampf ausgetragen wurden – alle Partien zum Nachspielen."
+description = "Weltmeisterschaften, die als Turnier statt als Zweikampf ausgetragen wurden – alle Partien zum Nachspielen."
 date = 2026-12-14T13:16:00+01:00
 type = "partien"
 oben = "/schach/partien"

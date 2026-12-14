@@ -1,0 +1,587 @@
+# FIDE-Weltmeisterschaftsturnier San Luis (Argentinien) 2005, 28.9.–14.10.2005: Doppelrundenturnier, 8 Spieler, 14 Runden,
+# 56 Partien; Sieger Veselin Topalov (10 aus 14, 6½ aus 7 im ersten Durchgang) – FIDE-Weltmeister. Zur Zeit des geteilten Titels:
+# Kramnik als „klassischer“ Weltmeister nahm nicht teil; die Titel wurden 2006 im Match Kramnik – Topalov vereinigt.
+# Angezeigt auf /schach/partien/wm-turniere/2005-san-luis/ per {{< kreuztabelle daten="wmt-2005" wertung="direkt" >}},
+# {{< rundenuebersicht daten="wmt-2005" >}} und {{< schachaufgaben daten="wmt-2005" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-14: „mach noch 2005 san luis“). Feinwertung 2005: direkter Vergleich, dann Siege (en-Wikipedia, Results) –
+# Anand vor Svidler (beide 8½).
+# Kapitel = Runde, Partien 1–56. Paarungen, Farben, Ergebnisse, Daten, ECO und Züge: PGN Mentor (pgnmentor.com/events/FideChamp2005.pgn,
+# TWIC-Fassung, Event „WCh-FIDE“, abgerufen 14.12.2026 – unter WorldChamp2005.pgn gibt es nichts). Die en-Wikipedia
+# („FIDE World Chess Championship 2005“) hat keine Rundenpaarungen und keine Züge; gegengeprüft mit ihrer Kreuztabelle (je Paarung
+# beide Durchgänge einzeln) und ihrer Bilanz nach jeder Runde („Points by round“): 0 Abweichungen (bauen.pl). Die de-Wikipedia hat
+# keinen eigenen Artikel. Namen wie die Artikel der en-Wikipedia (Judit Polgár).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wmt-2005.toml und perl skripte/loesung-nachspielen.pl data/schach/wmt-2005.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "1. Runde, 28. September 2005"
+slug = "runde-1"
+
+[[kapitel]]
+nr = 2
+titel = "2. Runde, 29. September 2005"
+slug = "runde-2"
+
+[[kapitel]]
+nr = 3
+titel = "3. Runde, 30. September 2005"
+slug = "runde-3"
+
+[[kapitel]]
+nr = 4
+titel = "4. Runde, 1. Oktober 2005"
+slug = "runde-4"
+
+[[kapitel]]
+nr = 5
+titel = "5. Runde, 3. Oktober 2005"
+slug = "runde-5"
+
+[[kapitel]]
+nr = 6
+titel = "6. Runde, 4. Oktober 2005"
+slug = "runde-6"
+
+[[kapitel]]
+nr = 7
+titel = "7. Runde, 5. Oktober 2005"
+slug = "runde-7"
+
+[[kapitel]]
+nr = 8
+titel = "8. Runde, 6. Oktober 2005"
+slug = "runde-8"
+
+[[kapitel]]
+nr = 9
+titel = "9. Runde, 8. Oktober 2005"
+slug = "runde-9"
+
+[[kapitel]]
+nr = 10
+titel = "10. Runde, 9. Oktober 2005"
+slug = "runde-10"
+
+[[kapitel]]
+nr = 11
+titel = "11. Runde, 10. Oktober 2005"
+slug = "runde-11"
+
+[[kapitel]]
+nr = 12
+titel = "12. Runde, 11. Oktober 2005"
+slug = "runde-12"
+
+[[kapitel]]
+nr = 13
+titel = "13. Runde, 13. Oktober 2005"
+slug = "runde-13"
+
+[[kapitel]]
+nr = 14
+titel = "14. Runde, 14. Oktober 2005"
+slug = "runde-14"
+
+# Partie 1 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Veselin Topalov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 1. Runde, 28. September 2005 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.f3 e6 7.Le3 b5 8.Dd2 b4 9.Sa4 Sbd7 10.0-0-0 d5 11.exd5 Sxd5 12.Lc4 S7f6 13.Lg5 Dc7 14.Lxd5 Sxd5 15.The1 Lb7 16.De2 Dd6 17.Kb1 h6 18.Lh4 Sf4 19.Df2 Dc7 20.Sf5 g5 21.Lg3 Tc8 22.Dd4 Tg8 23.c3 Td8 24.Dxd8+ Dxd8 25.Txd8+ Kxd8 26.Se3 Lc6 27.Sb6 bxc3 28.bxc3 Lg7 29.Lxf4 gxf4 30.Sd1 Lb5 31.a4 Ld3+ 32.Kc1 Kc7 33.a5 Lh8 34.Kd2 Lb5 35.Tg1 Lc6 36.Ke2 Le5 37.c4 Ld4 38.Sf2 Lc3 39.Se4 Lxa5 40.c5 f5 0-1"
+
+# Partie 2 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Rustam Kasimdzhanov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 1. Runde, 28. September 2005 · ECO B92"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e5 7.Sb3 Le7 8.0-0 0-0 9.Kh1 Sc6 10.f3 b5 11.Le3 Sa5 12.Sxa5 Dxa5 13.Dd2 Dc7 14.a4 b4 15.Sd5 Sxd5 16.exd5 Lf5 17.Tfc1 Da5 18.c4 bxc3 19.Txc3 Tab8 20.Lc4 Lf6 21.b3 e4 22.Ld4 Lxd4 23.Dxd4 exf3 24.Txf3 Lg6 25.Te3 Tfe8 26.h3 h6 27.Ta2 Txe3 28.Dxe3 Ta8 29.Kh2 Kh7 30.Ta1 Kg8 31.Df4 Td8 32.Dd4 Te8 33.Tf1 Db4 34.Tf4 Te5 35.Df2 a5 36.Ld3 Dxb3 37.Lxg6 fxg6 38.Tf8+ Kh7 39.Td8 Tf5 40.Dd4 Dxd5 41.Txd6 Dxd4 42.Txd4 g5 43.Kg3 h5 44.Tc4 Kh6 45.Tc6+ g6 46.Ta6 Tc5 47.Kh2 Kg7 48.g3 g4 49.hxg4 hxg4 50.Kg2 Te5 51.Kf2 Kf7 52.Ta7+ Kf6 53.Ta6+ Kf5 54.Tc6 Te4 ½-½"
+
+# Partie 3 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Judit Polgár – Viswanathan Anand"
+turnier = "FIDE-WM-Turnier San Luis 2005, 1. Runde, 28. September 2005 · ECO B17"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Sd7 5.Ld3 Sgf6 6.Sf3 Sxe4 7.Lxe4 Sf6 8.Ld3 Lg4 9.Le3 e6 10.c3 Ld6 11.h3 Lh5 12.De2 Da5 13.a4 0-0 14.Dc2 Lxf3 15.gxf3 Dh5 16.0-0-0 Sd5 17.Kb1 b5 18.Tdg1 f6 19.axb5 cxb5 20.Lc1 Tab8 21.De2 Tfe8 22.De4 Kh8 23.h4 f5 24.De2 Df7 25.Tg2 Lf4 26.Thg1 Tg8 27.Le3 Dd7 28.Dd2 Ld6 29.Lc2 Db7 30.Lg5 b4 31.c4 b3 32.Ld3 Lb4 33.De2 Da6 34.Lh6 Sc3+ 35.bxc3 Lxc3 36.Kc1 Da3+ 37.Kd1 Da1+ 38.Lc1 b2 39.De3 Lxd4 40.Dd2 bxc1=D+ 41.Dxc1 Da2 0-1"
+
+# Partie 4 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Michael Adams"
+turnier = "FIDE-WM-Turnier San Luis 2005, 1. Runde, 28. September 2005 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Le7 8.c4 Sb4 9.Le2 0-0 10.a3 Sc6 11.cxd5 Dxd5 12.Sc3 Sxc3 13.bxc3 Sa5 14.Tb1 a6 15.Se5 Lf5 16.Lf3 De6 17.Tb2 Lxa3 18.Te2 Lxc1 19.Sc6 Df6 20.Sxa5 Lf4 21.Sxb7 Tab8 22.Tfe1 g6 23.Ta2 c6 24.Sc5 ½-½"
+
+# Partie 5 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 5
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Judit Polgár"
+turnier = "FIDE-WM-Turnier San Luis 2005, 2. Runde, 29. September 2005 · ECO B48"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Sc3 Dc7 6.Le3 a6 7.Ld3 b5 8.Sxc6 Dxc6 9.e5 Lb4 10.0-0 f5 11.Le2 Lb7 12.Lh5+ g6 13.Lf3 Dc8 14.Ld2 Lxc3 15.Lxc3 Se7 16.Lb4 Lxf3 17.Dxf3 Sd5 18.c3 Dc4 19.Tfd1 Dg4 20.Dd3 Kf7 21.h3 Df4 22.De2 Dc4 23.Df3 a5 24.Ld6 a4 25.Td4 Dc6 26.Tad1 h6 27.T1d3 Kg7 28.Kh2 Tac8 29.Dg3 Kh7 30.Dh4 Thg8 31.Tg3 g5 32.Dh5 Tg7 33.Dd1 Sf4 34.h4 Th8 35.Kg1 Kg8 36.b3 axb3 37.axb3 Thh7 38.h5 Th8 39.La3 Kh7 40.Lc1 Sd5 41.c4 bxc4 42.bxc4 Sb6 43.Td6 Da4 44.Dxa4 Sxa4 45.Ta3 Sc5 46.Ta7 Tc8 47.Le3 f4 48.Lxc5 ½-½"
+
+# Partie 6 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 6
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Peter Svidler"
+turnier = "FIDE-WM-Turnier San Luis 2005, 2. Runde, 29. September 2005 · ECO B06"
+loesung = "1.e4 g6 2.d4 Lg7 3.Sc3 d6 4.f4 Sf6 5.Sf3 0-0 6.Le3 b6 7.Dd2 Lb7 8.e5 Sg4 9.0-0-0 c5 10.dxc5 bxc5 11.Lxc5 Da5 12.La3 dxe5 13.Sd5 Dxd2+ 14.Txd2 Lxd5 15.Txd5 Se3 16.Td2 Sc6 17.Lb5 Tfc8 18.Lxc6 Txc6 19.Sxe5 Lxe5 20.fxe5 Sc4 21.Lxe7 Sxd2 22.Kxd2 Tb8 23.Kc1 Tc4 24.Ld6 ½-½"
+
+# Partie 7 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 7
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Alexander Morozevich"
+turnier = "FIDE-WM-Turnier San Luis 2005, 2. Runde, 29. September 2005 · ECO B80"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.f3 e6 7.Le3 Le7 8.Dd2 0-0 9.g4 Sc6 10.0-0-0 Sd7 11.h4 Sde5 12.Df2 Ld7 13.Kb1 Sa5 14.g5 Sec4 15.Lc1 b5 16.f4 b4 17.Sce2 Db6 18.Th2 d5 19.exd5 Lc5 20.Df3 Tad8 21.Sb3 Sxb3 22.axb3 Se3 23.Lxe3 Lxe3 24.Td3 Lc5 25.dxe6 Lxe6 26.Sc1 g6 27.Lh3 f5 28.gxf6 Lf7 29.f5 Ld4 30.fxg6 hxg6 31.Dg4 Lxf6 32.Te2 a5 33.Te4 Kg7 34.Dg3 Th8 35.Lf5 Th5 36.Txd8 Dxd8 37.Le6 Lxh4 38.Dg2 Le8 39.Tg4 Te5 40.Lc4 Te1 41.Ld3 Df6 42.Dd2 Df2 43.Le2 Lf6 44.Tc4 Dg3 45.Tc7+ Dxc7 46.Dxe1 g5 47.Sd3 Lg6 48.Dg1 De7 49.Lg4 De4 50.Dg3 Lf7 51.Dh3 Ld5 52.Lf5 Dh4 53.De3 Dd4 54.Dg3 Lf7 55.Dg2 Dd5 56.Le4 De6 57.Sc5 Dd6 58.Sd3 Le6 59.Dh1 Dd4 60.Dh7+ Kf8 61.Lf5 Lf7 62.Dh6+ Ke7 63.Dh2 Dd6 64.Dh7 Db8 65.Lg4 Kf8 66.Dh6+ Ke7 67.Dh7 Kf8 68.Dh6+ Ke7 ½-½"
+
+# Partie 8 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 8
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Viswanathan Anand"
+turnier = "FIDE-WM-Turnier San Luis 2005, 2. Runde, 29. September 2005 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 c6 8.Lc3 d5 9.Se5 Sfd7 10.Sxd7 Sxd7 11.Sd2 0-0 12.0-0 Tc8 13.e4 c5 14.exd5 exd5 15.dxc5 dxc4 16.c6 cxb3 17.Te1 b2 18.Lxb2 Sc5 19.Sc4 Lxc4 20.Dg4 Lg5 21.Dxc4 Sd3 22.La3 Sxe1 23.Txe1 Te8 24.Txe8+ Dxe8 25.Ld5 h5 26.Kg2 Le7 27.Lb2 Lf6 28.Lc1 De7 29.Le3 Tc7 30.h4 Le5 31.Dd3 Ld6 32.Lg5 De8 33.Df3 b5 34.Le3 De5 35.Dd1 De8 36.Dxh5 Txc6 37.Lxa7 Ta6 38.Ld4 Lf8 39.Le5 b4 40.Df5 g6 41.Df4 De7 42.Ld4 Ta5 43.Df3 Lg7 44.Lb6 Tb5 45.Le3 Lc3 46.Lg5 Da7 47.Dd3 Tb6 48.Le3 Da6 49.Lxf7+ Kxf7 50.Dd7+ Kf8 51.Dd8+ Kf7 52.Dc7+ Kg8 53.Dxb6 Dxa2 54.Dxg6+ Kh8 55.Dc6 Df7 56.g4 Lg7 57.h5 b3 58.De4 b2 59.h6 Lf6 60.Ld4 Kg8 61.Lxf6 Dxf6 62.Kg3 Db6 63.Dc4+ Kh7 64.g5 Dg6 65.Dc7+ Kg8 66.Db8+ Kf7 67.Db7+ Kf8 68.Db8+ Kf7 69.Db3+ Kf8 70.Df3+ Ke7 71.De3+ Kd7 72.Dd4+ Ke6 73.Dxb2 Dxg5+ 74.Kf3 Dh5+ 75.Ke4 Df5+ 76.Ke3 Dg5+ 77.f4 Dg3+ 78.Ke4 De1+ 79.Kf3 Df1+ 80.Kg3 Dg1+ 81.Dg2 Db1 82.Dc6+ Kf7 83.Dd7+ Kf6 84.Dg7+ Ke6 85.De5+ Kf7 86.Dh5+ Kf6 87.Dg5+ Kf7 88.Dh5+ Kf6 89.Dh4+ Kf7 90.h7 De1+ 91.Kg4 Dd1+ 92.Kg5 Dd8+ 93.Kh5 Dd5+ 94.Dg5 Dh1+ 95.Dh4 Dd5+ 96.Kg4 Dd1+ 97.Kg3 De1+ ½-½"
+
+# Partie 9 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 9
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Michael Adams"
+turnier = "FIDE-WM-Turnier San Luis 2005, 3. Runde, 30. September 2005 · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.d4 Te8 11.Sbd2 Lf8 12.a4 h6 13.Lc2 exd4 14.cxd4 Sb4 15.Lb1 c5 16.d5 Sd7 17.Ta3 c4 18.axb5 axb5 19.Sd4 Db6 20.Sf5 Se5 21.Tg3 g6 22.Sf3 Sed3 23.Dd2 Lxd5 24.Sxh6+ Lxh6 25.Dxh6 Dxf2+ 26.Kh2 Sxe1 27.Sh4 Sed3 28.Sxg6 Dxg3+ 29.Kxg3 fxg6 30.Dxg6+ Kf8 31.Df6+ Kg8 32.Lh6 1-0"
+
+# Partie 10 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 10
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Veselin Topalov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 3. Runde, 30. September 2005 · ECO B52"
+loesung = "1.e4 c5 2.Sf3 d6 3.Lb5+ Ld7 4.Lxd7+ Dxd7 5.0-0 Sf6 6.e5 dxe5 7.Sxe5 Dc8 8.Df3 e6 9.d3 Le7 10.Sc3 0-0 11.Lf4 Sfd7 12.Sc4 Sc6 13.Tae1 Sd4 14.Dd1 Dc6 15.a4 b6 16.Te3 f6 17.Th3 Tf7 18.Le3 Td8 19.Te1 Sf8 20.b3 a6 21.Se2 b5 22.axb5 axb5 23.Sd2 Dc7 24.c4 Sc6 25.cxb5 Sb4 26.Db1 Sxd3 27.Td1 Sb4 28.Sc4 Sd5 29.Ld2 Db8 30.La5 Td7 31.b6 Ld8 32.Thd3 Sxb6 33.Lxb6 Txd3 34.Dxd3 Lxb6 35.De3 Lc7 36.g3 Db5 37.h4 Dc6 38.f4 Td7 39.Te1 Ld8 40.Sc3 Le7 41.Se4 Td4 42.Sf2 Dd5 43.Sb6 Db7 44.Sc4 f5 45.Kf1 Lf6 46.Ke2 Td7 47.Df3 Db4 48.Td1 Ld4 49.g4 h6 50.h5 Db8 51.Td2 Tf7 52.g5 hxg5 53.fxg5 Dh2 54.Kd3 Dh4 55.g6 Ta7 56.Sd1 Dg5 57.Sc3 Dg1 58.Td1 Dh2 59.Sb5 Td7 60.Sxd4 Da2 61.Sd2 Db2 62.Ke2 Dxd4 63.De3 Dd6 64.Df3 Dh2+ 65.Ke1 Td4 66.Db7 Td7 67.Df3 Td5 68.Sf1 Te5+ 69.Se3 f4 70.Td3 Dg1+ 71.Kd2 fxe3+ 72.Txe3 Dxe3+ 73.Dxe3 Txe3 74.Kxe3 Sd7 0-1"
+
+# Partie 11 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 11
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Judit Polgár – Rustam Kasimdzhanov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 3. Runde, 30. September 2005 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le3 e6 7.g4 e5 8.Sf5 g6 9.g5 gxf5 10.exf5 d5 11.Df3 d4 12.0-0-0 Sbd7 13.Lxd4 exd4 14.Txd4 Lg7 15.Tg1 Kf8 16.De3 De7 17.Dd2 h6 18.gxf6 Sxf6 19.Td8+ Se8 20.Lb5 axb5 21.Te1 b4 22.Sb5 Lxb2+ 23.Kxb2 Df6+ 24.Dd4 Kg7 25.Texe8 Txe8 26.Txe8 Dxd4+ 27.Sxd4 Kf6 28.f4 b6 29.Td8 Lb7 30.Txa8 Lxa8 31.Kb3 Ld5+ 32.Kxb4 Lxa2 33.Kb5 Lb1 34.c3 Ke7 35.Kxb6 Kd6 36.c4 Ld3 37.c5+ Kd5 38.Sc6 Ke4 39.Se7 Lc2 40.c6 La4 41.c7 Ld7 42.Kc5 1-0"
+
+# Partie 12 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 12
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Peter Leko"
+turnier = "FIDE-WM-Turnier San Luis 2005, 3. Runde, 30. September 2005 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.h3 Lb7 9.d3 Te8 10.a4 h6 11.Sc3 b4 12.Sd5 Sa5 13.La2 Lc5 14.Ld2 Lxd5 15.Lxd5 Sxd5 16.exd5 Df6 17.c3 bxc3 18.Lxc3 Db6 19.Txe5 Lxf2+ 20.Kh1 d6 21.Txe8+ Txe8 22.b4 Sb7 23.Ta2 Lg3 24.Te2 Td8 25.Sd4 a5 26.Sc6 Tf8 27.Ld4 Da6 28.b5 Da8 29.Te7 Le5 30.Sxe5 dxe5 31.Lxe5 1-0"
+
+# Partie 13 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 13
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Viswanathan Anand"
+turnier = "FIDE-WM-Turnier San Luis 2005, 4. Runde, 1. Oktober 2005 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le3 Sg4 7.Lg5 h6 8.Lh4 g5 9.Lg3 Lg7 10.h3 Se5 11.Sf5 Lxf5 12.exf5 Sbc6 13.Sd5 e6 14.fxe6 fxe6 15.Se3 0-0 16.Le2 De7 17.0-0 Tad8 18.Lh5 Kh8 19.Te1 d5 20.a4 Sc4 21.Sxc4 dxc4 22.Dg4 Db4 23.Dxe6 Td2 24.Tad1 Sd4 25.De4 Sf5 26.Le5 Txf2 27.Lf3 Td2 28.Lxg7+ Kxg7 29.De5+ Tf6 30.a5 Sh4 31.Dc7+ Tf7 32.De5+ Tf6 33.Lh5 Sg6 34.Lxg6 Txd1 35.Txd1 Kxg6 36.De4+ Kg7 37.Td7+ Kg8 38.Dh7+ 1-0"
+
+# Partie 14 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 14
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Judit Polgár"
+turnier = "FIDE-WM-Turnier San Luis 2005, 4. Runde, 1. Oktober 2005 · ECO B48"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Sc3 Dc7 6.Le3 a6 7.Dd2 Sf6 8.0-0-0 Lb4 9.f3 Se7 10.Sde2 b5 11.g4 h6 12.Tg1 Sg6 13.a3 Le7 14.f4 b4 15.axb4 Lxb4 16.Dd4 Da5 17.Kb1 Tb8 18.g5 Sh5 19.gxh6 Txh6 20.Tg5 Dc7 21.Sb5 Txb5 22.Txb5 axb5 23.Dxb4 Shxf4 24.Sc3 Txh2 25.Lg1 1-0"
+
+# Partie 15 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 15
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Peter Svidler"
+turnier = "FIDE-WM-Turnier San Luis 2005, 4. Runde, 1. Oktober 2005 · ECO E81"
+loesung = "1.d4 Sf6 2.c4 g6 3.f3 Lg7 4.e4 0-0 5.Sc3 d6 6.Le3 a6 7.Sge2 c6 8.Dd2 b5 9.h4 h5 10.Lh6 e5 11.0-0-0 Sbd7 12.Kb1 De7 13.Lxg7 Kxg7 14.Sc1 Lb7 15.Sb3 Tac8 16.a3 Dd8 17.dxe5 dxe5 18.g4 bxc4 19.Lxc4 Sb6 20.Dg5 Dc7 21.Le2 c5 22.Sa5 Tb8 23.gxh5 Sxh5 24.Sxb7 f6 25.Sxc5 Dxc5 26.Dg1 Dc6 27.Tc1 Db7 28.Th2 Kh7 29.Lf1 Sf4 30.Thc2 Se6 31.Sd5 Sxd5 32.exd5 Dxd5 33.Lc4 Dd7 34.Lxe6 Dxe6 35.Da7+ Kh6 36.Tc7 Th8 37.De3+ Kh5 38.T1c6 Df5+ 39.Ka1 Tbc8 40.Txc8 Txc8 41.Txa6 Td8 42.De2 Df4 43.Ta7 Kh6 44.Tc7 Td2 45.De1 Td3 46.Ka2 Dxf3 47.Dc1+ Kh5 48.a4 Dd5+ 49.Tc4 e4 50.b3 Td2+ 51.Ka3 Dd6+ 52.Tc5+ f5 53.Dg1 Kxh4 54.a5 Tc2 55.b4 Dd3+ 0-1"
+
+# Partie 16 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 16
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Michael Adams"
+turnier = "FIDE-WM-Turnier San Luis 2005, 4. Runde, 1. Oktober 2005 · ECO A30"
+loesung = "1.Sf3 Sf6 2.c4 e6 3.Sc3 c5 4.g3 b6 5.Lg2 Lb7 6.0-0 Le7 7.Te1 Se4 8.d4 Sxc3 9.bxc3 Le4 10.Lf1 d6 11.h4 Sd7 12.d5 0-0 13.a4 h6 14.Lh3 exd5 15.cxd5 Lf6 16.Ta3 b5 17.axb5 Sb6 18.c4 Lxf3 19.Txf3 Sxc4 20.Da4 Se5 21.Ta3 Te8 22.h5 Te7 23.Lf4 Tb8 24.Lf5 De8 25.Lc2 Dd7 26.De4 Sg6 27.Dd3 c4 28.Dxc4 Sxf4 29.Dxf4 Te5 30.Df3 Dh3 31.Txa7 Txh5 32.e3 Dh2+ 33.Kf1 Dh3+ 34.Ke2 Te5 35.Tc7 Tc8 36.Lf5 Txf5 37.Txc8+ Kh7 38.Th1 1-0"
+
+# Partie 17 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 17
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Rustam Kasimdzhanov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 5. Runde, 3. Oktober 2005 · ECO B92"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e5 7.Sb3 Le7 8.0-0 0-0 9.Kh1 Ld7 10.Lg5 Lc6 11.Lxf6 Lxf6 12.Lc4 Le7 13.De2 Sd7 14.Tfd1 Kh8 15.Sd2 Sf6 16.a4 g6 17.Lb3 Dc7 18.a5 Tad8 19.Sf1 Sh5 20.Se3 Lg5 21.Sed5 Db8 22.Td3 Sg7 23.Dg4 Se6 24.Sb6 f5 25.exf5 gxf5 26.Dg3 Lf4 27.Dh4 Lg5 28.Dg3 Lf4 29.Dh4 Lg5 ½-½"
+
+# Partie 18 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 18
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Peter Leko"
+turnier = "FIDE-WM-Turnier San Luis 2005, 5. Runde, 3. Oktober 2005 · ECO B33"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 e5 6.Sdb5 d6 7.Lg5 a6 8.Sa3 b5 9.Sd5 Le7 10.Lxf6 Lxf6 11.c3 0-0 12.Sc2 Lg5 13.a4 bxa4 14.Txa4 a5 15.Lc4 Tb8 16.Ta2 g6 17.0-0 Kh8 18.b4 axb4 19.cxb4 Le6 20.b5 Lxd5 21.exd5 Sa5 22.Le2 Ta8 23.Sb4 Sb7 24.Ta6 Sc5 25.Tc6 Ta4 26.Db1 Da5 27.Sa6 Se4 28.b6 Dxd5 29.Db5 Dd4 30.Tc4 Txc4 31.Dxc4 Sc3 32.Ld3 Dxc4 33.Lxc4 d5 34.Lxd5 Sxd5 35.b7 e4 36.b8=D Txb8 37.Sxb8 e3 38.fxe3 Lxe3+ 39.Kh1 Kg7 40.Sc6 h5 41.Td1 Sf6 42.Tb1 Sg4 43.g3 Lg5 44.Kg2 Lf6 45.Te1 Sh6 46.Kf3 Sf5 47.Td1 Sh6 48.h3 Sf5 49.Td7 Kf8 50.Sa5 Sd4+ 51.Kg2 Sf5 52.Sc4 Kg7 53.g4 hxg4 54.hxg4 Se7 55.Sd6 Le5 56.Se4 Sg8 57.g5 Kf8 58.Tb7 f6 59.Sc5 Ke8 60.Sd3 Ld6 ½-½"
+
+# Partie 19 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 19
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Judit Polgár – Alexander Morozevich"
+turnier = "FIDE-WM-Turnier San Luis 2005, 5. Runde, 3. Oktober 2005 · ECO C41"
+loesung = "1.e4 d6 2.d4 Sf6 3.Sc3 e5 4.Sf3 Sbd7 5.Lc4 Le7 6.0-0 0-0 7.De2 exd4 8.Sxd4 Sb6 9.Lb3 Sfd7 10.Le3 Sc5 11.Tad1 Lf6 12.f4 De7 13.Df3 Ld7 14.Tfe1 Tae8 15.Lf2 g6 16.Dg3 Sxb3 17.axb3 Lg7 18.Sf3 f6 19.Ta1 Sc8 20.Sd5 Dd8 21.c4 c6 22.Sc3 c5 23.Sd5 Se7 24.b4 Sxd5 25.cxd5 cxb4 26.Txa7 Dc7 27.Taa1 f5 28.e5 Dc4 29.Tad1 La4 30.Td2 Lc2 31.h4 Le4 32.Td4 Db3 33.Sg5 Dxb2 34.Sxe4 fxe4 35.Tdxe4 dxe5 36.Dd3 Dc3 37.Db5 b3 38.T4e3 Dc2 39.Txb3 Td8 40.Lb6 Dd2 41.Tbb1 Txd5 ½-½"
+
+# Partie 20 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 20
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Veselin Topalov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 5. Runde, 3. Oktober 2005 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le3 Sg4 7.Lg5 h6 8.Lh4 g5 9.Lg3 Lg7 10.h3 Se5 11.Sf5 Lxf5 12.exf5 Sbc6 13.Sd5 e6 14.Se3 Da5+ 15.c3 Sf3+ 16.Dxf3 Lxc3+ 17.Kd1 Da4+ 18.Sc2 Lxb2 19.fxe6 fxe6 20.Db3 Dxb3 21.axb3 Lxa1 22.Sxa1 Ke7 23.Ld3 Tac8 24.Te1 Sd4 25.f3 Tc3 26.Kd2 Thc8 27.Tb1 T3c5 28.b4 Td5 29.Lf2 Kd7 30.Le3 Sf5 31.Lf2 Sh4 32.Lxh4 gxh4 33.Sc2 h5 34.Te1 Tg8 35.Kc3 a5 36.Lc4 Tc8 37.Se3 Tb5 38.Kd3 Txb4 39.Lxe6+ Kxe6 40.Sc2+ Kd5 41.Sxb4+ axb4 42.Te7 b5 43.Th7 Tc3+ 44.Kd2 Tc4 0-1"
+
+# Partie 21 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 21
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Alexander Morozevich"
+turnier = "FIDE-WM-Turnier San Luis 2005, 6. Runde, 4. Oktober 2005 · ECO B45"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Sc3 d6 6.Le3 Sf6 7.Le2 Le7 8.0-0 0-0 9.f4 Ld7 10.Kh1 Sxd4 11.Dxd4 Lc6 12.Tad1 Dc7 13.Lf3 Tfd8 14.Dc4 Tac8 15.Sb5 Dd7 16.Sxa7 Ld5 17.Dxc8 Txc8 18.Sxc8 Lxe4 19.Sxe7+ Dxe7 20.c4 h5 21.b3 h4 22.Td4 d5 23.cxd5 exd5 24.h3 Dc7 25.Kh2 Dc3 26.Lg1 Dc2 27.Lxe4 dxe4 28.Lf2 De2 29.Kg1 Dxa2 30.Lxh4 Dxb3 31.Kh2 Sd5 32.Txe4 Dd3 33.Tfe1 b5 34.Lf2 Dd2 35.T1e2 Dd1 36.Ta2 Db1 37.Ta8+ Kh7 38.Td4 Sc7 39.Tb8 Se6 40.Td7 Sxf4 41.Txf7 De4 42.Txf4 Dxf4+ 43.Lg3 Dg5 44.Te8 b4 45.Te2 b3 46.Le5 Dh5 47.Te3 Dd1 48.Tg3 Dd5 49.Lxg7 Dd6 50.Lb2 Kh6 51.h4 Kh5 52.Kh3 De6+ 53.Kh2 Kxh4 54.Th3+ Kg4 55.Tg3+ Kf5 56.Tf3+ Ke4 57.Kg1 Dd6 58.Lf6 Dd1+ 59.Kh2 Kd5 60.Lb2 Dc2 61.Lf6 Kc4 62.Kg1 Kb4 63.Tf4+ Ka3 64.Tf3 Dc5+ 65.Kh2 Dc1 66.Le7+ Ka2 67.Lf6 Dd1 68.Tf2+ Kb1 69.Tf3 Dd6+ 70.Kg1 Db6+ 71.Kh1 Kc2 72.Tc3+ Kd2 73.Tf3 Ke2 74.Kh2 b2 75.Lxb2 Dxb2 76.Th3 De5+ ½-½"
+
+# Partie 22 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 22
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Peter Svidler"
+turnier = "FIDE-WM-Turnier San Luis 2005, 6. Runde, 4. Oktober 2005 · ECO C89"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.c3 d5 9.exd5 Sxd5 10.Sxe5 Sxe5 11.Txe5 c6 12.d4 Ld6 13.Te1 Dh4 14.g3 Dh3 15.Te4 g5 16.Df1 Dxf1+ 17.Kxf1 Lf5 18.f3 h6 19.Sd2 Lxe4 20.fxe4 Sc7 21.Kg2 c5 22.e5 Le7 23.Se4 cxd4 24.cxd4 a5 25.Le3 a4 26.Ld1 Sd5 27.Lf2 Tac8 28.Tb1 f6 29.exf6 Lxf6 30.Sd6 Tc6 31.Sxb5 Tb6 32.Lxa4 Tfb8 33.Sa3 Txb2 34.Txb2 Txb2 35.Sc4 Txa2 36.Lb3 Txf2+ 37.Kxf2 Lxd4+ 38.Se3 Lxe3+ 39.Kf3 ½-½"
+
+# Partie 23 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 23
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Peter Leko"
+turnier = "FIDE-WM-Turnier San Luis 2005, 6. Runde, 4. Oktober 2005 · ECO B33"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 e5 6.Sdb5 d6 7.Lg5 a6 8.Sa3 b5 9.Sd5 Le7 10.Lxf6 Lxf6 11.c3 0-0 12.Sc2 Lg5 13.a4 bxa4 14.Txa4 a5 15.Lc4 Tb8 16.Ta2 g6 17.0-0 Kh8 18.b4 Ld7 19.De2 axb4 20.Scxb4 Sa5 21.Tfa1 Sxc4 22.Dxc4 Tc8 23.De2 Tc5 24.Ta7 Le6 25.h3 Lh6 26.Sa6 Ta5 27.Sac7 Txa1+ 28.Txa1 Lc8 29.c4 Dg5 30.Kh2 Td8 31.Sb5 Lf8 32.Df3 f5 33.Ta7 Le6 34.g3 fxe4 35.Sf6 Lg8 36.Sxe4 Df5 37.De2 d5 38.cxd5 Lxd5 39.Sbc3 Lg8 40.h4 Lg7 41.De3 Tf8 42.Kg2 De6 43.Tc7 ½-½"
+
+# Partie 24 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 24
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Judit Polgár – Veselin Topalov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 6. Runde, 4. Oktober 2005 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Sd6 6.Lxc6 dxc6 7.dxe5 Sf5 8.Dxd8+ Kxd8 9.Sc3 Se7 10.h3 Sg6 11.Se4 h6 12.b3 c5 13.Le3 b6 14.Tad1+ Ld7 15.Sc3 Kc8 16.Sd5 Le6 17.c4 Kb7 18.Lc1 a5 19.a4 Td8 20.g4 h5 21.Se3 Te8 22.Tfe1 Sf4 23.Sg5 Le7 24.Sxe6 fxe6 25.gxh5 Sxh3+ 26.Kf1 Txh5 27.Sg4 Lg5 28.Lxg5 Txg5 29.f3 Tf8 30.Kg2 Sf4+ 31.Kg3 Th5 32.Kf2 Sg6 33.Td7 Th3 34.Te3 Sh4 35.Tdd3 Kc6 36.Tc3 Th1 37.Ted3 Sf5 38.Se3 Sd4 39.Sf1 Th5 40.Te3 Tf4 41.Tcd3 g5 42.Te4 Kb7 43.Kg3 Txe4 44.fxe4 Th4 45.Sd2 Kc8 46.Te3 Kd7 47.Te1 Ke7 48.Sf3 Sxf3 49.Kxf3 Kf7 50.Td1 Tf4+ 51.Ke3 Kg7 52.Td7+ Tf7 53.Td1 Kg6 54.Td8 g4 55.Tg8+ Kh5 56.Th8+ Kg5 57.Tg8+ Kh4 58.Tg6 Tf3+ 59.Ke2 Kg3 60.Txe6 Kf4 61.Te8 Te3+ 62.Kf2 g3+ 63.Kg2 Kxe4 64.e6 Kd3 0-1"
+
+# Partie 25 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 25
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Michael Adams"
+turnier = "FIDE-WM-Turnier San Luis 2005, 7. Runde, 5. Oktober 2005 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Le7 8.c4 Sb4 9.Le2 0-0 10.a3 Sc6 11.cxd5 Dxd5 12.Sc3 Sxc3 13.bxc3 Sa5 14.Se5 Lf5 15.c4 Dd6 16.c5 Dd5 17.Lf3 Le4 18.Lxe4 Dxe4 19.Ld2 Sc6 20.Te1 Dh4 21.Sf3 Dh5 22.Tb1 Lf6 23.Txb7 Sxd4 24.Sxd4 Dxd1 25.Txd1 Lxd4 26.Le3 Lxe3 27.fxe3 c6 28.Td6 Tae8 29.Kf2 Te5 30.Txc6 Tfe8 31.Tcc7 Txe3 32.Txf7 Te2+ 33.Kg3 T8e3+ 34.Tf3 Txf3+ 35.Kxf3 Tc2 36.Tc7 h5 37.c6 Kh7 38.h3 Kh6 39.Ke4 Kg6 1-0"
+
+# Partie 26 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 26
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Viswanathan Anand"
+turnier = "FIDE-WM-Turnier San Luis 2005, 7. Runde, 5. Oktober 2005 · ECO B12"
+loesung = "1.e4 c6 2.d4 d5 3.e5 Lf5 4.Sf3 e6 5.Le2 Se7 6.Sbd2 h6 7.0-0 Sd7 8.c3 a6 9.Sb3 Tc8 10.Sh4 Lh7 11.f4 c5 12.Lh5 Sf5 13.Sxf5 Lxf5 14.Le3 g6 15.Le2 h5 16.dxc5 Sxc5 17.Sd4 Le4 18.a4 h4 19.a5 h3 20.g3 Lg2 21.Tf2 Se4 22.Txg2 hxg2 23.Kxg2 Lc5 24.Ld3 Dd7 25.Df3 Lxd4 26.Lxd4 f5 27.exf6 e5 28.Lxe4 Dh3+ 29.Kf2 Dxh2+ 30.Dg2 exd4 31.Lxg6+ Kf8 32.Te1 d3 33.Lxd3 Tc6 34.Te5 Td6 35.Kf3 Dxg2+ 36.Kxg2 Th6 37.g4 Thxf6 38.f5 Tf7 39.Kg3 b5 40.axb6 Txb6 41.g5 Td7 42.f6 d4 43.Lg6 Tb8 44.cxd4 Txd4 45.Te7 Tdb4 46.Tf7+ Kg8 47.Tg7+ Kh8 48.Lf7 Td4 49.Tg6 Td3+ 50.Kg4 1-0"
+
+# Partie 27 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 27
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Judit Polgár"
+turnier = "FIDE-WM-Turnier San Luis 2005, 7. Runde, 5. Oktober 2005 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le3 Sg4 7.Lg5 h6 8.Lh4 g5 9.Lg3 Lg7 10.h3 Se5 11.f3 Sbc6 12.Lf2 Sg6 13.Dd2 Da5 14.0-0-0 Ld7 15.Kb1 Tc8 16.g3 Sxd4 17.Lxd4 Lxd4 18.Dxd4 De5 19.Df2 Txc3 20.bxc3 Dxc3 21.Td3 Da5 22.De3 Le6 23.Ta3 Db4+ 24.Ka1 Kd7 25.Le2 Dc5 26.Tb1 Dxe3 27.Txe3 Tb8 28.Lxa6 Ta8 29.Lb5+ Kd8 30.a3 h5 31.Lf1 Ta7 32.Tb4 Lc8 33.Kb2 f6 34.h4 gxh4 35.gxh4 Ld7 36.Teb3 Lc8 37.Tb5 Sf4 38.Lc4 Kc7 39.Lf7 Ld7 40.Tc3+ Kd8 41.Txh5 Sxh5 42.Lxh5 e6 43.Lg6 Lc6 44.h5 Ke7 45.f4 Ta8 46.h6 Th8 47.h7 f5 48.exf5 Kf6 49.Td3 Le4 50.Txd6 Lxf5 51.Lxf5 Kxf5 52.Td7 b6 53.Tf7+ Kg6 54.Tb7 Kf5 55.c4 Kxf4 56.Txb6 e5 57.Th6 e4 58.Kc2 Ke3 59.Th2 1-0"
+
+# Partie 28 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 28
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Rustam Kasimdzhanov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 7. Runde, 5. Oktober 2005 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.h3 Lb7 9.d3 d6 10.a3 Sa5 11.La2 c5 12.Sbd2 Sc6 13.Sf1 Lc8 14.c3 Le6 15.Lxe6 fxe6 16.b4 Dd7 17.Db3 Tfb8 18.S1h2 a5 19.Ld2 h6 20.Sg4 Sxg4 21.hxg4 axb4 22.axb4 cxb4 23.cxb4 Lf6 24.Tec1 Kf7 25.g3 Db7 26.Kg2 Txa1 27.Txa1 Ta8 28.Th1 Sd4 29.Sxd4 exd4 30.Lf4 d5 31.e5 Le7 32.Dd1 Lg5 33.Lxg5 hxg5 34.Th5 De7 35.Dh1 Tf8 36.Th7 Ke8 37.Da1 Kf7 38.Dc1 Ke8 39.Da1 Kf7 40.Dxd4 Kg8 41.Th1 Df7 42.De3 d4 43.De2 Db7+ 44.De4 Dxe4+ 45.dxe4 Tc8 46.Tb1 Tc3 47.Tb2 Kf7 48.Kf1 Tc1+ 49.Ke2 Tc3 50.Ta2 Tb3 51.Ta7+ Kf8 52.Tb7 Txb4 53.Kd3 Tb2 54.f4 Tb3+ 55.Kxd4 Txg3 56.f5 Txg4 57.f6 Tg1 58.Txg7 b4 59.Kc5 b3 60.Tb7 Ta1 61.Txb3 Ta5+ 62.Kd4 Ta4+ 63.Ke3 Ta5 64.Tb8+ Kf7 65.Tb7+ Kf8 66.Kd4 Ta4+ 67.Kc5 Ta5+ 68.Kd4 Ta4+ 69.Ke3 Ta3+ 70.Kf2 Ta5 71.Kg3 Txe5 72.Kg4 Txe4+ 73.Kh5 1-0"
+
+# Partie 29 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 29
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Peter Svidler"
+turnier = "FIDE-WM-Turnier San Luis 2005, 8. Runde, 6. Oktober 2005 · ECO B80"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Sc3 d6 6.Le3 Sf6 7.Dd2 Le7 8.f3 0-0 9.0-0-0 a6 10.g4 Sxd4 11.Dxd4 Sd7 12.h4 b5 13.g5 Da5 14.Kb1 b4 15.Se2 Lb7 16.h5 Se5 17.f4 Sg4 18.Lh3 Sxe3 19.Dxe3 Dc5 20.Dd3 Db5 21.De3 Dc5 22.Df3 h6 23.gxh6 gxh6 24.f5 De5 25.Thg1+ Kh7 26.fxe6 Lxe4 27.Db3 a5 28.Lg2 Lxg2 29.Txg2 fxe6 30.Dd3+ Df5 31.Sd4 Dxd3 32.cxd3 Tg8 33.Txg8 Txg8 34.Sxe6 Tg2 35.Tf1 Kg8 36.a4 b3 37.Sd4 Lf6 38.Sxb3 Txb2+ 39.Kc1 Txb3 40.Txf6 Txd3 ½-½"
+
+# Partie 30 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 30
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Judit Polgár"
+turnier = "FIDE-WM-Turnier San Luis 2005, 8. Runde, 6. Oktober 2005 · ECO B48"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Sc3 Dc7 6.Le3 a6 7.Dd2 Sf6 8.0-0-0 Lb4 9.f3 Se7 10.Sde2 b5 11.Lf4 e5 12.Lg5 Lb7 13.Kb1 La5 14.Lxf6 gxf6 15.Dh6 Db6 16.g3 De6 17.Lh3 f5 18.Dh4 f6 19.exf5 Df7 20.Se4 Lxe4 21.fxe4 Sc6 22.Td6 0-0 23.Thd1 Ta7 24.Lf1 Tc7 25.Sc1 Lb4 26.T6d5 Tfc8 27.Sb3 Lf8 28.c3 Kh8 29.g4 Dg7 30.Dg3 Ta8 31.a3 Tac8 32.Sc1 Sa5 33.Sa2 Sb3 34.h4 Sc5 35.Ld3 Sa4 36.Lc2 Sb6 37.T5d3 d5 38.exd5 Ld6 39.Lb3 a5 40.Df2 Sc4 41.De2 Tg8 42.Tg1 Dh6 43.Tdd1 a4 44.Lxc4 Txc4 45.g5 fxg5 46.hxg5 Txg5 47.De3 Tf4 48.Db6 Tgxf5 49.Dxb5 Tf8 50.Sb4 e4 51.Tde1 Th4 52.Ka1 e3 53.Dxa4 Te4 54.Da6 Tfe8 55.Te2 Df8 56.Dd3 Df6 57.Sc2 Lc5 58.Tge1 De5 59.b4 Lb6 60.Kb2 h5 61.d6 Df5 62.Txe3 1-0"
+
+# Partie 31 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 31
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Alexander Morozevich"
+turnier = "FIDE-WM-Turnier San Luis 2005, 8. Runde, 6. Oktober 2005 · ECO B83"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Sc3 d6 6.Le2 Sf6 7.Le3 Le7 8.0-0 0-0 9.Kh1 Sxd4 10.Lxd4 e5 11.Le3 Le6 12.f4 exf4 13.Txf4 a6 14.a4 Da5 15.Dd2 Tfc8 16.Td1 Ld8 17.Tff1 Lb6 18.Ld4 Lxd4 19.Dxd4 Tc6 20.Sd5 Lxd5 21.exd5 Tcc8 22.Txf6 gxf6 23.Ld3 Te8 24.Dh4 Kf8 25.Tf1 Dxd5 26.Dh6+ Ke7 27.Dxf6+ Kd7 28.h3 h5 29.b4 Te3 30.Tf5 Te5 31.Txe5 dxe5 32.Df5+ De6 33.Dxh5 e4 34.Le2 Tf8 35.b5 f5 36.bxa6 bxa6 37.Dh7+ Df7 38.Dh6 Df6 39.Dh7+ Tf7 40.Dg8 Ke7 41.Lc4 Tf8 42.Dh7+ Kd6 43.Db7 Da1+ 44.Kh2 De5+ 45.Kh1 a5 46.Db6+ Ke7 47.Db7+ Kf6 48.Db6+ Kg7 49.Db7+ Kh6 50.Db6+ Tf6 51.Dd8 Td6 52.Df8+ Kg5 53.Le2 Kf4 0-1"
+
+# Partie 32 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 32
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Peter Leko"
+turnier = "FIDE-WM-Turnier San Luis 2005, 8. Runde, 6. Oktober 2005 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 c6 8.Lc3 d5 9.Se5 0-0 10.0-0 Lb7 11.Sd2 Sa6 12.e4 Tc8 13.Te1 Tc7 14.Sd3 dxe4 15.Sxe4 c5 16.Sxf6+ Lxf6 17.Lxb7 Txb7 18.Se5 Lxe5 19.dxe5 Td7 20.De2 Dc7 21.Tad1 Tfd8 22.Txd7 Dxd7 23.De4 Sb8 24.Kg2 ½-½"
+
+# Partie 33 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 33
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Veselin Topalov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 9. Runde, 8. Oktober 2005 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.c3 0-0 6.Lg5 h6 7.Lh4 g5 8.Lg3 d6 9.Sbd2 a6 10.Lxc6 bxc6 11.0-0 La7 12.d4 g4 13.Lh4 gxf3 14.Dxf3 Kg7 15.Dg3+ Kh7 16.Df3 Kg7 17.Dg3+ ½-½"
+
+# Partie 34 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 34
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Peter Leko"
+turnier = "FIDE-WM-Turnier San Luis 2005, 9. Runde, 8. Oktober 2005 · ECO B33"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 e5 6.Sdb5 d6 7.Lg5 a6 8.Sa3 b5 9.Sd5 Le7 10.Lxf6 Lxf6 11.c4 b4 12.Sc2 Tb8 13.b3 Lg5 14.g3 0-0 15.h4 Lh6 16.Lh3 Le6 17.Kf1 a5 18.Kg2 Tb7 19.Lf5 Kh8 20.Dd3 Sb8 21.Tad1 Sa6 22.Df3 g6 23.Lh3 f5 24.h5 fxe4 25.Dxe4 Sc5 26.De2 Lxd5+ 27.Txd5 Tbf7 28.Tf1 gxh5 29.Dxh5 Df6 30.Lg4 Se4 31.f3 Dg7 32.Tdd1 Sf6 33.Dh3 Sxg4 34.Dxg4 Df6 35.De4 Lf4 36.Kf2 Dh6 37.gxf4 Txf4 38.Th1 Dg7 39.Dd5 e4 40.Tdg1 Txf3+ 41.Ke2 Tf2+ 42.Kd1 De5 43.Th5 Tf1+ 44.Txf1 Txf1+ 45.Ke2 Df4 46.Dd4+ Kg8 47.Tg5+ Dxg5 48.Kxf1 Dc1+ 49.Se1 Df4+ 50.Kg1 Dg5+ 51.Sg2 Dc1+ 52.Kh2 Dh6+ 53.Kg3 Dg5+ 54.Kf2 1-0"
+
+# Partie 35 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 35
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Judit Polgár – Michael Adams"
+turnier = "FIDE-WM-Turnier San Luis 2005, 9. Runde, 8. Oktober 2005 · ECO C89"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.c3 d5 9.exd5 Sxd5 10.Sxe5 Sxe5 11.Txe5 c6 12.d4 Ld6 13.Te1 Dh4 14.g3 Dh3 15.Le3 Lg4 16.Dd3 Tae8 17.Sd2 Te6 18.a4 Dh5 19.axb5 axb5 20.Df1 Tfe8 21.Lxd5 Dxd5 22.h3 Lh5 23.Dg2 Dxg2+ 24.Kxg2 f5 25.Sf3 f4 26.Ld2 fxg3 27.Txe6 Txe6 28.Ta8+ Lf8 29.Se5 gxf2 30.Kxf2 Te8 31.Ta6 Ld6 32.Lf4 Lxe5 33.Lxe5 Te6 34.b4 Kf7 35.Ta7+ Te7 36.Txe7+ Kxe7 37.Lxg7 ½-½"
+
+# Partie 36 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 36
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Rustam Kasimdzhanov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 9. Runde, 8. Oktober 2005 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.f3 e5 7.Sb3 Le6 8.Le3 Le7 9.Dd2 0-0 10.0-0-0 Sbd7 11.g4 b5 12.g5 b4 13.Se2 Se8 14.Sg3 a5 15.Kb1 a4 16.Sc1 Db8 17.f4 exf4 18.Lxf4 b3 19.cxb3 axb3 20.a3 Db7 21.Sce2 Ld8 22.Sd4 La5 23.De2 Sc5 24.Lg2 Lc3 25.e5 d5 26.Db5 Dc7 27.Sge2 Ld7 28.e6 Lxb5 29.Lxc7 Lxd4 30.Sxd4 fxe6 31.Sxb5 Sxc7 32.Sxc7 Tf2 33.Sxa8 Sa4 34.Td3 ½-½"
+
+# Partie 37 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 37
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Viswanathan Anand"
+turnier = "FIDE-WM-Turnier San Luis 2005, 10. Runde, 9. Oktober 2005 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 b4 9.d3 d6 10.a5 Le6 11.Sbd2 Tb8 12.Sc4 h6 13.h3 Dc8 14.Le3 Td8 15.De2 Lf8 16.Sfd2 Se7 17.d4 Sg6 18.d5 Ld7 19.La4 Lb5 20.b3 Le7 21.Tec1 c6 22.Lxb5 Txb5 23.Sb6 Db7 24.dxc6 Dxc6 25.Dc4 ½-½"
+
+# Partie 38 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 38
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Judit Polgár"
+turnier = "FIDE-WM-Turnier San Luis 2005, 10. Runde, 9. Oktober 2005 · ECO B85"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.a4 Le7 8.0-0 Sc6 9.Le3 0-0 10.f4 Ld7 11.Sb3 b6 12.Lf3 Dc7 13.g4 Lc8 14.g5 Sd7 15.Lg2 Te8 16.Tf3 Lf8 17.Th3 g6 18.De1 Sb4 19.Df2 Tb8 20.Tf1 f5 21.exf5 gxf5 22.Ld4 Te7 23.Te1 e5 24.Sd5 Sxd5 25.Lxd5+ Kh8 26.Lc3 Lb7 27.Lxb7 Dxb7 28.Sd4 Tf7 29.Dh4 b5 30.Sxf5 d5 31.g6 Db6+ 32.Kh1 Dxg6 33.Txe5 Sxe5 34.Lxe5+ Lg7 35.Lxg7+ Txg7 36.Sxg7 Dxg7 37.axb5 axb5 38.c3 Dg6 39.f5 Dg7 40.Te3 Ta8 41.De1 Df7 42.Dd1 Dg7 43.b4 h6 44.De1 Ta7 45.f6 Dxf6 46.Te8+ Kh7 47.Db1+ 1-0"
+
+# Partie 39 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 39
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Peter Svidler"
+turnier = "FIDE-WM-Turnier San Luis 2005, 10. Runde, 9. Oktober 2005 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 b4 9.d3 d6 10.a5 Le6 11.Sbd2 Dc8 12.Sc4 h6 13.c3 Tb8 14.d4 Lg4 15.La4 Db7 16.d5 Sa7 17.Se3 Lc8 18.Dd3 Sg4 19.c4 Sxe3 20.Lxe3 c5 21.dxc6 Sxc6 22.Dd5 Ld7 23.c5 dxc5 24.Lxc5 Lxc5 25.Dxc5 Tfc8 26.De3 Le6 27.h3 b3 28.Lxc6 Txc6 29.Sxe5 Tc2 30.Tab1 Db4 31.Sf3 Td8 32.Db6 Dxb6 33.axb6 Tb8 34.Sd4 Td2 35.Ted1 Txd1+ 36.Txd1 ½-½"
+
+# Partie 40 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 40
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Alexander Morozevich"
+turnier = "FIDE-WM-Turnier San Luis 2005, 10. Runde, 9. Oktober 2005 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lf4 0-0 6.e3 c5 7.dxc5 Lxc5 8.a3 Sc6 9.cxd5 Sxd5 10.Sxd5 exd5 11.Ld3 Lb6 12.0-0 d4 13.e4 Lc7 14.Lxc7 Dxc7 15.h3 Db6 16.b4 Le6 17.Tc1 h6 18.Dd2 Tfd8 19.Df4 Se7 20.Tc5 Sg6 21.Dg3 a5 22.Tb5 Dc6 23.e5 b6 24.bxa5 bxa5 25.Tfb1 Sf8 26.Sd2 Ld5 27.f4 Dc3 28.T1b2 Dc1+ 29.Kh2 Tac8 30.f5 Tc3 31.Sb1 Tc5 32.Txc5 Dxc5 33.Tc2 Db6 34.Sd2 Te8 35.e6 Sh7 36.Tc7 Tf8 37.Sc4 Lxc4 38.Lxc4 Sf6 39.De5 d3 40.exf7+ Kh7 41.Lxd3 Db3 42.Dd6 Db8 43.Lc4 Se4 44.De5 Sd2 45.La2 Db6 46.Tc2 Df2 47.Txd2 Dxd2 48.Ld5 Dg5 49.Dd6 Dd8 50.Dxd8 Txd8 51.Lc6 g6 52.Le8 Kg7 53.fxg6 h5 54.a4 h4 55.Kg1 Td2 56.g3 hxg3 57.h4 Th2 58.h5 Kf8 59.Kf1 Kg7 60.Kg1 Kf8 61.Kf1 ½-½"
+
+# Partie 41 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 41
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Veselin Topalov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 11. Runde, 10. Oktober 2005 · ECO B85"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.0-0 Le7 8.a4 Sc6 9.Le3 0-0 10.f4 Dc7 11.Kh1 Te8 12.Lf3 Lf8 13.Sb3 b6 14.e5 dxe5 15.fxe5 Sd7 16.Lxc6 Dxc6 17.Sd4 Db7 18.Dh5 g6 19.Dh4 Sxe5 20.Se4 Le7 21.Sg5 Lxg5 22.Lxg5 f5 23.Tae1 Dd5 24.Se2 Sf7 25.Sf4 Dc6 26.Sh5 Sxg5 27.Sf6+ Kf7 28.Sxe8 Lb7 29.Sd6+ Dxd6 30.Dxg5 Tc8 31.Tf2 Tc4 32.Dh6 Kg8 33.Td2 Ld5 34.b3 Tc3 35.Dh4 Dc5 36.Txe6 Lxe6 37.Df6 Ld5 38.Dd8+ Kg7 39.Txd5 Df2 40.Td7+ Kh6 41.Df8+ Kg5 42.De7+ Kf4 43.Dd6+ Kg5 44.De7+ Kf4 45.Dd6+ ½-½"
+
+# Partie 42 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 42
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Rustam Kasimdzhanov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 11. Runde, 10. Oktober 2005 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.f3 e5 7.Sb3 Le6 8.Le3 Sbd7 9.Dd2 b5 10.0-0-0 Sb6 11.Df2 Sc4 12.Lxc4 bxc4 13.Sa5 Tc8 14.Lb6 Dd7 15.g3 g6 16.Td2 Lh6 17.f4 Sg4 18.Df3 Tb8 19.h3 Sf6 20.Lc5 exf4 21.gxf4 Tc8 22.Lxd6 Dd8 23.Lb4 Db6 24.a3 Sh5 25.Kb1 Lxf4 26.Sd5 Lxd5 27.Txd5 Lb8 28.Thd1 c3 29.Td7 1-0"
+
+# Partie 43 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 43
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Judit Polgár – Peter Leko"
+turnier = "FIDE-WM-Turnier San Luis 2005, 11. Runde, 10. Oktober 2005 · ECO B13"
+loesung = "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Sf6 5.Sc3 Sc6 6.Sf3 Lg4 7.cxd5 Sxd5 8.Db3 Lxf3 9.gxf3 e6 10.Dxb7 Sxd4 11.Lb5+ Sxb5 12.Dc6+ Ke7 13.Dxb5 Dd7 14.Sxd5+ Dxd5 15.Lg5+ f6 16.Dxd5 exd5 17.Le3 Ke6 18.0-0-0 Lb4 19.Td3 Thd8 20.a3 Tac8+ 21.Kb1 Lc5 22.Te1 Kf7 23.Ted1 Ke6 24.Te1 Kf7 25.Ted1 ½-½"
+
+# Partie 44 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 44
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Alexander Morozevich"
+turnier = "FIDE-WM-Turnier San Luis 2005, 11. Runde, 10. Oktober 2005 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Ld6 7.0-0 0-0 8.c4 c6 9.Te1 Lf5 10.Db3 Sa6 11.Sc3 dxc4 12.Lxc4 Sxc3 13.bxc3 b5 14.Lf1 Sc7 15.Lg5 Dc8 16.Lh4 a5 17.Lg3 a4 18.Db2 Lxg3 19.hxg3 Sd5 20.c4 bxc4 21.Lxc4 Tb8 22.Dd2 Db7 23.Se5 Db6 24.Tac1 Le6 25.a3 Tfc8 26.La2 h6 27.Tc2 Lf5 28.Tc5 Db2 29.Dxb2 Txb2 30.Lc4 Kf8 31.Tc1 Sb6 32.Sxf7 Tb1 33.Txb1 Lxb1 34.Se5 Ke7 35.La6 Tc7 36.Le2 Kd6 37.Lf3 La2 38.Le4 Ld5 39.f3 Te7 40.Tc3 Tc7 41.Tc5 Lb3 42.Kf2 Sd5 43.Ke2 Se7 44.Ta5 Tb7 45.Ke3 Ld5 46.Sd3 Lc4 47.Sb4 Lb5 48.g4 Sc8 49.Kd2 Ta7 50.Txa7 Sxa7 51.Sc2 c5 52.Kc3 Lf1 53.dxc5+ Kxc5 54.Se3 La6 55.Lc2 Sb5+ 56.Kb2 Sd6 57.Lxa4 Kd4 58.Sf5+ Sxf5 59.gxf5 h5 60.g3 Le2 61.Lc6 Ke3 62.Kc3 Kf2 63.Kd2 La6 64.g4 h4 65.g5 h3 66.f6 gxf6 67.gxf6 Lb5 68.Le4 Le8 69.f4 Lg6 70.Lxg6 1-0"
+
+# Partie 45 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 45
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Michael Adams"
+turnier = "FIDE-WM-Turnier San Luis 2005, 12. Runde, 11. Oktober 2005 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 Lb7 9.d3 d6 10.Sbd2 Dd7 11.c3 Tfe8 12.Sf1 h6 13.Se3 Sa5 14.Ld5 Lxd5 15.exd5 Sb7 16.d4 e4 17.Sd2 c6 18.dxc6 Dxc6 19.axb5 axb5 20.d5 Dc7 21.Txa8 Txa8 22.De2 Sc5 23.Dxb5 Sd3 24.Td1 Ta5 25.Dc4 Db7 26.Sxe4 Sxc1 27.Txc1 Dxb2 28.Tf1 Sxe4 29.Dxe4 Ta7 30.c4 g6 31.g3 Kg7 32.Tb1 Ta1 33.Txa1 Dxa1+ 34.Kg2 Lf6 35.Dd3 Db2 36.Sc2 h5 37.h4 Kf8 38.De4 Db1 39.De2 Db2 40.Dd3 Db1 41.Df3 Le5 42.Se3 Ld4 43.g4 hxg4 44.Sxg4 Dc1 45.Dd3 La7 46.Se3 Lxe3 47.fxe3 De1 48.Dd4 ½-½"
+
+# Partie 46 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 46
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Viswanathan Anand"
+turnier = "FIDE-WM-Turnier San Luis 2005, 12. Runde, 11. Oktober 2005 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Le7 8.c4 Sb4 9.Le2 0-0 10.a3 Sc6 11.cxd5 Dxd5 12.Sc3 Sxc3 13.bxc3 Lf5 14.Te1 Tfe8 15.Lf4 Tac8 16.h3 Le4 17.Sd2 Lxg2 18.Lg4 Lh1 19.f3 Lh4 20.Tf1 f5 21.Lh5 g6 22.Kxh1 gxh5 23.Tg1+ Kh8 24.Df1 Lf6 25.Tb1 Se7 26.Lg5 Lxg5 27.Txg5 Tg8 28.Txg8+ Txg8 29.De2 Sg6 30.Tb5 Dc6 31.Txf5 Dxc3 32.Td5 Dxa3 33.Kh2 Df8 34.De6 Df4+ 35.Kh1 Tf8 36.De2 h4 37.Td7 Tf7 38.Td8+ Kg7 39.Se4 Dxf3+ 40.Dxf3 Txf3 41.Sc5 b6 42.Se6+ Kf6 43.Sxc7 Txh3+ 44.Kg1 Td3 45.Sb5 Kg5 46.Sxa7 h3 47.Sc6 Kg4 48.Ta8 Kg3 49.Ta1 h2+ 50.Kh1 Sf4 51.Se5 Te3 52.Td1 Kh3 53.Sf7 Tg3 0-1"
+
+# Partie 47 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 47
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Judit Polgár"
+turnier = "FIDE-WM-Turnier San Luis 2005, 12. Runde, 11. Oktober 2005 · ECO B90"
+loesung = "1.Sc3 c5 2.Sf3 Sf6 3.e4 d6 4.d4 cxd4 5.Sxd4 a6 6.Le3 Sg4 7.Lg5 h6 8.Lh4 g5 9.Lg3 Lg7 10.Le2 h5 11.h4 gxh4 12.Txh4 Sc6 13.Sb3 Le6 14.Dd2 Tc8 15.0-0-0 Db6 16.f3 De3 17.Lf4 Dxd2+ 18.Txd2 Sge5 19.Le3 Lf6 20.Th1 Sc4 21.Lxc4 Lxc4 22.Sa4 b5 23.Sb6 Tb8 24.Kb1 h4 25.f4 Tb7 26.Sc1 Tg8 27.Th3 Tg4 28.b3 Le6 29.Se2 Txg2 30.f5 Ld7 31.Sd5 Se5 32.Sxf6+ exf6 33.Sc3 Tg3 34.Txg3 hxg3 35.Sd5 Lc6 36.Sxf6+ Ke7 37.Sh5 f6 38.Sxg3 Tb8 39.Th2 Tg8 40.Th7+ Sf7 41.Lf4 Tg4 42.Sh5 Lxe4 43.Lxd6+ Kxd6 44.Txf7 Tg2 45.Txf6+ Ke5 46.Te6+ Kxf5 47.Txa6 Lxc2+ 48.Kc1 Le4 49.Ta5 Ld3 50.a4 Tc2+ 51.Kd1 Ta2 52.Kc1 Tc2+ 53.Kd1 Ta2 54.Kc1 Tc2+ ½-½"
+
+# Partie 48 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 48
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Peter Svidler"
+turnier = "FIDE-WM-Turnier San Luis 2005, 12. Runde, 11. Oktober 2005 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.h3 Lb7 9.d3 d6 10.a3 Dd7 11.Sc3 Sd8 12.d4 exd4 13.Sxd4 Te8 14.Sf5 Se6 15.Sxe7+ Txe7 16.f3 Td8 17.Lxe6 fxe6 18.e5 dxe5 19.Dxd7 Tdxd7 20.Txe5 Td6 21.Lf4 ½-½"
+
+# Partie 49 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 49
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Peter Leko"
+turnier = "FIDE-WM-Turnier San Luis 2005, 13. Runde, 13. Oktober 2005 · ECO B30"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.Sc3 e5 4.Lc4 d6 5.d3 Le7 6.Sd2 Sf6 7.Sf1 Lg4 8.f3 Le6 9.Se3 0-0 10.0-0 Sh5 11.Sed5 Lg5 12.Lxg5 Dxg5 13.Dc1 Dd8 14.a4 h6 15.Tf2 Se7 16.Dd2 Sxd5 17.Sxd5 Sf6 18.Sxf6+ Dxf6 19.b3 b6 20.Taf1 Tad8 21.Dc3 Dg6 22.a5 Tb8 23.f4 exf4 24.Txf4 Dg5 25.axb6 ½-½"
+
+# Partie 50 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 50
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Alexander Morozevich"
+turnier = "FIDE-WM-Turnier San Luis 2005, 13. Runde, 13. Oktober 2005 · ECO C11"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.e5 Sfd7 5.f4 c5 6.Sf3 Sc6 7.Le3 cxd4 8.Sxd4 Lc5 9.Dd2 0-0 10.0-0-0 a6 11.Sb3 Lb4 12.Ld3 b5 13.Thf1 Sb6 14.a3 Le7 15.Sd4 Dc7 16.Sxc6 Dxc6 17.Ld4 Sc4 18.De2 Tb8 19.Lxh7+ Kxh7 20.Dh5+ Kg8 21.Td3 f5 22.Th3 Lc5 23.Tff3 Lxd4 24.Tfg3 Tb7 25.Dh7+ Kf7 26.Dxg7+ Ke8 27.Dxf8+ ½-½"
+
+# Partie 51 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 51
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Veselin Topalov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 13. Runde, 13. Oktober 2005 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Sd6 6.Lxc6 dxc6 7.dxe5 Sf5 8.Dxd8+ Kxd8 9.Sc3 Se7 10.h3 Sg6 11.Le3 Le7 12.Tad1+ Ke8 13.a3 h5 14.Tfe1 h4 15.Sd4 a6 16.f4 Th5 17.Se4 Ld7 18.c4 a5 19.c5 a4 20.Tc1 f5 21.exf6 Lxf6 22.f5 Se7 23.Sxf6+ gxf6 24.Lf4 Kf7 25.Lxc7 Sxf5 26.Tc4 Sxd4 27.Txd4 Le6 28.Ld6 Ta5 29.Tde4 Ld5 30.Te7+ Kg6 31.Txb7 Tb5 32.Tb6 Tg5 33.Te2 Tb3 34.Kh2 Te3 35.Td2 Teg3 36.Lxg3 hxg3+ 37.Kh1 Tf5 38.Td1 Tf2 39.Tb8 f5 40.Td8 Lxg2+ 41.Kg1 Ld5 42.T8xd5 cxd5 43.Tc1 Txb2 44.c6 Tb8 45.Kg2 f4 46.Kf3 Kg5 47.h4+ ½-½"
+
+# Partie 52 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 52
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Judit Polgár – Peter Svidler"
+turnier = "FIDE-WM-Turnier San Luis 2005, 13. Runde, 13. Oktober 2005 · ECO C89"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.c3 d5 9.exd5 Sxd5 10.Sxe5 Sxe5 11.Txe5 c6 12.d3 Ld6 13.Te1 Lf5 14.Df3 Dh4 15.g3 Dh3 16.Sd2 Tae8 17.Se4 Lg4 18.Dg2 Dxg2+ 19.Kxg2 f5 20.Lf4 Lxf4 21.gxf4 fxe4 22.dxe4 Lf3+ 23.Kxf3 Txf4+ 24.Kg3 Tfxe4 25.Txe4 Txe4 26.f3 Te5 27.c4 bxc4 28.Lxc4 a5 29.Tc1 Kf8 30.Lxd5 Tg5+ 31.Kf4 Txd5 32.Txc6 Td2 33.Ta6 Txh2 34.Txa5 Txb2 35.a4 Kf7 36.Kf5 g6+ 37.Ke5 Te2+ 38.Kf4 h5 39.Ta7+ ½-½"
+
+# Partie 53 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 53
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Rustam Kasimdzhanov"
+turnier = "FIDE-WM-Turnier San Luis 2005, 14. Runde, 14. Oktober 2005 · ECO B42"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 a6 5.Ld3 Lc5 6.Sb3 La7 7.De2 Sc6 8.Le3 d6 9.f4 Dc7 10.0-0 Sf6 11.Lxa7 Txa7 12.Sc3 b5 13.a4 b4 14.Sd1 a5 15.Se3 0-0 16.Kh1 Lb7 17.Sg4 Sxg4 18.Dxg4 Taa8 19.Tae1 De7 20.Te3 g6 21.Dg3 Tfe8 22.Lb5 Tac8 23.c3 Ted8 24.f5 bxc3 25.bxc3 Ta8 26.f6 Df8 27.Df4 h6 28.Th3 g5 29.De3 Se5 30.Th5 Sg6 31.Dh3 Lxe4 32.Sd2 Lc2 33.Txh6 Tac8 34.Th5 Tc5 35.Tc1 g4 36.Dxg4 Lf5 37.Dg3 d5 38.Sb3 Tcc8 39.Sd4 Le4 40.Sc6 Txc6 41.Lxc6 Dd6 42.Dg5 Df4 43.Dxf4 Sxf4 44.Tg5+ Kh7 45.Lb5 Kh6 46.h4 Sxg2 47.Txg2 Tg8 48.Tcc2 1-0"
+
+# Partie 54 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 54
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Michael Adams"
+turnier = "FIDE-WM-Turnier San Luis 2005, 14. Runde, 14. Oktober 2005 · ECO C77"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.d3 d6 6.c3 g6 7.0-0 Lg7 8.Te1 0-0 9.Lg5 b5 10.Lc2 Lb7 11.Sbd2 Sb8 12.a4 Sbd7 13.b4 c5 14.Sb3 Dc7 15.Sa5 Lc8 16.axb5 axb5 17.Lb3 Sb6 18.h3 c4 19.dxc4 bxc4 20.Lc2 Le6 21.Sd2 Sfd7 22.Sb1 Lf6 23.Le3 d5 24.Sa3 Tac8 25.Df3 Lg7 26.Tad1 f5 27.Sb5 Db8 28.exf5 Lxf5 29.Lxf5 Txf5 30.De2 d4 31.cxd4 Sd5 32.Sxc4 Dxb5 33.Sd6 Dxe2 34.Txe2 Sc3 35.Sxc8 Tf8 36.dxe5 Sxd1 37.Se7+ Kf7 38.Sc6 Sxe5 39.Sxe5+ Lxe5 40.Lc5 Te8 41.Kf1 Sb2 42.f4 Lc3 43.Txe8 Kxe8 44.Ke2 Kd7 45.Ke3 Sa4 46.Ke4 Sxc5+ 47.bxc5 Kc6 48.h4 Kxc5 49.f5 Kd6 50.fxg6 hxg6 51.h5 gxh5 52.g4 hxg4 53.Kf4 g3 54.Kxg3 ½-½"
+
+# Partie 55 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 55
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Viswanathan Anand"
+turnier = "FIDE-WM-Turnier San Luis 2005, 14. Runde, 14. Oktober 2005 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.Sc3 Sxc3 6.dxc3 Le7 7.Le3 Sc6 8.Dd2 0-0 9.0-0-0 Se5 10.Kb1 Te8 11.Sd4 a6 12.f4 Sg4 13.Ld3 d5 14.The1 Lh4 15.g3 Sxe3 16.Txe3 Txe3 17.Dxe3 Lf6 18.Sf3 De7 19.Dxe7 ½-½"
+
+# Partie 56 – Paarung, Farben, Ergebnis, ECO, Züge: PGN Mentor; Ergebnis gegen Kreuztabelle und Rundenbilanz der en-Wikipedia geprüft
+[[aufgabe]]
+nr = 56
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Veselin Topalov – Judit Polgár"
+turnier = "FIDE-WM-Turnier San Luis 2005, 14. Runde, 14. Oktober 2005 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 c6 8.Lc3 d5 9.Sbd2 Sbd7 10.0-0 0-0 11.Te1 Lb7 12.e4 dxe4 13.Se5 c5 14.Sxe4 Sxe4 15.Lxe4 Lxe4 16.Txe4 Sxe5 17.dxe5 Dxd1+ 18.Txd1 Tfd8 ½-½"
