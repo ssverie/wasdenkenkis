@@ -1,0 +1,105 @@
+# Weltmeisterschaftskampf 2013 in Chennai: Viswanathan Anand – Magnus Carlsen, Partien vom 9. bis 22.11.2013.
+# Angesetzt waren 12 Partien; nach Partie 10 stand es 6½ : 3½ für Carlsen (3 Siege, keine Niederlage) – Carlsen wird 16. Weltmeister.
+# Angezeigt auf /schach/partien/wm/2013-anand-carlsen/ per {{< schachaufgaben daten="wm-2013" kapitel="1" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-14: „Ja, 2013“).
+# Züge, Ergebnisse, ECO: englische Wikipedia „World Chess Championship 2013“ (action=raw, abgerufen 14.12.2026). Lichess hat für 2013
+# keine Übertragung; Datum, Farben, Ergebnisse, ECO und Züge darum verglichen mit TWIC 991–994 (theweekinchess.com, Event „WCh 2013“,
+# abgerufen 14.12.2026): alle 10 Partien gleich.
+# ECO Partie 8: Wikipedia C65, TWIC C67 – genommen C67 (Berliner Verteidigung mit 4.0-0 Sxe4 ist C67; Wikipedia führt dieselbe
+# Variante 2014 in Partie 7, 9 und 11 ebenfalls als C67).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-2013.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-2013.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Anand – Carlsen, Chennai 2013"
+slug = "2013-anand-carlsen"
+
+# Partie 1 – Züge aus en-Wikipedia, verglichen mit TWIC (WCh 2013, Runde 1): gleich
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Magnus Carlsen – Viswanathan Anand"
+turnier = "WM-Kampf Chennai 2013, Partie 1, 9.11.2013 · ECO A07"
+loesung = "1.Sf3 d5 2.g3 g6 3.Lg2 Lg7 4.d4 c6 5.0-0 Sf6 6.b3 0-0 7.Lb2 Lf5 8.c4 Sbd7 9.Sc3 dxc4 10.bxc4 Sb6 11.c5 Sc4 12.Lc1 Sd5 13.Db3 Sa5 14.Da3 Sc4 15.Db3 Sa5 16.Da3 Sc4 ½-½"
+
+# Partie 2 – Züge aus en-Wikipedia, verglichen mit TWIC (WCh 2013, Runde 2): gleich
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Magnus Carlsen"
+turnier = "WM-Kampf Chennai 2013, Partie 2, 10.11.2013 · ECO B18"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Lf5 5.Sg3 Lg6 6.h4 h6 7.Sf3 e6 8.Se5 Lh7 9.Ld3 Lxd3 10.Dxd3 Sd7 11.f4 Lb4+ 12.c3 Le7 13.Ld2 Sgf6 14.0-0-0 0-0 15.Se4 Sxe4 16.Dxe4 Sxe5 17.fxe5 Dd5 18.Dxd5 cxd5 19.h5 b5 20.Th3 a5 21.Tf1 Tac8 22.Tg3 Kh7 23.Tgf3 Kg8 24.Tg3 Kh7 25.Tgf3 Kg8 ½-½"
+
+# Partie 3 – Züge aus en-Wikipedia, verglichen mit TWIC (WCh 2013, Runde 3): gleich
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Magnus Carlsen – Viswanathan Anand"
+turnier = "WM-Kampf Chennai 2013, Partie 3, 12.11.2013 · ECO A07"
+loesung = "1.Sf3 d5 2.g3 g6 3.c4 dxc4 4.Da4+ Sc6 5.Lg2 Lg7 6.Sc3 e5 7.Dxc4 Sge7 8.0-0 0-0 9.d3 h6 10.Ld2 Sd4 11.Sxd4 exd4 12.Se4 c6 13.Lb4 Le6 14.Dc1 Ld5 15.a4 b6 16.Lxe7 Dxe7 17.a5 Tab8 18.Te1 Tfc8 19.axb6 axb6 20.Df4 Td8 21.h4 Kh7 22.Sd2 Le5 23.Dg4 h5 24.Dh3 Le6 25.Dh1 c5 26.Se4 Kg7 27.Sg5 b5 28.e3 dxe3 29.Txe3 Ld4 30.Te2 c4 31.Sxe6+ fxe6 32.Le4 cxd3 33.Td2 Db4 34.Tad1 Lxb2 35.Df3 Lf6 36.Txd3 Txd3 37.Txd3 Td8 38.Txd8 Lxd8 39.Ld3 Dd4 40.Lxb5 Df6 41.Db7+ Le7 42.Kg2 g5 43.hxg5 Dxg5 44.Lc4 h4 45.Dc7 hxg3 46.Dxg3 e5 47.Kf3 Dxg3+ 48.fxg3 Lc5 49.Ke4 Ld4 50.Kf5 Lf2 51.Kxe5 Lxg3+ ½-½"
+
+# Partie 4 – Züge aus en-Wikipedia, verglichen mit TWIC (WCh 2013, Runde 4): gleich
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Magnus Carlsen"
+turnier = "WM-Kampf Chennai 2013, Partie 4, 13.11.2013 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Sd6 6.Lxc6 dxc6 7.dxe5 Sf5 8.Dxd8+ Kxd8 9.h3 Ld7 10.Td1 Le7 11.Sc3 Kc8 12.Lg5 h6 13.Lxe7 Sxe7 14.Td2 c5 15.Tad1 Le6 16.Se1 Sg6 17.Sd3 b6 18.Se2 Lxa2 19.b3 c4 20.Sdc1 cxb3 21.cxb3 Lb1 22.f4 Kb7 23.Sc3 Lf5 24.g4 Lc8 25.Sd3 h5 26.f5 Se7 27.Sb5 hxg4 28.hxg4 Th4 29.Sf2 Sc6 30.Tc2 a5 31.Tc4 g6 32.Tdc1 Ld7 33.e6 fxe6 34.fxe6 Le8 35.Se4 Txg4+ 36.Kf2 Tf4+ 37.Ke3 Tf8 38.Sd4 Sxd4 39.Txc7+ Ka6 40.Kxd4 Td8+ 41.Kc3 Tf3+ 42.Kb2 Te3 43.Tc8 Tdd3 44.Ta8+ Kb7 45.Txe8 Txe4 46.e7 Tg3 47.Tc3 Te2+ 48.Tc2 Tee3 49.Ka2 g5 50.Td2 Te5 51.Td7+ Kc6 52.Ted8 Tge3 53.Td6+ Kb7 54.T8d7+ Ka6 55.Td5 Te2+ 56.Ka3 Te6 57.Td8 g4 58.Tg5 Txe7 59.Ta8+ Kb7 60.Tag8 a4 61.Txg4 axb3 62.T8g7 Ka6 63.Txe7 Txe7 64.Kxb3 ½-½"
+
+# Partie 5 – Züge aus en-Wikipedia, verglichen mit TWIC (WCh 2013, Runde 5): gleich
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Magnus Carlsen – Viswanathan Anand"
+turnier = "WM-Kampf Chennai 2013, Partie 5, 15.11.2013 · ECO D31"
+loesung = "1.c4 e6 2.d4 d5 3.Sc3 c6 4.e4 dxe4 5.Sxe4 Lb4+ 6.Sc3 c5 7.a3 La5 8.Sf3 Sf6 9.Le3 Sc6 10.Dd3 cxd4 11.Sxd4 Sg4 12.0-0-0 Sxe3 13.fxe3 Lc7 14.Sxc6 bxc6 15.Dxd8+ Lxd8 16.Le2 Ke7 17.Lf3 Ld7 18.Se4 Lb6 19.c5 f5 20.cxb6 fxe4 21.b7 Tab8 22.Lxe4 Txb7 23.Thf1 Tb5 24.Tf4 g5 25.Tf3 h5 26.Tdf1 Le8 27.Lc2 Tc5 28.Tf6 h4 29.e4 a5 30.Kd2 Tb5 31.b3 Lh5 32.Kc3 Tc5+ 33.Kb2 Td8 34.T1f2 Td4 35.Th6 Ld1 36.Lb1 Tb5 37.Kc3 c5 38.Tb2 e5 39.Tg6 a4 40.Txg5 Txb3+ 41.Txb3 Lxb3 42.Txe5+ Kd6 43.Th5 Td1 44.e5+ Kd5 45.Lh7 Tc1+ 46.Kb2 Tg1 47.Lg8+ Kc6 48.Th6+ Kd7 49.Lxb3 axb3 50.Kxb3 Txg2 51.Txh4 Ke6 52.a4 Kxe5 53.a5 Kd6 54.Th7 Kd5 55.a6 c4+ 56.Kc3 Ta2 57.a7 Kc5 58.h4 1-0"
+
+# Partie 6 – Züge aus en-Wikipedia, verglichen mit TWIC (WCh 2013, Runde 6): gleich
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Magnus Carlsen"
+turnier = "WM-Kampf Chennai 2013, Partie 6, 16.11.2013 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.c3 0-0 6.0-0 Te8 7.Te1 a6 8.La4 b5 9.Lb3 d6 10.Lg5 Le6 11.Sbd2 h6 12.Lh4 Lxb3 13.axb3 Sb8 14.h3 Sbd7 15.Sh2 De7 16.Sdf1 Lb6 17.Se3 De6 18.b4 a5 19.bxa5 Lxa5 20.Shg4 Lb6 21.Lxf6 Sxf6 22.Sxf6+ Dxf6 23.Dg4 Lxe3 24.fxe3 De7 25.Tf1 c5 26.Kh2 c4 27.d4 Txa1 28.Txa1 Db7 29.Td1 Dc6 30.Df5 exd4 31.Txd4 Te5 32.Df3 Dc7 33.Kh1 De7 34.Dg4 Kh7 35.Df4 g6 36.Kh2 Kg7 37.Df3 Te6 38.Dg3 Txe4 39.Dxd6 Txe3 40.Dxe7 Txe7 41.Td5 Tb7 42.Td6 f6 43.h4 Kf7 44.h5 gxh5 45.Td5 Kg6 46.Kg3 Tb6 47.Tc5 f5 48.Kh4 Te6 49.Txb5 Te4+ 50.Kh3 Kg5 51.Tb8 h4 52.Tg8+ Kh5 53.Tf8 Tf4 54.Tc8 Tg4 55.Tf8 Tg3+ 56.Kh2 Kg5 57.Tg8+ Kf4 58.Tc8 Ke3 59.Txc4 f4 60.Ta4 h3 61.gxh3 Tg6 62.c4 f3 63.Ta3+ Ke2 64.b4 f2 65.Ta2+ Kf3 66.Ta3+ Kf4 67.Ta8 Tg1 0-1"
+
+# Partie 7 – Züge aus en-Wikipedia, verglichen mit TWIC (WCh 2013, Runde 7): gleich
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Magnus Carlsen"
+turnier = "WM-Kampf Chennai 2013, Partie 7, 18.11.2013 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 Lc5 5.Lxc6 dxc6 6.Sbd2 Lg4 7.h3 Lh5 8.Sf1 Sd7 9.Sg3 Lxf3 10.Dxf3 g6 11.Le3 De7 12.0-0-0 0-0-0 13.Se2 The8 14.Kb1 b6 15.h4 Kb7 16.h5 Lxe3 17.Dxe3 Sc5 18.hxg6 hxg6 19.g3 a5 20.Th7 Th8 21.Tdh1 Txh7 22.Txh7 Df6 23.f4 Th8 24.Txh8 Dxh8 25.fxe5 Dxe5 26.Df3 f5 27.exf5 gxf5 28.c3 Se6 29.Kc2 Sg5 30.Df2 Se6 31.Df3 Sg5 32.Df2 Se6 ½-½"
+
+# Partie 8 – Züge aus en-Wikipedia, verglichen mit TWIC (WCh 2013, Runde 8): gleich
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Magnus Carlsen – Viswanathan Anand"
+turnier = "WM-Kampf Chennai 2013, Partie 8, 19.11.2013 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.Te1 Sd6 6.Sxe5 Le7 7.Lf1 Sxe5 8.Txe5 0-0 9.d4 Lf6 10.Te1 Te8 11.c3 Txe1 12.Dxe1 Se8 13.Lf4 d5 14.Ld3 g6 15.Sd2 Sg7 16.De2 c6 17.Te1 Lf5 18.Lxf5 Sxf5 19.Sf3 Sg7 20.Le5 Se6 21.Lxf6 Dxf6 22.Se5 Te8 23.Sg4 Dd8 24.De5 Sg7 25.Dxe8+ Sxe8 26.Txe8+ Dxe8 27.Sf6+ Kf8 28.Sxe8 Kxe8 29.f4 f5 30.Kf2 b5 31.b4 Kf7 32.h3 h6 33.h4 h5 ½-½"
+
+# Partie 9 – Züge aus en-Wikipedia, verglichen mit TWIC (WCh 2013, Runde 9): gleich
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Magnus Carlsen"
+turnier = "WM-Kampf Chennai 2013, Partie 9, 21.11.2013 · ECO E25"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.f3 d5 5.a3 Lxc3+ 6.bxc3 c5 7.cxd5 exd5 8.e3 c4 9.Se2 Sc6 10.g4 0-0 11.Lg2 Sa5 12.0-0 Sb3 13.Ta2 b5 14.Sg3 a5 15.g5 Se8 16.e4 Sxc1 17.Dxc1 Ta6 18.e5 Sc7 19.f4 b4 20.axb4 axb4 21.Txa6 Sxa6 22.f5 b3 23.Df4 Sc7 24.f6 g6 25.Dh4 Se8 26.Dh6 b2 27.Tf4 b1=D+ 28.Sf1 De1 0-1"
+
+# Partie 10 – Züge aus en-Wikipedia, verglichen mit TWIC (WCh 2013, Runde 10): gleich
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Magnus Carlsen – Viswanathan Anand"
+turnier = "WM-Kampf Chennai 2013, Partie 10, 22.11.2013 · ECO B51"
+loesung = "1.e4 c5 2.Sf3 d6 3.Lb5+ Sd7 4.d4 cxd4 5.Dxd4 a6 6.Lxd7+ Lxd7 7.c4 Sf6 8.Lg5 e6 9.Sc3 Le7 10.0-0 Lc6 11.Dd3 0-0 12.Sd4 Tc8 13.b3 Dc7 14.Sxc6 Dxc6 15.Tac1 h6 16.Le3 Sd7 17.Ld4 Tfd8 18.h3 Dc7 19.Tfd1 Da5 20.Dd2 Kf8 21.Db2 Kg8 22.a4 Dh5 23.Se2 Lf6 24.Tc3 Lxd4 25.Txd4 De5 26.Dd2 Sf6 27.Te3 Td7 28.a5 Dg5 29.e5 Se8 30.exd6 Tc6 31.f4 Dd8 32.Ted3 Tcxd6 33.Txd6 Txd6 34.Txd6 Dxd6 35.Dxd6 Sxd6 36.Kf2 Kf8 37.Ke3 Ke7 38.Kd4 Kd7 39.Kc5 Kc7 40.Sc3 Sf5 41.Se4 Se3 42.g3 f5 43.Sd6 g5 44.Se8+ Kd7 45.Sf6+ Ke7 46.Sg8+ Kf8 47.Sxh6 gxf4 48.gxf4 Kg7 49.Sxf5+ exf5 50.Kb6 Sg2 51.Kxb7 Sxf4 52.Kxa6 Se6 53.Kb6 f4 54.a6 f3 55.a7 f2 56.a8=D f1=D 57.Dd5 De1 58.Dd6 De3+ 59.Ka6 Sc5+ 60.Kb5 Sxb3 61.Dc7+ Kh6 62.Db6+ Dxb6+ 63.Kxb6 Kh5 64.h4 Kxh4 65.c5 Sxc5 ½-½"
