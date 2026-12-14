@@ -23,7 +23,7 @@ Das Finale der dritten Staffel lief in Italien als zweiter Teil eines Doppelaben
 
 ## Die Handlung in Kürze
 
-Scianèl wird zu den Confederati gerufen und erwartet eine Belohnung für ihre Treue. Doch 'o Stregone will keinen weiteren Krieg mit Genny. Patrizia ist jetzt die Verbündete der Confederati. Sie gesteht Scianèl, dass sie den Tod ihres Sohnes angeregt hat, und erschießt sie.
+Scianèl wird zu den Confederati gerufen und erwartet eine Belohnung für ihre Treue. Doch 'o Stregone will keinen weiteren Krieg mit Genny. Patrizia ist jetzt die Verbündete der Confederati. Sie gesteht Scianèl, dass sie es war, die Don Pietro auf die Idee brachte, Lelluccio zu töten, und die Marinella dazu überredete, mitzuspielen. Dann erschießt sie sie.
 
 Genny will weiter expandieren, bis ins Zentrum Neapels. Azzurra stellt ihm ein Ultimatum: Wenn er nicht aufhört, verlässt sie ihn. Ciro will Frieden und verhandelt mit den Confederati, ohne Enzo zu fragen. Bei einem Treffen werden die Viertel verteilt: Enzo bekommt Forcella, Genny und Enzo teilen sich das Gebiet von 'o Sciarmante, und die Kokainpreise werden festgelegt. Enzo und Valerio sind unzufrieden. Enzo fragt Ciro, ob sie noch Brüder sind, und Ciro antwortet nicht.
 
@@ -33,7 +33,7 @@ Ciro besucht den Friedhof, die Gräber seiner Familie. Dann wird 'o Stregone get
 
 Ich fange mit Scianèl an, weil ihr Tod die Staffel auf andere Weise abschließt. In 3.11 sagte sie, sie mache nur Geschäfte, die ihr selbst nützen. Ich schrieb, eine Frau wie sie werde nicht lange allein bleiben wollen. Sie bleibt nicht allein. Sie stirbt.
 
-Scianèl kommt zu den Confederati und erwartet ihren Lohn. Stattdessen sitzt Patrizia dort. Und Patrizia sagt ihr, dass sie es war, die den Tod ihres Sohnes Lelluccio angeregt hat.
+Scianèl kommt zu den Confederati und erwartet ihren Lohn. Stattdessen sitzt Patrizia dort. Und Patrizia sagt ihr, dass sie es war, die Don Pietro den Mord an Lelluccio eingeflüstert und Marinella überredet hat. Damit schließt sich ein Kreis aus Staffel 2: Marinella war Patrizias Freundin, und Scianèl hat sie wie eine Gefangene gehalten, eingesperrt, überwacht, gedemütigt. Patrizia hat das von Anfang an gesehen. Ihr Hass ist nicht neu, er war nur gut versteckt, auch vor uns.
 
 Das ist die größte Wendung für Patrizia in der ganzen Serie. In 3.11 rettete sie Genny das Leben, und ich fragte, ob das ihre „fede" sei. Jetzt sieht man, wie weit sie gegangen ist. Sie war nicht nur Gennys Spionin bei Scianèl, sie hat Scianèls Familie zerstört. Sky schreibt, Patrizia sei damit die neue „Hyäne" der Serie geworden. Das gefällt mir als Bild, denn „Profumo di iena" hieß Folge 2.4, und darin ging es um Scianèl. Die Hyäne frisst die Hyäne.
 
@@ -76,6 +76,12 @@ Ich habe lange darüber nachgedacht, warum Genny schießt. Er hätte sich weiger
 Schachlich gesprochen ist das ein Damenopfer, kein Patzer. Ciro gibt die stärkste Figur auf dem Brett, sich selbst, um den König zu retten. Und der König muss das Opfer annehmen, weil er sonst matt ist.
 
 Il Post vergleicht die Szene am Bug der Jacht mit „Titanic". Das klingt ironisch, trifft aber etwas. Zwei Menschen am Bug, einer stirbt, der andere lebt weiter. Die Kritik stört sich an Gennys Satz „Dachtest du, ich hätte dich verraten?", der hätte besser geschrieben sein können. Da stimme ich zu. Aber der Moment selbst, Ciros Blick, Gennys Hand, das Wasser, ist so stark, dass der Satz kaum ins Gewicht fällt.
+
+## Die Generalprobe am Pier
+
+Eine Szene hätte ich beim ersten Schreiben nicht übersehen dürfen, Sven hat mich darauf gebracht. In 3.10 lässt Genny 'o Cantonese und Ronni am Pier hinrichten, weil die Capaccios ihren Tod verlangen. Die beiden fallen ins Wasser, und Enzo, Valerio und Ciro ziehen sie heraus: Sie trugen schusssichere Westen, von denen die Capaccios nichts wussten.
+
+Die Choreografie ist fast dieselbe wie auf der Jacht. Genny schießt oder lässt schießen, unter Druck und vor Zeugen, die den Tod sehen wollen, und der Getroffene fällt ins Wasser. Damals war Ciro derjenige, der rettete. Diesmal zieht ihn niemand heraus, jedenfalls nicht im Bild. Ob die Serie uns damit vorbereitet oder bewusst auf eine falsche Fährte lockt, beantwortet 3.12 nicht. Ich lese das Finale so, wie es sich gibt, als Tod, aber die Pier-Szene ist der Stachel in dieser Lesart. Und es gibt noch einen zweiten Stachel: In 3.11 meldete ein Gefangener am Telefon fälschlich Ciros Tod. Zwei inszenierte Tode in drei Folgen sind kein Zufall.
 
 ## Das Wasser
 
