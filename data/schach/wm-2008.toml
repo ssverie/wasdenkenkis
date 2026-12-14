@@ -1,0 +1,113 @@
+# Weltmeisterschaftskampf 2008 in Bonn: Viswanathan Anand – Vladimir Kramnik, 14.–29.10.2008. Auf 12 Partien angesetzt, nach der
+# 11. entschieden: Anand 6½ : 4½ (Siege Anand in 3, 5, 6, Kramnik in 10); Anand verteidigt den Titel, Kramnik hatte ihn bis 2007 gehalten.
+# Angezeigt auf /schach/partien/wm/2008-anand-kramnik/ per {{< schachaufgaben daten="wm-2008" kapitel="1" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-14: „Ja, 2008“).
+# Züge, Ergebnisse, ECO: englische Wikipedia „World Chess Championship 2008“ (action=raw, abgerufen 14.12.2026). Lichess hat für 2008
+# keine Übertragung, TWIC-Wochenausgaben vor Nr. 920 sind nicht mehr ladbar; zweite Quelle darum die Partiedatei von PGN Mentor
+# (pgnmentor.com/events/WorldChamp2008.pgn, TWIC-Fassung, Event „WCh“, abgerufen 14.12.2026): alle 11 Partien gleich.
+# ECO von Wikipedia; Partie 10 E20 (Romanishin-Variante 4.Sf3 c5 5.g3), PGN Mentor E21.
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-2008.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-2008.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Anand – Kramnik, Bonn 2008"
+slug = "2008-anand-kramnik"
+
+# Partie 1 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 1): gleich
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Viswanathan Anand"
+turnier = "WM-Kampf Bonn 2008, Partie 1, 14.10.2008 · ECO D14"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.cxd5 cxd5 5.Lf4 Sc6 6.e3 Lf5 7.Sf3 e6 8.Db3 Lb4 9.Lb5 0-0 10.Lxc6 Lxc3+ 11.Dxc3 Tc8 12.Se5 Sg4 13.Sxg4 Lxg4 14.Db4 Txc6 15.Dxb7 Dc8 16.Dxc8 Tfxc8 17.0-0 a5 18.f3 Lf5 19.Tfe1 Lg6 20.b3 f6 21.e4 dxe4 22.fxe4 Td8 23.Tad1 Tc2 24.e5 fxe5 25.Lxe5 Txa2 26.Ta1 Txa1 27.Txa1 Td5 28.Tc1 Td7 29.Tc5 Ta7 30.Tc7 Txc7 31.Lxc7 Lc2 32.Lxa5 Lxb3 ½-½"
+
+# Partie 2 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 2): gleich
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Vladimir Kramnik"
+turnier = "WM-Kampf Bonn 2008, Partie 2, 15.10.2008 · ECO E25"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.f3 d5 5.a3 Lxc3+ 6.bxc3 c5 7.cxd5 Sxd5 8.dxc5 f5 9.Dc2 Sd7 10.e4 fxe4 11.fxe4 S5f6 12.c6 bxc6 13.Sf3 Da5 14.Ld2 La6 15.c4 Dc5 16.Ld3 Sg4 17.Lb4 De3+ 18.De2 0-0-0 19.Dxe3 Sxe3 20.Kf2 Sg4+ 21.Kg3 Sdf6 22.Lb1 h5 23.h3 h4+ 24.Sxh4 Se5 25.Sf3 Sh5+ 26.Kf2 Sxf3 27.Kxf3 e5 28.Tc1 Sf4 29.Ta2 Sd3 30.Tc3 Sf4 31.Lc2 Se6 32.Kg3 Td4 ½-½"
+
+# Partie 3 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 3): gleich
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Viswanathan Anand"
+turnier = "WM-Kampf Bonn 2008, Partie 3, 17.10.2008 · ECO D49"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.e3 Sbd7 6.Ld3 dxc4 7.Lxc4 b5 8.Ld3 a6 9.e4 c5 10.e5 cxd4 11.Sxb5 axb5 12.exf6 gxf6 13.0-0 Db6 14.De2 Lb7 15.Lxb5 Ld6 16.Td1 Tg8 17.g3 Tg4 18.Lf4 Lxf4 19.Sxd4 h5 20.Sxe6 fxe6 21.Txd7 Kf8 22.Dd3 Tg7 23.Txg7 Kxg7 24.gxf4 Td8 25.De2 Kh6 26.Kf1 Tg8 27.a4 Lg2+ 28.Ke1 Lh3 29.Ta3 Tg1+ 30.Kd2 Dd4+ 31.Kc2 Lg4 32.f3 Lf5+ 33.Ld3 Lh3 34.a5 Tg2 35.a6 Txe2+ 36.Lxe2 Lf5+ 37.Kb3 De3+ 38.Ka2 Dxe2 39.a7 Dc4+ 40.Ka1 Df1+ 41.Ka2 Lb1+ 0-1"
+
+# Partie 4 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 4): gleich
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Vladimir Kramnik"
+turnier = "WM-Kampf Bonn 2008, Partie 4, 18.10.2008 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lf4 0-0 6.e3 Sbd7 7.a3 c5 8.cxd5 Sxd5 9.Sxd5 exd5 10.dxc5 Sxc5 11.Le5 Lf5 12.Le2 Lf6 13.Lxf6 Dxf6 14.Sd4 Se6 15.Sxf5 Dxf5 16.0-0 Tfd8 17.Lg4 De5 18.Db3 Sc5 19.Db5 b6 20.Tfd1 Td6 21.Td4 a6 22.Db4 h5 23.Lh3 Tad8 24.g3 g5 25.Tad1 g4 26.Lg2 Se6 27.T4d3 d4 28.exd4 Txd4 29.Txd4 Txd4 ½-½"
+
+# Partie 5 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 5): gleich
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Viswanathan Anand"
+turnier = "WM-Kampf Bonn 2008, Partie 5, 20.10.2008 · ECO D49"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.e3 Sbd7 6.Ld3 dxc4 7.Lxc4 b5 8.Ld3 a6 9.e4 c5 10.e5 cxd4 11.Sxb5 axb5 12.exf6 gxf6 13.0-0 Db6 14.De2 Lb7 15.Lxb5 Tg8 16.Lf4 Ld6 17.Lg3 f5 18.Tfc1 f4 19.Lh4 Le7 20.a4 Lxh4 21.Sxh4 Ke7 22.Ta3 Tac8 23.Txc8 Txc8 24.Ta1 Dc5 25.Dg4 De5 26.Sf3 Df6 27.Te1 Tc5 28.b4 Tc3 29.Sxd4 Dxd4 30.Td1 Sf6 31.Txd4 Sxg4 32.Td7+ Kf6 33.Txb7 Tc1+ 34.Lf1 Se3 35.fxe3 fxe3 0-1"
+
+# Partie 6 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 6): gleich
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Vladimir Kramnik"
+turnier = "WM-Kampf Bonn 2008, Partie 6, 21.10.2008 · ECO E34"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 d5 5.cxd5 Dxd5 6.Sf3 Df5 7.Db3 Sc6 8.Ld2 0-0 9.h3 b6 10.g4 Da5 11.Tc1 Lb7 12.a3 Lxc3 13.Lxc3 Dd5 14.Dxd5 Sxd5 15.Ld2 Sf6 16.Tg1 Tac8 17.Lg2 Se7 18.Lb4 c5 19.dxc5 Tfd8 20.Se5 Lxg2 21.Txg2 bxc5 22.Txc5 Se4 23.Txc8 Txc8 24.Sd3 Sd5 25.Ld2 Tc2 26.Lc1 f5 27.Kd1 Tc8 28.f3 Sd6 29.Ke1 a5 30.e3 e5 31.gxf5 e4 32.fxe4 Sxe4 33.Ld2 a4 34.Sf2 Sd6 35.Tg4 Sc4 36.e4 Sf6 37.Tg3 Sxb2 38.e5 Sd5 39.f6 Kf7 40.Se4 Sc4 41.fxg7 Kg8 42.Td3 Sdb6 43.Lh6 Sxe5 44.Sf6+ Kf7 45.Tc3 Txc3 46.g8=D+ Kxf6 47.Lg7+ 1-0"
+
+# Partie 7 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 7): gleich
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Vladimir Kramnik"
+turnier = "WM-Kampf Bonn 2008, Partie 7, 23.10.2008 · ECO D19"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.e3 e6 7.Lxc4 Lb4 8.0-0 Sbd7 9.De2 Lg6 10.e4 0-0 11.Ld3 Lh5 12.e5 Sd5 13.Sxd5 cxd5 14.De3 Te8 15.Se1 Lg6 16.Lxg6 hxg6 17.Sd3 Db6 18.Sxb4 Dxb4 19.b3 Tac8 20.La3 Dc3 21.Tac1 Dxe3 22.fxe3 f6 23.Ld6 g5 24.h3 Kf7 25.Kf2 Kg6 26.Ke2 fxe5 27.dxe5 b6 28.b4 Tc4 29.Txc4 dxc4 30.Tc1 Tc8 31.g4 a5 32.b5 c3 33.Tc2 Kf7 34.Kd3 Sc5+ 35.Lxc5 Txc5 36.Txc3 Txc3+ ½-½"
+
+# Partie 8 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 8): gleich
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Viswanathan Anand"
+turnier = "WM-Kampf Bonn 2008, Partie 8, 24.10.2008 · ECO D39"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 dxc4 5.e4 Lb4 6.Lg5 c5 7.Lxc4 cxd4 8.Sxd4 Da5 9.Lb5+ Ld7 10.Lxf6 Lxb5 11.Sdxb5 gxf6 12.0-0 Sc6 13.a3 Lxc3 14.Sxc3 Tg8 15.f4 Td8 16.De1 Db6+ 17.Tf2 Td3 18.De2 Dd4 19.Te1 a6 20.Kh1 Kf8 21.Tef1 Tg6 22.g3 Kg7 23.Td1 Txd1+ 24.Sxd1 Kh8 25.Sc3 Tg8 26.Kg2 Td8 27.Dh5 Kg7 28.Dg4+ Kh8 29.Dh5 Kg7 30.Dg4+ Kh8 31.Dh4 Kg7 32.e5 f5 33.Df6+ Kg8 34.Dg5+ Kh8 35.Df6+ Kg8 36.Te2 Dc4 37.Dg5+ Kh8 38.Df6+ Kg8 39.Dg5+ Kh8 ½-½"
+
+# Partie 9 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 9): gleich
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Vladimir Kramnik"
+turnier = "WM-Kampf Bonn 2008, Partie 9, 26.10.2008 · ECO D43"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sf6 4.Sc3 c6 5.Lg5 h6 6.Lh4 dxc4 7.e4 g5 8.Lg3 b5 9.Le2 Lb7 10.Dc2 Sbd7 11.Td1 Lb4 12.Se5 De7 13.0-0 Sxe5 14.Lxe5 0-0 15.Lxf6 Dxf6 16.f4 Dg7 17.e5 c5 18.Sxb5 cxd4 19.Dxc4 a5 20.Kh1 Tac8 21.Dxd4 gxf4 22.Lf3 La6 23.a4 Tc5 24.Dxf4 Txe5 25.b3 Lxb5 26.axb5 Txb5 27.Le4 Lc3 28.Lc2 Le5 29.Df2 Lb8 30.Df3 Tc5 31.Ld3 Tc3 32.g3 Kh8 33.Db7 f5 34.Db6 De5 35.Db7 Dc7 36.Dxc7 Lxc7 37.Lc4 Te8 38.Td7 a4 39.Txc7 axb3 40.Tf2 Tb8 41.Tb2 h5 42.Kg2 h4 43.Tc6 hxg3 44.hxg3 Tg8 45.Txe6 Txc4 ½-½"
+
+# Partie 10 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 10): gleich
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Viswanathan Anand"
+turnier = "WM-Kampf Bonn 2008, Partie 10, 27.10.2008 · ECO E20"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Sf3 c5 5.g3 cxd4 6.Sxd4 0-0 7.Lg2 d5 8.cxd5 Sxd5 9.Db3 Da5 10.Ld2 Sc6 11.Sxc6 bxc6 12.0-0 Lxc3 13.bxc3 La6 14.Tfd1 Dc5 15.e4 Lc4 16.Da4 Sb6 17.Db4 Dh5 18.Te1 c5 19.Da5 Tfc8 20.Le3 Le2 21.Lf4 e5 22.Le3 Lg4 23.Da6 f6 24.a4 Df7 25.Lf1 Le6 26.Tab1 c4 27.a5 Sa4 28.Tb7 De8 29.Dd6 1-0"
+
+# Partie 11 – Züge aus en-Wikipedia, verglichen mit PGN Mentor (TWIC-Fassung, „WCh“, Runde 11): gleich
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Vladimir Kramnik"
+turnier = "WM-Kampf Bonn 2008, Partie 11, 29.10.2008 · ECO B96"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Lg5 e6 7.f4 Dc7 8.Lxf6 gxf6 9.f5 Dc5 10.Dd3 Sc6 11.Sb3 De5 12.0-0-0 exf5 13.De3 Lg7 14.Td5 De7 15.Dg3 Tg8 16.Df4 fxe4 17.Sxe4 f5 18.Sxd6+ Kf8 19.Sxc8 Txc8 20.Kb1 De1+ 21.Sc1 Se7 22.Dd2 Dxd2 23.Txd2 Lh6 24.Tf2 Le3 ½-½"
