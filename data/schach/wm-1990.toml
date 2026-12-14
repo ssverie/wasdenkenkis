@@ -1,0 +1,237 @@
+# Weltmeisterschaftskampf 1990: Garry Kasparov – Anatoly Karpov, Partien 1–12 in New York (8.10.–7.11.), 13–24 in Lyon
+# (26.11.–30.12.1990). 24 Partien, Kasparov 12½ : 11½ (bei 12 : 12 hätte er den Titel behalten; nach Partie 22 mit 12 : 10 entschieden).
+# Siege Kasparov 2, 16, 18, 20; Karpov 7, 17, 23 – alle sieben mit Weiß. Fünfter und letzter WM-Kampf der beiden.
+# Angezeigt auf /schach/partien/wm/1990-kasparov-karpov/ per {{< schachaufgaben daten="wm-1990" kapitel="1" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-14: „Ja, 1990“).
+# Züge und ECO: en-Wikipedia („World Chess Championship 1990“, alle 24 Partien, action=raw, abgerufen 14.12.2026), verglichen mit
+# PGN Mentor (WorldChamp1990.pgn): 19 Partien gleich. Abweichungen, entschieden mit der zeitgenössischen Kommentierung von Paolo
+# Ciancarini („Kasparov Karpov 5 Chess World Championship“, Februar 1991, cs.unibo.it – Beleg der en-Wikipedia):
+#   Partien 4, 6, 14: PGN Mentor ohne den versiegelten Abgabezug (41.Sg6+, 42.Te8, 41.Dc2), danach Remis ohne Wiederaufnahme –
+#   Ciancarini nennt den Abgabezug jeweils („The sealed move …“); Partie 8: 15…Scxe5 (PGN Mentor 15…Sdxe5 – gleiche Stellung nach
+#   16.Sxe5 Sxe5, Ciancarini: c4xe5, dann d7xe5); Partie 24: 20.f3 h5 21.bxc5 dxc5 (PGN Mentor umgekehrte Zugfolge, Ciancarini wie
+#   Wikipedia). In allen fünf Fällen also die en-Wikipedia; die übrigen Züge mit Schachzeichen aus PGN Mentor.
+# ECO nach en-Wikipedia; Partien 5 und 7 E92 (PGN Mentor E94 – mit 7.Le3 ist es E92).
+# Daten nur für die acht kommentierten Partien der de-Wikipedia (2, 7, 16, 17, 18, 19, 20, 23); deren Züge gleich.
+# Ergebnisse und Farben gegen die Tabelle der en-Wikipedia geprüft: gleich. Erzeugt mit bauen.pl (Archiv input-arc\2026-12-14\schach\wm-1990\).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1990.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1990.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Kasparov – Karpov, New York/Lyon 1990"
+slug = "1990-kasparov-karpov"
+
+# Partie 1 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 1 (New York) · ECO E81"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.f3 0-0 6.Le3 c6 7.Ld3 a6 8.Sge2 b5 9.0-0 Sbd7 10.Tc1 e5 11.a3 exd4 12.Sxd4 Lb7 13.cxb5 cxb5 14.Te1 Se5 15.Lf1 Te8 16.Lf2 d5 17.exd5 Sxd5 18.Sxd5 Dxd5 19.a4 Lh6 20.Ta1 Sc4 21.axb5 axb5 22.Txa8 Txa8 23.Db3 Lc6 24.Ld3 Sd6 25.Dxd5 Lxd5 26.Sxb5 Sxb5 27.Lxb5 Lg7 28.b4 Lc3 29.Td1 Lb3 30.Tb1 La2 ½-½"
+
+# Partie 2 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; Datum und Züge auch aus de-Wikipedia
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 2 (New York), 10.10.1990 · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.d4 Te8 11.Sbd2 Lf8 12.a4 h6 13.Lc2 exd4 14.cxd4 Sb4 15.Lb1 bxa4 16.Txa4 a5 17.Ta3 Ta6 18.Sh2 g6 19.f3 Dd7 20.Sc4 Db5 21.Tc3 Lc8 22.Le3 Kh7 23.Dc1 c6 24.Sg4 Sg8 25.Lxh6 Lxh6 26.Sxh6 Sxh6 27.Sxd6 Db6 28.Sxe8 Dxd4+ 29.Kh1 Dd8 30.Td1 Dxe8 31.Dg5 Ta7 32.Td8 De6 33.f4 La6 34.f5 De7 35.Dd2 De5 36.Df2 De7 37.Dd4 Sg8 38.e5 Sd5 39.fxg6+ fxg6 40.Txc6 Dxd8 41.Dxa7+ Sde7 42.Txa6 Dd1+ 43.Dg1 Dd2 44.Df1 1-0"
+
+# Partie 3 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 3 (New York) · ECO E92"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.Sf3 0-0 6.Le2 e5 7.Le3 De7 8.dxe5 dxe5 9.Sd5 Dd8 10.Lc5 Sxe4 11.Le7 Dd7 12.Lxf8 Kxf8 13.Dc2 Sc5 14.Td1 Sc6 15.0-0 Se6 16.Sb6 axb6 17.Txd7 Lxd7 18.Dd2 Le8 19.b3 e4 20.Se1 f5 21.Ld1 Se5 22.Sc2 Txa2 23.Dd5 Ke7 24.Sb4 c6 25.Dxe6+ Kxe6 26.Sxa2 Sf7 27.Le2 Sd6 28.Sb4 Lc3 29.Sc2 f4 30.Td1 h5 31.f3 e3 32.g3 g5 33.Ld3 h4 34.Kf1 c5 35.Ke2 b5 36.cxb5 Sxb5 37.Lc4+ Ke7 38.Td5 Lf6 39.Txc5 Sc3+ 40.Kf1 Lg6 41.Se1 Kd6 42.Ta5 fxg3 43.hxg3 hxg3 44.Sg2 b5 45.Ta6+ Ke7 46.Ta7+ Ke8 47.Ta8+ Ld8 48.Sxe3 bxc4 49.Sxc4 g4 50.Kg2 Se2 51.Se5 gxf3+ 52.Kxf3 g2 53.Txd8+ ½-½"
+
+# Partie 4 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; PGN Mentor weicht ab, en-Wikipedia von Ciancarini 1991 bestätigt (siehe Kopf)
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 4 (New York) · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.d4 Te8 11.Sbd2 Lf8 12.a4 h6 13.Lc2 exd4 14.cxd4 Sb4 15.Lb1 c5 16.d5 Sd7 17.Ta3 f5 18.exf5 Sf6 19.Se4 Lxd5 20.Sxf6+ Dxf6 21.Ld2 Dxb2 22.Lxb4 Lf7 23.Te6 Dxb4 24.Tb3 Dxa4 25.Lc2 Tad8 26.Tbe3 Db4 27.g3 a5 28.Sh4 d5 29.De2 Dc4 30.Ld3 Dc1+ 31.Kg2 c4 32.Lc2 Lxe6 33.Txe6 Txe6 34.Dxe6+ Kh8 35.Sg6+ Kh7 36.De2 Dg5 37.f6 Dxf6 38.Sxf8+ Kg8 39.Sg6 Df7 40.Se7+ Kf8 41.Sg6+ ½-½"
+
+# Partie 5 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 5 (New York) · ECO E92"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.Sf3 0-0 6.Le2 e5 7.Le3 Sa6 8.0-0 c6 9.dxe5 dxe5 10.Dxd8 Txd8 11.Tfd1 Te8 12.h3 Lf8 13.Sd2 b6 14.a3 Sc5 15.b4 Se6 16.Sb3 La6 17.f3 Sh5 18.Lf2 Ted8 19.Lf1 Shf4 20.g3 Sh5 21.Kg2 f5 22.Tab1 Tac8 23.Txd8 Txd8 24.Td1 Txd1 25.Sxd1 fxe4 26.fxe4 c5 27.bxc5 Sxc5 28.Sxc5 Lxc5 29.Lxc5 bxc5 30.Sc3 Sf6 31.Kf3 Lb7 32.Ld3 Kf8 33.h4 h6 34.Lc2 Ke7 35.La4 a6 36.Ke3 ½-½"
+
+# Partie 6 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; PGN Mentor weicht ab, en-Wikipedia von Ciancarini 1991 bestätigt (siehe Kopf)
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 6 (New York) · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Sd7 10.d4 Lf6 11.a4 Lb7 12.axb5 axb5 13.Txa8 Dxa8 14.d5 Sa5 15.Lc2 Sc4 16.b3 Scb6 17.Sa3 La6 18.Sh2 c6 19.dxc6 Dxc6 20.Ld2 Le7 21.Sg4 Ta8 22.Se3 Sf6 23.Sf5 Lf8 24.Lg5 Sbd7 25.c4 bxc4 26.bxc4 Lxc4 27.Sxc4 Dxc4 28.Lb3 Dc3 29.Kh2 h6 30.Lxf6 Sxf6 31.Te3 Dc7 32.Tf3 Kh7 33.Se3 De7 34.Sd5 Sxd5 35.Lxd5 Ta7 36.Db3 f6 37.Db8 g6 38.Tc3 h5 39.g4 Kh6 40.gxh5 Kxh5 41.Tc8 Lg7 42.Te8 ½-½"
+
+# Partie 7 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; Datum und Züge auch aus de-Wikipedia
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 7 (New York), 26.10.1990 · ECO E92"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.Sf3 0-0 6.Le2 e5 7.Le3 Sa6 8.0-0 Sg4 9.Lg5 f6 10.Lc1 Kh8 11.h3 Sh6 12.dxe5 fxe5 13.Le3 Sf7 14.Dd2 Sc5 15.Sg5 Sxg5 16.Lxg5 Lf6 17.Le3 Se6 18.Lg4 h5 19.Lxe6 Lxe6 20.Sd5 Lh4 21.Tac1 Kh7 22.Tc3 Tf7 23.b3 c6 24.Sb4 Td7 25.Tcc1 Lf6 26.f4 exf4 27.Lxf4 Da5 28.Sd5 Dc5+ 29.Kh1 Lxd5 30.cxd5 Dd4 31.dxc6 bxc6 32.Txc6 Te8 33.Tc4 Dxd2 34.Lxd2 Le5 35.Le3 Lg3 36.Tf3 h4 37.Lf2 Lxf2 38.Txf2 Tde7 39.Tf4 g5 40.Tf6 Txe4 41.Txe4 Txe4 42.Txd6 Te7 43.Ta6 Kg7 44.Kg1 1-0"
+
+# Partie 8 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; PGN Mentor weicht ab, en-Wikipedia von Ciancarini 1991 bestätigt (siehe Kopf)
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 8 (New York) · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Sd7 10.d4 Lf6 11.a4 Lb7 12.Le3 Sa5 13.Lc2 Sc4 14.Lc1 d5 15.dxe5 Scxe5 16.Sxe5 Sxe5 17.axb5 axb5 18.Txa8 Dxa8 19.f4 Sg6 20.e5 Lh4 21.Tf1 Le7 22.Sd2 Lc5+ 23.Kh2 d4 24.De2 dxc3 25.bxc3 Td8 26.Se4 La3 27.Lxa3 Lxe4 28.Dxe4 Dxa3 29.f5 Se7 30.Dh4 f6 31.Dg3 Kf8 32.Kh1 Dc5 33.exf6 gxf6 34.Lb3 Sd5 35.Dh4 Kg7 36.Td1 c6 37.Td4 Dxc3 38.Tg4+ Kh8 39.Lxd5 Da1+ 40.Kh2 De5+ 41.Tg3 cxd5 42.Dg4 Dc7 43.Dd4 Dd6 44.Kh1 Te8 45.Dg4 Dd7 46.Td3 Te1+ 47.Kh2 Te4 48.Dg3 Te5 49.Ta3 Te8 50.Df4 Db7 51.Kh1 Db8 52.Dh4 Db6 53.Db4 d4 54.Tg3 Dc7 55.Td3 Dc1+ 56.Kh2 Df4+ 57.Kg1 Dc1+ 58.Kh2 Df4+ 59.Kg1 Tc8 60.Td1 Td8 61.Dxb5 De3+ 62.Kh1 d3 63.Da5 Dd4 64.Da1 Db6 65.Da2 Kg7 66.Dd2 Dc5 67.Tf1 Td4 68.Tf3 Dd6 69.Te3 Ta4 70.Te1 h5 71.Tb1 Dd7 72.Dd1 Kh6 73.Dd2+ Kg7 74.De3 h4 75.Df3 Kh6 76.De3+ Kg7 77.Df3 d2 78.Dh5 Df7 79.Dxf7+ Kxf7 80.Td1 Td4 81.Kg1 Td5 82.Kf2 Txf5+ 83.Ke2 Tg5 84.Kf2 ½-½"
+
+# Partie 9 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 9 (New York) · ECO D85"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 Lg7 7.Le3 c5 8.Dd2 cxd4 9.cxd4 Sc6 10.Td1 Da5 11.Dxa5 Sxa5 12.Sf3 0-0 13.Le2 Ld7 14.Ld2 b6 15.0-0 Tfd8 16.Tc1 Lg4 17.d5 Sb7 18.h3 Lxf3 19.Lxf3 Sc5 20.Le3 Tac8 21.Lg4 Tb8 22.Tc4 h5 23.Lf3 e6 24.Td1 exd5 25.exd5 Le5 26.g4 hxg4 27.hxg4 Sb7 28.Ta4 Sa5 29.g5 Tbc8 30.Le2 Ld6 31.Kg2 Lc5 32.Ld2 Txd5 33.Lf3 Tdd8 34.Lxa5 ½-½"
+
+# Partie 10 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 10 (New York) · ECO C43"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.d4 exd4 4.e5 Se4 5.Dxd4 d5 6.exd6 Sxd6 7.Sc3 Sc6 8.Df4 Sf5 9.Lb5 Ld6 10.De4+ De7 11.Lg5 f6 12.Ld2 Ld7 13.0-0-0 Dxe4 14.Sxe4 Le7 15.g4 a6 16.Lc4 Sd6 17.Sxd6+ Lxd6 18.Tde1+ ½-½"
+
+# Partie 11 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 11 (New York) · ECO E92"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.Sf3 0-0 6.Le2 e5 7.Le3 exd4 8.Sxd4 Te8 9.f3 c6 10.Dd2 d5 11.exd5 cxd5 12.0-0 Sc6 13.c5 Txe3 14.Dxe3 Df8 15.Sxc6 bxc6 16.Kh1 Tb8 17.Sa4 Tb4 18.b3 Le6 19.Sb2 Sh5 20.Sd3 Th4 21.Df2 De7 22.g4 Ld4 23.Dxd4 Txh2+ 24.Kxh2 Dh4+ ½-½"
+
+# Partie 12 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 12 (New York) · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Sd7 10.d4 Lf6 11.a4 Lb7 12.Sa3 exd4 13.cxd4 Sa5 14.La2 b4 15.Sc4 Sxc4 16.Lxc4 Te8 17.Db3 Txe4 18.Lxf7+ Kh8 19.Le3 Te7 20.Ld5 c6 21.Le6 Sf8 22.Lg4 a5 23.Tac1 Sg6 24.Lh5 Tc8 25.Lg4 Tb8 26.Dc2 Tc7 27.Df5 Se7 28.Dd3 Sd5 29.Ld2 c5 30.Le6 Sb6 31.dxc5 dxc5 32.Dxd8+ Txd8 33.Lf4 Te7 34.Sg5 Ld5 35.Lxd5 Txd5 36.Txe7 Lxe7 37.Te1 ½-½"
+
+# Partie 13 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 13 (Lyon) · ECO D85"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 Lg7 7.Le3 c5 8.Dd2 0-0 9.Tc1 Da5 10.Sf3 e6 11.d5 exd5 12.exd5 Te8 13.Le2 Lf5 14.0-0 Sd7 15.h3 Sb6 16.g4 Ld7 17.c4 Dxd2 18.Sxd2 Sa4 19.Lf3 Sc3 20.Txc3 Lxc3 21.Se4 Txe4 22.Lxe4 Te8 23.Ld3 b6 24.Kg2 f5 25.gxf5 Lxf5 26.Lxf5 gxf5 27.Td1 Kf7 28.Td3 Lf6 29.Ta3 a5 30.Tb3 Ld8 31.Tc3 Lc7 32.a4 Kf6 33.Kf1 f4 34.Lc1 Kf5 35.Tc2 Tg8 36.Te2 Le5 37.Lb2 Ld4 38.Lxd4 cxd4 39.Te7 d3 40.Ke1 Tc8 41.Kd2 Txc4 42.Kxd3 ½-½"
+
+# Partie 14 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; PGN Mentor weicht ab, en-Wikipedia von Ciancarini 1991 bestätigt (siehe Kopf)
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 14 (Lyon) · ECO C45"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.d4 exd4 4.Sxd4 Sf6 5.Sxc6 bxc6 6.e5 De7 7.De2 Sd5 8.c4 La6 9.b3 0-0-0 10.g3 Te8 11.Lb2 f6 12.Lg2 fxe5 13.0-0 h5 14.Dd2 Sf6 15.Da5 Lb7 16.La3 De6 17.Lxf8 Thxf8 18.Dxa7 Dg4 19.Sa3 h4 20.Sc2 h3 21.Lh1 Se4 22.a4 Sc3 23.Tae1 Se2+ 24.Txe2 Dxe2 25.Sb4 d5 26.cxd5 cxd5 27.Lxd5 Lxd5 28.Sxd5 Dc2 29.Da6+ Kd7 30.Se3 De4 31.Tc1 Tb8 32.Df1 Txb3 33.Dxh3+ Kd8 34.Dh5 Kc8 35.Dd1 Txe3 36.fxe3 Dxe3+ 37.Kh1 De4+ 38.Kg1 De3+ 39.Kh1 De4+ 40.Kg1 Td8 41.Dc2 ½-½"
+
+# Partie 15 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 15 (Lyon) · ECO D85"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 Lg7 7.Le3 c5 8.Dd2 0-0 9.Sf3 Da5 10.Tc1 e6 11.Lh6 Sc6 12.h4 cxd4 13.Lxg7 Kxg7 14.cxd4 Dxd2+ 15.Kxd2 Td8 16.Ke3 Ld7 17.Tb1 Tab8 18.Ld3 Se7 19.h5 f6 20.hxg6 hxg6 21.Th2 b6 22.g4 e5 23.dxe5 Lxg4 24.exf6+ Kxf6 25.Sd4 Tb7 26.f3 Tbd7 27.Tb4 Le6 28.Tc2 a5 29.Ta4 g5 30.Lb5 Td6 31.Le2 Ld7 32.Tac4 Te8 33.Tb2 Sd5+ ½-½"
+
+# Partie 16 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; Datum und Züge auch aus de-Wikipedia
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 16 (Lyon), 1.12.1990 · ECO C45"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.d4 exd4 4.Sxd4 Sf6 5.Sxc6 bxc6 6.e5 De7 7.De2 Sd5 8.c4 Sb6 9.Sd2 De6 10.b3 a5 11.Lb2 Lb4 12.a3 Lxd2+ 13.Dxd2 d5 14.cxd5 cxd5 15.Tc1 0-0 16.Txc7 Dg6 17.f3 Lf5 18.g4 Lb1 19.Lb5 Tac8 20.Txc8 Txc8 21.0-0 h5 22.h3 hxg4 23.hxg4 Lc2 24.Dd4 De6 25.Tf2 Tc7 26.Th2 Sd7 27.b4 axb4 28.axb4 Sf8 29.Lf1 Lb3 30.Ld3 Lc4 31.Lf5 De7 32.Dd2 Tc6 33.Ld4 Ta6 34.Lb1 Ta3 35.Th3 Tb3 36.Lc2 Dxb4 37.Df2 Sg6 38.e6 Tb1+ 39.Lxb1 Dxb1+ 40.Kh2 fxe6 41.Db2 Dxb2+ 42.Lxb2 Sf4 43.Th4 Sd3 44.Lc3 e5 45.Kg3 d4 46.Ld2 Ld5 47.Th5 Kf7 48.La5 Ke6 49.Th8 Sb2 50.Te8+ Kd6 51.Lb4+ Kc6 52.Tc8+ Kd7 53.Tc5 Ke6 54.Tc7 g6 55.Te7+ Kf6 56.Td7 La2 57.Ta7 Lc4 58.La5 Ld3 59.f4 exf4+ 60.Kxf4 Lc2 61.Ta6+ Kf7 62.Ke5 Sd3+ 63.Kxd4 Sf2 64.g5 Lf5 65.Ld2 Ke7 66.Kd5 Se4 67.Ta7+ Ke8 68.Le3 Sc3+ 69.Ke5 Kd8 70.Lb6+ Ke8 71.Tc7 Se4 72.Le3 Sg3 73.Lf4 Sh5 74.Ta7 Kf8 75.Lh2 Sg7 76.Lg1 Sh5 77.Lc5+ Kg8 78.Kd6 Kf8 79.Ld4 Lg4 80.Le5 Lf5 81.Th7 Kg8 82.Tc7 Kf8 83.Kc6 Kg8 84.Te7 Kf8 85.Ld6 Kg8 86.Te8+ Kf7 87.Te7+ Kg8 88.Le5 Kf8 89.Ta7 Lg4 90.Kd6 Lh3 91.Ta3 Lg4 92.Te3 Lf5 93.Kc7 Kf7 94.Kd8 Lg4 95.Lb2 Le6 96.Lc3 Lf5 97.Te7+ Kf8 98.Le5 Ld3 99.Ta7 Le4 100.Tc7 Lb1 101.Ld6+ Kg8 102.Ke7 1-0"
+
+# Partie 17 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; Datum und Züge auch aus de-Wikipedia
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 17 (Lyon), 5.12.1990 · ECO D85"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 Lg7 7.Le3 c5 8.Dd2 0-0 9.Sf3 Lg4 10.Sg5 cxd4 11.cxd4 Sc6 12.h3 Ld7 13.Tb1 Tc8 14.Sf3 Sa5 15.Ld3 Le6 16.0-0 Lc4 17.Tfd1 b5 18.Lg5 a6 19.Tbc1 Lxd3 20.Txc8 Dxc8 21.Dxd3 Te8 22.Tc1 Db7 23.d5 Sc4 24.Sd2 Sxd2 25.Lxd2 Tc8 26.Tc6 Le5 27.Lc3 Lb8 28.Dd4 f6 29.La5 Ld6 30.Dc3 Te8 31.a3 Kg7 32.g3 Le5 33.Dc5 h5 34.Lc7 La1 35.Lf4 Dd7 36.Tc7 Dd8 37.d6 g5 38.d7 Tf8 39.Ld2 Le5 40.Tb7 1-0"
+
+# Partie 18 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; Datum und Züge auch aus de-Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 18 (Lyon), 8.12.1990 · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Sd7 10.d4 Lf6 11.a4 Lb7 12.Sa3 exd4 13.cxd4 Sb6 14.Lf4 bxa4 15.Lxa4 Sxa4 16.Dxa4 a5 17.Ld2 Te8 18.d5 Sb4 19.Lxb4 axb4 20.Dxb4 Tb8 21.Dc4 Dc8 22.Sd4 La6 23.Dc3 c5 24.dxc6 Lxd4 25.Dxd4 Dxc6 26.b4 h6 27.Te3 Te6 28.f3 Tc8 29.Tb3 Lb5 30.Tb2 Db7 31.Sc2 De7 32.Df2 Tg6 33.Se3 De5 34.Tbb1 Ld7 35.Ta5 De7 36.Ta7 Dd8 37.Sd5 Kh7 38.Kh2 Tb8 39.f4 Te6 40.Dd4 De8 41.Te1 Lc6 42.Dd3 Df8 43.Tc1 Lxd5 44.exd5+ Tg6 45.Df5 Kg8 46.Tac7 Tf6 47.Dd7 Td8 48.Dxd8 Dxd8 49.Tc8 Df8 50.T1c4 Tf5 51.Txf8+ Kxf8 52.Td4 h5 53.b5 Ke7 54.b6 Kd7 55.g4 hxg4 56.hxg4 Tf6 57.Tc4 1-0"
+
+# Partie 19 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; Datum und Züge auch aus de-Wikipedia
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 19 (Lyon), 12.12.1990 · ECO E92"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.Sf3 0-0 6.Le2 e5 7.Le3 c6 8.d5 Sg4 9.Lg5 f6 10.Lh4 Sa6 11.Sd2 Sh6 12.a3 Sf7 13.f3 Lh6 14.Lf2 f5 15.Dc2 Ld7 16.b4 c5 17.Tb1 b6 18.Sf1 Lf4 19.g3 Lh6 20.h4 Sc7 21.g4 fxg4 22.fxg4 Lf4 23.Se3 Se8 24.Scd1 h6 25.h5 g5 26.Tg1 Sf6 27.Tg2 Dc8 28.Kf1 Sd8 29.Kg1 Sb7 30.Kh1 cxb4 31.axb4 a5 32.Sf5 Lxf5 33.exf5 axb4 34.Txb4 Sc5 35.Txb6 Sce4 36.Tc6 Db7 37.Le1 Ta1 38.Lf3 Sc5 39.Lc3 Tc1 ½-½"
+
+# Partie 20 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; Datum und Züge auch aus de-Wikipedia
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 20 (Lyon), 15.12.1990 · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.d4 Te8 11.Sbd2 Lf8 12.a4 h6 13.Lc2 exd4 14.cxd4 Sb4 15.Lb1 c5 16.d5 Sd7 17.Ta3 f5 18.Tae3 Sf6 19.Sh2 Kh8 20.b3 bxa4 21.bxa4 c4 22.Lb2 fxe4 23.Sxe4 Sfxd5 24.Tg3 Te6 25.Sg4 De8 26.Sxh6 c3 27.Sf5 cxb2 28.Dg4 Lc8 29.Dh4+ Th6 30.Sxh6 gxh6 31.Kh2 De5 32.Sg5 Df6 33.Te8 Lf5 34.Dxh6+ Dxh6 35.Sf7+ Kh7 36.Lxf5+ Dg6 37.Lxg6+ Kg7 38.Txa8 Le7 39.Tb8 a5 40.Le4+ Kxf7 41.Lxd5+ 1-0"
+
+# Partie 21 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 21 (Lyon) · ECO E87"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.f3 0-0 6.Le3 e5 7.d5 Sh5 8.Dd2 f5 9.0-0-0 a6 10.Ld3 c5 11.dxc6 Sxc6 12.Sd5 Le6 13.Lb6 Dd7 14.Se2 Tac8 15.Kb1 Df7 16.The1 Kh8 17.Lc2 Sf6 18.Ld3 Sd7 19.Lg1 Sc5 20.Sb6 Tcd8 21.Sc3 Sd4 22.Scd5 Lxd5 23.Sxd5 fxe4 24.fxe4 b5 25.Tf1 Dd7 26.cxb5 axb5 27.Txf8+ Txf8 28.h3 Dd8 29.Lxd4 exd4 30.De2 Dh4 31.Tf1 Te8 32.Tf4 Dg5 33.a3 h5 34.Ka2 b4 35.axb4 Ta8+ 36.Kb1 Sb3 37.Kc2 Sa1+ 38.Kb1 Sb3 39.Df2 Dd8 40.Tf7 De8 41.b5 Ta1+ 42.Kc2 Sc5 43.Txg7 Kxg7 44.Dxd4+ De5 45.Dxe5+ dxe5 46.b6 Tg1 47.Se3 Te1 48.Sc4 Tg1 49.Se3 Te1 50.Sc4 Tg1 51.b4 Txg2+ 52.Kc3 Sa4+ 53.Kb3 Sxb6 54.Sxb6 Tg3 55.Kc3 Txh3 56.b5 h4 57.Sc4 Txd3+ 58.Kxd3 h3 59.b6 h2 60.b7 h1=D 61.b8=D Df1+ 62.Kc3 Dc1+ 63.Kb3 Dd1+ 64.Ka2 Da4+ 65.Sa3 Dxe4 66.Dc7+ Kh6 67.Sc4 Dd5 68.Kb2 e4 69.Df4+ Kg7 70.Kc3 Dd3+ 71.Kb4 Dd4 72.Dh4 Kf7 73.Kb5 Dd5+ 74.Kb4 Dd4 75.Dh7+ Dg7 76.Dh1 Dd4 77.Dh4 Kg8 78.Df4 Kg7 79.Dc1 Kf6 80.Kb5 Dd5+ 81.Kb4 Dd4 82.Kb5 Dd5+ 83.Kb6 Dd4+ 84.Kc6 Ke6 85.Se3 Da4+ 86.Kb6 Db4+ ½-½"
+
+# Partie 22 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 22 (Lyon) · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.d4 Te8 11.Sbd2 Lf8 12.a4 h6 13.Lc2 exd4 14.cxd4 Sb4 15.Lb1 c5 16.d5 Sd7 17.Ta3 f5 18.exf5 Lxd5 19.Se4 Lf7 20.axb5 d5 21.Sc3 Txe1+ 22.Sxe1 d4 23.Sa2 Sxa2 24.Lxa2 c4 25.Txa6 Sc5 26.Txa8 Dxa8 27.Lb1 d3 28.Le3 Da5 29.b3 Sxb3 30.Sxd3 cxd3 31.Lxd3 Sc5 32.Lf1 Dc7 33.Dg4 Kh7 34.Lc4 Lxc4 35.Dxc4 De5 36.Df7 Ld6 37.g3 De7 38.Dg6+ Kh8 39.Ld4 Le5 40.Lxc5 Dxc5 41.De8+ Kh7 42.Dg6+ Kh8 43.De8+ ½-½"
+
+# Partie 23 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; Datum und Züge auch aus de-Wikipedia
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 23 (Lyon), 29.12.1990 · ECO E87"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.f3 0-0 6.Le3 e5 7.d5 Sh5 8.Dd2 Dh4+ 9.g3 De7 10.0-0-0 f5 11.exf5 gxf5 12.Sh3 Sa6 13.Tg1 Sf6 14.Sf2 Kh8 15.Le2 Ld7 16.Lg5 Sc5 17.g4 e4 18.fxe4 fxe4 19.Le3 Sa4 20.g5 Sxc3 21.bxc3 Sg8 22.Sg4 c5 23.dxc6 Lxc6 24.h4 d5 25.cxd5 Lxd5 26.Dxd5 Tac8 27.Dd6 Txc3+ 28.Kb1 Df7 29.Ld4 1-0"
+
+# Partie 24 – Züge und ECO aus en-Wikipedia, verglichen mit PGN Mentor; PGN Mentor weicht ab, en-Wikipedia von Ciancarini 1991 bestätigt (siehe Kopf)
+[[aufgabe]]
+nr = 24
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf New York/Lyon 1990, Partie 24 (Lyon) · ECO A17"
+loesung = "1.Sf3 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 0-0 5.a3 Lxc3 6.Dxc3 b6 7.b4 d6 8.Lb2 Lb7 9.g3 c5 10.Lg2 Sbd7 11.0-0 Tc8 12.d3 Te8 13.e4 a6 14.Db3 b5 15.Sd2 Tb8 16.Tfc1 La8 17.Dd1 De7 18.cxb5 axb5 19.Sb3 e5 20.f3 h5 21.bxc5 dxc5 22.a4 h4 23.g4 c4 24.dxc4 bxa4 25.La3 Dd8 26.Sc5 Lc6 27.Sxa4 Sh7 28.Sc5 Sg5 29.Sxd7 Lxd7 30.Tc3 Da5 31.Td3 La4 32.De1 Da6 33.Lc1 Se6 34.Tda3 Sc5 35.Le3 Dd6 36.Txa4 ½-½"
