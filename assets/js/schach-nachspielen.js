@@ -12,7 +12,8 @@
   var TYP = { K: 'K', D: 'Q', T: 'R', L: 'B', S: 'N' };
   var NAME = { K: 'König', Q: 'Dame', R: 'Turm', B: 'Läufer', N: 'Springer', P: 'Bauer' };
   // Abspielen: Millisekunden je Halbzug; gemerkte Wahl aus localStorage (fehlt sie, „mittel“). Es spielt immer nur ein Brett.
-  var TEMPI = [['langsam', 2500], ['mittel', 1500], ['schnell', 700]];
+  // „sehr langsam“ und „sehr schnell“ seit 2026-12-14 (Sven: „sehr schnell, mit 0,35 und sehr langsam, mit 5“)
+  var TEMPI = [['sehr langsam', 5000], ['langsam', 2500], ['mittel', 1500], ['schnell', 700], ['sehr schnell', 350]];
   var tempo = 1500, laufend = null;
   try { var gemerkt = Number(localStorage.getItem('np-tempo')); if (TEMPI.some(function (t) { return t[1] === gemerkt; })) tempo = gemerkt; } catch (e) { /* ohne Speicher: mittel */ }
 
