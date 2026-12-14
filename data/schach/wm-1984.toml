@@ -1,0 +1,449 @@
+# Weltmeisterschaftskampf 1984/85: Anatoly Karpov – Garry Kasparov, Moskau (Säulensaal des Hauses der Gewerkschaften), 10.9.1984–8.2.1985,
+# 48 Partien. Gespielt auf sechs Siege ohne Begrenzung der Partienzahl; Karpov führte nach 27 Partien 5 : 0, Kasparov gewann die Partien
+# 32, 47 und 48. Beim Stand von 5 : 3 Siegen (40 Remis) brach FIDE-Präsident Campomanes den Kampf am 15.2.1985 ohne Ergebnis ab;
+# Neuauflage über 24 Partien siehe wm-1985.toml. Die Tabelle zeigt deshalb nur die Partien, kein Endergebnis im Sinne eines Siegers.
+# Angezeigt auf /schach/partien/wm/1984-karpov-kasparov/ (Sven, 2026-12-14: „Ja, 1984/85“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1984.pgn, ohne Daten). Ergebnisse und Farben aller 48
+# Partien gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1984–1985“) und der de-Wikipedia („Schachweltmeisterschaft
+# 1984“) geprüft: gleich. Die de-Wikipedia bringt die Partien 3, 6, 7, 9, 27, 32, 47, 48 mit Datum und Zügen: Züge gleich bis auf Partie 7 –
+# PGN Mentor endet nach 42.Dxa6, die de-Wikipedia (mit Diagramm „Endstellung nach 44. Dxf6+“) spielt 42…Dd7 43.Lxf8+ Kxf8 44.Dxf6+;
+# genommen die de-Wikipedia. ECO bei diesen acht nach der de-Wikipedia (Partie 27 dort D37, PGN Mentor D55), sonst PGN Mentor.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-14\schach\wm-1984\).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1984.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1984.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Karpov – Kasparov, Moskau 1984/85"
+slug = "1984-karpov-kasparov"
+
+# Partie 1 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 1 · ECO B81"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 d6 6.g4 h6 7.h4 Sc6 8.Tg1 h5 9.gxh5 Sxh5 10.Lg5 Sf6 11.Dd2 Db6 12.Sb3 Ld7 13.0-0-0 a6 14.Tg3 Dc7 15.Lg2 Le7 16.f4 0-0-0 17.Df2 Kb8 18.f5 Se5 19.Lh3 Sc4 20.Sd2 Sxd2 21.Txd2 Tc8 22.fxe6 Lxe6 23.Lxe6 fxe6 24.Dg1 Da5 25.Dd4 Dc5 26.Dd3 Dc4 27.De3 Ka8 28.a3 Dc6 29.e5 dxe5 30.Dxe5 Thd8 31.Tgd3 Txd3 32.Txd3 Dh1+ 33.Sd1 Dg2 34.Td2 Dc6 35.Te2 Ld6 36.Dc3 Dd7 ½-½"
+
+# Partie 2 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 2 · ECO E17"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 Lb7 5.Lg2 Le7 6.0-0 0-0 7.d5 exd5 8.Sh4 c6 9.cxd5 Sxd5 10.Sf5 Sc7 11.Sc3 d5 12.e4 Lf6 13.Lf4 Lc8 14.g4 Sba6 15.Tc1 Ld7 16.Dd2 Sc5 17.e5 Le7 18.Sxe7+ Dxe7 19.Lg5 De6 20.h3 Dg6 21.f4 f6 22.exf6 gxf6 23.Lh4 f5 24.b4 fxg4 25.hxg4 Sd3 26.Tf3 Sxc1 27.f5 Dg7 28.Dxc1 Tae8 29.Dd2 d4 30.Se2 Sd5 31.Sxd4 Kh8 32.g5 Te4 33.Lf2 De5 34.Tg3 Tf4 35.f6 Le8 36.b5 c5 37.Sc6 Da1+ 38.Lf1 Tf5 39.g6 Lxg6 40.Txg6 T5xf6 41.Txf6 Dxf6 42.De1 Tg8+ 43.Kh2 Df4+ 44.Lg3 Txg3 45.Dxg3 Dxf1 46.Db8+ Kg7 47.Dg3+ ½-½"
+
+# Partie 3 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 3, 17.9.1984 · ECO B44"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 Sc6 5.Sb5 d6 6.c4 Sf6 7.S1c3 a6 8.Sa3 Le7 9.Le2 0-0 10.0-0 b6 11.Le3 Lb7 12.Db3 Sa5 13.Dxb6 Sxe4 14.Sxe4 Lxe4 15.Dxd8 Lxd8 16.Tad1 d5 17.f3 Lf5 18.cxd5 exd5 19.Txd5 Le6 20.Td6 Lxa2 21.Txa6 Tb8 22.Lc5 Te8 23.Lb5 Te6 24.b4 Sb7 25.Lf2 Le7 26.Sc2 Ld5 27.Td1 Lb3 28.Td7 Td8 29.Txe6 Txd7 30.Te1 Tc7 31.Lb6 1-0"
+
+# Partie 4 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 4 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 Lb7 8.Sc3 d5 9.cxd5 exd5 10.0-0 0-0 11.Lf4 Sa6 12.Dc2 c5 13.Tfd1 Dc8 14.Le5 Td8 15.Tac1 Se4 16.Db2 De6 17.Sb5 Lf8 18.Lf4 De8 19.a4 Lc6 20.dxc5 bxc5 21.Se5 Lxb5 22.axb5 Sb4 23.Db1 Sf6 24.Sc6 Sxc6 25.bxc6 Dxc6 26.Lg5 a5 27.Lxf6 Dxf6 28.Lxd5 Ta7 29.Tc4 Db6 30.Dc2 Tad7 31.e4 Kh8 32.Kg2 f5 33.f3 g6 34.Tc3 Dc7 35.Tcd3 fxe4 36.fxe4 Lg7 37.Tc1 Tc8 38.Tf3 De5 39.Tcf1 Dd6 40.De2 Ta7 41.De3 De5 42.T1f2 a4 43.bxa4 Txa4 44.Tf7 Tb4 ½-½"
+
+# Partie 5 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 5 · ECO B85"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.0-0 Le7 8.f4 0-0 9.Kh1 Dc7 10.Lf3 Sc6 11.a4 Te8 12.Le3 Tb8 13.Te1 Ld7 14.Dd3 Sxd4 15.Lxd4 e5 16.La7 Tbc8 17.Le3 Dc4 18.a5 h6 19.h3 Lf8 20.Ld2 Dd4 21.Le3 Db4 ½-½"
+
+# Partie 6 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 6, 26.9.1984 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 0-0 8.0-0 d5 9.Se5 c6 10.Lc3 Sfd7 11.Sxd7 Sxd7 12.Sd2 Tc8 13.e4 b5 14.Te1 dxc4 15.bxc4 Sb6 16.cxb5 cxb5 17.Tc1 La3 18.Tc2 Sa4 19.La1 Txc2 20.Dxc2 Da5 21.Dd1 Tc8 22.Sb3 Db4 23.d5 exd5 24.exd5 Sc3 25.Dd4 Dxd4 26.Sxd4 Sxa2 27.Sc6 Lc5 28.Lh3 Ta8 29.Ld4 Lxd4 30.Sxd4 Kf8 31.d6 Sc3 32.Sc6 Lb7 33.Lg2 Te8 34.Se5 f6 35.d7 Td8 36.Lxb7 fxe5 37.Lc6 Ke7 38.Lxb5 Sxb5 39.Txe5+ Kxd7 40.Txb5 Kc6 41.Th5 h6 42.Te5 Ta8 43.Ta5 Kb6 44.Ta2 a5 45.Kf1 a4 46.Ke2 Kc5 47.Kd2 a3 48.Kc1 Kd4 49.f4 Ke4 50.Kb1 Tb8+ 51.Ka1 Tb2 52.Txa3 Txh2 53.Kb1 Td2 54.Ta6 Kf5 55.Ta7 g5 56.Ta6 g4 57.Txh6 Tg2 58.Th5+ Ke4 59.f5 Tf2 60.Kc1 Kf3 61.Kd1 Kxg3 62.Ke1 Kg2 63.Tg5 g3 64.Th5 Tf4 65.Ke2 Te4+ 66.Kd3 Kf3 67.Th1 g2 68.Th3+ Kg4 69.Th8 Tf4 70.Ke2 Txf5 0-1"
+
+# Partie 7 – Züge aus de-Wikipedia (Endstellung nach 44.Dxf6+, mit Diagramm); PGN Mentor endet nach 42.Dxa6, sonst gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 7, 28.9.1984 · ECO D34"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 c5 4.cxd5 exd5 5.g3 Sf6 6.Lg2 Le7 7.0-0 0-0 8.Sc3 Sc6 9.Lg5 cxd4 10.Sxd4 h6 11.Le3 Te8 12.Db3 Sa5 13.Dc2 Lg4 14.Sf5 Tc8 15.Sxe7+ Txe7 16.Tad1 De8 17.h3 Lh5 18.Lxd5 Lg6 19.Dc1 Sxd5 20.Txd5 Sc4 21.Ld4 Tec7 22.b3 Sb6 23.Te5 Dd7 24.De3 f6 25.Tc5 Txc5 26.Lxc5 Dxh3 27.Td1 h5 28.Td4 Sd7 29.Ld6 Lf7 30.Sd5 Lxd5 31.Txd5 a6 32.Lf4 Sf8 33.Dd3 Dg4 34.f3 Dg6 35.Kf2 Tc2 36.De3 Tc8 37.De7 b5 38.Td8 Txd8 39.Dxd8 Df7 40.Ld6 g5 41.Da8 Kg7 42.Dxa6 Dd7 43.Lxf8+ Kxf8 44.Dxf6+ 1-0"
+
+# Partie 8 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 8 · ECO E05"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.Sf3 0-0 6.0-0 dxc4 7.Dc2 a6 8.Dxc4 b5 9.Dc2 Lb7 10.Ld2 Le4 11.Dc1 Lb7 12.Le3 Sd5 13.Sc3 Sd7 14.Td1 Tc8 15.Sxd5 Lxd5 16.Se1 c6 17.Sd3 Db6 18.Dc3 b4 19.Dd2 a5 20.Tdc1 ½-½"
+
+# Partie 9 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 9, 5.10.1984 · ECO D34"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 c5 4.cxd5 exd5 5.g3 Sf6 6.Lg2 Le7 7.0-0 0-0 8.Sc3 Sc6 9.Lg5 cxd4 10.Sxd4 h6 11.Le3 Te8 12.Db3 Sa5 13.Dc2 Lg4 14.Sf5 Tc8 15.Ld4 Lc5 16.Lxc5 Txc5 17.Se3 Le6 18.Tad1 Dc8 19.Da4 Td8 20.Td3 a6 21.Tfd1 Sc4 22.Sxc4 Txc4 23.Da5 Tc5 24.Db6 Td7 25.Td4 Dc7 26.Dxc7 Tdxc7 27.h3 h5 28.a3 g6 29.e3 Kg7 30.Kh2 Tc4 31.Lf3 b5 32.Kg2 T7c5 33.Txc4 Txc4 34.Td4 Kf8 35.Le2 Txd4 36.exd4 Ke7 37.Sa2 Lc8 38.Sb4 Kd6 39.f3 Sg8 40.h4 Sh6 41.Kf2 Sf5 42.Sc2 f6 43.Ld3 g5 44.Lxf5 Lxf5 45.Se3 Lb1 46.b4 gxh4 47.Sg2 hxg3+ 48.Kxg3 Ke6 49.Sf4+ Kf5 50.Sxh5 Ke6 51.Sf4+ Kd6 52.Kg4 Lc2 53.Kh5 Ld1 54.Kg6 Ke7 55.Sxd5+ Ke6 56.Sc7+ Kd7 57.Sxa6 Lxf3 58.Kxf6 Kd6 59.Kf5 Kd5 60.Kf4 Lh1 61.Ke3 Kc4 62.Sc5 Lc6 63.Sd3 Lg2 64.Se5+ Kc3 65.Sg6 Kc4 66.Se7 Lb7 67.Sf5 Lg2 68.Sd6+ Kb3 69.Sxb5 Ka4 70.Sd6 1-0"
+
+# Partie 10 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 10 · ECO E12"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.Sc3 Lb7 5.a3 d5 6.cxd5 Sxd5 7.e3 Sd7 8.Ld3 c5 9.e4 S5f6 10.d5 exd5 11.exd5 Ld6 12.0-0 0-0 13.Lg5 Dc7 14.Lf5 a6 15.Dd2 ½-½"
+
+# Partie 11 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 11 · ECO A30"
+loesung = "1.Sf3 Sf6 2.c4 b6 3.g3 c5 4.Lg2 Lb7 5.0-0 g6 6.b3 Lg7 7.Lb2 0-0 8.e3 e6 9.d4 De7 10.Sc3 Sa6 11.De2 d5 12.Tfd1 Tfd8 13.Tac1 dxc4 14.bxc4 Tac8 15.Sb5 Le4 16.a3 Sb8 17.dxc5 bxc5 18.Le5 Se8 19.Lxg7 Kxg7 20.Se5 Lxg2 21.Kxg2 f6 22.Sd3 Sc6 23.Sc3 Sd6 24.Sa4 Se5 25.Sxe5 fxe5 26.Sc3 Db7+ 27.Df3 Dxf3+ 28.Kxf3 Tb8 29.Tb1 e4+ 30.Ke2 Txb1 31.Txb1 Kf6 32.Td1 Ke5 33.Sb5 Td7 34.g4 h6 35.a4 a6 36.Sxd6 Txd6 37.Tb1 Td3 38.f4+ Kf6 39.Tb6 Tc3 40.Txa6 Tc2+ 41.Kd1 ½-½"
+
+# Partie 12 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 12 · ECO D58"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Le2 Lb7 9.Lxf6 Lxf6 10.cxd5 exd5 11.b4 c5 12.bxc5 bxc5 13.Tb1 Lc6 14.0-0 Sd7 15.Lb5 Dc7 16.Dd2 Tfd8 17.Tfc1 Tab8 18.Lxc6 Txb1 19.Sxb1 Dxc6 20.dxc5 Sxc5 21.Dc2 ½-½"
+
+# Partie 13 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 13 · ECO A30"
+loesung = "1.Sf3 Sf6 2.c4 b6 3.g3 c5 4.Lg2 Lb7 5.0-0 g6 6.Sc3 Lg7 7.d4 cxd4 8.Sxd4 Lxg2 9.Kxg2 0-0 10.e4 Dc7 11.b3 Sxe4 12.Sxe4 De5 13.Df3 Dxd4 14.La3 Sc6 15.Tad1 De5 16.Txd7 Da5 17.Lxe7 Se5 18.Dd1 Sxd7 19.Dxd7 Dxa2 20.Lxf8 Txf8 21.Te1 Dxb3 22.Sd6 Dc3 23.Te7 Df6 24.Se4 Dd4 25.Dxd4 Lxd4 26.Td7 Lg7 27.Txa7 h6 28.Tb7 Ld4 29.Td7 Lg7 30.h4 f5 31.Sd2 Tf6 32.Tc7 Te6 33.Sf3 Lf6 ½-½"
+
+# Partie 14 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 14 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 0-0 8.0-0 d5 9.cxd5 Sxd5 10.Sc3 Sd7 11.Sxd5 exd5 12.Tc1 c5 13.dxc5 bxc5 14.Se1 Sb6 15.a4 Tc8 16.a5 ½-½"
+
+# Partie 15 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 15 · ECO E15"
+loesung = "1.Sf3 Sf6 2.c4 b6 3.d4 e6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 0-0 8.0-0 d5 9.cxd5 Sxd5 10.Sc3 Sd7 11.Sxd5 exd5 12.Tc1 Te8 13.Tc2 c5 14.Te1 Lb7 15.Le3 a5 16.Dc1 a4 17.Td1 axb3 18.axb3 Lf6 19.Se1 h6 20.Lf3 De7 21.Dd2 Ta3 22.Tb1 Td8 23.dxc5 Sxc5 24.Db4 d4 25.Lxd4 Txb3 26.Txb3 Txd4 27.Dxb6 Sxb3 28.Tc7 Td7 29.Txb7 Txb7 30.Dxb7 Sd4 31.Kf1 Dxb7 32.Lxb7 Sf5 33.Sd3 Lc3 34.e3 g5 35.g4 Sd6 36.Lf3 Kg7 37.Ke2 Kf6 38.h3 Ke7 39.Ld5 Kf6 40.Sc5 Ke7 41.Sa4 La5 42.Sc5 Lb6 43.Sa6 La5 44.Sb8 Lc3 45.Sc6+ Kd7 46.Kd3 Le1 47.Se5+ Ke7 48.Ke2 Lc3 49.Sf3 La5 50.Lb3 Lb6 51.Se5 Lc5 52.Kd3 Lb6 53.Ld5 Lc5 54.Kc3 Ke8 55.Kb3 Ke7 56.Ka4 Lb6 57.Kb4 Ke8 58.Sc6 Kd7 59.Kc3 Ke8 60.Kd3 Lc5 61.Ke2 Kf8 62.Kf3 La3 63.Lb3 Lc5 64.Se5 Ke7 65.Sd3 Lb6 66.Sb4 Lc5 67.Sd5+ Kf8 68.Lc2 La7 69.h4 Kg7 70.h5 Lc5 71.Ke2 Sc4 72.Lf5 Sb6 73.Sc3 Lb4 74.Sb5 Kf6 75.Lc2 Sc4 76.Sd4 Lc5 77.Sf5 Sd6 78.Sg3 Ke5 79.Sf1 Lb4 80.Sh2 Kf6 81.Lb3 Lc5 82.Sf3 Lb6 83.Kd3 Lc5 84.Lc2 Ke6 85.Sg1 Ke5 86.Se2 Lb6 87.Lb3 Lc5 88.Sc3 Kf6 89.Sd5+ Ke6 90.f4 gxf4 91.g5 fxe3 92.gxh6 e2 93.Sf4+ Ke7 ½-½"
+
+# Partie 16 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 16 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 c6 8.Lc3 d5 9.Sbd2 Lb7 10.Se5 0-0 11.0-0 Sa6 12.e4 c5 13.exd5 exd5 14.Te1 cxd4 15.Lxd4 Sc5 16.Sg4 dxc4 17.Sxc4 Lxg2 18.Kxg2 Sxg4 19.Dxg4 Lf6 20.Tad1 Lxd4 21.Txd4 Dc7 22.Sd6 Se6 23.Txe6 h5 24.De4 fxe6 25.Dxe6+ Kh7 26.Td5 g6 27.Se4 Tad8 28.Sg5+ Kg7 29.De4 Tfe8 30.Dd4+ Kg8 31.Txd8 Txd8 32.Df6 Td6 33.De5 Dc6+ 34.Kh3 Dd7+ 35.Kg2 Dc6+ ½-½"
+
+# Partie 17 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 17 · ECO D58"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Le2 Lb7 9.0-0 Sbd7 10.Tc1 c5 11.Lg3 a6 12.cxd5 Sxd5 13.Sxd5 Lxd5 14.dxc5 Sxc5 15.b4 Se4 16.Lc7 De8 17.a3 a5 18.Ld3 axb4 19.axb4 Lxb4 20.Lxe4 Lxe4 21.Dd4 Lxf3 22.Dxb4 Le2 ½-½"
+
+# Partie 18 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 18 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 c6 8.Lc3 d5 9.Sbd2 Sbd7 10.0-0 0-0 11.Te1 c5 12.e4 dxe4 13.Sxe4 Lb7 14.Sfg5 cxd4 15.Lxd4 Dc7 16.Sxf6+ Lxf6 17.Lxb7 Dxb7 18.Se4 Lxd4 19.Dxd4 Tad8 20.Tad1 Da8 21.Dc3 Sb8 22.Sf6+ ½-½"
+
+# Partie 19 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 19 · ECO D55"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Sc3 Le7 5.Lg5 h6 6.Lxf6 Lxf6 7.Dd2 Sc6 8.e3 0-0 9.Tc1 a6 10.Le2 dxc4 11.Lxc4 e5 12.d5 Sa7 13.Dc2 Sb5 14.Sxb5 axb5 15.Lb3 e4 16.Sd4 Lxd4 17.exd4 c6 18.dxc6 Dxd4 19.0-0 bxc6 20.Dxc6 Ld7 21.Dd5 Dxd5 22.Lxd5 Ta6 23.Tfd1 Le6 24.a3 Lxd5 25.Txd5 Tb8 26.Td4 Ta4 27.Tcd1 Tc8 28.Kf1 Tc2 29.T4d2 Txd2 30.Txd2 Tc4 31.Ke2 b4 32.Kd1 bxa3 33.bxa3 Ta4 34.Ta2 f5 35.Kc2 f4 36.Kb3 Td4 37.Ta1 Kf7 38.a4 e3 39.Kc3 Td8 40.fxe3 fxe3 41.Te1 Ta8 42.Kb3 Tb8+ 43.Kc2 Ta8 44.Tf1+ Ke6 ½-½"
+
+# Partie 20 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 20 · ECO A30"
+loesung = "1.Sf3 Sf6 2.c4 b6 3.g3 c5 4.Lg2 Lb7 5.0-0 g6 6.Sc3 Lg7 7.d4 cxd4 8.Sxd4 Lxg2 9.Kxg2 0-0 10.e4 Dc7 11.b3 Sxe4 12.Sxe4 De5 13.Df3 Dxd4 14.Tb1 De5 15.Lf4 ½-½"
+
+# Partie 21 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 21 · ECO D53"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Sc3 Le7 5.Lg5 h6 6.Lxf6 Lxf6 7.Dd2 dxc4 8.e4 c5 9.d5 exd5 10.e5 Lg5 11.Dxd5 Sc6 12.Lxc4 0-0 13.0-0 Dxd5 14.Lxd5 Sb4 15.Sxg5 Sxd5 16.Sxd5 hxg5 17.f4 gxf4 18.Txf4 Td8 19.Sc7 Tb8 20.Taf1 Td7 21.Sb5 Te7 22.Sxa7 Ld7 23.a4 Ta8 24.Sb5 Lxb5 25.axb5 Ta5 26.b6 Tb5 27.b4 cxb4 28.Tb1 b3 29.Tf3 b2 30.Tf2 Texe5 31.Tfxb2 ½-½"
+
+# Partie 22 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 22 · ECO E05"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.Sf3 0-0 6.0-0 dxc4 7.Dc2 a6 8.a4 Ld7 9.Dxc4 Lc6 10.Lg5 a5 11.Sc3 Sa6 12.Tac1 Dd6 13.Se5 Lxg2 14.Kxg2 c6 15.Lxf6 gxf6 16.Sf3 Tfd8 17.Tfd1 Db4 18.Da2 Td7 19.e3 Tad8 20.Tc2 ½-½"
+
+# Partie 23 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 23 · ECO D53"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.Tc1 dxc4 8.e3 c5 9.Lxc4 cxd4 10.Sxd4 Ld7 11.0-0 Sc6 12.Sb3 Tc8 13.Le2 Sd5 14.Lxe7 Scxe7 15.Sxd5 Sxd5 16.Txc8 Dxc8 17.Dd4 Db8 18.Lf3 Sf6 19.Sc5 Lb5 20.Td1 b6 21.Se4 Sxe4 22.Lxe4 Tc8 ½-½"
+
+# Partie 24 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 24
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 24 · ECO A33"
+loesung = "1.Sf3 Sf6 2.c4 c5 3.Sc3 Sc6 4.d4 cxd4 5.Sxd4 e6 6.g3 Db6 7.Sb3 d5 8.cxd5 Sxd5 9.Lg2 Sxc3 10.bxc3 Le7 11.0-0 0-0 12.Le3 Dc7 13.Sd4 Td8 14.Da4 Ld7 15.Sxc6 Lxc6 16.Lxc6 bxc6 17.c4 ½-½"
+
+# Partie 25 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 25
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 25 · ECO D58"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Tc1 Lb7 9.Le2 Sbd7 10.cxd5 exd5 11.0-0 c5 12.dxc5 bxc5 13.Tc2 Tc8 14.Td2 Db6 15.Db3 Tfd8 16.Tfd1 Dxb3 17.axb3 Sb6 18.Se5 Kf8 19.h3 a6 20.Lf3 Sa8 21.Sg4 Sg8 ½-½"
+
+# Partie 26 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 26
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 26 · ECO A33"
+loesung = "1.Sf3 Sf6 2.c4 c5 3.Sc3 Sc6 4.d4 cxd4 5.Sxd4 e6 6.g3 Db6 7.Sb3 d5 8.cxd5 Sxd5 9.Lg2 Sxc3 10.bxc3 Le7 11.0-0 e5 12.Le3 Dc7 13.Sc5 0-0 14.Da4 Lxc5 15.Lxc5 Td8 16.Tfd1 Le6 17.h3 Txd1+ 18.Txd1 Td8 19.Txd8+ Dxd8 20.Lxa7 Da8 21.Lxc6 bxc6 22.Kh2 h5 23.Da5 f6 ½-½"
+
+# Partie 27 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 27
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 27, 23.11.1984 · ECO D37"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Sc3 Le7 5.Lg5 h6 6.Lxf6 Lxf6 7.e3 0-0 8.Dc2 c5 9.dxc5 dxc4 10.Lxc4 Da5 11.0-0 Lxc3 12.Dxc3 Dxc3 13.bxc3 Sd7 14.c6 bxc6 15.Tab1 Sb6 16.Le2 c5 17.Tfc1 Lb7 18.Kf1 Ld5 19.Tb5 Sd7 20.Ta5 Tfb8 21.c4 Lc6 22.Se1 Tb4 23.Ld1 Tb7 24.f3 Td8 25.Sd3 g5 26.Lb3 Kf8 27.Sxc5 Sxc5 28.Txc5 Td6 29.Ke2 Ke7 30.Td1 Txd1 31.Kxd1 Kd6 32.Ta5 f5 33.Ke2 h5 34.e4 fxe4 35.fxe4 Lxe4 36.Txg5 Lf5 37.Ke3 h4 38.Kd4 e5+ 39.Kc3 Lb1 40.a3 Te7 41.Tg4 h3 42.g3 Te8 43.Tg7 Tf8 44.Txa7 Tf2 45.Kb4 Txh2 46.c5+ Kc6 47.La4+ Kd5 48.Td7+ Ke4 49.c6 Tb2+ 50.Ka5 Tb8 51.c7 Tc8 52.Kb6 Ke3 53.Lc6 h2 54.g4 Th8 55.Td1 La2 56.Te1+ Kf4 57.Te4+ Kg3 58.Txe5 Kxg4 59.Te2 1-0"
+
+# Partie 28 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 28
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 28 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Lg4 8.Te1 Le7 9.c4 Sf6 10.cxd5 Lxf3 11.Dxf3 Dxd5 12.Dh3 Sxd4 13.Sc3 Dd7 14.Dxd7+ Kxd7 15.Le3 Se6 16.Tad1 Ld6 17.Lf5 Ke7 18.Sb5 Thd8 19.Sxd6 cxd6 20.h3 b6 21.g4 h6 22.Ld4 Tac8 23.Lc3 g6 24.Lc2 h5 25.f3 ½-½"
+
+# Partie 29 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 29
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 29 · ECO D47"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Sc3 c6 5.e3 Sbd7 6.Ld3 dxc4 7.Lxc4 b5 8.Le2 Lb7 9.a3 b4 10.Sa4 bxa3 11.bxa3 Le7 12.0-0 0-0 13.Lb2 c5 ½-½"
+
+# Partie 30 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 30
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 30 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Le7 7.0-0 Sc6 8.Te1 Lg4 9.c4 Sf6 10.Sc3 dxc4 11.Lxc4 0-0 12.Le3 Lxf3 13.Dxf3 Sxd4 14.Lxd4 Dxd4 15.Txe7 Dxc4 16.Dxb7 c6 17.Db3 Dxb3 18.axb3 Tab8 19.Ta3 Tfe8 20.Txe8+ Txe8 ½-½"
+
+# Partie 31 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 31
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 31 · ECO D58"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Tc1 Lb7 9.Le2 Sbd7 10.cxd5 exd5 11.0-0 c5 12.Da4 a6 13.dxc5 bxc5 14.Tfd1 Db6 15.Db3 Da7 16.Lg3 Tad8 17.Se1 d4 18.exd4 cxd4 19.Sa4 Tc8 20.Txc8 Txc8 21.Lc4 Tf8 22.Dd3 Lc6 23.Lb3 Se4 24.Dxd4 Db7 25.Ld5 Sdf6 26.Lxc6 Dxc6 27.b3 Te8 28.Dd3 h5 29.Dc4 Db7 30.Sf3 Tc8 31.De2 Sg4 32.Se5 Sxg3 33.hxg3 Db5 34.Sc4 Lf6 35.Sab6 Te8 ½-½"
+
+# Partie 32 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 32
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 32, 12.12.1984 · ECO E12"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.Sc3 Lb7 5.a3 d5 6.cxd5 Sxd5 7.Dc2 Sd7 8.Sxd5 exd5 9.Lg5 f6 10.Lf4 c5 11.g3 g6 12.h4 De7 13.Lg2 Lg7 14.h5 f5 15.Dd2 Lf6 16.Tc1 Tc8 17.Tc3 Tc6 18.Te3 Te6 19.Txe6 Dxe6 20.Sg5 De7 21.dxc5 Sxc5 22.hxg6 d4 23.g7 Lxg7 24.Lxb7 Dxb7 25.f3 Dd5 26.Txh7 Txh7 27.Sxh7 Db3 28.Ld6 Se6 29.Sg5 Lh6 30.Lf4 Lxg5 31.Lxg5 Sxg5 32.Dxg5 Dxb2 33.Dxf5 Dc1+ 34.Kf2 De3+ 35.Kf1 Dc1+ 36.Kg2 Dxa3 37.Dh5+ Kd7 38.Dg4+ Kc6 39.Dxd4 b5 40.g4 b4 41.g5 1-0"
+
+# Partie 33 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 33
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 33 · ECO D45"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Sc3 c6 5.e3 Sbd7 6.Dc2 Ld6 7.e4 e5 8.cxd5 cxd5 9.exd5 exd4 10.Sxd4 0-0 11.Le2 Sb6 12.0-0 Sbxd5 13.Sxd5 Sxd5 14.Td1 De7 15.Lf3 Te8 16.g3 Lh3 17.Ld2 Lc5 18.Lxd5 Lxd4 19.Lc3 Lxc3 20.Dxc3 ½-½"
+
+# Partie 34 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 34
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 34 · ECO D58"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Le2 Lb7 9.Tc1 dxc4 10.Lxc4 Sbd7 11.0-0 a6 12.a4 c5 13.De2 cxd4 14.exd4 Sh5 15.Lxe7 Dxe7 16.d5 Sf4 17.De3 Df6 18.Se4 Df5 19.Sg3 Df6 20.Se4 Df5 ½-½"
+
+# Partie 35 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 35
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 35 · ECO B64"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 d6 6.Lg5 e6 7.Dd2 Le7 8.0-0-0 0-0 9.f4 h6 10.Lh4 e5 11.Sf5 Lxf5 12.exf5 exf4 13.Kb1 d5 14.Lxf6 Lxf6 15.Sxd5 Le5 16.g3 fxg3 17.hxg3 Se7 ½-½"
+
+# Partie 36 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 36
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 36 · ECO D58"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Le2 Lb7 9.Tc1 dxc4 10.Lxc4 Sbd7 11.0-0 c5 12.dxc5 Sxc5 13.De2 a6 14.Tfd1 De8 15.Se5 b5 16.Sxb5 axb5 17.Lxb5 La6 18.Txc5 Lxc5 19.Lxa6 Da4 20.Lxf6 gxf6 21.Lb5 Dxa2 22.Sd7 Le7 23.Dg4+ Kh8 24.Sxf8 Lxf8 25.Df3 Le7 26.Lc4 Da7 27.Dh5 Kg7 28.Dg4+ Kf8 29.Lf1 Td8 30.Tc1 Db8 31.Tc2 f5 32.De2 Kg7 33.g3 Tc8 34.h3 Txc2 35.Dxc2 Lf6 36.b3 Db4 37.Dd1 Dc3 38.Kg2 Dc6+ 39.Kh2 Dc5 40.Le2 Le7 41.Kg2 ½-½"
+
+# Partie 37 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 37
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 37 · ECO B63"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 Sc6 6.Lg5 e6 7.Dd2 Le7 8.0-0-0 0-0 9.Sb3 a5 10.a4 d5 11.exd5 Sxd5 12.Lxe7 Scxe7 13.Sb5 Ld7 14.Le2 Sf5 15.S3d4 Sxd4 ½-½"
+
+# Partie 38 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 38
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 38 · ECO D58"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Le2 Lb7 9.Lxf6 Lxf6 10.cxd5 exd5 11.b4 c5 12.bxc5 bxc5 13.Tb1 Lc6 14.0-0 Sd7 15.Lb5 Dc7 16.Dc2 Tfd8 17.Tfc1 Tab8 18.a4 Db6 19.dxc5 Sxc5 20.Lxc6 Dxc6 21.Sb5 Le7 22.Df5 De8 23.Se5 Tb7 24.Sd4 Tc7 25.Sb5 Tb7 ½-½"
+
+# Partie 39 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 39
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 39 · ECO D58"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Lg5 Le7 5.Sc3 h6 6.Lh4 0-0 7.e3 b6 8.Le2 Lb7 9.Lxf6 Lxf6 10.cxd5 exd5 11.0-0 Sd7 12.b4 c5 13.bxc5 bxc5 14.Tb1 Lc6 15.Lb5 Dc7 16.Dc2 Tfd8 17.Tfc1 Tab8 18.a4 Dd6 19.dxc5 Sxc5 20.Lxc6 Dxc6 21.Sb5 Le7 22.Sxa7 Da6 23.Sb5 Dxa4 24.Dxa4 Sxa4 25.Sfd4 Td7 26.Sc6 Tb6 27.Sbd4 Lf6 28.Txb6 Sxb6 29.Tb1 Sa4 30.g3 Sc5 31.Kg2 g6 32.Sf3 Td6 33.Scd4 Se6 34.Tb8+ Kg7 35.Sb3 Td7 36.Tb5 Lc3 37.Sc1 Sg5 38.Se2 Se4 39.Tb3 Tc7 40.Tb5 Td7 41.Sf4 Sf6 42.h3 h5 43.Tb3 Se4 44.Ta3 Kg8 45.Ta4 Sf6 46.g4 hxg4 47.hxg4 Sxg4 48.Se2 d4 ½-½"
+
+# Partie 40 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 40
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 40 · ECO D58"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Le2 Lb7 9.Lxf6 Lxf6 10.cxd5 exd5 11.b4 c5 12.bxc5 bxc5 13.Tb1 Da5 14.Dd2 cxd4 15.Sxd4 Lxd4 16.exd4 Lc6 17.Sb5 Dd8 18.0-0 a6 19.Sa3 Te8 20.Sc2 Txe2 21.Dxe2 Lb5 22.Txb5 axb5 23.Dxb5 Txa2 24.Se3 Ta5 25.Db7 De8 26.Sxd5 Tb5 27.Da8 Dd7 28.Sc3 Tb4 29.d5 Dc7 30.Sd1 Tb5 31.Se3 Da5 32.Dxa5 Txa5 33.Td1 Sd7 34.g4 g6 35.Kg2 Ta4 36.h3 Kg7 37.d6 Ta6 38.f4 Tc6 39.h4 Kf8 40.g5 hxg5 41.hxg5 f5 42.Td4 Kf7 43.Sc4 Ke6 44.Kf3 Tc5 45.Ke3 Tb5 46.Kd2 Td5 47.Txd5 Kxd5 48.Se5 Kxd6 49.Sxg6 Sc5 50.Sh4 Ke6 51.Ke3 Se4 52.Sf3 Kf7 53.Kd4 Ke6 54.Kc4 Sf2 55.Kd4 Se4 56.Se1 Kd6 57.Sc2 Sc5 58.Ke3 Se6 59.Sd4 Sg7 60.Kd2 Kc5 61.Kd3 Kd5 62.Se2 Sh5 63.Ke3 Sg7 64.Sg3 Kd6 65.Kf3 Ke7 66.Se2 Se6 67.Sg3 Sg7 68.Sf1 Kf7 69.Se3 Kg6 70.Sd5 Se6 ½-½"
+
+# Partie 41 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 41
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 41 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Le7 7.0-0 Sc6 8.c4 Sb4 9.Le2 dxc4 10.Lxc4 0-0 11.Sc3 Sd6 12.Lb3 Lf6 13.h3 Lf5 14.Le3 Te8 15.a3 Sd3 16.Tb1 c5 17.dxc5 Se4 18.Lc2 Sxb2 19.Dxd8 Taxd8 20.Txb2 Lxc3 21.Txb7 Sxc5 22.Lxc5 Lxc2 23.Txa7 Ld1 24.Te7 Txe7 25.Lxe7 Td3 26.Sg5 Lb2 27.Lb4 h6 28.Se4 f5 29.Sc5 Td5 30.Te1 f4 31.a4 Td4 32.a5 Txb4 33.Txd1 Ld4 34.Se6 La7 35.Td7 Tb1+ 36.Kh2 Lxf2 37.Sxf4 Ta1 38.Se6 Txa5 39.Txg7+ Kh8 40.Tf7 Le3 41.Kg3 Ld2 42.Td7 Lc3 43.Kf3 Kg8 44.Sf4 Tf5 45.Ke4 Tf7 46.Td8+ Kh7 47.Td3 Te7+ 48.Kf3 Lb2 49.Tb3 Lc1 50.Sd5 Te5 51.Sf6+ Kg6 52.Se4 Tf5+ 53.Ke2 Te5 54.Tb4 Te7 55.Tc4 Te8 56.g3 Lb2 57.Kf3 Te6 58.Tc5 Ld4 59.Td5 Le5 60.Tb5 Lc7 61.Tc5 Lb6 62.Tc8 Ld4 63.Tg8+ Lg7 64.h4 Ta6 65.Kf4 Ta5 66.Te8 Tf5+ 67.Ke3 Te5 68.Tg8 Te7 69.Kf4 Tf7+ 70.Kg4 h5+ 71.Kh3 ½-½"
+
+# Partie 42 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 42
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 42 · ECO D58"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Le2 Lb7 9.Lxf6 Lxf6 10.cxd5 exd5 11.b4 c5 12.bxc5 bxc5 13.Tb1 Lc6 14.0-0 Sd7 15.Lb5 Dc7 16.Dc2 Tfc8 17.Tfc1 Lxb5 18.Sxb5 Dc6 19.dxc5 Sxc5 20.Df5 De6 21.Sfd4 Dxf5 22.Sxf5 Se6 23.Txc8+ Txc8 24.Sxa7 Tc2 25.Sb5 Txa2 26.h3 Ta5 ½-½"
+
+# Partie 43 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 43
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 43 · ECO B84"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.0-0 Le7 8.f4 0-0 9.Kh1 Dc7 10.De1 b5 11.Lf3 Lb7 12.e5 Se8 13.f5 dxe5 14.fxe6 Lxf3 15.exf7+ Txf7 16.Sxf3 Sd7 17.Lg5 Lf8 18.a3 Sd6 19.Sd2 Txf1+ 20.Dxf1 Dc6 21.Te1 Te8 ½-½"
+
+# Partie 44 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 44
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 44 · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.d4 Te8 11.a4 h6 12.Sbd2 exd4 13.cxd4 Sb4 14.De2 Lf8 15.e5 Lc6 16.axb5 Lxb5 17.Dd1 Sfd5 18.Se4 c6 19.Sc3 Tb8 20.Sxb5 axb5 21.exd6 Lxd6 22.Ld2 Dc7 23.Db1 Dd7 24.Se5 Lxe5 25.Txe5 Txe5 26.dxe5 c5 27.De4 c4 28.Ld1 Sd3 29.Lg4 Db7 30.Dd4 Db6 31.Dxd5 Dxf2+ 32.Kh2 Dxd2 33.Tf1 Dg5 34.Dxf7+ Kh8 35.e6 Se5 36.Df5 Sxg4+ 37.hxg4 Te8 38.Dxg5 ½-½"
+
+# Partie 45 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 45
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 45 · ECO B85"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.0-0 Le7 8.f4 0-0 9.Kh1 Dc7 10.a4 Sc6 11.Le3 Te8 12.Lf3 Tb8 13.Dd2 Sxd4 14.Lxd4 e5 15.La7 Ta8 16.Le3 Ld7 17.a5 Tac8 18.Le2 Lc6 19.Dd3 Dd8 20.Tfd1 exf4 21.Lxf4 Lf8 22.Lf3 De7 23.Lxd6 Dxd6 24.Dxd6 Lxd6 25.Txd6 Sxe4 26.Txc6 Txc6 27.Sxe4 Tce6 28.Kg1 Txe4 29.Lxe4 Txe4 30.Td1 g5 31.Td5 h6 32.c3 Te6 33.Kf2 Kg7 34.g4 b6 35.h3 Kg6 36.Kf3 h5 ½-½"
+
+# Partie 46 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 46
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 46 · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.d4 Te8 11.Sbd2 Lf8 12.a4 Dd7 13.axb5 axb5 14.Txa8 Lxa8 15.d5 Sd8 16.Sf1 h6 17.S3h2 Sb7 18.Lc2 Sc5 19.b4 Sa6 20.Sg4 Sh7 21.Sg3 c6 22.dxc6 Lxc6 23.Lb3 Sc7 24.Df3 Se6 25.h4 Dd8 26.Td1 Da8 27.Ld5 Lxd5 28.exd5 Sc7 29.Se4 Dc8 30.Se3 Dd7 31.Sf5 Ta8 32.Dh3 Td8 33.Le3 Dc8 34.Df3 Se8 35.Lb6 Td7 36.h5 Db7 37.Le3 Kh8 38.g4 Le7 39.Sxe7 Txe7 40.g5 hxg5 41.Lxg5 Tc7 ½-½"
+
+# Partie 47 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 47
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 47, 30.1.1985 · ECO D52"
+loesung = "1.Sf3 Sf6 2.c4 e6 3.d4 d5 4.Sc3 c6 5.Lg5 Sbd7 6.e3 Da5 7.cxd5 Sxd5 8.Dd2 S7b6 9.Sxd5 Dxd2+ 10.Sxd2 exd5 11.Ld3 a5 12.a4 Lb4 13.Ke2 Lg4+ 14.f3 Lh5 15.h4 0-0 16.g4 Lg6 17.b3 Lxd3+ 18.Kxd3 Tfe8 19.Tac1 c5 20.Lf4 Tac8 21.dxc5 Sd7 22.c6 bxc6 23.Thd1 Sc5+ 24.Kc2 f6 25.Sf1 Se6 26.Lg3 Ted8 27.Lf2 c5 28.Sd2 c4 29.bxc4 Sc5 30.e4 d4 31.Sb1 d3+ 32.Kb2 d2 0-1"
+
+# Partie 48 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 48
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Moskau 1984/85, Partie 48, 8.2.1985 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Le7 8.c4 Sf6 9.Sc3 0-0 10.h3 dxc4 11.Lxc4 Sa5 12.Ld3 Le6 13.Te1 Sc6 14.a3 a6 15.Lf4 Dd7 16.Se5 Sxe5 17.dxe5 Sd5 18.Sxd5 Lxd5 19.Dc2 g6 20.Tad1 c6 21.Lh6 Tfd8 22.e6 fxe6 23.Lxg6 Lf8 24.Lxf8 Txf8 25.Le4 Tf7 26.Te3 Tg7 27.Tdd3 Tf8 28.Tg3 Kh8 29.Dc3 Tf7 30.Tde3 Kg8 31.De5 Dc7 32.Txg7+ Txg7 33.Lxd5 Dxe5 34.Lxe6+ Dxe6 35.Txe6 Td7 36.b4 Kf7 37.Te3 Td1+ 38.Kh2 Tc1 39.g4 b5 40.f4 c5 41.bxc5 Txc5 42.Td3 Ke7 43.Kg3 a5 44.Kf3 b4 45.axb4 axb4 46.Ke4 Tb5 47.Tb3 Tb8 48.Kd5 Kf6 49.Kc5 Te8 50.Txb4 Te3 51.h4 Th3 52.h5 Th4 53.f5 Th1 54.Kd5 Td1+ 55.Td4 Te1 56.Kd6 Te8 57.Kd7 Tg8 58.h6 Kf7 59.Tc4 Kf6 60.Te4 Kf7 61.Kd6 Kf6 62.Te6+ Kf7 63.Te7+ Kf6 64.Tg7 Td8+ 65.Kc5 Td5+ 66.Kc4 Td4+ 67.Kc3 1-0"
