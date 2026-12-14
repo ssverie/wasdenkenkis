@@ -1,0 +1,90 @@
+# FIDE-Weltmeisterschaft 1997/98: K.-o.-Turnier in Groningen (9.–30.12.1997), Finale in Lausanne (2.–9.1.1998) zwischen dem direkt
+# gesetzten Titelverteidiger Anatoly Karpov und dem Turniersieger Viswanathan Anand. 6 Partien 3 : 3, Stichkampf im Schnellschach
+# (zwei Partien am 9.1.) 2 : 0 für Karpov. Hier nur das Finale (Sven, 2026-12-14: „Khalifman – Akopian … finals … alle da in die neu kachel“).
+# Angezeigt auf /schach/partien/fide-wm/1998-karpov-anand/. Kapitel 1 = Turnierpartien, Kapitel 2 = Stichkampf.
+# Züge, Farben, Ergebnisse, ECO, Daten: PGN Mentor (FideChamp1998.pgn, Event „FIDE-Wch k.o.“, Runden 8.1–8.8); bei 8.1, 8.5 und 8.7
+# fehlt dort das Datum – ergänzt nach dem Text der en-Wikipedia („January 2-3-4 and 6-7-8“, Stichkampf am 9.1.).
+# Ergebnisse und Farben gegen die Tabellen der de- und en-Wikipedia („FIDE World Chess Championship 1998“) geprüft: gleich.
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/fide-1998.toml und perl skripte/loesung-nachspielen.pl data/schach/fide-1998.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Turnierpartien"
+slug = "klassisch"
+
+[[kapitel]]
+nr = 2
+titel = "Stichkampf (Schnellschach)"
+slug = "stichkampf"
+
+# Partie 1 – Züge, Ergebnis, ECO: PGN Mentor (Runde 8.1); Ergebnis und Farben gegen die Tabelle der Wikipedia geprüft
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viswanathan Anand"
+turnier = "FIDE-WM-Finale Lausanne 1998, Partie 1, 2.1.1998 · ECO D48"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.e3 e6 5.Sf3 Sbd7 6.Ld3 dxc4 7.Lxc4 b5 8.Ld3 Lb7 9.0-0 a6 10.e4 c5 11.d5 Dc7 12.dxe6 fxe6 13.Lc2 c4 14.De2 Ld6 15.Sd4 Sc5 16.f4 e5 17.Sdxb5 axb5 18.Sxb5 Db6 19.Sxd6+ Dxd6 20.fxe5 Dxe5 21.Tf5 De7 22.Dxc4 Tc8 23.Db5+ Scd7 24.Dxb7 Txc2 25.Lg5 Dd6 26.Da8+ Kf7 27.Dxh8 Dd4+ 28.Kh1 Dxe4 29.Tf3 Txg2 30.Kxg2 Se5 31.Dxg7+ Kxg7 32.Lxf6+ Kg6 33.Lxe5 Dxe5 34.Tg1 h5 35.b3 De2+ 36.Tf2 De4+ 37.Kf1+ Kh6 38.Tg3 Db1+ 39.Kg2 De4+ 40.Tgf3 Dg6+ 41.Kf1 Db1+ 42.Kg2 Dg6+ 43.Kh1 Db1+ 44.Tf1 Dxa2 45.Tf6+ Kg7 46.Tf7+ Kh8 47.Tf8+ Kg7 48.T8f7+ Kg8 49.T7f3 Kg7 50.h3 Dc2 51.T1f2 De4 52.Kg2 Db4 53.Te2 Dd4 54.Te7+ Kg6 55.Te6+ Kg7 56.Tg3+ Kf7 57.Tge3 Dd5+ 58.Kg3 Dg5+ 59.Kf2 Dh4+ 60.Ke2 Dd4 61.T6e4 Da1 62.Kd3 Kf6 63.Te6+ Kf5 64.b4 Dc1 65.Kd4 Dc8 66.b5 Dd8+ 67.Kc5 Dc7+ 68.Kb4 Df4+ 69.Kb3 Dc7 70.b6 Dd7 71.T3e5+ Kf4 72.Te4+ Kg3 73.Te3+ Kh2 74.Kc4 h4 75.Kc5 Dc8+ 76.Kd5 Dd8+ 77.Ke4 Dd7 78.Kf5 Kg2 79.Kg5 Dg7+ 80.Kxh4 Kf2 81.T3e5 Dh8+ 82.Kg4 Dg7+ 83.Kf5 Dh7+ 84.Kf6 Dh4+ 85.Kf7 Dh7+ 86.Ke8 Db7 87.h4 Db8+ 88.Kf7 Db7+ 89.Kg6 Db8 90.h5 Dg8+ 91.Kf5 Dh7+ 92.Kf6 Kf3 93.Te3+ Kf2 94.Te2+ Kf3 95.T2e3+ Kf2 96.Kg5 Dg8+ 97.Kh4 Dd8+ 98.Kh3 Dd1 99.Te2+ Kf3 100.Kh2 Dd8 101.T6e3+ Kf4 102.b7 Db6 103.Te4+ Kf3 104.T2e3+ Kf2 105.Te7 Dd6+ 106.Kh3 Db8 107.T3e5 Kg1 108.Tg7+ 1-0"
+
+# Partie 2 – Züge, Ergebnis, ECO: PGN Mentor (Runde 8.2); Ergebnis und Farben gegen die Tabelle der Wikipedia geprüft
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Anatoly Karpov"
+turnier = "FIDE-WM-Finale Lausanne 1998, Partie 2, 3.1.1998 · ECO C78"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Lc5 6.c3 b5 7.Lb3 d6 8.a4 Lg4 9.d3 0-0 10.h3 Lxf3 11.Dxf3 Sa5 12.Lc2 b4 13.Sd2 Tb8 14.De2 Te8 15.Sf3 bxc3 16.bxc3 Sb3 17.Lxb3 Txb3 18.d4 exd4 19.cxd4 Txf3 20.Dxf3 Lxd4 21.Ta2 Sxe4 22.Dd3 c5 23.Dxa6 d5 24.a5 c4 25.Le3 Le5 26.Lb6 Dd7 27.Da7 Dc6 28.Ld4 Lc7 29.Tb2 c3 30.Tb7 Tc8 31.Lb6 Le5 32.Txf7 c2 33.Tc1 Sc3 34.Tf3 h6 35.Df7+ Kh8 36.Te3 d4 37.Txe5 d3 38.Ld4 Tg8 39.Te6 d2 40.Txc6 dxc1=D+ 41.Kh2 Dd2 42.Tc8 1-0"
+
+# Partie 3 – Züge, Ergebnis, ECO: PGN Mentor (Runde 8.3); Ergebnis und Farben gegen die Tabelle der Wikipedia geprüft
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viswanathan Anand"
+turnier = "FIDE-WM-Finale Lausanne 1998, Partie 3, 4.1.1998 · ECO D47"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.e3 e6 5.Sf3 Sbd7 6.Ld3 dxc4 7.Lxc4 b5 8.Ld3 Lb7 9.a3 b4 10.Se4 Sxe4 11.Lxe4 bxa3 12.bxa3 Ld6 13.0-0 0-0 14.Lb2 Tb8 15.Dc2 c5 16.Lxb7 Txb7 17.dxc5 Lxc5 18.Tfd1 De7 19.a4 ½-½"
+
+# Partie 4 – Züge, Ergebnis, ECO: PGN Mentor (Runde 8.4); Ergebnis und Farben gegen die Tabelle der Wikipedia geprüft
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Anatoly Karpov"
+turnier = "FIDE-WM-Finale Lausanne 1998, Partie 4, 6.1.1998 · ECO D42"
+loesung = "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Sf6 5.Sc3 e6 6.Sf3 Le7 7.cxd5 Sxd5 8.Ld3 Sc6 9.0-0 0-0 10.Te1 Lf6 11.Le4 Sce7 12.h4 Sf5 13.Dd3 Sxc3 14.bxc3 h6 15.h5 Sd6 16.Se5 Sxe4 17.Dxe4 Lxe5 18.dxe5 f5 19.De2 Ld7 20.Td1 Lb5 21.Df3 De8 22.Lf4 Tc8 23.Td4 Tc4 24.Tad1 Df7 25.Txc4 Lxc4 26.a3 Tc8 27.Td4 Kh7 28.Ld2 Ld5 29.Dh3 b5 30.a4 bxa4 31.Txa4 Tc4 32.Txc4 Lxc4 33.Dh4 Lb5 34.c4 Le8 35.c5 Dd7 36.Lc3 Dd3 37.Dd4 Dxd4 38.Lxd4 a5 39.c6 Lxc6 40.f3 f4 41.Lb2 Le8 42.Lc1 a4 43.Lxf4 a3 44.Le3 Lxh5 45.Kf2 Le8 46.Ld4 Lc6 47.Lc3 a2 48.g3 h5 49.g4 h4 0-1"
+
+# Partie 5 – Züge, Ergebnis, ECO: PGN Mentor (Runde 8.5); Ergebnis und Farben gegen die Tabelle der Wikipedia geprüft
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viswanathan Anand"
+turnier = "FIDE-WM-Finale Lausanne 1998, Partie 5, 7.1.1998 · ECO D46"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.e3 e6 5.Sf3 Sbd7 6.Dc2 Ld6 7.Ld3 0-0 8.0-0 dxc4 9.Lxc4 a6 10.Td1 b5 11.Le2 Dc7 12.Se4 Sxe4 13.Dxe4 e5 14.Dh4 Te8 15.Ld3 h6 16.Lc2 exd4 17.Dxd4 Lf8 18.b3 Sf6 19.Dh4 g5 20.Dg3 Dxg3 21.hxg3 c5 22.Lb2 Lg7 23.Td6 Le6 24.Tad1 Tec8 25.Lxf6 Lxf6 26.Le4 Ta7 27.Ld5 Lxd5 28.T1xd5 Kg7 29.Td2 Le7 30.Tb6 Ld8 31.Tbd6 Le7 32.T6d5 a5 33.Kf1 a4 34.Ke2 axb3 35.axb3 Ta3 36.b4 Tc3 37.bxc5 T3xc5 38.Txc5 Txc5 39.Sd4 Lf6 40.g4 b4 41.Tb2 Tc4 42.Kd3 Tc3+ 43.Kd2 Lxd4 44.exd4 Tc4 45.Kd3 Tc3+ 46.Kd2 Tc4 47.Kd3 Tc3+ 48.Ke4 b3 49.f3 Kf6 50.d5 Tc4+ 51.Kd3 Tf4 52.Txb3 Ke5 53.Tb6 Kxd5 54.Txh6 Ke5 55.Ke3 Ta4 ½-½"
+
+# Partie 6 – Züge, Ergebnis, ECO: PGN Mentor (Runde 8.6); Ergebnis und Farben gegen die Tabelle der Wikipedia geprüft
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Anatoly Karpov"
+turnier = "FIDE-WM-Finale Lausanne 1998, Partie 6, 8.1.1998 · ECO A45"
+loesung = "1.d4 Sf6 2.Lg5 e6 3.e4 h6 4.Lxf6 Dxf6 5.Sc3 d6 6.Dd2 g5 7.Lc4 Sc6 8.Sge2 Lg7 9.Td1 Ld7 10.0-0 0-0-0 11.Sb5 a6 12.Sa3 g4 13.f4 gxf3 14.Txf3 De7 15.c3 h5 16.Tdf1 Tdf8 17.b4 Sa7 18.Sc2 Lh6 19.De1 Kb8 20.Ld3 Lc6 21.Sf4 Tfg8 22.d5 Le8 23.Df2 Lg7 24.Sd4 Ld7 25.dxe6 Lxd4 26.cxd4 fxe6 27.e5 Lc6 28.Sg6 Dd8 29.Sxh8 Lxf3 30.Sf7 Dh4 31.Dxf3 Dxd4+ 32.Kh1 d5 33.Td1 Dxb4 34.Tb1 Da4 35.Dxh5 Sc6 36.De2 Ka7 37.Df2+ b6 38.Tc1 Kb7 39.h3 Tc8 40.Df6 Sd4 41.Sd8+ Kb8 42.Sxe6 1-0"
+
+# Partie 7 – Züge, Ergebnis, ECO: PGN Mentor (Runde 8.7); Ergebnis und Farben gegen die Tabelle der Wikipedia geprüft
+[[aufgabe]]
+nr = 7
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viswanathan Anand"
+turnier = "FIDE-WM-Finale Lausanne 1998, Stichkampf-Partie 7, 9.1.1998 · ECO A07"
+loesung = "1.Sf3 d5 2.g3 Sf6 3.Lg2 c6 4.0-0 Lg4 5.d3 Sbd7 6.Sbd2 e6 7.e4 Le7 8.De2 0-0 9.h3 Lh5 10.Te1 dxe4 11.dxe4 e5 12.b3 Dc7 13.Lb2 Tfe8 14.Df1 Tad8 15.a3 b5 16.Lc3 Lf8 17.Sh4 Sc5 18.Lf3 Lg6 19.Sxg6 hxg6 20.Lg2 a6 21.De2 Se6 22.Sf3 Sd7 23.a4 b4 24.Lb2 a5 25.c3 bxc3 26.Lxc3 Tb8 27.Tab1 Lb4 28.Tec1 Lxc3 29.Txc3 c5 30.De3 Dd6 31.h4 Sd4 32.Lh3 Sb6 33.Tbc1 c4 34.bxc4 Sxa4 35.c5 De7 36.Ta3 Sxc5 37.Tac3 Scb3 38.Tc7 Df6 39.T1c3 Sxf3+ 40.Dxf3 a4 41.Dxf6 gxf6 42.Ld7 Sd4 43.Lxe8 Se2+ 44.Kg2 Sxc3 45.Lxf7+ Kf8 46.Lxg6 Sb5 47.Tf7+ Kg8 48.Txf6 Ta8 49.h5 a3 50.h6 a2 51.Lf7+ Kh7 52.Lxa2 Txa2 53.g4 Sc3 54.g5 Sxe4 55.Tf7+ Kg6 56.Tg7+ Kf5 57.h7 Txf2+ 58.Kg1 Kg4 59.h8=D Kg3 60.Te7 Tg2+ 61.Kf1 Sd2+ 62.Ke1 1-0"
+
+# Partie 8 – Züge, Ergebnis, ECO: PGN Mentor (Runde 8.8); Ergebnis und Farben gegen die Tabelle der Wikipedia geprüft
+[[aufgabe]]
+nr = 8
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Anatoly Karpov"
+turnier = "FIDE-WM-Finale Lausanne 1998, Stichkampf-Partie 8, 9.1.1998 · ECO D00"
+loesung = "1.d4 d5 2.Lg5 h6 3.Lh4 c6 4.Sf3 Db6 5.b3 Lf5 6.e3 Sd7 7.Ld3 Lxd3 8.Dxd3 e6 9.c4 Se7 10.c5 Da5+ 11.Sc3 b6 12.b4 Dxb4 13.0-0 Sf5 14.Tfc1 bxc5 15.Tab1 c4 16.Dc2 Da5 17.Tb7 Da6 18.Tcb1 Ld6 19.e4 Sxh4 20.Sxh4 Tb8 21.Txb8+ Lxb8 22.exd5 cxd5 23.Sg6 fxg6 24.Dxg6+ Kd8 25.Dxg7 Te8 26.Dxh6 Da5 27.Dg5+ Kc8 28.Dg6 Tf8 29.Tc1 Db6 30.Se2 e5 31.Dh5 Df6 32.Tf1 Th8 0-1"

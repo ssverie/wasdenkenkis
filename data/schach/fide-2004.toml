@@ -1,0 +1,89 @@
+# FIDE-Weltmeisterschaft 2004: K.-o.-Turnier mit 128 Spielern in Tripolis (18.6.–13.7.2004). Hier nur das Finale (6.–13.7.):
+# Rustam Kasimdzhanov – Michael Adams, 6 Partien 3 : 3, Stichkampf im Schnellschach (13.7.) 1½ : ½ für Kasimdzhanov (Setzplatz 28).
+# Angezeigt auf /schach/partien/fide-wm/2004-kasimdzhanov-adams/ (Sven, 2026-12-14). Kapitel 1 = Turnierpartien, Kapitel 2 = Stichkampf.
+# Züge, Farben, Ergebnisse, Daten: PGN Mentor (FideChamp2004.pgn, Event „FIDE WCh KO“, Runden 7.1–7.8). Gegen die en-Wikipedia
+# („FIDE World Chess Championship 2004“, mit Zügen aller acht Finalpartien) geprüft: Züge, Ergebnisse, Farben gleich.
+# ECO nach Wikipedia (Regel): Partie 4 C69 (PGN Mentor C68 – mit 5.0-0 ist es C69), Partie 7 B30 (PGN Mentor B51 – Zugfolge 2…Sc6 3.Lb5 d6).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/fide-2004.toml und perl skripte/loesung-nachspielen.pl data/schach/fide-2004.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Turnierpartien"
+slug = "klassisch"
+
+[[kapitel]]
+nr = 2
+titel = "Stichkampf (Schnellschach)"
+slug = "stichkampf"
+
+# Partie 1 – Züge, Ergebnis, ECO: PGN Mentor (Runde 7.1); Züge gegen en-Wikipedia geprüft, Ergebnis gegen ihre Tabelle
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Rustam Kasimdzhanov"
+turnier = "Finale der FIDE-WM Tripolis 2004, Partie 1, 6.7.2004 · ECO B42"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 a6 5.Ld3 Lc5 6.Sb3 La7 7.c4 Sc6 8.Sc3 Sge7 9.0-0 d6 10.Kh1 e5 11.f4 exf4 12.Lxf4 Sg6 13.Lg3 Sge5 14.Le2 0-0 15.De1 Le6 16.Sd5 a5 17.a4 Lxd5 18.cxd5 ½-½"
+
+# Partie 2 – Züge, Ergebnis, ECO: PGN Mentor (Runde 7.2); Züge gegen en-Wikipedia geprüft, Ergebnis gegen ihre Tabelle
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Michael Adams"
+turnier = "Finale der FIDE-WM Tripolis 2004, Partie 2, 7.7.2004 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Le7 8.c4 Sb4 9.Le2 0-0 10.Sc3 Le6 11.Se5 f6 12.Sf3 Kh8 13.a3 Sxc3 14.bxc3 Sc6 15.Sd2 Sa5 16.cxd5 Lxd5 17.c4 Lf7 18.Lb2 f5 19.Lc3 c5 20.d5 Lf6 21.Dc2 b6 22.Ld3 Lxc3 23.Dxc3 Sb7 24.Sf3 Sd6 25.Se5 f4 26.Tfe1 Lg8 27.Sc6 Dg5 28.De5 Dxe5 29.Sxe5 Tfe8 30.a4 g6 31.g3 fxg3 32.hxg3 Kg7 33.f4 Te7 34.a5 b5 35.cxb5 Lxd5 36.Lf1 Sf5 37.Ta3 Sd4 38.Td1 Td8 39.Tc3 Le6 40.Kf2 Tc8 41.Tb1 g5 42.b6 axb6 43.axb6 gxf4 44.gxf4 Ld5 45.Ld3 Tf8 46.Ke3 Sc6 47.Txc5 Sxe5 48.fxe5 Lb7 49.Le4 Tff7 50.Lxb7 Txb7 51.Ke4 Tfd7 52.Tc6 Kf8 53.e6 Td2 54.Tf1+ Ke8 55.Tc8+ 1-0"
+
+# Partie 3 – Züge, Ergebnis, ECO: PGN Mentor (Runde 7.3); Züge gegen en-Wikipedia geprüft, Ergebnis gegen ihre Tabelle
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Rustam Kasimdzhanov"
+turnier = "Finale der FIDE-WM Tripolis 2004, Partie 3, 8.7.2004 · ECO B43"
+loesung = "1.e4 c5 2.Sf3 e6 3.d4 cxd4 4.Sxd4 a6 5.Sc3 b5 6.Ld3 Db6 7.Sf3 Dc7 8.0-0 Lb7 9.Te1 Lc5 10.Dd2 Le7 11.b3 Sf6 12.Lb2 d6 13.a4 b4 14.Sa2 Sc6 15.Sd4 Sxd4 16.Lxd4 a5 17.Tac1 0-0 18.c3 bxc3 19.Sxc3 Dd8 20.Sb5 e5 21.Tc7 exd4 22.Txb7 d5 23.Df4 Lb4 24.Td1 dxe4 25.Lxe4 Sxe4 26.Dxe4 Df6 27.Sc7 Tad8 28.Sd5 Dd6 29.Dxd4 De6 30.g3 Td6 31.Txb4 axb4 32.Se7+ Dxe7 33.Dxd6 De2 34.Td4 h5 35.Dxb4 Df3 36.h4 Tc8 37.Dd2 Tc3 38.Tf4 Dc6 39.Kh2 Txb3 40.Dd8+ Kh7 41.Dd1 Tb7 42.Dxh5+ Kg8 43.Td4 Df6 44.Td2 Ta7 45.a5 g6 46.Db5 Kh7 47.Db6 1-0"
+
+# Partie 4 – Züge, Ergebnis, ECO: PGN Mentor (Runde 7.4); Züge gegen en-Wikipedia geprüft, Ergebnis gegen ihre Tabelle
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Michael Adams"
+turnier = "Finale der FIDE-WM Tripolis 2004, Partie 4, 10.7.2004 · ECO C69"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.Lxc6 dxc6 5.0-0 Lg4 6.h3 h5 7.d3 Df6 8.Le3 Lxf3 9.Dxf3 Dxf3 10.gxf3 Ld6 11.Sd2 Se7 12.Tfb1 f5 13.b4 a5 14.a3 0-0 15.Sc4 axb4 16.axb4 b5 17.Sa5 Ta6 18.c4 Sg6 19.Kf1 Tfa8 20.Ld2 fxe4 21.fxe4 Le7 22.c5 Lf6 23.Td1 Kf7 24.Ke2 Ke8 25.Ta3 Sf8 26.d4 Se6 27.dxe5 Lxe5 28.Le3 Lb2 29.Tad3 Le5 30.Tg1 Txa5 31.bxa5 Txa5 32.f4 Lxf4 33.Tg6 Kf7 34.Txe6 Kxe6 35.Lxf4 Ta4 36.Kf3 Tc4 37.Le3 b4 38.Td4 Txd4 39.Lxd4 g5 40.Ke3 1-0"
+
+# Partie 5 – Züge, Ergebnis, ECO: PGN Mentor (Runde 7.5); Züge gegen en-Wikipedia geprüft, Ergebnis gegen ihre Tabelle
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Rustam Kasimdzhanov"
+turnier = "Finale der FIDE-WM Tripolis 2004, Partie 5, 11.7.2004 · ECO C97"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Sa5 10.Lc2 c5 11.d4 Dc7 12.d5 Sc4 13.a4 Ld7 14.b3 Sb6 15.a5 Sc8 16.c4 b4 17.Sbd2 g6 18.Sf1 Sh5 19.Lh6 Te8 20.Dd2 Lf8 21.g4 Sg7 22.S3h2 Dd8 23.f4 exf4 24.Dxf4 De7 25.Sf3 f6 26.Sg3 Td8 27.Tf1 Se8 28.Lxf8 Dxf8 29.e5 dxe5 30.Sxe5 Scd6 31.Tae1 Dg7 32.Sd3 Tac8 33.Df2 f5 34.Se5 Sf6 35.Sxd7 Txd7 36.gxf5 g5 37.Te6 Kh8 38.Ld1 g4 39.hxg4 Tg8 40.Df4 Sxg4 41.Lxg4 Dxg4 42.Dxg4 Txg4 43.Kh2 h5 44.Kh3 Td4 45.f6 Sf7 46.Tf5 1-0"
+
+# Partie 6 – Züge, Ergebnis, ECO: PGN Mentor (Runde 7.6); Züge gegen en-Wikipedia geprüft, Ergebnis gegen ihre Tabelle
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Michael Adams"
+turnier = "Finale der FIDE-WM Tripolis 2004, Partie 6, 12.7.2004 · ECO C91"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.d4 d6 9.c3 Lg4 10.Le3 exd4 11.cxd4 Sa5 12.Lc2 c5 13.h3 cxd4 14.Lxd4 Lh5 15.g4 Lg6 16.Sc3 Tc8 17.Tc1 Sc6 18.Le3 Sb4 19.Lb1 d5 20.e5 Se4 21.Se2 Sc5 22.Lxc5 Txc5 23.Txc5 Lxc5 24.Sf4 Db6 25.Tf1 Le4 26.a3 Sc6 27.Sxd5 Lxd5 28.Dxd5 Sd4 29.Kg2 Sxf3 30.Dxf3 g6 31.b4 Ld4 32.De4 Lb2 33.Td1 Td8 34.Txd8+ Dxd8 35.La2 De7 36.e6 fxe6 37.Da8+ Kf7 38.Dxa6 Dd7 39.g5 Ke7 40.Da8 Ld4 41.Dg8 Dc6+ 42.Kg3 Lxf2+ 43.Kxf2 Dc2+ 44.Ke3 ½-½"
+
+# Partie 7 – Züge, Ergebnis, ECO: PGN Mentor (Runde 7.7); Züge gegen en-Wikipedia geprüft, Ergebnis gegen ihre Tabelle
+[[aufgabe]]
+nr = 7
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Michael Adams – Rustam Kasimdzhanov"
+turnier = "Finale der FIDE-WM Tripolis 2004, Stichkampf-Partie 7, 13.7.2004 · ECO B30"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.Lb5 d6 4.0-0 Ld7 5.Te1 Sf6 6.c3 a6 7.La4 b5 8.Lc2 Tc8 9.a4 g6 10.axb5 axb5 11.d4 cxd4 12.cxd4 Lg4 13.Sc3 b4 14.Se2 Lg7 15.d5 Lxf3 16.gxf3 Se5 17.La4+ Sfd7 18.Sd4 0-0 19.f4 Sc4 20.Sc6 Txc6 21.dxc6 Sc5 22.De2 Sb6 23.Lb5 Sb3 24.Ta6 Sd4 25.Dd3 Sa8 26.Ta4 Sc7 27.Txb4 Db8 28.Txd4 Lxd4 29.Dxd4 Dxb5 30.f5 Tc8 31.Lh6 Se8 32.e5 Txc6 33.exd6 Txd6 34.De5 Dxe5 35.Txe5 Td7 36.Tc5 f6 37.fxg6 hxg6 38.Le3 Tb7 39.Ld4 Kf7 40.Kg2 Sd6 41.Lc3 e5 42.Ta5 Sc4 43.Ta1 Tb6 44.b4 Sd6 45.Tb1 Ke6 46.Ld2 f5 47.Le3 Tb7 48.Lc5 Se4 49.Td1 Tc7 50.Lb6 Tc6 51.La7 Ta6 52.Le3 f4 53.Lc1 Ta4 54.Te1 Kf5 55.Lb2 Txb4 56.Lxe5 f3+ 57.Kxf3 Kxe5 58.Kg4 Kf6 59.f4 Sf2+ 60.Kg3 Sd3 0-1"
+
+# Partie 8 – Züge, Ergebnis, ECO: PGN Mentor (Runde 7.8); Züge gegen en-Wikipedia geprüft, Ergebnis gegen ihre Tabelle
+[[aufgabe]]
+nr = 8
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Rustam Kasimdzhanov – Michael Adams"
+turnier = "Finale der FIDE-WM Tripolis 2004, Stichkampf-Partie 8, 13.7.2004 · ECO C68"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.Lxc6 dxc6 5.0-0 Dd6 6.d3 Se7 7.Le3 Sg6 8.Sbd2 c5 9.a4 b6 10.Sc4 De6 11.Sg5 Df6 12.Dh5 h6 13.Sh3 Lxh3 14.Dxh3 Ld6 15.Dg4 Td8 16.g3 h5 17.De2 De6 18.f4 exf4 19.gxf4 Dg4+ 20.Dxg4 hxg4 21.Tae1 Kd7 22.e5 Le7 23.f5 Sh4 24.e6+ fxe6 25.Se5+ Kc8 26.fxe6 Tdf8 27.Tf7 Ld6 28.Lg5 Sf3+ 29.Sxf3 gxf3 30.h4 Txf7 31.exf7 Kd7 32.Te8 Txe8 33.fxe8=D+ Kxe8 34.Kf2 Kf7 35.Kxf3 g6 36.Kg4 Ke6 37.Ld2 Le7 38.Lf4 c6 39.c4 b5 40.b3 Lf6 41.Le3 Le7 42.Lf4 Lf8 43.Kg5 Kf7 44.Kg4 Kf6 45.Lg3 Lh6 46.Ld6 Le3 47.Lg3 Ke6 48.Lc7 ½-½"
