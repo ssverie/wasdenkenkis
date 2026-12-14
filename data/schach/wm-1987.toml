@@ -1,0 +1,232 @@
+# Weltmeisterschaftskampf 1987: Garry Kasparov – Anatoly Karpov, Sevilla (Teatro Lope de Vega), 12.10.–19.12.1987. 24 Partien,
+# 12 : 12 – Kasparov behält als Titelverteidiger den Titel. Karpov ging mit Partie 23 in Führung, Kasparov glich mit dem Sieg in
+# Partie 24 aus (am 42. Zug abgebrochen, am 64. Zug gewonnen). Vierter WM-Kampf der beiden.
+# Angezeigt auf /schach/partien/wm/1987-kasparov-karpov/ per {{< schachaufgaben daten="wm-1987" kapitel="1" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-14: „Ja, 1987“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1987.pgn, ohne Daten); die en-Wikipedia
+# („World Chess Championship 1987“) hat nur die Ergebnistabelle – Ergebnisse und Farben aller 24 Partien gleich.
+# Die de-Wikipedia („Schachweltmeisterschaft 1987“) bringt alle acht Gewinnpartien (2, 4, 5, 8, 11, 16, 23, 24) mit Zügen, Datum, ECO:
+# Züge gleich; Daten und ECO von dort (Partie 24 A13, PGN Mentor A14). Die übrigen 16 Partien ohne Datum.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-14\schach\wm-1987\).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1987.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1987.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Kasparov – Karpov, Sevilla 1987"
+slug = "1987-kasparov-karpov"
+
+# Partie 1 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 1 · ECO D79"
+loesung = "1.d4 Sf6 2.c4 g6 3.g3 c6 4.Sf3 Lg7 5.Lg2 d5 6.cxd5 cxd5 7.Sc3 0-0 8.Se5 e6 9.0-0 Sfd7 10.f4 Sc6 11.Le3 Sb6 12.Lf2 Ld7 13.e4 Se7 14.Sxd7 Dxd7 15.e5 Tfc8 16.Tc1 Lf8 17.Lf3 Tc7 18.b3 Tac8 19.Dd2 Sc6 20.Db2 a6 21.Le2 De7 22.Sb1 Sb4 23.Sc3 Sc6 24.Sb1 Sb4 25.Tc5 Sd7 26.Txc7 Txc7 27.Sc3 Sc6 28.Sb1 Sb4 29.Sc3 Sc6 30.Sb1 ½-½"
+
+# Partie 2 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 2, 14.10.1987 · ECO A29"
+loesung = "1.c4 e5 2.Sc3 Sf6 3.Sf3 Sc6 4.g3 Lb4 5.Lg2 0-0 6.0-0 e4 7.Sg5 Lxc3 8.bxc3 Te8 9.f3 e3 10.d3 d5 11.Db3 Sa5 12.Da3 c6 13.cxd5 cxd5 14.f4 Sc6 15.Tb1 Dc7 16.Lb2 Lg4 17.c4 dxc4 18.Lxf6 gxf6 19.Se4 Kg7 20.dxc4 Tad8 21.Tb3 Sd4 22.Txe3 Dxc4 23.Kh1 Sf5 24.Td3 Lxe2 25.Txd8 Txd8 26.Te1 Te8 27.Da5 b5 28.Sd2 Dd3 29.Sb3 Lf3 30.Lxf3 Dxf3+ 31.Kg1 Txe1+ 32.Dxe1 Se3 0-1"
+
+# Partie 3 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 3 · ECO D79"
+loesung = "1.d4 Sf6 2.c4 g6 3.g3 c6 4.Lg2 d5 5.cxd5 cxd5 6.Sf3 Lg7 7.Sc3 0-0 8.Se5 e6 9.0-0 Sfd7 10.f4 Sc6 11.Le3 Sb6 12.Lf2 Se7 13.a4 a5 14.Db3 Ld7 15.Tfc1 Lc6 16.Sb5 Sbc8 17.e3 Sd6 18.Sxd6 Dxd6 19.Le1 Tfb8 20.Lf1 f6 21.Sf3 Dd7 22.Dc2 Sf5 23.Ld2 Sd6 24.b3 Tc8 25.Dd1 h6 26.Le1 g5 27.Ta2 De8 28.Tac2 Lf8 29.Ld3 g4 ½-½"
+
+# Partie 4 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 4, 19.10.1987 · ECO A29"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.g3 Lb4 5.Lg2 0-0 6.0-0 e4 7.Sg5 Lxc3 8.bxc3 Te8 9.f3 exf3 10.Sxf3 De7 11.e3 Se5 12.Sd4 Sd3 13.De2 Sxc1 14.Taxc1 d6 15.Tf4 c6 16.Tcf1 De5 17.Dd3 Ld7 18.Sf5 Lxf5 19.Txf5 De6 20.Dd4 Te7 21.Dh4 Sd7 22.Lh3 Sf8 23.T5f3 De5 24.d4 De4 25.Dxe4 Txe4 26.Txf7 Txe3 27.d5 Tae8 28.Txb7 cxd5 29.cxd5 T3e7 30.Tfb1 h5 31.a4 g5 32.Lf5 Kg7 33.a5 Kf6 34.Ld3 Txb7 35.Txb7 Te3 36.Lb5 Txc3 37.Txa7 Sg6 38.Td7 Se5 39.Txd6+ Kf5 40.a6 Ta3 41.Td8 1-0"
+
+# Partie 5 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 5, 23.10.1987 · ECO D87"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 Lg7 7.Lc4 c5 8.Se2 Sc6 9.Le3 0-0 10.0-0 Lg4 11.f3 Sa5 12.Lxf7+ Txf7 13.fxg4 Txf1+ 14.Kxf1 Dd6 15.e5 Dd5 16.Lf2 Tf8 17.Kg1 Lh6 18.h4 Df7 19.Lg3 Le3+ 20.Kh2 Dc4 21.Tb1 b6 22.Tb2 Dd5 23.Dd3 Sc4 24.Tb1 b5 25.Kh3 a6 26.Sg1 cxd4 27.Sf3 Td8 28.a4 dxc3 29.Dxc3 De6 30.Kh2 bxa4 31.Tb4 Sd2 32.Txa4 Sf1+ 33.Kh3 Td1 34.Dc2 Tc1 35.De2 h5 36.Le1 Dd7 37.Dxa6 Ta1 38.Dxg6+ 1-0"
+
+# Partie 6 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 6 · ECO A25"
+loesung = "1.c4 e5 2.Sc3 Sc6 3.g3 g6 4.Lg2 d6 5.Tb1 Lf5 6.d3 Dd7 7.b4 Lg7 8.b5 Sd8 9.Sd5 c6 10.bxc6 bxc6 11.Sc3 Se7 12.La3 0-0 13.Sf3 h6 14.0-0 Le6 15.Da4 f5 16.Sd2 Sf7 17.Tb3 Tfb8 18.Tfb1 Txb3 19.Txb3 Tc8 20.Da6 Sd8 21.Lb4 Tb8 22.Sa4 Kf7 23.Lc3 Txb3 24.axb3 Dc7 25.e3 Lc8 26.Da5 Dxa5 27.Lxa5 Se6 28.Lb4 ½-½"
+
+# Partie 7 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 7 · ECO D87"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 Lg7 7.Lc4 c5 8.Se2 Sc6 9.Le3 0-0 10.0-0 Lg4 11.f3 Sa5 12.Lxf7+ Txf7 13.fxg4 Txf1+ 14.Kxf1 Dd6 15.e5 Dd5 16.Lf2 Td8 17.De1 De4 18.g5 Df5 19.h4 Sc4 20.Kg1 Dg4 21.a4 h6 22.Ta2 hxg5 23.Db1 gxh4 24.Db3 De6 25.Sf4 Df7 26.Sxg6 Dxg6 27.Dxc4+ Kh8 28.Tb2 cxd4 29.cxd4 Dg4 30.Df7 Txd4 31.Lxd4 Dxd4+ 32.Tf2 Dxe5 33.Tf5 De1+ 34.Tf1 De5 35.Kh1 b6 36.Df4 Dh5 37.Df5 De2 38.Tc1 Lf6 39.Dg6 De6 40.Td1 Dc8 41.Tf1 Dd7 42.Dh5+ Kg7 43.Tf4 Dd2 44.Tg4+ Kf8 45.Df5 Dc1+ 46.Kh2 Dc7+ 47.Df4 Dxf4+ 48.Txf4 Ke8 49.Kg1 a6 50.Kf2 Kd7 51.Ke2 Kd6 52.Kd3 Kc5 53.Tc4+ Kd5 54.Tc7 a5 55.Tc4 e5 56.Tg4 Le7 57.Tg7 e4+ 58.Ke3 Lc5+ 59.Ke2 Ld4 60.Tg5+ Kc4 61.Tf5 Kc3 62.Th5 Kc4 63.Tf5 Kc3 64.Tg5 Kc4 65.Th5 Lf6 66.Th6 Ld4 67.Th5 Lf6 68.Th6 Ld4 69.Txh4 b5 70.axb5 a4 71.Txe4 a3 72.b6 a2 73.Txd4+ Kxd4 74.b7 a1=D 75.b8=D Da6+ 76.Kf2 Df6+ 77.Kg1 Ke4 78.Db4+ Kf5 79.De1 Dd4+ ½-½"
+
+# Partie 8 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 8, 2.11.1987 · ECO A21"
+loesung = "1.c4 e5 2.Sc3 d6 3.g3 c5 4.Lg2 Sc6 5.a3 g6 6.b4 Lg7 7.Tb1 Sge7 8.e3 0-0 9.d3 Tb8 10.Sge2 Le6 11.b5 Sa5 12.Ld2 b6 13.0-0 Sb7 14.e4 Kh8 15.Dc1 f5 16.Lg5 De8 17.Lxe7 Dxe7 18.exf5 Lxf5 19.Sd5 Dd7 20.Dd2 Sa5 21.Sec3 Tbe8 22.Se4 Sb7 23.a4 Sa5 24.h4 Sb7 25.Kh2 Tb8 26.Ta1 Sa5 27.Ta3 Tf7 28.Dc3 Td8 29.Ta2 Lh6 30.Sg5 Tff8 31.Te2 Lg7 32.Dc2 Tde8 33.Se3 Lh6 34.Ld5 Lg7 35.Dd1 h6 36.Se4 Dd8 37.Ta2 Lc8 38.Sc3 h5 39.Le4 Te6 40.Scd5 Lh6 41.Sg2 Kg7 42.f4 exf4 43.Sgxf4 Te5 44.Sxg6 Txf1 45.Dxf1 Txe4 46.dxe4 Kxg6 47.Tf2 De8 48.e5 dxe5 49.Tf6+ Kg7 50.Td6 1-0"
+
+# Partie 9 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 9 · ECO D88"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 Lg7 7.Lc4 c5 8.Se2 Sc6 9.Le3 0-0 10.0-0 Lg4 11.f3 Sa5 12.Lxf7+ Txf7 13.fxg4 Txf1+ 14.Kxf1 cxd4 15.cxd4 Db6 16.Kg1 De6 17.Dd3 Dxg4 18.Tf1 Tc8 19.h3 Dd7 20.d5 Sc4 21.Ld4 e5 22.dxe6 Dxe6 23.Lxg7 Kxg7 24.Sf4 Dd6 25.Dc3+ Kh6 26.Sd5 De5 27.Dd3 Kg7 28.Sf6 Dd6 29.Dc3 De5 30.Dd3 Dd6 31.Dc3 De5 32.Db3 Tc7 33.Dd3 Tf7 34.Dxc4 Txf6 35.Td1 b5 36.Td7+ Kh6 37.De2 Dc5+ 38.Kh2 De5+ 39.g3 Dc3 40.Kg2 Dc4 41.De3+ g5 42.Td2 Df1+ 43.Kh2 Df3 44.Dd4 Te6 45.e5 Df5 46.Te2 a5 47.Dd5 b4 48.Dxa5 Dd3 49.Tg2 Dd4 50.Da8 Dxe5 51.Df8+ Kg6 52.Dxb4 h5 53.h4 gxh4 54.Dxh4 Td6 55.Dc4 Td4 56.Dc6+ Kg7 57.Db7+ Kh6 58.Dc6+ Kg7 59.Tc2 Th4+ 60.Kg2 De4+ 61.Dxe4 Txe4 62.Tc7+ Kg6 63.Ta7 Te3 64.Kh3 Tc3 65.Ta8 Tc4 66.a4 Kg5 67.a5 Ta4 68.a6 Kh6 69.Kg2 Ta3 70.Kf2 Kg7 ½-½"
+
+# Partie 10 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 10 · ECO B17"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Sd7 5.Sf3 Sgf6 6.Sxf6+ Sxf6 7.c3 Lg4 8.h3 Lxf3 9.Dxf3 e6 10.Lc4 Le7 11.0-0 Sd5 12.Le3 Db6 13.De2 0-0 14.Tad1 Ld6 15.Lb3 Sxe3 16.fxe3 c5 17.Tf3 Tae8 18.Tdf1 Te7 19.Df2 Dc7 20.Dh4 ½-½"
+
+# Partie 11 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 11, 9.11.1987 · ECO D87"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 Lg7 7.Lc4 c5 8.Se2 Sc6 9.Le3 0-0 10.0-0 Lg4 11.f3 Sa5 12.Lxf7+ Txf7 13.fxg4 Txf1+ 14.Kxf1 Dd6 15.Kg1 De6 16.Dd3 Dc4 17.Dxc4+ Sxc4 18.Lf2 cxd4 19.cxd4 e5 20.d5 Lh6 21.h4 Ld2 22.Td1 La5 23.Tc1 b5 24.Tc2 Sd6 25.Sg3 Sc4 26.Sf1 Sd6 27.Sg3 Sc4 28.g5 Kf7 29.Sf1 Sd6 30.Sg3 Sc4 31.Kf1 Ke7 32.Lc5+ Kf7 33.Tf2+ Kg7 34.Tf6 Lb6 35.Tc6 Sa5 36.Lxb6 Sxc6 37.Lc7 Tf8+ 38.Ke2 Tf7 39.Ld6 Td7 40.Lc5 Sa5 41.Sf1 Tc7 42.Ld6 Tc2+ 43.Kd3 Txa2 44.Se3 Kf7 45.Sg4 Sc4 46.Sxe5+ Sxe5+ 47.Lxe5 b4 48.Lf6 b3 49.e5 Txg2 50.e6+ Kf8 0-1"
+
+# Partie 12 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 12 · ECO D31"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.cxd5 exd5 5.Lf4 Sf6 6.e3 Lf5 7.Sge2 0-0 8.Tc1 c6 9.Sg3 Le6 10.Ld3 Te8 11.Db3 Db6 12.Dc2 Sbd7 13.0-0 g6 14.h3 Lf8 15.Sge2 Tac8 16.Dd2 Sh5 17.Lh2 Sg7 18.g4 Dd8 19.f3 Sb6 20.b3 La3 21.Tc2 ½-½"
+
+# Partie 13 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 13 · ECO D85"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.cxd5 Sxd5 6.e4 Sxc3 7.bxc3 c5 8.Tb1 0-0 9.Le2 cxd4 10.cxd4 Da5+ 11.Dd2 Dxd2+ 12.Lxd2 e6 13.0-0 b6 14.Tfd1 Lb7 15.d5 exd5 16.exd5 Sd7 17.Lb4 Tfc8 18.Le7 Lf6 19.d6 Kg7 20.Te1 Tc5 21.Lb5 Lc6 22.Lxc6 Txc6 23.Tbd1 Lc3 24.Te3 f6 25.g4 g5 26.h4 h6 27.hxg5 hxg5 28.Sd4 Lxd4 29.Txd4 Th8 30.Te1 Tc2 31.a4 a5 32.f4 Kg6 33.fxg5 Kxg5 34.Tf1 Kg6 35.Tf2 Thc8 36.Tdf4 Txf2 ½-½"
+
+# Partie 14 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 14 · ECO B17"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Sd7 5.Sf3 Sgf6 6.Sxf6+ Sxf6 7.c3 Lg4 8.h3 Lxf3 9.Dxf3 Dd5 10.Le2 e6 11.0-0 Ld6 12.Dd3 Lc7 13.Lf3 Dd7 14.Td1 0-0 15.c4 Tad8 16.Db3 De7 17.g3 Lb8 18.Le3 Td7 19.Td2 Tfd8 20.Tad1 h6 21.a3 ½-½"
+
+# Partie 15 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 15 · ECO D97"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Sa6 8.Le2 c5 9.d5 e6 10.0-0 exd5 11.exd5 Lf5 12.Td1 Te8 13.d6 h6 14.h3 Sb4 15.Lf4 Sd7 16.Td2 a6 17.Db3 b5 18.Dd1 c4 19.a4 Sc5 20.axb5 Sbd3 21.Lxd3 Sxd3 22.Txd3 cxd3 23.Sd5 axb5 24.Se7+ Kh7 25.Txa8 Dxa8 26.Sxf5 gxf5 27.Dxd3 De4 28.Dxb5 Ta8 29.Ld2 Td8 30.Dc5 De6 31.Lf4 Lxb2 32.Sh4 Lf6 33.Dxf5+ Dxf5 34.Sxf5 h5 35.g4 hxg4 36.hxg4 Kg6 37.Kg2 Lb2 38.Se7+ Kf6 39.Sc6 Td7 40.Sb8 Td8 41.d7 Ke6 42.Kf3 La3 43.Lc7 ½-½"
+
+# Partie 16 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 16, 23.11.1987 · ECO A29"
+loesung = "1.c4 e5 2.Sc3 Sf6 3.Sf3 Sc6 4.g3 Lb4 5.Lg2 0-0 6.0-0 Te8 7.d3 Lxc3 8.bxc3 e4 9.Sd4 h6 10.dxe4 Sxe4 11.Dc2 d5 12.cxd5 Dxd5 13.e3 Sa5 14.f3 Sd6 15.e4 Dc5 16.Le3 Sdc4 17.Lf2 De7 18.Tad1 Ld7 19.f4 Tad8 20.e5 Lg4 21.Sf5 De6 22.Txd8 Txd8 23.Sd4 Dc8 24.f5 c5 25.De4 cxd4 26.Dxg4 Sxe5 27.De2 Sec6 28.cxd4 Sxd4 29.Lxd4 Txd4 30.f6 De6 31.Db2 De3+ 32.Kh1 b6 33.fxg7 Sc4 34.Dc2 Kxg7 35.Ld5 Sd6 36.Db2 De5 37.Lb3 a5 38.Df2 f5 39.Db2 b5 40.a3 Kg6 41.Df2 0-1"
+
+# Partie 17 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 17 · ECO E97"
+loesung = "1.Sf3 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.d4 0-0 6.Le2 e5 7.0-0 Sc6 8.d5 Se7 9.Sd2 a5 10.b3 c5 11.a3 Se8 12.Tb1 f5 13.b4 axb4 14.axb4 b6 15.Db3 Sf6 16.Ld3 Lh6 17.Tb2 Ta1 18.Dc2 Lf4 19.Sf3 fxe4 20.Sxe4 Sxe4 21.Lxe4 Txc1 22.Txc1 Lxc1 23.Dxc1 Sf5 24.Dg5 Sd4 25.Dxd8 Sxf3+ 26.Lxf3 Txd8 27.bxc5 bxc5 28.Tb8 Tf8 29.Tb6 Tf6 30.Tb8 Tf8 31.Tb6 Tf6 32.Le4 Lf5 33.Lxf5 Txf5 34.g3 Tf6 35.h4 h6 36.Kg2 Kg7 37.f3 Kg8 38.Kf2 g5 39.hxg5 hxg5 40.Ke3 Kg7 41.Tb8 Kh7 42.Td8 Kg7 43.Ta8 Kf7 44.Ke4 Kg7 45.Ta7+ Kg6 46.Te7 g4 ½-½"
+
+# Partie 18 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 18 · ECO D58"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.Sf3 Sf6 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Le2 Lb7 9.Lxf6 Lxf6 10.cxd5 exd5 11.b4 c5 12.bxc5 bxc5 13.Tb1 Lc6 14.0-0 Sd7 15.Lb5 Dc7 16.Dd3 Tfc8 17.Tfc1 Tab8 18.h3 g6 19.Lxc6 Txb1 20.Dxb1 Dxc6 21.dxc5 Dxc5 22.Se2 Df8 23.h4 Se5 24.Sxe5 Lxe5 25.Td1 Dc5 26.h5 Dc2 27.Dxc2 Txc2 28.Txd5 Txe2 29.Txe5 Txa2 30.hxg6 fxg6 31.Te7 a5 32.Ta7 a4 33.g3 h5 34.Kg2 a3 35.e4 g5 36.Kf3 g4+ 37.Ke3 Ta1 38.Kf4 Tf1 39.Kg5 Txf2 40.Kxh5 Te2 ½-½"
+
+# Partie 19 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 19 · ECO D58"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 e6 4.Sc3 Le7 5.Lg5 0-0 6.e3 h6 7.Lh4 b6 8.Le2 Lb7 9.Lxf6 Lxf6 10.cxd5 exd5 11.0-0 Sd7 12.b4 c5 13.bxc5 bxc5 14.Db3 cxd4 15.Sxd4 Lxd4 16.exd4 Sb6 17.a4 Tb8 18.a5 Sc4 19.Lxc4 dxc4 20.Dxc4 Dd6 21.Dc5 Dxc5 22.dxc5 Tbc8 23.a6 La8 24.Sb5 Txc5 25.Sxa7 Le4 26.f3 Ta8 27.fxe4 Txa7 28.Ta4 Tc6 29.Tfa1 Kf8 30.Kf2 Ke7 31.Ke3 Ke6 32.Ta5 Td6 33.T1a2 Tc6 34.h4 Td6 35.Kf4 Tb6 36.T2a3 Tc6 37.Te5+ Kf6 38.Tf5+ Ke6 39.Tfa5 Tb6 40.Te5+ Kf6 41.Tea5 Ke6 42.Ta1 Tc6 43.Te5+ Kf6 44.Tf5+ Ke6 45.Te5+ Kf6 46.Tea5 Ke6 47.T1a2 Tb6 48.g4 f6 49.h5 Tc6 50.Tb2 Tcxa6 51.Tb6+ Txb6 52.Txa7 Tb1 53.Txg7 Tf1+ 54.Ke3 Te1+ 55.Kf3 Tf1+ 56.Ke2 Tf4 57.Ke3 Ke5 58.Te7+ Kd6 59.Te6+ Kxe6 60.Kxf4 Ke7 ½-½"
+
+# Partie 20 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 20 · ECO D53"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.Sf3 Sf6 5.Dc2 0-0 6.Lg5 c5 7.dxc5 dxc4 8.e4 Da5 9.e5 Sd5 10.Lxc4 Sxc3 11.0-0 Dxc5 12.Dxc3 Sc6 13.Lxe7 Dxe7 14.a3 Ld7 15.Tac1 Tfd8 16.b4 a6 17.De3 Le8 18.Ld3 Sa7 19.Lb1 Lc6 20.Sg5 h6 21.Se4 Sb5 22.Tc4 Lxe4 23.Lxe4 Tac8 24.Txc8 Txc8 25.Tc1 Txc1+ 26.Dxc1 Dd7 27.g3 b6 28.Kg2 Dd8 29.h4 a5 30.bxa5 bxa5 31.Dc5 Sd4 32.h5 f5 33.Lb7 Kf7 34.Kh2 Db8 35.Dxd4 Dxb7 36.g4 Df3 37.Dd7+ Kf8 ½-½"
+
+# Partie 21 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 21 · ECO D97"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Sa6 8.Le2 c5 9.d5 e6 10.0-0 exd5 11.exd5 Lf5 12.Td1 Te8 13.d6 h6 14.Lf4 Sd7 15.Td2 Sb4 16.Db3 Le6 17.Lc4 Sb6 18.Lxe6 Txe6 19.a3 Sd3 20.Lg3 c4 21.Dc2 Tc8 22.Tad1 Dd7 23.h4 f5 24.Txd3 cxd3 25.Dxd3 Sc4 26.Dd5 Sb6 27.Dd3 Sc4 28.Dd5 Sb6 ½-½"
+
+# Partie 22 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 22 · ECO D37"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lf4 0-0 6.e3 c5 7.dxc5 Lxc5 8.Tc1 Sc6 9.cxd5 exd5 10.Le2 d4 11.exd4 Sxd4 12.Sxd4 Dxd4 13.Dxd4 Lxd4 14.Sb5 Lb6 15.0-0 Le6 16.a3 Tfd8 17.Sd6 Td7 18.Lb5 Te7 19.Tfe1 ½-½"
+
+# Partie 23 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf Sevilla 1987, Partie 23, 16.12.1987 · ECO A34"
+loesung = "1.c4 c5 2.Sf3 Sf6 3.Sc3 d5 4.cxd5 Sxd5 5.d4 Sxc3 6.bxc3 g6 7.e3 Lg7 8.Ld3 0-0 9.0-0 Dc7 10.Tb1 b6 11.De2 Td8 12.Le4 La6 13.c4 Sc6 14.d5 f5 15.Ld3 e5 16.e4 Sd4 17.Sxd4 cxd4 18.Lg5 Tf8 19.Tfc1 Tac8 20.Ld2 Tf7 21.a4 fxe4 22.Dxe4 Tcf8 23.f3 Lc8 24.a5 Lf5 25.De2 Te8 26.Le4 Lf8 27.Dd3 Lc5 28.Ta1 Dd7 29.Te1 Dc8 30.Kh1 Tc7 31.Tab1 Kg7 32.Tec1 Lxe4 33.fxe4 Tf7 34.Dg3 bxa5 35.Lxa5 Tf4 36.Te1 Da6 37.Ld2 Tf7 38.Dd3 Tef8 39.h3 Tf2 40.Ta1 Df6 41.Tg1 h5 42.Ta5 De7 43.Tb1 h4 44.Ta6 T8f7 45.Tc6 Df8 46.Tg1 Le7 47.Te6 Kh7 48.Le1 Tf1 49.Ld2 Lc5 50.Tc6 T7f3 51.gxf3 Txf3 52.Tc7+ Kh8 53.Lh6 Txd3 54.Lxf8 Txh3+ 55.Kg2 Tg3+ 56.Kh2 Txg1 57.Lxc5 d3 1-0"
+
+# Partie 24 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 24
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf Sevilla 1987, Partie 24, 18.12.1987 · ECO A13"
+loesung = "1.c4 e6 2.Sf3 Sf6 3.g3 d5 4.b3 Le7 5.Lg2 0-0 6.0-0 b6 7.Lb2 Lb7 8.e3 Sbd7 9.Sc3 Se4 10.Se2 a5 11.d3 Lf6 12.Dc2 Lxb2 13.Dxb2 Sd6 14.cxd5 Lxd5 15.d4 c5 16.Tfd1 Tc8 17.Sf4 Lxf3 18.Lxf3 De7 19.Tac1 Tfd8 20.dxc5 Sxc5 21.b4 axb4 22.Dxb4 Da7 23.a3 Sf5 24.Tb1 Txd1+ 25.Txd1 Dc7 26.Sd3 h6 27.Tc1 Se7 28.Db5 Sf5 29.a4 Sd6 30.Db1 Da7 31.Se5 Sxa4 32.Txc8+ Sxc8 33.Dd1 Se7 34.Dd8+ Kh7 35.Sxf7 Sg6 36.De8 De7 37.Dxa4 Dxf7 38.Le4 Kg8 39.Db5 Sf8 40.Dxb6 Df6 41.Db5 De7 42.Kg2 g6 43.Da5 Dg7 44.Dc5 Df7 45.h4 h5 46.Dc6 De7 47.Ld3 Df7 48.Dd6 Kg7 49.e4 Kg8 50.Lc4 Kg7 51.De5+ Kg8 52.Dd6 Kg7 53.Lb5 Kg8 54.Lc6 Da7 55.Db4 Dc7 56.Db7 Dd8 57.e5 Da5 58.Le8 Dc5 59.Df7+ Kh8 60.La4 Dd5+ 61.Kh2 Dc5 62.Lb3 Dc8 63.Ld1 Dc5 64.Kg2 1-0"
