@@ -32,7 +32,8 @@
 <ol class="schachaufgaben">
   {{- range $auf }}
     {{- $schwarz := eq (index (split .fen " ") 1) "b" }}
-  {{- $spielbar := and .loesung (or (in $nachspielen "alle") (in $nachspielen (string .nr))) }}
+  {{- /* Nur mit Zügen nachspielbar: WM 2006 Partie 5 war kampflos (loesung = "0-1", dazu Feld hinweis), seit 2026-12-14 */}}
+  {{- $spielbar := and (findRE `\d\.` (.loesung | default "")) (or (in $nachspielen "alle") (in $nachspielen (string .nr))) }}
   {{- $name := printf "%s-%d" ($.Get "daten") .nr }}
   {{- if and $partien .partie }}
     {{- $name = .partie | anchorize }}
@@ -49,12 +50,15 @@
       {{- end }}
     </figure>
     <details class="schachloesung"{{ if $partien }} open{{ end }}>
-      <summary>{{ if $partien }}Partie {{ .nr }} nachspielen{{ else }}Lösung {{ .nr }}{{ end }}</summary>
+      <summary>{{ if $partien }}Partie {{ .nr }}{{ if $spielbar }} nachspielen{{ end }}{{ else }}Lösung {{ .nr }}{{ end }}</summary>
       {{- with .partie }}<p class="partie">{{ . }}{{ end }}{{ with .turnier }}<br><em>{{ . }}</em>{{ end }}{{ if .partie }}</p>{{ end }}
       {{- with .loesung }}
       <p class="hauptlinie"><strong>{{ . }}</strong></p>
       {{- else }}
       <p class="hauptlinie">Züge folgen.</p>
+      {{- end }}
+      {{- with .hinweis }}
+      <p class="hinweis">{{ . }}</p>
       {{- end }}
       {{- with .varianten }}
       <ul class="varianten">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
