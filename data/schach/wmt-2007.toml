@@ -1,0 +1,589 @@
+# Weltmeisterschaftsturnier Mexiko-Stadt 2007, 13.–29.9.2007: Doppelrundenturnier, 8 Spieler, 14 Runden, 56 Partien; Sieger
+# Viswanathan Anand (9 aus 14, ungeschlagen) – Weltmeister. Neben 1948 die einzige unumstrittene WM als Turnier.
+# Angezeigt auf /schach/partien/wm-turniere/2007-mexiko-stadt/ per {{< kreuztabelle daten="wmt-2007" wertung="direkt" >}},
+# {{< rundenuebersicht daten="wmt-2007" >}} und {{< schachaufgaben daten="wmt-2007" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-14: „mach 3 kachel, wm-turniere, da 2007, 1948“). Feinwertung 2007: direkter Vergleich, Siege, Neustadtl (= SB)
+# (en-Wikipedia, Final standings).
+# Kapitel = Runde, Partien 1–56 in der Reihenfolge der Wikipedia-Tabelle. Paarungen, Farben, Ergebnisse, Daten, ECO: en-Wikipedia
+# „World Chess Championship 2007“, Abschnitt „Results“ (action=raw, abgerufen 14.12.2026). Züge: PGN Mentor
+# (pgnmentor.com/events/WorldChamp2007.pgn, TWIC-Fassung) – einzige Quelle mit Zügen (Wikipedia hat keine, Lichess hat 2007 nicht
+# übertragen, TWIC-Wochenausgaben aus 2007 nicht mehr ladbar). Jede PGN-Partie passt in Runde, Farben, Ergebnis und Datum zur
+# Wikipedia (bauen.pl, 0 Abweichungen). Namen international (Peter Leko statt Lékó).
+# ECO von Wikipedia; bei 7 Partien nennt PGN Mentor einen anderen Code. Nach den Zügen nur Partie 52 geändert: B67 statt B66
+# (Richter-Rauzer 7…a6 8.0-0-0 Ld7). Wikipedia gelassen bei 18 (A60, PGN E00), 20 (C54, PGN C24), 34 (E20, PGN E21),
+# 36 (E61, PGN A34), 38 und 46 (E05 Offener Katalane 6…dxc4, PGN E06).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wmt-2007.toml und perl skripte/loesung-nachspielen.pl data/schach/wmt-2007.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "1. Runde, 13. September 2007"
+slug = "runde-1"
+
+[[kapitel]]
+nr = 2
+titel = "2. Runde, 14. September 2007"
+slug = "runde-2"
+
+[[kapitel]]
+nr = 3
+titel = "3. Runde, 15. September 2007"
+slug = "runde-3"
+
+[[kapitel]]
+nr = 4
+titel = "4. Runde, 16. September 2007"
+slug = "runde-4"
+
+[[kapitel]]
+nr = 5
+titel = "5. Runde, 18. September 2007"
+slug = "runde-5"
+
+[[kapitel]]
+nr = 6
+titel = "6. Runde, 19. September 2007"
+slug = "runde-6"
+
+[[kapitel]]
+nr = 7
+titel = "7. Runde, 20. September 2007"
+slug = "runde-7"
+
+[[kapitel]]
+nr = 8
+titel = "8. Runde, 21. September 2007"
+slug = "runde-8"
+
+[[kapitel]]
+nr = 9
+titel = "9. Runde, 23. September 2007"
+slug = "runde-9"
+
+[[kapitel]]
+nr = 10
+titel = "10. Runde, 24. September 2007"
+slug = "runde-10"
+
+[[kapitel]]
+nr = 11
+titel = "11. Runde, 25. September 2007"
+slug = "runde-11"
+
+[[kapitel]]
+nr = 12
+titel = "12. Runde, 27. September 2007"
+slug = "runde-12"
+
+[[kapitel]]
+nr = 13
+titel = "13. Runde, 28. September 2007"
+slug = "runde-13"
+
+[[kapitel]]
+nr = 14
+titel = "14. Runde, 29. September 2007"
+slug = "runde-14"
+
+# Partie 1 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Boris Gelfand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 1. Runde, 13. September 2007 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.Sc3 Sxc3 6.dxc3 Le7 7.Le3 Sd7 8.Dd2 Se5 9.0-0-0 0-0 10.h4 Te8 11.h5 Lf6 12.Sh2 h6 13.Le2 Le6 14.f4 Sc4 15.Lxc4 Lxc4 16.b3 Lb5 17.Thg1 Te4 18.Sg4 De7 19.Tde1 Te8 20.Lf2 Dd8 21.Txe4 Txe4 22.Te1 Txe1+ ½-½"
+
+# Partie 2 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Peter Svidler"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 1. Runde, 13. September 2007 · ECO D43"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 c6 4.Sc3 e6 5.Lg5 h6 6.Lxf6 Dxf6 7.e3 Sd7 8.Ld3 g6 9.e4 dxc4 10.e5 De7 11.Lxc4 Lg7 12.0-0 0-0 13.Te1 Td8 14.De2 b6 15.Tad1 a5 16.Ld3 Lb7 17.Le4 b5 18.h4 Sb6 19.Lb1 c5 20.Sxb5 La6 21.h5 g5 22.Sh2 Txd4 23.Txd4 ½-½"
+
+# Partie 3 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Levon Aronian"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 1. Runde, 13. September 2007 · ECO E12"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.a3 Lb7 5.Sc3 d5 6.cxd5 Sxd5 7.e3 g6 8.h4 Lg7 9.h5 Sd7 10.Ld3 Sxc3 11.bxc3 e5 12.Dc2 De7 13.Le4 Lxe4 14.Dxe4 0-0 15.hxg6 hxg6 16.a4 c5 17.La3 Tfe8 18.Tc1 exd4 19.Dxe7 Txe7 20.cxd4 Te4 21.Kf1 cxd4 22.exd4 Sf8 23.g3 Td8 24.Tc7 Tee8 25.Txa7 Ta8 ½-½"
+
+# Partie 4 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Peter Leko"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 1. Runde, 13. September 2007 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.h3 Lb7 9.d3 d6 10.a3 Dd7 11.Sc3 Tfe8 12.a4 b4 13.Se2 d5 14.exd5 Sxd5 15.Sg3 Lf8 16.a5 Sd4 17.Sxd4 exd4 18.Ld2 Sf6 19.Txe8 Txe8 20.Lg5 Dc6 21.Df1 Dd6 22.Te1 Te5 23.Txe5 Dxe5 24.Lxf6 Dxf6 25.De2 g6 26.Dg4 Ld6 27.Se4 Df4 28.Dxf4 ½-½"
+
+# Partie 5 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 5
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Alexander Morozevich"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 2. Runde, 14. September 2007 · ECO E04"
+loesung = "1.Sf3 Sf6 2.c4 e6 3.g3 d5 4.d4 dxc4 5.Lg2 a6 6.Se5 Lb4+ 7.Sc3 Sd5 8.0-0 0-0 9.Dc2 b5 10.Sxd5 exd5 11.b3 c6 12.e4 f6 13.exd5 fxe5 14.bxc4 exd4 15.dxc6 Le6 16.cxb5 d3 17.c7 Dd4 18.Da4 Sd7 19.Le3 Dd6 20.Lxa8 Txa8 21.Lf4 Df8 22.b6 Se5 23.Lxe5 Df3 24.Dd1 De4 25.b7 Tf8 26.c8=D Ld5 27.f3 1-0"
+
+# Partie 6 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 6
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Alexander Grischuk"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 2. Runde, 14. September 2007 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb7 6.Lg2 Lb4+ 7.Ld2 c5 8.Lxb4 cxb4 9.0-0 0-0 10.Dd3 Le4 11.De3 Sc6 12.Sbd2 d5 13.Tfc1 Tc8 14.cxd5 Lxd5 15.Dd3 Lxf3 16.Sxf3 Sd5 17.Tc4 Sc3 18.a3 b5 19.Txc6 Txc6 20.Sg5 Dxg5 21.Lxc6 Tc8 22.Lb7 Tc7 23.axb4 ½-½"
+
+# Partie 7 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 7
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Peter Leko"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 2. Runde, 14. September 2007 · ECO C89"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.c3 d5 9.exd5 Sxd5 10.Sxe5 Sxe5 11.Txe5 c6 12.d4 Ld6 13.Te1 Dh4 14.g3 Dh3 15.De2 Lg4 16.Df1 Dh5 17.Sd2 Tae8 18.Txe8 Txe8 19.f3 Lf5 20.Se4 Lc7 21.Ld2 Dg6 22.Te1 Lxe4 23.Txe4 Txe4 24.Lc2 f5 25.fxe4 fxe4 26.Dg2 Sf6 27.Dh3 Sg4 28.Lb3+ Kf8 29.Ld1 e3 30.Lc1 h5 31.Lxg4 hxg4 32.Df1+ Ke8 33.Lxe3 Kd7 34.De2 Df5 35.b3 g6 36.Lf2 Ld6 37.c4 bxc4 38.bxc4 Lc7 39.d5 cxd5 40.cxd5 Ld6 41.a4 Db1+ 42.Kg2 Df5 43.Kg1 ½-½"
+
+# Partie 8 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 8
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Viswanathan Anand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 2. Runde, 14. September 2007 · ECO D43"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 c6 5.Lg5 h6 6.Lh4 dxc4 7.e4 g5 8.Lg3 b5 9.Se5 h5 10.h4 g4 11.Le2 Lb7 12.0-0 Sbd7 13.Dc2 Sxe5 14.Lxe5 Lg7 15.Tad1 0-0 16.Lg3 Sd7 17.f3 c5 18.dxc5 De7 19.Kh1 a6 20.a4 Lc6 21.Sd5 exd5 22.exd5 Le5 23.f4 Lg7 24.dxc6 Sxc5 25.Td5 Se4 26.Le1 De6 27.Txh5 f5 28.Kh2 Tac8 29.Lb4 Tfe8 30.axb5 axb5 31.Te1 Df7 32.Tg5 Sxg5 33.fxg5 Txc6 34.Lf1 Txe1 35.Lxe1 Te6 36.Lc3 Dc7+ 37.g3 Te3 38.Dg2 Lxc3 39.bxc3 f4 40.Da8+ Kg7 41.Da6 fxg3+ 0-1"
+
+# Partie 9 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 9
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Vladimir Kramnik"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 3. Runde, 15. September 2007 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Le7 8.c4 Sb4 9.Le2 0-0 10.Sc3 Lf5 11.a3 Sxc3 12.bxc3 Sc6 13.Te1 Te8 14.cxd5 Dxd5 15.Lf4 Tac8 16.Da4 Ld7 17.Dc2 Df5 18.Dxf5 Lxf5 19.Lb5 Ld7 20.d5 Se5 21.Lxd7 Sxd7 22.Lxc7 Txc7 23.d6 Txc3 24.dxe7 f6 25.Tad1 Tc7 26.Sd4 Se5 27.f4 Sc6 28.Sxc6 bxc6 29.Td6 c5 30.Tee6 c4 31.Tc6 Texe7 32.Txc4 Txc4 33.Txe7 Ta4 34.Tb7 h6 35.f5 Txa3 36.Kf2 h5 37.g3 a5 38.Ta7 a4 39.h4 Ta2+ 40.Kf3 a3 41.Ke3 Ta1 42.Kf2 Kf8 43.Kg2 a2 44.Kh2 Ke8 45.Kg2 Kd8 46.Kh2 Kc8 47.Kg2 Kb8 48.Ta3 Kb7 49.Ta4 Kb6 50.Ta8 Kc5 51.Ta7 Kd5 52.Ta4 Ke5 53.Ta5+ Ke4 54.Kh2 Kf3 55.Ta3+ Kf2 56.Ta4 Kf1 57.Kh1 Ke1 58.Kg2 Kd1 59.Ta7 Tc1 60.Txa2 Tc2+ 61.Txc2 Kxc2 62.Kf3 Kd3 63.g4 hxg4+ 64.Kxg4 Ke4 65.Kh5 Kxf5 ½-½"
+
+# Partie 10 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 10
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Levon Aronian"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 3. Runde, 15. September 2007 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.h3 Lb7 9.d3 d5 10.exd5 Sxd5 11.c3 Lf6 12.Sbd2 Sf4 13.Se4 Sxd3 14.Sxf6+ gxf6 15.Te4 Sxc1 16.Tg4+ Kh8 17.Dxc1 Se7 18.Lc2 Tg8 19.Dh6 Sg6 20.Sh4 Df8 21.Dh5 De8 22.Te1 Td8 23.Lf5 Lc8 24.Lxc8 Txc8 25.Sf5 Dd7 26.Tee4 Tcd8 27.Kh2 Dd1 28.Sh6 Tg7 29.Sf5 Tgg8 30.Sh6 Tg7 31.Sf5 ½-½"
+
+# Partie 11 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 11
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Boris Gelfand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 3. Runde, 15. September 2007 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.Sc3 Sxc3 6.dxc3 Le7 7.Le3 Sd7 8.Dd2 Se5 9.0-0-0 0-0 10.h3 Sxf3 11.gxf3 Lf5 12.h4 Te8 13.h5 Lf6 14.Tg1 De7 15.Kb1 d5 16.Ld3 Lxd3 17.Dxd3 Tad8 18.Tg4 Kh8 19.a3 b6 20.Tdg1 h6 21.Dd2 Kh7 22.Ld4 Tg8 23.Te1 Dd6 24.Lxf6 gxf6 25.Dd3+ Kh8 26.Da6 Txg4 27.fxg4 Dc6 28.Te7 Dd6 29.Te3 Dc6 30.Dd3 Kg7 31.Te7 Kf8 32.Te1 Kg7 33.f4 Dd6 34.Df3 c5 35.Df2 d4 36.Td1 De6 37.Te1 Dd5 38.Td1 De6 39.Dg1 De4 40.g5 fxg5 41.fxg5 d3 42.cxd3 Txd3 43.Txd3 Dxd3+ 44.Ka1 Df5 45.g6 fxg6 46.hxg6 h5 47.Dg3 Df1+ 48.Ka2 Dc4+ 49.Ka1 Df1+ 50.Ka2 Dc4+ 51.Ka1 Dg4 52.Dc7+ Kxg6 53.Dxa7 Dd1+ 54.Ka2 Dd5+ 55.Ka1 Dd1+ 56.Ka2 Dd6 57.Da8 De6+ 58.Ka1 De1+ 59.Ka2 De6+ 60.Ka1 h4 61.Dg2+ Kh5 62.Df3+ Kg5 63.Dg2+ Kh5 64.Df3+ Kg5 65.Dg2+ Dg4 66.Dd2+ Kf5 67.Dd5+ Kf4 68.Dd6+ Kf3 69.Df6+ Kg2 70.Dc6+ Df3 71.Dg6+ Kf1 72.Dxb6 h3 73.Dd6 Df2 74.Dd3+ Kg2 75.Dd5+ Kg1 76.Ka2 Df4 77.Dxc5+ Kf1 78.Db5+ Ke1 79.Dd5 h2 80.c4 Dh4 81.De5+ Kd1 82.Dd5+ Ke2 83.De5+ Kd1 84.Dd5+ Kc1 85.Dh1+ Kd2 86.Dd5+ Ke3 87.De5+ Kf3 88.Df5+ Df4 89.Dd3+ Kf2 90.Dd5 Kg1 91.Dg8+ Kf2 92.Dd5 Df3 93.Dd2+ Kg1 94.Dg5+ Kf1 95.Dc1+ Kf2 96.Dd2+ Kg3 97.Dg5+ Kh3 98.Dh6+ Kg3 99.Dg5+ Dg4 100.Dd5 Df3 ½-½"
+
+# Partie 12 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 12
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Peter Svidler"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 3. Runde, 15. September 2007 · ECO C45"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.d4 exd4 4.Sxd4 Lc5 5.Le3 Df6 6.c3 Sge7 7.Lc4 0-0 8.0-0 Se5 9.Lb3 d6 10.f3 Le6 11.Kh1 Lc4 12.Tf2 d5 13.Lc2 dxe4 14.Sd2 Ld3 15.Sxe4 Lxe4 16.fxe4 Dg6 17.Tf4 Sc4 18.Lg1 Dh6 19.Tf3 Dd2 20.Db1 Lb6 21.Lb3 Lxd4 22.cxd4 Sa5 23.Lc2 Tad8 24.Tc3 Sac6 25.d5 Sb4 26.Lb3 Sa6 27.Le3 De2 28.Lc4 Dg4 29.h3 Dh4 30.Lxa6 bxa6 31.Txc7 f5 32.Lc5 Tfe8 33.d6 Sg6 34.exf5 Sf4 35.Dc2 Te2 36.Db3+ Kh8 37.Tg1 1-0"
+
+# Partie 13 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 13
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Peter Leko"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 4. Runde, 16. September 2007 · ECO A33"
+loesung = "1.c4 c5 2.Sf3 Sf6 3.d4 cxd4 4.Sxd4 e6 5.Sc3 Sc6 6.a3 Le7 7.e4 0-0 8.Sf3 d6 9.Le2 b6 10.0-0 Lb7 11.Lf4 Se5 12.Sd2 Sg6 13.Lg3 Tc8 14.Te1 a6 15.Tc1 Dc7 16.b4 Db8 17.Lf1 Tfd8 18.De2 Sd7 19.De3 h6 20.Sf3 La8 21.Ted1 Sde5 22.Sd2 Sg4 23.De2 S4e5 24.f4 Sd7 25.Sf3 Lf6 26.De3 Te8 27.Le1 Ld8 28.e5 dxe5 29.Txd7 exf4 30.De2 e5 31.Se4 Le7 32.c5 bxc5 33.bxc5 Lc6 34.Tdd1 Lb5 35.Db2 Da7 36.Lxb5 axb5 37.Lf2 Da8 38.Sd6 e4 39.Sxe8 Txe8 40.Sd4 Lf6 41.c6 e3 42.Le1 f3 43.gxf3 Sf4 44.Lg3 Se6 45.Db4 1-0"
+
+# Partie 14 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 14
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Alexander Grischuk"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 4. Runde, 16. September 2007 · ECO E06"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.Sf3 0-0 6.0-0 dxc4 7.Dc2 a6 8.Dxc4 b5 9.Dc2 Lb7 10.Ld2 Ta7 11.a3 Sbd7 12.La5 Da8 13.Dxc7 Tc8 14.Df4 Tc2 15.Sbd2 Txb2 16.Tfc1 Sd5 17.De4 b4 18.Dd3 bxa3 19.Sc4 Lc6 20.Sxa3 Lb5 21.Sc4 Lb4 22.Dd1 Lxc4 23.Txc4 Lxa5 24.Txa5 Db8 25.Sd2 S5b6 26.Tc1 g6 27.Se4 Tb5 28.Ta2 a5 29.Sc5 Dd6 30.Sb7 Db8 31.Dd3 Th5 32.Sc5 Sd5 33.Dc4 S5b6 34.Dc3 Sd5 35.Da1 Sxc5 36.Txc5 Sb4 37.Taxa5 Sc2 38.Txa7 Sxa1 39.Ta8 Dxa8 40.Lxa8 Txc5 41.dxc5 Kf8 42.c6 Ke7 43.c7 Kd7 44.Lc6+ Kxc7 45.La4 Kb6 46.Kg2 Kc5 47.Kf3 Kb4 48.Le8 f6 49.Lf7 Sb3 50.e3 Sc5 51.h4 Kc3 52.Lg8 h6 53.Lf7 g5 54.Kg4 Se4 55.hxg5 hxg5 56.Lxe6 Sxf2+ 57.Kf5 Kd3 58.Kxf6 Se4+ 59.Kg6 Sxg3 60.Kxg5 Kxe3 ½-½"
+
+# Partie 15 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 15
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Viswanathan Anand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 4. Runde, 16. September 2007 · ECO D47"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 c6 5.e3 Sbd7 6.Ld3 dxc4 7.Lxc4 b5 8.Ld3 Lb7 9.0-0 a6 10.e4 c5 11.d5 c4 12.Lc2 Dc7 13.dxe6 fxe6 14.Sd4 Sc5 15.Le3 e5 16.Sf5 g6 17.Sh6 Lg7 18.Df3 Se6 19.Dh3 Lc8 20.Dh4 De7 21.Tfe1 Sd5 22.Dxe7+ Sxe7 23.Sd5 Lb7 24.Sg4 Sd4 25.Ld1 Sxd5 26.exd5 0-0-0 27.Lg5 Txd5 28.b3 c3 29.Se3 Tc5 30.Tc1 Tc7 31.b4 Kb8 32.h3 h6 33.Lh4 Sf5 34.Sxf5 gxf5 35.Lc2 Tc4 36.Le7 e4 37.Lb3 Td4 38.Lc5 Td3 39.Le6 Lc8 40.Lb3 Te8 41.Lf7 Te5 42.Le3 Te7 43.Lg6 Le6 44.h4 Lxa2 45.Lxf5 Ld5 46.Lc5 Te8 47.f3 Kb7 48.fxe4 Lc6 49.Kf2 Td2+ 50.Ke3 Le5 51.Kf3 Ted8 52.Te3 Tg8 53.g4 Th2 54.h5 Td8 55.g5 Txh5 56.Le7 Te8 57.Kg4 Th2 58.Lf6 Tg2+ 59.Kh3 Th2+ 60.Kg4 Tg2+ 61.Kh3 ½-½"
+
+# Partie 16 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 16
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Boris Gelfand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 4. Runde, 16. September 2007 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.Sc3 Sxc3 6.dxc3 Le7 7.Lf4 0-0 8.Dd2 Sd7 9.0-0-0 Sc5 10.Le3 Te8 11.Lc4 Le6 12.Lxe6 Sxe6 13.h4 Dd7 14.Dd5 Dc6 15.Df5 Sf8 16.h5 Dd7 17.Dd5 De6 18.c4 Dxd5 19.cxd5 Sd7 20.Sd4 Sf6 21.Sf5 Lf8 22.Ld4 Sxd5 23.Lxg7 Se7 24.Sxe7+ Txe7 ½-½"
+
+# Partie 17 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 17
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Peter Svidler"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 5. Runde, 18. September 2007 · ECO C89"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.c3 d5 9.exd5 Sxd5 10.Sxe5 Sxe5 11.Txe5 c6 12.Te1 Ld6 13.g3 Lf5 14.d4 Dd7 15.Le3 Tae8 16.Sd2 Lg4 17.Dc2 Lf5 18.Dc1 Te7 19.Sf3 Lg4 20.Sh4 Tfe8 21.Dd2 h6 22.Dd3 g6 23.Ld1 Lh3 24.Lf3 g5 25.Sg2 Lf5 26.Dd1 Sf6 27.a4 Se4 28.axb5 axb5 29.Ta6 Db7 30.Da1 Lc8 31.Ta8 Lb8 32.Lc1 Sf6 33.Txe7 Txe7 34.Da3 Td7 35.Ta5 La7 36.Se3 Dc7 37.Sf5 c5 38.Sxh6+ Kh7 39.Lxg5 1-0"
+
+# Partie 18 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 18
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Levon Aronian"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 5. Runde, 18. September 2007 · ECO A60"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 c5 4.d5 exd5 5.cxd5 b5 6.Sf3 d6 7.e4 a6 8.a4 b4 9.Ld3 g6 10.Sbd2 Lg7 11.Sc4 0-0 12.Lf4 Se8 13.a5 Lh3 14.Sg5 Ld7 15.0-0 Lb5 16.Dd2 h6 17.Sf3 g5 18.Le3 Lxc4 19.Lxc4 Df6 20.Dd1 Sd7 21.Tb1 De7 22.Sd2 Sef6 23.Te1 Tfe8 24.f3 Dd8 25.Ta1 g4 26.fxg4 Se5 27.Le2 Dd7 28.g5 Sfg4 29.Lf4 hxg5 30.Lxg5 f5 31.Tf1 Tf8 32.exf5 Txf5 33.Lf4 Sf6 34.g4 Txf4 35.Txf4 Sf7 36.Sc4 Te8 37.Dd3 De7 38.Lf3 Se5 39.Sxe5 Dxe5 40.Tf5 Dxb2 41.Tf1 b3 42.Kh1 Sd7 43.Ld1 c4 44.Dxc4 Sc5 45.Df4 Se4 46.Tf7 Lf6 47.Tb7 Dd2 48.Dxd2 1-0"
+
+# Partie 19 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 19
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Alexander Morozevich"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 5. Runde, 18. September 2007 · ECO D38"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Lb4 5.cxd5 exd5 6.Lg5 Sbd7 7.e3 c5 8.Ld3 Da5 9.Dc2 c4 10.Lf5 0-0 11.0-0 Te8 12.Sd2 g6 13.Lh3 Kg7 14.Tae1 Se4 15.Sdxe4 dxe4 16.Lf4 f5 17.f3 Sf6 18.a3 Lxc3 19.bxc3 h5 20.Df2 Ld7 21.Dg3 Dxc3 22.Le5 Dxa3 23.fxe4 Txe5 24.exf5 Txf5 25.Lxf5 Lxf5 26.Txf5 Te8 27.Te5 Dd6 28.Txe8 Sxe8 29.Df3 b5 30.Db7+ Sc7 31.Dxa7 b4 32.e4 c3 33.e5 De7 34.Db7 Kh6 35.Tf1 c2 36.Tc1 Dg5 37.Txc2 De3+ 38.Tf2 Se6 39.Dxb4 Dc1+ 40.Tf1 De3+ 41.Kh1 1-0"
+
+# Partie 20 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 20
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Vladimir Kramnik"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 5. Runde, 18. September 2007 · ECO C54"
+loesung = "1.e4 e5 2.Lc4 Sf6 3.d3 Lc5 4.Sf3 d6 5.c3 Sc6 6.Lb3 a6 7.0-0 La7 8.Te1 0-0 9.h3 h6 10.Sbd2 Te8 11.Sf1 Le6 12.S3h2 Lxb3 13.axb3 Dd7 14.Df3 De6 15.Sg3 Se7 16.b4 c6 17.Sg4 Sxg4 18.hxg4 d5 19.Sf5 Tad8 20.g3 f6 21.Kg2 dxe4 22.dxe4 Sxf5 23.gxf5 Dc4 24.Le3 Lxe3 ½-½"
+
+# Partie 21 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 21
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Vladimir Kramnik"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 6. Runde, 19. September 2007 · ECO E06"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.g3 Le7 5.Lg2 0-0 6.0-0 dxc4 7.Dc2 a6 8.Dxc4 b5 9.Dc2 Lb7 10.Ld2 Le4 11.Dc1 Dc8 12.Lg5 Sbd7 13.Sbd2 Lb7 14.Sb3 a5 15.Lxf6 Lxf6 16.Sc5 Ld5 17.e4 Lc4 18.Sxd7 Dxd7 19.Te1 Lxd4 20.Td1 c5 21.Dc2 e5 22.Sxe5 ½-½"
+
+# Partie 22 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 22
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Alexander Morozevich"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 6. Runde, 19. September 2007 · ECO E17"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 Lb7 5.Lg2 Le7 6.Sc3 Se4 7.Ld2 f5 8.d5 Lf6 9.Dc2 De7 10.Sxe4 fxe4 11.Dxe4 Lxb2 12.Td1 Lf6 13.0-0 Sa6 14.Sd4 Sc5 15.De3 exd5 16.cxd5 Dxe3 17.Lxe3 0-0-0 18.Tb1 The8 19.Sb5 Txe3 20.fxe3 a6 21.Sd4 Te8 22.Sf5 d6 23.Tb4 h5 24.g4 a5 25.Tbf4 Th8 26.gxh5 Txh5 27.Tg4 Th7 28.Sxg7 Txg7 29.Lh3 Txg4+ 30.Lxg4+ Kd8 31.Txf6 Lxd5 32.a3 b5 33.h4 b4 34.axb4 axb4 35.Tf4 b3 36.Lf5 Lf7 37.Kf2 Ke7 38.Ke1 Kf6 39.Ld3+ Kg7 40.Kd2 Le6 41.Kc3 Lf7 42.Lc4 Lxc4 43.Txc4 Kg6 44.e4 Se6 45.Kxb3 Kh5 46.e5 d5 47.Tb4 Kg6 48.Tb8 Sd4+ 49.Kb2 Sf5 50.Tf8 1-0"
+
+# Partie 23 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 23
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Peter Svidler"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 6. Runde, 19. September 2007 · ECO D43"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.c4 c6 4.Sc3 e6 5.Lg5 h6 6.Lh4 dxc4 7.e4 g5 8.Lg3 b5 9.Le2 Lb7 10.h4 g4 11.Se5 h5 12.0-0 Sbd7 13.Dc2 Sxe5 14.Lxe5 Lg7 15.Lg3 Dxd4 16.Tfd1 Dc5 17.Ld6 Db6 18.a4 a6 19.e5 Sd7 20.a5 Da7 21.Se4 c5 22.Sg5 Sxe5 23.Lxe5 Lxe5 24.Lxc4 bxc4 25.Da4+ Kf8 26.Td7 Ld5 27.Td1 Ld4 28.Txa7 Txa7 29.b3 Kg7 30.bxc4 La8 31.Dc2 g3 32.Txd4 cxd4 33.De2 gxf2+ 34.Dxf2 Td8 35.Dg3 Kf8 36.De5 Ke8 37.Sxe6 fxe6 38.Dh8+ Ke7 39.Dg7+ Ke8 40.Dh8+ Ke7 41.Dg7+ ½-½"
+
+# Partie 24 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 24
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Viswanathan Anand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 6. Runde, 19. September 2007 · ECO C78"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 b5 6.Lb3 Lc5 7.c3 d6 8.a4 Tb8 9.d4 Lb6 10.Sa3 0-0 11.axb5 axb5 12.Sxb5 Lg4 13.Le3 exd4 14.cxd4 Sxe4 15.Dc2 De8 16.La4 Ld7 17.Tfe1 Sb4 18.Dc4 La5 19.Sc3 Lxa4 20.Txa4 d5 21.Df1 Sc6 ½-½"
+
+# Partie 25 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 25
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Alexander Grischuk"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 7. Runde, 20. September 2007 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 b4 9.d3 d6 10.Sbd2 Sa5 11.La2 c5 12.c3 Sc6 13.d4 bxc3 14.bxc3 exd4 15.cxd4 Sb4 16.Lb1 Lg4 17.h3 Lh5 18.g4 Lg6 19.d5 Sd7 20.Sc4 Tb8 21.Lf4 Sb6 22.Sxb6 Txb6 23.Sd2 Lg5 24.Lxg5 Dxg5 25.Sc4 Tbb8 26.Dd2 Dxd2 27.Sxd2 f6 28.Sc4 Tfd8 29.f4 Lf7 30.Ta3 g5 31.h4 gxf4 32.Tf3 Le8 33.Txf4 Kg7 34.h5 Lxa4 35.h6+ Kxh6 36.Txf6+ Kg7 37.g5 Tf8 38.Txd6 Lc2 39.Se5 Tf4 40.Tf6 Th4 41.d6 Lxb1 42.Txb1 Txe4 43.Tf7+ Kg8 44.Te7 Td8 45.Td1 c4 46.d7 Tf4 47.Tf1 Tff8 48.Txf8+ Kxf8 49.Txh7 c3 50.Sg6+ 1-0"
+
+# Partie 26 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 26
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Boris Gelfand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 7. Runde, 20. September 2007 · ECO D43"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.Lg5 h6 6.Lh4 dxc4 7.e4 g5 8.Lg3 b5 9.Le2 Lb7 10.0-0 Sbd7 11.Se5 h5 12.Sxd7 Dxd7 13.Dc1 Tg8 14.Td1 Lb4 15.De3 De7 16.h3 h4 17.Lh2 Lxc3 18.bxc3 g4 19.Kh1 c5 20.hxg4 cxd4 21.Txd4 e5 22.Tdd1 Sxg4 23.Lxg4 Txg4 24.f3 Tg6 25.a4 a5 26.axb5 a4 27.De2 Dc5 28.Tab1 Td6 29.Txd6 Dxd6 30.Dxc4 a3 31.Ta1 h3 32.De2 hxg2+ 33.Dxg2 0-0-0 34.Da2 f5 35.Dxa3 fxe4 36.Dxd6 Txd6 37.fxe4 Lxe4+ 38.Kg1 Ld3 39.Lxe5 Tg6+ 40.Kf2 Lxb5 ½-½"
+
+# Partie 27 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 27
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Peter Leko"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 7. Runde, 20. September 2007 · ECO C45"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.d4 exd4 4.Sxd4 Lc5 5.Le3 Df6 6.c3 Sge7 7.Lc4 Se5 8.Lb3 Dg6 9.0-0 d5 10.Lf4 Lg4 11.Dc2 f6 12.La4+ c6 13.Sd2 0-0 14.f3 Ld7 15.Kh1 Lb6 16.Tae1 Tae8 17.Te2 Kh8 18.Lg3 Dh5 19.Dd1 Lc7 20.Tfe1 Lb8 21.exd5 Sxd5 22.Sf1 Sb6 23.Lc2 c5 24.Te4 Df7 25.Sb3 Lf5 26.T4e2 Td8 27.Td2 Lxc2 28.Dxc2 Txd2 29.Sfxd2 c4 30.Sd4 Sbd7 31.Te2 a6 32.Se4 b5 33.b4 Dd5 34.Sf2 Sb6 35.Te4 Dd7 36.Lxe5 Lxe5 37.Sg4 Lb8 38.Se3 Te8 39.g3 g6 40.Kg2 f5 41.Txe8+ Dxe8 42.Dd2 Le5 43.Se2 Kg7 44.Kf2 De7 45.f4 Lf6 46.g4 fxg4 47.Sxg4 Dd8 48.De3 Sd5 49.Da7+ De7 50.Dxa6 Dd7 51.Sxf6 Sxf6 52.Da8 Dh3 53.Ke1 Dd3 54.Da7+ Kh6 55.Dd4 Db1+ 56.Kf2 Sg4+ 57.Kg3 Dxa2 58.h3 Dxe2 59.hxg4 De1+ 60.Kf3 Dh1+ ½-½"
+
+# Partie 28 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 28
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Levon Aronian"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 7. Runde, 20. September 2007 · ECO C69"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.Lxc6 dxc6 5.0-0 f6 6.d4 exd4 7.Sxd4 c5 8.Se2 Dxd1 9.Txd1 Ld7 10.Sbc3 0-0-0 11.Le3 Te8 12.Td2 Lc6 13.Tad1 b6 14.f3 Ld6 15.Lf4 Lxf4 16.Sxf4 Sh6 17.Kf2 f5 18.exf5 Sxf5 19.Te1 Txe1 20.Kxe1 g5 ½-½"
+
+# Partie 29 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 29
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Alexander Morozevich"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 8. Runde, 21. September 2007 · ECO E17"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 Lb7 5.Lg2 Le7 6.Sc3 Se4 7.Ld2 f5 8.d5 Lf6 9.Dc2 Sa6 10.Sxe4 fxe4 11.Dxe4 Sc5 12.De3 0-0 13.dxe6 Te8 14.Da3 De7 15.Le3 Dxe6 16.Tc1 Se4 17.0-0 Sd6 18.Ld4 Le7 19.c5 Se4 20.Sd2 Sxd2 21.Lxb7 Tab8 22.Tfd1 Txb7 23.Txd2 Teb8 24.De3 bxc5 25.Dxe6+ dxe6 26.Lxc5 Lxc5 27.Txc5 Txb2 28.Td7 Tc8 29.a4 Txe2 30.Tcxc7 Txc7 31.Txc7 a6 32.Ta7 Ta2 33.Txa6 e5 34.a5 e4 35.Ta7 h5 36.h4 Kh7 37.a6 Ta1+ 38.Kg2 Ta2 39.Kf1 Kg6 40.Ta8 Kh7 41.a7 g6 42.Ke1 Kg7 43.Kd1 Ta1+ 44.Kc2 Ta2+ 45.Kb3 Ta1 46.Kc4 Ta2 47.Kd4 Ta1 48.Kxe4 Ta4+ 49.Kf3 Ta3+ 50.Kg2 Ta2 51.Kh3 Ta3 52.f3 Kh7 53.Kg2 Ta2+ 54.Kf1 Ta1+ 55.Ke2 Ta2+ 56.Kd3 Kg7 57.Kc4 Ta1 58.Kc5 Tc1+ 59.Kd6 Td1+ 60.Ke5 Ta1 61.Kf4 Ta4+ 62.Ke5 Ta1 63.f4 Ta2 64.f5 gxf5 65.Kf4 Ta5 66.Te8 Txa7 67.Kxf5 Tf7+ 68.Ke4 Tf1 69.Te5 Kg6 ½-½"
+
+# Partie 30 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 30
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Viswanathan Anand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 8. Runde, 21. September 2007 · ECO E06"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.Sf3 0-0 6.0-0 dxc4 7.Dc2 a6 8.Dxc4 b5 9.Dc2 Lb7 10.Ld2 Ld6 11.Td1 Sbd7 12.La5 Db8 13.b4 e5 14.Sbd2 exd4 15.Sxd4 Lxg2 16.Kxg2 c5 17.bxc5 Lxc5 18.S2b3 La3 19.e4 Se5 20.Sf5 ½-½"
+
+# Partie 31 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 31
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Alexander Grischuk"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 8. Runde, 21. September 2007 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.a4 b4 9.d3 d6 10.Sbd2 Le6 11.Lxe6 fxe6 12.Sf1 Dd7 13.Sg3 Sa5 14.d4 exd4 15.Dxd4 c5 16.Dd3 Sc6 17.c3 bxc3 18.bxc3 Kh8 19.h3 Dc7 20.Sg5 Se5 21.De2 Dc8 22.f4 Sf7 23.Sf3 Tb8 24.c4 Db7 25.Ld2 Db2 26.Dd3 Db7 27.Lc3 Dc6 28.a5 Kg8 29.Tad1 Tbd8 30.f5 e5 31.Sf1 Tb8 32.g4 h6 33.S1d2 Dc7 34.Kh1 Dd8 35.Tg1 Sh7 36.Sf1 Lg5 37.Se3 Lxe3 38.Dxe3 Tb3 39.Td3 Shg5 40.Sd2 Ta3 41.h4 Sh7 42.Sf3 Sf6 43.g5 hxg5 44.hxg5 Sh5 45.Ld2 Ta4 46.De2 Ta2 47.De1 Sf4 48.Lxf4 exf4 49.Dh4 De8 50.g6 Sh6 51.Dxf4 Te2 52.Sg5 Da4 53.Dxd6 Dxc4 54.Dd5+ Dxd5 55.Txd5 c4 56.Td7 c3 57.Se6 Tc8 58.Tgd1 Td2 59.T1xd2 cxd2 60.Txd2 1-0"
+
+# Partie 32 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 32
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Vladimir Kramnik"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 8. Runde, 21. September 2007 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.Sc3 Sxc3 6.dxc3 Le7 7.Lf4 0-0 8.Dd2 Sd7 9.0-0-0 Sc5 10.Le3 Te8 11.Lc4 Le6 12.Lxe6 Sxe6 13.h4 Dd7 14.Dd5 Dc6 15.Df5 Dc4 16.Kb1 g6 17.Dh3 h5 18.Sd2 De2 19.Tde1 Dg4 20.Dh2 d5 21.f3 Da4 22.g4 Ld6 23.Df2 Sg7 24.c4 dxc4 25.Ld4 Dc6 26.Lc3 Lc5 27.Dg3 Ld6 28.Df2 Lc5 29.Dg3 Ld6 ½-½"
+
+# Partie 33 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 33
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Levon Aronian"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 9. Runde, 23. September 2007 · ECO C89"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.c3 d5 9.exd5 Sxd5 10.Sxe5 Sxe5 11.Txe5 c6 12.d4 Ld6 13.Te2 Lg4 14.f3 Lf5 15.g3 Dc7 16.Kf2 Dd7 17.Lxd5 cxd5 18.Sd2 Ld3 19.Te3 Lg6 20.Sf1 a5 21.a3 ½-½"
+
+# Partie 34 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 34
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Boris Gelfand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 9. Runde, 23. September 2007 · ECO E20"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Sf3 c5 5.g3 cxd4 6.Sxd4 0-0 7.Lg2 d5 8.cxd5 Sxd5 9.Db3 Da5 10.Ld2 Sc6 11.Sxc6 bxc6 12.0-0 Lxc3 13.bxc3 La6 14.Tfd1 Dc5 15.e4 Lc4 16.Da4 Sb6 17.Db4 Dh5 18.Lf4 Le2 19.Te1 c5 20.Db3 e5 21.Lc1 Tac8 22.a4 Lc4 23.Db2 Dg6 24.a5 Sd7 25.Td1 Dc6 26.Lh3 Le6 27.Lxe6 Dxe6 28.Le3 Tc7 29.Da2 Dxa2 30.Txa2 Sf6 31.f3 Tfc8 32.Tb2 Kf8 33.Kf2 Ke7 34.Lg5 h6 35.Lxf6+ Kxf6 36.Td6+ Ke7 37.Td5 f6 38.Ke3 g5 39.c4 Tc6 40.Tb5 Ke6 41.f4 T6c7 42.Kf3 h5 43.Ke3 gxf4+ 44.gxf4 h4 45.f5+ Kf7 46.Kf3 Kg7 47.Tb1 Kh6 48.Td6 Tc6 49.Te6 Txe6 50.fxe6 Te8 51.Tb7 Txe6 52.Txa7 Td6 53.a6 h3 54.Kg4 Td3 55.Ta8 Kg7 56.Kf5 Td6 57.Ta7+ Kh6 58.Tf7 Td2 59.a7 Tf2+ 60.Ke6 Ta2 61.Kxf6 1-0"
+
+# Partie 35 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 35
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Peter Svidler"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 9. Runde, 23. September 2007 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le3 e5 7.Sb3 Le6 8.Dd2 Sbd7 9.f3 Le7 10.g4 0-0 11.0-0-0 b5 12.Tg1 Sb6 13.Sa5 Tc8 14.g5 Se8 15.a3 Dc7 16.Kb1 d5 17.exd5 Sxd5 18.Sxd5 Lxd5 19.Lh3 Le6 20.Lxe6 fxe6 21.Dd7 Dxd7 22.Txd7 Tc7 23.Txe7 Txe7 24.Lc5 Tef7 25.Lxf8 Kxf8 26.Sc6 Txf3 27.Sxe5 Tf5 28.Sd3 a5 29.h4 ½-½"
+
+# Partie 36 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 36
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Vladimir Kramnik"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 9. Runde, 23. September 2007 · ECO E61"
+loesung = "1.c4 c5 2.Sc3 g6 3.e3 Lg7 4.d4 Sf6 5.d5 0-0 6.Sf3 e6 7.Le2 exd5 8.cxd5 d6 9.0-0 Lg4 10.h3 Lxf3 11.Lxf3 Sbd7 12.a4 a6 13.g4 c4 14.Le2 Tc8 15.g5 Se8 16.f4 De7 17.Ta3 Tc5 18.Lf3 Ta5 19.Ld2 Sc5 20.De2 Sb3 21.Se4 Sxd2 22.Dxd2 Dd8 23.Db4 b5 24.axb5 Txb5 25.Dxc4 Db6 26.Dc6 Lxb2 27.Dxb6 Txb6 28.Ta2 Lg7 29.Tc1 h6 30.h4 hxg5 31.hxg5 f6 32.Tc6 Txc6 33.dxc6 fxg5 34.Sxg5 Sc7 35.Td2 Td8 36.Lg4 Lc3 37.Td3 La5 38.Kg2 d5 39.e4 d4 40.e5 Lb6 41.Tb3 Tb8 42.Th3 La5 43.Th6 Tb2+ 44.Kg3 Le1+ 45.Kf3 d3 46.Txg6+ Kf8 47.Td6 d2 48.Ke4 1-0"
+
+# Partie 37 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 37
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Alexander Grischuk"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 10. Runde, 24. September 2007 · ECO D30"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Lg5 h6 5.Lxf6 Dxf6 6.Sbd2 Sd7 7.g3 g5 8.h3 Lg7 9.Tc1 c5 10.e3 0-0 11.Lg2 b6 12.cxd5 exd5 13.0-0 Lb7 14.Te1 Tfd8 15.g4 h5 16.gxh5 Dh6 17.Sh2 Tac8 18.Sdf1 f5 19.Sg3 De6 20.Sf3 Df6 21.dxc5 bxc5 22.b4 f4 23.exf4 gxf4 24.Sf1 c4 25.S1h2 Df5 26.Sd4 Dd3 27.Se6 Dxd1 28.Texd1 Se5 29.Sxd8 Txd8 30.Sg4 Sd3 31.Txd3 cxd3 32.Td1 Lc8 33.Txd3 d4 34.Le4 La6 35.Ta3 Le2 36.h6 Lh8 37.Txa7 d3 38.h7+ Kf8 39.Lg6 d2 40.Tf7+ Ke8 41.Sf6+ Lxf6 42.Tg7+ 1-0"
+
+# Partie 38 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 38
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Peter Leko"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 10. Runde, 24. September 2007 · ECO E05"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.Sf3 0-0 6.0-0 dxc4 7.Dc2 a6 8.Dxc4 b5 9.Dc2 Lb7 10.Ld2 Le4 11.Dc1 Dc8 12.Lg5 Sbd7 13.Sbd2 Lb7 14.Sb3 a5 15.Td1 Ld5 16.Se5 Lxg2 17.Kxg2 a4 18.Sc5 Lxc5 19.Lxf6 Lb6 20.Lg5 Sxe5 21.dxe5 h6 22.Lxh6 gxh6 23.Dxh6 Td8 24.Dg5+ ½-½"
+
+# Partie 39 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 39
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Viswanathan Anand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 10. Runde, 24. September 2007 · ECO D43"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.Lg5 h6 6.Lh4 dxc4 7.e4 g5 8.Lg3 b5 9.Le2 Lb7 10.0-0 Sbd7 11.Se5 Lg7 12.Sxd7 Sxd7 13.Ld6 a6 14.Lh5 Lf8 15.Lxf8 Txf8 16.e5 Db6 17.b3 0-0-0 18.bxc4 Sxe5 19.c5 Da5 20.Se4 Db4 21.Sd6+ Txd6 22.cxd6 Sd7 23.a4 Dxd6 24.Lf3 Sb6 25.axb5 cxb5 26.Lxb7+ Kxb7 27.Dh5 Sd5 28.Dxh6 Sf4 29.Kh1 Dd5 30.f3 Td8 31.Dg7 Td7 32.Df8 Se2 33.Tfe1 Sxd4 34.Ted1 e5 35.Tac1 Dd6 36.Dg8 f6 37.Tc8 a5 38.h3 a4 39.De8 Kb6 40.Tb8+ Ka5 41.Ta8+ ½-½"
+
+# Partie 40 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 40
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Alexander Morozevich"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 10. Runde, 24. September 2007 · ECO B17"
+loesung = "1.e4 c6 2.d4 d5 3.Sd2 dxe4 4.Sxe4 Sd7 5.Sg5 Sgf6 6.Ld3 e6 7.S1f3 Ld6 8.De2 h6 9.Se4 Sxe4 10.Dxe4 Dc7 11.0-0 b6 12.Dg4 Kf8 13.Ld2 Lb7 14.Tfe1 Td8 15.Tad1 c5 16.dxc5 bxc5 17.h4 Sf6 18.Dh3 c4 19.Lf1 Ld5 20.h5 Kg8 21.Le3 Kh7 22.Ld4 The8 23.b3 cxb3 24.axb3 Se4 25.Lb5 Te7 26.Dg4 f5 27.Dg6+ Kg8 28.c4 La8 29.Le3 Tf8 30.Ld4 a6 31.c5 Lxc5 32.Lc4 Db6 33.Lxc5 Dxc5 34.Lxe6+ Kh8 35.Td4 Lc6 36.Lxf5 Sf6 37.Tc4 Txe1+ 38.Sxe1 De7 39.Sd3 Le8 40.Dg3 Sxh5 41.Dg4 Lf7 42.Tc5 Dd6 43.Db4 Lg8 44.Ta5 Dxb4 ½-½"
+
+# Partie 41 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 41
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Alexander Morozevich"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 11. Runde, 25. September 2007 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.f3 e5 7.Sb3 Le6 8.Le3 Sbd7 9.g4 Sb6 10.g5 Sh5 11.Dd2 Tc8 12.0-0-0 Le7 13.Tg1 0-0 14.Kb1 Dc7 15.Df2 Sc4 16.Lxc4 Lxc4 17.Sd5 Lxd5 18.Txd5 f5 19.gxf6 Txf6 20.De2 Sf4 21.Lxf4 Txf4 22.Td3 Dd7 23.Sc1 Tcf8 24.a3 Kh8 25.Sa2 Dh3 26.Tg3 Dh5 27.Dg2 Th4 28.h3 Dh6 29.Tb3 b5 30.Sb4 Th5 31.Df1 Th4 32.Dg2 Th5 33.Sxa6 Lh4 34.Tg4 Lf6 35.De2 Txh3 36.Txb5 Ld8 37.Tb8 Df6 38.Sb4 Txf3 39.Sd5 Df7 40.Da6 h5 41.Tg2 h4 42.Dxd6 Le7 43.Dxe5 Txb8 44.Dxb8+ Kh7 45.Dc7 Lf8 46.Dxf7 Txf7 47.Tg4 Tf1+ 48.Ka2 Th1 49.e5 Lc5 50.e6 Kh6 51.Tc4 h3 52.Txc5 h2 53.Se3 Ta1+ 54.Kxa1 h1=D+ 55.Ka2 De4 56.Te5 1-0"
+
+# Partie 42 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 42
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Peter Svidler"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 11. Runde, 25. September 2007 · ECO A15"
+loesung = "1.Sf3 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.Da4+ Ld7 6.Db3 Sb6 7.d4 Lg7 8.Lf4 Le6 9.Da3 0-0 10.e4 c6 11.Td1 Sc4 12.Lxc4 Lxc4 13.Se5 La6 14.Le3 Dd6 15.f4 Dxa3 16.bxa3 f6 17.Sf3 Sd7 18.d5 Sb6 19.dxc6 bxc6 20.Sd4 Tfc8 21.Se6 Lh6 22.Kf2 ½-½"
+
+# Partie 43 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 43
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Vladimir Kramnik"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 11. Runde, 25. September 2007 · ECO C43"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.d4 Sxe4 4.Ld3 d5 5.Sxe5 Sd7 6.Sc3 Sxc3 7.bxc3 Sxe5 8.dxe5 Le7 9.Dh5 Le6 10.Tb1 Dd7 11.Lg5 c6 12.0-0 Lxg5 13.Dxg5 ½-½"
+
+# Partie 44 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 44
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Levon Aronian"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 11. Runde, 25. September 2007 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.Da4 Lb7 6.Lg2 c5 7.dxc5 Lxc5 8.0-0 0-0 9.Sc3 Le7 10.Td1 d6 11.Lf4 a6 12.Db4 Sc6 13.Da3 d5 14.Da4 Dc8 15.cxd5 b5 16.Dc2 Sb4 17.Dd2 Sbxd5 18.Sxd5 Sxd5 19.Tac1 De8 20.Sd4 Tc8 21.Lxd5 Lxd5 22.Sf5 Td8 23.Lc7 Td7 24.e4 exf5 25.exd5 Ld6 26.Te1 Da8 27.La5 Tb8 28.a3 b4 29.axb4 Lf8 30.Te5 g6 31.Tc7 Tbd8 32.Txd7 Txd7 33.De1 Txd5 34.Te8 Dc6 35.b5 Dd7 36.Kg2 Txb5 37.Lc3 Dd6 38.De3 Tb7 39.Dd4 Dxd4 40.Lxd4 f6 41.Ta8 Kf7 42.Txa6 Le7 43.Kf3 Td7 44.Lc3 Ld6 45.Ke2 Le5 46.f4 Lxc3 47.bxc3 g5 48.Ta4 Tb7 49.Td4 Ke6 50.Td2 Tb1 51.Ke3 Tc1 52.Kd4 Tf1 53.Te2+ Kd6 54.Ke3 Tc1 55.Kd2 Tf1 56.Ke3 Tc1 ½-½"
+
+# Partie 45 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 45
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Boris Gelfand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 12. Runde, 27. September 2007 · ECO D43"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.Lg5 h6 6.Lxf6 Dxf6 7.e3 Sd7 8.Ld3 dxc4 9.Lxc4 g6 10.0-0 Lg7 11.Tc1 0-0 12.Se4 De7 13.Lb3 Td8 14.Dc2 e5 15.Tfe1 Kh8 16.g4 Tf8 17.g5 f5 18.gxf6 Lxf6 19.Kg2 Lg7 20.h4 Sb6 21.dxe5 Lg4 22.Sed2 Sd7 23.e6 Se5 24.Sh2 Dxh4 25.f4 Lf5 26.Se4 Dh3+ 27.Kg1 Sf3+ 28.Sxf3 Dxf3 29.Sg5 hxg5 30.Dh2+ Dh5 31.Dxh5+ gxh5 32.e7 Tfe8 33.Tc5 Lg4 34.Txg5 Txe7 35.Kg2 Lf6 36.Tg6 Tf8 37.e4 Lf5 38.Th6+ Kg7 39.Txh5 Lxe4+ 40.Kh2 Ld5 0-1"
+
+# Partie 46 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 46
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Peter Leko"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 12. Runde, 27. September 2007 · ECO E05"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.Sf3 0-0 6.0-0 dxc4 7.Dc2 a6 8.Dxc4 b5 9.Dc2 Lb7 10.Ld2 Le4 11.Dc1 Dc8 12.Lg5 Sbd7 13.Df4 Lb7 14.Tc1 Ld6 15.Dh4 h6 16.Lxf6 Sxf6 17.Sbd2 Te8 18.e4 Sd7 19.Sb3 a5 20.Sc5 Le7 21.Df4 e5 22.Sxe5 Sxe5 23.dxe5 Lg5 24.Df3 Lxc1 25.Txc1 Txe5 26.Dc3 f6 27.Db3+ Kh8 28.Df7 Lc6 29.Sd3 Te6 30.Sf4 Td6 31.Sg6+ Kh7 32.e5 fxe5 33.Lxc6 Tf6 34.Dd5 Df5 35.Lxa8 Dxf2+ 36.Kh1 Dxb2 37.Dc5 Kxg6 38.Le4+ Kh5 39.Tb1 1-0"
+
+# Partie 47 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 47
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Alexander Grischuk"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 12. Runde, 27. September 2007 · ECO A28"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.d3 d5 5.cxd5 Sxd5 6.e4 Sf6 7.Le2 Lg4 8.0-0 Lxf3 9.Lxf3 Sd4 10.g3 Lc5 11.Lg2 0-0 12.Sa4 Lb6 13.Le3 Dd6 14.f4 Sd7 15.Kh1 Tad8 16.Tc1 Sc6 17.Sxb6 axb6 18.Tc3 Sc5 19.a3 Sxd3 20.Dc2 Sc5 21.Lxc5 bxc5 22.Txc5 Tfe8 23.Td5 De7 24.Db3 exf4 25.Dxb7 Txd5 26.exd5 Sd4 27.Txf4 Dc5 28.Tf1 g6 29.Da6 Te2 30.d6 cxd6 31.b4 Dc2 32.Dxd6 Sf5 33.Dd8+ Kg7 34.Dd5 Db2 35.g4 Td2 36.Df3 Sd6 37.h3 f5 38.Dg3 Dc2 39.gxf5 Sxf5 40.Txf5 Txg2 41.De5+ Kh6 42.De3+ 1-0"
+
+# Partie 48 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 48
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Viswanathan Anand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 12. Runde, 27. September 2007 · ECO C88"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.h3 Lb7 9.d3 Te8 10.a4 h6 11.axb5 axb5 12.Txa8 Lxa8 13.c3 Lf8 14.d4 d6 15.d5 Sa5 16.La2 c6 17.Sa3 Dc7 18.De2 cxd5 19.Sxb5 Dd7 20.exd5 Lxd5 21.Lxd5 Sxd5 22.Td1 Sf6 ½-½"
+
+# Partie 49 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 49
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Levon Aronian – Peter Svidler"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 13. Runde, 28. September 2007 · ECO A29"
+loesung = "1.c4 e5 2.Sc3 Sf6 3.Sf3 Sc6 4.g3 Lc5 5.Sxe5 Lxf2+ 6.Kxf2 Sxe5 7.e4 c5 8.h3 0-0 9.d3 a6 10.Lg2 b5 11.Tf1 d6 12.Kg1 h6 13.b3 Le6 14.Le3 Tb8 15.Se2 Te8 16.Tc1 Ld7 17.Tc2 bxc4 18.dxc4 Lc6 19.Sc3 Tb7 20.Tcf2 Sh7 21.h4 Tbe7 22.Td2 Da5 23.Dc2 Sg4 24.Lf4 Shf6 25.Te1 d5 26.e5 Sxe5 27.Tde2 d4 28.Lxe5 Lxg2 29.Lxf6 Txe2 30.Txe2 Txe2 31.Dxe2 gxf6 32.Dg4+ Kf8 33.Dc8+ Ke7 34.Kxg2 dxc3 35.Db7+ Kd8 36.Dd5+ Kc8 37.Dc6+ Kb8 38.De8+ Kb7 39.De4+ Kc8 40.Dc6+ Kb8 41.De8+ Kb7 42.De4+ Kc8 43.Dc2 Da3 44.Dxc3 Dxa2+ 45.Kf3 Db1 46.De3 ½-½"
+
+# Partie 50 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 50
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Gelfand – Vladimir Kramnik"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 13. Runde, 28. September 2007 · ECO D47"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.e3 e6 5.Sf3 Sbd7 6.Ld3 dxc4 7.Lxc4 b5 8.Ld3 Lb7 9.a3 b4 10.Se4 Sxe4 11.Lxe4 bxa3 12.0-0 Sf6 13.Ld3 axb2 14.Lxb2 a5 15.Da4 Lb4 16.La3 Sd5 17.e4 Sb6 18.Db3 De7 19.Tab1 Lxa3 20.Dxb6 Lb4 21.Se1 0-0 22.Sc2 Tfd8 23.Sxb4 axb4 24.Dxb4 Dxb4 25.Txb4 La6 26.Lxa6 ½-½"
+
+# Partie 51 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 51
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Grischuk – Viswanathan Anand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 13. Runde, 28. September 2007 · ECO D43"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.Lg5 h6 6.Lh4 dxc4 7.e4 g5 8.Lg3 b5 9.Le2 Lb7 10.h4 g4 11.Se5 Tg8 12.Sxg4 Sxg4 13.Lxg4 b4 14.Sa4 c5 15.d5 exd5 16.exd5 Dxd5 17.Dxd5 Lxd5 18.0-0-0 Txg4 19.Txd5 Sd7 20.Te1+ Kd8 21.Ted1 Td4 22.T1xd4 cxd4 23.Txd4 Tc8 24.Ld6 Ke8 25.Te4+ Kd8 26.Lxf8 Sxf8 27.a3 bxa3 28.bxa3 Tc6 29.Sb2 Tf6 30.Te2 c3 31.Sd1 Ta6 32.Ta2 Sg6 33.g3 Tc6 34.Kc2 Se7 35.Sxc3 Sd5 36.Kd3 Txc3+ 37.Kd4 a5 38.Kxd5 a4 39.Kd4 Tb3 40.Kc4 Kc8 41.Tc2 Kd7 42.Tc3 Tb2 43.Tf3 Ke6 44.g4 Ke7 45.Kd5 Tb3 46.Ke4 Tb2 47.Kf5 Tb5+ 48.Kf4 Kf6 49.Td3 Tb2 50.f3 Ta2 51.Ke4 Th2 52.Td4 Txh4 53.Txa4 Th1 54.Tb4 Ta1 55.a4 Kg6 56.Kd5 Ta3 57.Kc6 Txf3 58.a5 f5 59.a6 Ta3 60.gxf5+ Kxf5 61.Kb6 h5 62.Tb5+ Kg4 63.Ta5 Tf3 64.a7 Tf8 65.a8=D Txa8 66.Txa8 h4 67.Kc5 h3 68.Kd4 h2 69.Th8 Kg3 70.Ke3 Kg2 71.Tg8+ Kf1 72.Th8 Kg1 73.Txh2 Kxh2 ½-½"
+
+# Partie 52 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 52
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Leko – Alexander Morozevich"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 13. Runde, 28. September 2007 · ECO B67"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 Sc6 6.Lg5 e6 7.Dd2 a6 8.0-0-0 Ld7 9.f3 Le7 10.Le3 h5 11.Kb1 Dc7 12.Sxc6 bxc6 13.Lf4 e5 14.Lg5 Le6 15.Lxf6 gxf6 16.f4 a5 17.f5 Ld7 18.a4 Tb8 19.Lc4 Tb4 20.Lb3 Db6 21.The1 Td4 22.De2 Txd1+ 23.Txd1 Dc5 24.Td3 h4 25.Th3 Ld8 26.Ka2 Kf8 27.De1 Le8 28.Txh4 Txh4 29.Dxh4 Dg1 30.Dh8+ Ke7 31.h4 d5 32.exd5 Dxg2 33.h5 1-0"
+
+# Partie 53 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 53
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Peter Leko"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 14. Runde, 29. September 2007 · ECO C89"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.c3 d5 9.exd5 Sxd5 10.Sxe5 Sxe5 11.Txe5 c6 12.Te1 Ld6 13.d3 Lf5 14.Sd2 Sf4 15.Se4 Sxd3 16.Lg5 Dd7 17.Sxd6 Dxd6 18.Lc2 Dg6 19.Lxd3 Lxd3 20.Le3 ½-½"
+
+# Partie 54 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 54
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vladimir Kramnik – Levon Aronian"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 14. Runde, 29. September 2007 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 c6 8.Lc3 d5 9.Se5 Sfd7 10.Sxd7 Sxd7 11.Sd2 0-0 12.0-0 Tc8 13.e4 dxe4 14.Sxe4 b5 15.Te1 bxc4 16.Lf1 Sb6 17.Tb1 Sd5 18.La1 Lb4 19.Sc5 Lxe1 20.Dxe1 cxb3 21.Sxa6 bxa2 22.Tb2 Sc7 23.Txa2 Sxa6 24.Txa6 Dd7 25.Dc3 f6 26.Dc5 Tf7 27.Lc3 Db7 28.Dc4 Dd7 29.Lg2 Kh8 30.Lxc6 Db7 31.Kg2 h6 32.d5 Db8 33.dxe6 Te7 34.Lb4 Tec7 35.e7 1-0"
+
+# Partie 55 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 55
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Morozevich – Boris Gelfand"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 14. Runde, 29. September 2007 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Le7 8.Te1 Lg4 9.c4 Sf6 10.Sc3 Lxf3 11.Dxf3 Sxd4 12.Dd1 Se6 13.Lf5 d4 14.Se2 d3 15.Sf4 Sd4 16.Lxd3 0-0 17.Le3 Lc5 18.Db1 Dd6 19.Td1 De5 20.Lxh7+ Sxh7 21.Sd3 Df5 22.Sxc5 Sc2 23.b4 Dg6 24.a4 Sxa1 25.Dxg6 fxg6 26.Txa1 Sf6 27.h3 Tfe8 28.a5 b6 29.Sb3 Se4 30.c5 bxc5 31.Sxc5 Sc3 32.Sa6 Sd5 33.Tc1 Sxe3 34.fxe3 Txe3 35.Txc7 Te2 36.Kh2 Tf8 37.Txa7 Tff2 38.Kg3 Txg2+ 39.Kf3 Tgf2+ 40.Kg3 Tg2+ 41.Kf3 Tgf2+ 42.Kg3 g5 43.b5 Tf4 44.b6 Te3+ 45.Kg2 Te2+ ½-½"
+
+# Partie 56 – Paarung, Farben, Ergebnis, ECO: en-Wikipedia; Züge: PGN Mentor (TWIC-Fassung)
+[[aufgabe]]
+nr = 56
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Peter Svidler – Alexander Grischuk"
+turnier = "WM-Turnier Mexiko-Stadt 2007, 14. Runde, 29. September 2007 · ECO B90"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le3 Sg4 7.Lg5 h6 8.Lh4 g5 9.Lg3 Lg7 10.h3 Se5 11.Sf5 Lxf5 12.exf5 Sbc6 13.Sd5 e6 14.fxe6 fxe6 15.Se3 Da5+ 16.c3 Sf3+ 17.Dxf3 Lxc3+ 18.Kd1 Da4+ 19.Sc2 Lxb2 20.Tc1 Lxc1 21.Df6 Kd7 22.Kxc1 Dxa2 23.Ld3 Tac8 24.Td1 d5 25.Lf5 The8 26.Df7+ Kd8 27.Te1 Da3+ 28.Sxa3 Se5+ 29.Kd2 Sxf7 30.Lxe6 Tc6 31.Lxf7 Txe1 32.Kxe1 b5 33.Kd2 b4 34.Sc2 b3 35.Sd4 Tb6 36.Kc1 a5 37.Lxd5 a4 38.Le5 b2+ 39.Kb1 a3 40.La2 Tb7 41.Ld6 Td7 42.Sb5 1-0"

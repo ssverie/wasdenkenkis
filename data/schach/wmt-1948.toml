@@ -1,0 +1,590 @@
+# Weltmeisterschaftsturnier 1948, Den Haag (Runden 1–10, 2.–25.3.) und Moskau (Runden 11–25, 11.4.–17.5.): nach Aljechins Tod 1946
+# ermittelte die FIDE den Weltmeister in einem Turnier mit fünf Spielern, jeder gegen jeden in fünf Durchgängen (50 Partien, je Runde
+# zwei Partien, ein Spieler spielfrei). Sieger Mikhail Botvinnik (14 aus 20) vor Smyslov (11), Keres und Reshevsky (je 10½), Euwe (4).
+# Angezeigt auf /schach/partien/wm-turniere/1948-den-haag-moskau/ per {{< kreuztabelle daten="wmt-1948" >}},
+# {{< rundenuebersicht daten="wmt-1948" >}} und {{< schachaufgaben daten="wmt-1948" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-14: „mach 3 kachel, wm-turniere, da 2007, 1948“). Die Kreuztabelle zeigt je Gegner zehn Kästchen: erst die fünf
+# Partien mit Weiß, dann die fünf mit Schwarz. Keine Feinwertung nötig (Keres und Reshevsky teilen Platz 3).
+# Kapitel = Runde, Partien 1–50 in der Reihenfolge der Rundentabellen. Paarungen, Farben, Ergebnisse, Daten, ECO: de-Wikipedia
+# „Schachweltmeisterschaft 1948“, Abschnitt „Turnierverlauf“ (action=raw, abgerufen 14.12.2026; Daten dort nach Fritz 11, Startdatum der
+# Partie, Hängepartien unberücksichtigt; Runde 13 „15. April/19. April“ wie dort). Die en-Wikipedia hat nur die Zwischenstände je
+# Durchgang – mit ihnen stimmt die Kreuztabelle überein. Züge: PGN Mentor (pgnmentor.com/events/WorldChamp1948.pgn, Event „World
+# Championship 18th“, Daten dort meist „1948.??.??“) – einzige Quelle mit Zügen. Jede PGN-Partie passt in Runde, Farben und Ergebnis
+# zur de-Wikipedia, ECO überall gleich (bauen.pl, 0 Abweichungen). Namen international wie in der en-Wikipedia (Mikhail Botvinnik,
+# Vasily Smyslov statt Botwinnik, Smyslow).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wmt-1948.toml und perl skripte/loesung-nachspielen.pl data/schach/wmt-1948.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "1. Runde, 2. März 1948, Den Haag"
+slug = "runde-1"
+
+[[kapitel]]
+nr = 2
+titel = "2. Runde, 4. März 1948, Den Haag"
+slug = "runde-2"
+
+[[kapitel]]
+nr = 3
+titel = "3. Runde, 8. März 1948, Den Haag"
+slug = "runde-3"
+
+[[kapitel]]
+nr = 4
+titel = "4. Runde, 9. März 1948, Den Haag"
+slug = "runde-4"
+
+[[kapitel]]
+nr = 5
+titel = "5. Runde, 11. März 1948, Den Haag"
+slug = "runde-5"
+
+[[kapitel]]
+nr = 6
+titel = "6. Runde, 15. März 1948, Den Haag"
+slug = "runde-6"
+
+[[kapitel]]
+nr = 7
+titel = "7. Runde, 16. März 1948, Den Haag"
+slug = "runde-7"
+
+[[kapitel]]
+nr = 8
+titel = "8. Runde, 18. März 1948, Den Haag"
+slug = "runde-8"
+
+[[kapitel]]
+nr = 9
+titel = "9. Runde, 23. März 1948, Den Haag"
+slug = "runde-9"
+
+[[kapitel]]
+nr = 10
+titel = "10. Runde, 25. März 1948, Den Haag"
+slug = "runde-10"
+
+[[kapitel]]
+nr = 11
+titel = "11. Runde, 11. April 1948, Moskau"
+slug = "runde-11"
+
+[[kapitel]]
+nr = 12
+titel = "12. Runde, 13. April 1948, Moskau"
+slug = "runde-12"
+
+[[kapitel]]
+nr = 13
+titel = "13. Runde, 15. April/19. April 1948, Moskau"
+slug = "runde-13"
+
+[[kapitel]]
+nr = 14
+titel = "14. Runde, 18. April 1948, Moskau"
+slug = "runde-14"
+
+[[kapitel]]
+nr = 15
+titel = "15. Runde, 20. April 1948, Moskau"
+slug = "runde-15"
+
+[[kapitel]]
+nr = 16
+titel = "16. Runde, 22. April 1948, Moskau"
+slug = "runde-16"
+
+[[kapitel]]
+nr = 17
+titel = "17. Runde, 25. April 1948, Moskau"
+slug = "runde-17"
+
+[[kapitel]]
+nr = 18
+titel = "18. Runde, 27. April 1948, Moskau"
+slug = "runde-18"
+
+[[kapitel]]
+nr = 19
+titel = "19. Runde, 3. Mai 1948, Moskau"
+slug = "runde-19"
+
+[[kapitel]]
+nr = 20
+titel = "20. Runde, 4. Mai 1948, Moskau"
+slug = "runde-20"
+
+[[kapitel]]
+nr = 21
+titel = "21. Runde, 6. Mai 1948, Moskau"
+slug = "runde-21"
+
+[[kapitel]]
+nr = 22
+titel = "22. Runde, 9. Mai 1948, Moskau"
+slug = "runde-22"
+
+[[kapitel]]
+nr = 23
+titel = "23. Runde, 11. Mai 1948, Moskau"
+slug = "runde-23"
+
+[[kapitel]]
+nr = 24
+titel = "24. Runde, 13. Mai 1948, Moskau"
+slug = "runde-24"
+
+[[kapitel]]
+nr = 25
+titel = "25. Runde, 16. Mai 1948, Moskau"
+slug = "runde-25"
+
+# Partie 1 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Paul Keres"
+turnier = "WM-Turnier 1948, Den Haag, 1. Runde, 2. März 1948 · ECO C75"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 d6 5.c3 Ld7 6.d4 Sge7 7.Lb3 h6 8.Sbd2 Sg6 9.Sc4 Le7 10.0-0 0-0 11.Se3 Lf6 12.Sd5 exd4 13.Sxd4 Te8 14.Sxf6+ Dxf6 15.f3 Sf4 16.Sxc6 Lxc6 17.Le3 Tad8 18.Dd2 Sg6 19.Ld4 De7 20.Tae1 Dd7 21.c4 La4 22.Lxa4 Dxa4 23.Dc3 f6 24.f4 Kh7 25.b3 Dd7 26.Df3 b5 27.Dd3 bxc4 28.Dxc4 Txe4 29.Txe4 d5 30.Dxa6 dxe4 31.Le3 Dg4 32.Dc4 Td3 33.Lc1 Sh4 34.Dxe4+ f5 35.Db7 c6 36.Dxc6 Tc3 37.Dd5 Tc5 38.Dd2 Txc1 39.h3 Dg3 40.De2 Dxf4 41.Txc1 Dxc1+ 42.Kh2 Df4+ 43.Kg1 Sg6 44.Dc2 Se7 45.a4 Dd4+ 46.Kh2 De5+ 47.Kg1 Sd5 48.Dd1 Sc3 49.Dc2 Kg6 50.Kh1 De1+ 51.Kh2 Se2 52.Dc6+ Kh7 53.Dc5 Sg3 54.Dd6 Sf1+ 55.Kg1 h5 56.Df4 0-1"
+
+# Partie 2 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Samuel Reshevsky"
+turnier = "WM-Turnier 1948, Den Haag, 1. Runde, 2. März 1948 · ECO C99"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.c3 d6 9.h3 Sa5 10.Lc2 c5 11.d4 Dc7 12.Sbd2 cxd4 13.cxd4 Sc6 14.Sb3 a5 15.Le3 a4 16.Sbd2 Ld7 17.Tc1 Tfc8 18.Lb1 Db8 19.Sf1 Sa5 20.Txc8+ Lxc8 21.Lg5 h6 22.Lh4 Sc6 23.Se3 Sxd4 24.Sxd4 exd4 25.Dxd4 Da7 26.Dd3 Le6 27.Lg3 Dc5 28.Sd5 Lxd5 29.exd5 Ta7 30.Td1 Tc7 31.Lh4 g6 32.a3 Dxd5 33.Lxf6 Dxd3 34.Lxd3 Lxf6 35.Lxb5 Lxb2 36.Td3 Tc5 37.Lxa4 Ta5 38.Lb3 Lxa3 39.Tf3 d5 40.Lxd5 Txd5 41.Txa3 ½-½"
+
+# Partie 3 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Halbslawisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 3
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Max Euwe"
+turnier = "WM-Turnier 1948, Den Haag, 2. Runde, 4. März 1948 · ECO D46"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sf6 4.Sc3 c6 5.e3 Sbd7 6.Ld3 Lb4 7.a3 La5 8.Dc2 De7 9.Ld2 dxc4 10.Lxc4 e5 11.0-0 0-0 12.Tae1 Lc7 13.Se4 Sxe4 14.Dxe4 a5 15.La2 Sf6 16.Dh4 e4 17.Se5 Lxe5 18.dxe5 Dxe5 19.Lc3 De7 20.f3 Sd5 21.Dxe7 Sxe7 22.fxe4 b6 23.Td1 Sg6 24.Td6 La6 25.Tf2 Lb5 26.e5 Se7 27.e4 c5 28.e6 f6 29.Txb6 Lc6 30.Txc6 Sxc6 31.e7+ Tf7 32.Ld5 1-0"
+
+# Partie 4 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Grünfeld-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 4
+kapitel = 2
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Paul Keres – Vasily Smyslov"
+turnier = "WM-Turnier 1948, Den Haag, 2. Runde, 4. März 1948 · ECO D94"
+loesung = "1.c4 Sf6 2.Sf3 c6 3.Sc3 d5 4.e3 g6 5.d4 Lg7 6.cxd5 Sxd5 7.Lc4 0-0 8.0-0 b6 9.Db3 Sxc3 10.bxc3 La6 11.La3 Lxc4 12.Dxc4 Te8 13.e4 b5 14.Db3 Sd7 15.c4 Tb8 16.Tad1 Da5 17.c5 b4 18.Lb2 e5 19.Sg5 Te7 20.f4 exd4 21.f5 Sxc5 22.Dh3 h5 23.f6 Lh6 24.fxe7 Lxg5 25.Df3 f6 26.Lxd4 Sd7 27.h4 1-0"
+
+# Partie 5 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Englisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 5
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Samuel Reshevsky – Paul Keres"
+turnier = "WM-Turnier 1948, Den Haag, 3. Runde, 8. März 1948 · ECO A15"
+loesung = "1.Sf3 Sf6 2.c4 b6 3.d3 g6 4.e4 d6 5.Sc3 Lg7 6.d4 0-0 7.Le2 Lb7 8.Dc2 e5 9.dxe5 dxe5 10.Le3 Te8 11.0-0 Sbd7 12.Tfd1 c6 13.b4 De7 14.Tab1 Sf8 15.a4 Dc7 16.b5 Ted8 17.Txd8 Txd8 18.a5 Sg4 19.axb6 axb6 20.Lg5 f6 21.bxc6 Lxc6 22.Ld2 f5 23.Lg5 Te8 24.h3 fxe4 25.Sxe4 Lxe4 26.Dxe4 Sf6 27.De3 S8d7 28.Db3 Tb8 29.Le3 Sc5 30.Dc2 Ta8 31.Sg5 Te8 32.h4 e4 33.Sh3 Td8 34.Sf4 Td6 35.h5 g5 36.Sd5 Sxd5 37.cxd5 h6 38.Lxc5 bxc5 39.Dxe4 Ld4 40.De8+ Kg7 41.Tb8 1-0"
+
+# Partie 6 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Grünfeld-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 6
+kapitel = 3
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Turnier 1948, Den Haag, 3. Runde, 8. März 1948 · ECO D96"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 c6 6.cxd5 Sxd5 7.e4 Sb6 8.Le3 Le6 9.Dc2 Lc4 10.Le2 Sa6 11.0-0 0-0 12.Tfd1 Dd6 13.b3 Lxe2 14.Sxe2 Tac8 15.Lf4 De6 16.Le5 f6 17.Lg3 Df7 18.Sf4 Lh6 19.Sd3 f5 20.Sc5 fxe4 21.Dxe4 Sxc5 22.dxc5 Sd5 23.Te1 Tce8 24.Le5 Lf4 25.Lb2 Df5 26.Dc4 e5 27.Te4 Df7 28.Tae1 Sf6 29.Dxf7+ Txf7 30.T4e2 Sd7 31.b4 a5 32.a3 axb4 33.axb4 Tfe7 34.g3 Lh6 35.Sxe5 Lg7 36.f4 Sf6 37.Kf2 Sd5 38.Te4 Sf6 39.T4e3 Sd5 40.Tb3 g5 41.Kf3 Tf8 42.Te4 Sf6 43.Te2 Sd5 44.Te4 Sf6 ½-½"
+
+# Partie 7 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Nimzo-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 7
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Samuel Reshevsky"
+turnier = "WM-Turnier 1948, Den Haag, 4. Runde, 9. März 1948 · ECO E51"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 d5 5.a3 Le7 6.Sf3 0-0 7.b4 Sbd7 8.Lb2 c6 9.Ld3 dxc4 10.Lxc4 Ld6 11.Se2 a5 12.b5 Sb6 13.Ld3 cxb5 14.Lxb5 Ld7 15.Db3 a4 16.Dd3 Ta5 17.Sc3 De8 18.Lxd7 Dxd7 19.0-0 Tc8 20.e4 Sc4 21.Lc1 e5 22.Td1 exd4 23.Dxd4 De6 24.Ta2 h6 25.h3 Ta6 26.Sd5 Sxe4 27.Te2 f5 28.g4 Lc5 29.gxf5 Dxf5 30.Dxe4 Dxh3 31.Sh2 Tcc6 32.Sf4 1-0"
+
+# Partie 8 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 8
+kapitel = 4
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Vasily Smyslov"
+turnier = "WM-Turnier 1948, Den Haag, 4. Runde, 9. März 1948 · ECO C98"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 0-0 8.c3 d6 9.h3 Sa5 10.Lc2 c5 11.d4 Dc7 12.Sbd2 Sc6 13.dxc5 dxc5 14.Sf1 Le6 15.Se3 Tad8 16.De2 g6 17.Sg5 Lc8 18.Ld2 Kg7 19.Tad1 h6 20.Sf3 Le6 21.a4 Db8 22.Lc1 Txd1 23.Txd1 Td8 24.Txd8 Lxd8 25.axb5 axb5 26.Sd5 Sg8 27.Le3 c4 28.b3 Sa5 29.Sxe5 cxb3 30.Lb1 Db7 31.Ld4 Kh7 32.Sf4 Lc4 33.Sexg6 fxg6 34.Sxg6 Kxg6 35.e5+ Kf7 36.Dh5+ Kf8 37.f4 Lb6 38.Df5+ Ke7 39.Dh7+ Kd8 40.Lxb6+ Dxb6+ 41.Kh2 De3 42.Df5 Sc6 0-1"
+
+# Partie 9 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Réti); Züge: PGN Mentor
+[[aufgabe]]
+nr = 9
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Paul Keres – Mikhail Botvinnik"
+turnier = "WM-Turnier 1948, Den Haag, 5. Runde, 11. März 1948 · ECO A13"
+loesung = "1.c4 e6 2.g3 d5 3.Lg2 d4 4.b4 c5 5.b5 e5 6.d3 Ld6 7.e4 Dc7 8.Se2 h5 9.h4 Sh6 10.0-0 Lg4 11.f3 Le6 12.f4 Lg4 13.f5 Sd7 14.Sd2 g6 15.fxg6 fxg6 16.Sf3 Le7 17.Tf2 Dd6 18.Lxh6 Txh6 19.Dd2 Th8 20.Sg5 Sf6 21.Te1 Db6 22.Sf3 Sd7 23.Sg5 Tf8 24.Txf8+ Lxf8 25.a4 Lh6 26.a5 Df6 27.Sc1 0-0-0 28.Sb3 Tf8 29.Ta1 De7 30.Dc1 Kb8 31.Ta2 Tf7 32.Da3 Lxg5 33.hxg5 Ld1 34.Dc1 Lxb3 35.Tb2 Ld1 36.Dxd1 Dxg5 37.De1 Sf8 38.Kh2 Df6 39.Lh3 Sh7 40.Dd1 Sg5 41.b6 h4 42.Dg4 hxg3+ 43.Kxg3 Tf8 44.bxa7+ Kxa7 45.a6 Sxh3 46.Dxh3 Df4+ 47.Kg2 Df1+ 48.Kh2 Tf2+ 49.Txf2 Dxf2+ 50.Kh1 De1+ 51.Kg2 De2+ 52.Kg1 De3+ 53.Dxe3 dxe3 54.axb7 Kxb7 55.Kg2 Kb6 56.Kf3 Ka5 57.Kxe3 Kb4 58.Kd2 g5 0-1"
+
+# Partie 10 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Halbslawisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 10
+kapitel = 5
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Samuel Reshevsky – Max Euwe"
+turnier = "WM-Turnier 1948, Den Haag, 5. Runde, 11. März 1948 · ECO D46"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sf6 4.Sc3 c6 5.e3 Sbd7 6.Ld3 Lb4 7.a3 La5 8.Dc2 De7 9.Ld2 dxc4 10.Lxc4 e5 11.0-0 0-0 12.d5 c5 13.d6 Dd8 14.Tad1 Tb8 15.Sd5 Sxd5 16.Lxa5 Dxa5 17.Txd5 e4 18.Sg5 b5 19.La2 Db6 20.Sxe4 Lb7 21.Td2 c4 22.Lb1 g6 23.Dc3 Tfe8 24.Sf6+ Sxf6 25.Dxf6 Dc6 26.e4 Te6 27.Df4 Td8 28.Tfd1 a5 29.h4 h5 30.d7 Te7 31.g4 Texd7 32.gxh5 Txd2 33.Txd2 Txd2 34.Dxd2 gxh5 35.Dg5+ Dg6 36.Dxg6+ fxg6 37.f4 b4 38.axb4 axb4 39.Kf2 c3 40.b3 Kf7 41.Ke3 Lc8 1-0"
+
+# Partie 11 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 11
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Paul Keres – Max Euwe"
+turnier = "WM-Turnier 1948, Den Haag, 6. Runde, 15. März 1948 · ECO C86"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.De2 b5 7.Lb3 0-0 8.c3 d5 9.d3 d4 10.cxd4 Sxd4 11.Sxd4 Dxd4 12.Le3 Dd6 13.Sc3 Le6 14.Lxe6 fxe6 15.f4 exf4 16.Lxf4 e5 17.Lg3 Tad8 18.Tad1 De6 19.Tf5 Lc5+ 20.Kh1 Ld4 21.Lh4 Td7 22.Tc1 Tdf7 23.a3 Lxc3 24.bxc3 Sd7 25.Txf7 Txf7 26.Lg3 Db3 27.d4 Dxa3 28.Dd1 Sf6 29.Ta1 Df8 30.dxe5 Sxe4 31.Dd3 Sc5 32.De2 Se6 33.h3 Dc8 34.Da2 ½-½"
+
+# Partie 12 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Slawisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 12
+kapitel = 6
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Samuel Reshevsky – Vasily Smyslov"
+turnier = "WM-Turnier 1948, Den Haag, 6. Runde, 15. März 1948 · ECO D17"
+loesung = "1.c4 Sf6 2.Sc3 d5 3.d4 c6 4.Sf3 dxc4 5.a4 Lf5 6.Se5 e6 7.f3 Lb4 8.e4 Lxe4 9.fxe4 Sxe4 10.Ld2 Dxd4 11.Sxe4 Dxe4+ 12.De2 Lxd2+ 13.Kxd2 Dd5+ 14.Kc2 Sa6 15.Td1 Da5 16.Sxc4 Dxa4+ 17.b3 Da2+ 18.Kc3 Dxe2 19.Lxe2 Ke7 20.Sa5 Sc5 21.Lf3 Thc8 22.b4 Sa6 23.Kb3 Tab8 24.Ta1 f5 25.Thc1 Kf6 26.Sxc6 bxc6 27.Txa6 c5 28.Tc4 Txb4+ 29.Txb4 cxb4 30.Txa7 h6 31.Ta6 Ke5 32.Kxb4 g5 33.Tc6 Txc6 34.Lxc6 Kd4 35.Ld7 Ke3 36.Lxe6 Kf2 37.Ld5 g4 38.Kc5 Kg1 39.Kd4 Kxh2 40.Ke5 Kg3 41.Kxf5 h5 42.Kg5 h4 43.Lc6 h3 44.gxh3 gxh3 45.Lb7 ½-½"
+
+# Partie 13 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Französisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 13
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Mikhail Botvinnik"
+turnier = "WM-Turnier 1948, Den Haag, 7. Runde, 16. März 1948 · ECO C08"
+loesung = "1.e4 e6 2.d4 d5 3.Sd2 c5 4.exd5 exd5 5.Lb5+ Sc6 6.De2+ De7 7.dxc5 Dxe2+ 8.Sxe2 Lxc5 9.Sb3 Lb6 10.Ld2 Se7 11.Lb4 a6 12.Lc5 Lc7 13.Lxc6+ Sxc6 14.0-0-0 Le6 15.Sed4 0-0-0 16.Sxc6 bxc6 17.Td4 Kd7 18.g3 f6 19.Ta4 Ta8 20.Te1 The8 21.Le3 Ld6 22.Lf4 Lf8 23.Le3 Lf5 24.Td1 Kc7 25.Tdd4 Le4 26.Ta5 Lg2 27.Sc5 Lf1 28.Sd3 Te4 29.Tda4 Txa4 30.Txa4 Lxd3 31.cxd3 c5 32.b3 d4 33.Ld2 Kb6 34.Kd1 Te8 35.a3 Kb5 36.Ta5+ Kb6 37.b4 Te5 38.bxc5+ Lxc5 39.f4 Te8 40.Ta4 Kb5 ½-½"
+
+# Partie 14 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Katalanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 14
+kapitel = 7
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Paul Keres"
+turnier = "WM-Turnier 1948, Den Haag, 7. Runde, 16. März 1948 · ECO E02"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 dxc4 5.Da4+ Ld7 6.Dxc4 Lc6 7.Sf3 Sbd7 8.Sc3 Sb6 9.Dd3 Lb4 10.0-0 0-0 11.Td1 h6 12.Ld2 De7 13.a3 Lxc3 14.Dxc3 Tfd8 15.Le1 Tac8 16.Lf1 Ld5 17.b4 Sbd7 18.Sh4 Se4 19.Dc2 Sd6 20.f3 g5 21.Sg2 f5 22.Lf2 Sf6 23.Se1 a5 24.Sd3 Ta8 25.Lg2 Ta7 26.Te1 Dh7 27.b5 Sxb5 28.Dc5 c6 29.a4 Sd7 30.Dc2 Sd6 31.Se5 Sf6 32.Tac1 Taa8 33.Sd3 Tab8 34.Sc5 b6 35.e4 fxe4 36.Sxe4 Dg6 37.De2 Tb7 38.Sc3 Lc4 39.Db2 b5 40.axb5 cxb5 41.Se4 Sdxe4 42.fxe4 Sg4 43.Txc4 Dh5 44.Tc2 Dxh2+ 45.Kf1 Tf7 46.Tee2 Dxg3 47.Dc3 Dxc3 48.Txc3 Tdf8 49.Tcc2 Sxf2 50.Txf2 Txf2+ 51.Txf2 Txf2+ 52.Kxf2 a4 53.Lh3 Kf7 54.d5 exd5 55.Ld7 Kf6 56.Lc6 dxe4 57.Lxb5 a3 0-1"
+
+# Partie 15 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 15
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Paul Keres – Samuel Reshevsky"
+turnier = "WM-Turnier 1948, Den Haag, 8. Runde, 18. März 1948 · ECO C71"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 d6 5.c4 Lg4 6.Sc3 Se7 7.h3 Lxf3 8.Dxf3 Sg6 9.Sd5 Tb8 10.Sb4 Se7 11.Sc2 Dd7 12.d3 Sc8 13.Ld2 Le7 14.Dg3 Lf6 15.Tc1 Sb6 16.Lb3 Dd8 17.0-0 Sd7 18.a3 Sc5 19.La2 0-0 20.b4 Se6 21.Le3 Sf4 22.Df3 Sxd3 23.Tb1 Sf4 24.b5 ½-½"
+
+# Partie 16 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Grünfeld-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 16
+kapitel = 8
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Turnier 1948, Den Haag, 8. Runde, 18. März 1948 · ECO D98"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Lg4 8.Le3 Sfd7 9.Sd2 Sb6 10.Dd3 c6 11.f3 Le6 12.Td1 Sa6 13.a3 Dd7 14.Dc2 Sc7 15.Sb3 Lc4 16.Le2 Lxe2 17.Dxe2 Tad8 18.0-0 De6 19.Sc5 Dc8 20.Kh1 Sd7 21.Sb3 b6 22.Dc4 Db7 23.f4 e6 24.Tc1 Sf6 25.Lg1 Tc8 26.Tc2 Tfd8 27.De2 Sb5 28.e5 Sxc3 29.bxc3 Sd5 30.c4 Se7 31.Sd2 Sf5 32.Se4 Sxd4 33.Lxd4 Txd4 34.Sd6 Txd6 35.exd6 c5 36.Td2 Td8 37.Df3 Dxf3 38.Txf3 Ld4 39.g3 Txd6 40.Kg2 f5 41.a4 Kf7 42.Tb3 Kf6 43.Ta2 a5 44.Td2 Ke7 45.Kf3 Kd7 46.g4 h6 47.Tg2 Ke7 48.Td3 Kf7 49.h4 fxg4+ 50.Txg4 h5 51.Tg2 Td8 52.Tgd2 Ke8 53.Tg2 Kf7 54.Tgd2 Ke8 55.Ke2 Ke7 56.Td1 Tf8 57.Tf1 Lf6 58.Tb3 Lxh4 59.Txb6 Lg3 60.Tb7+ Kf6 61.Tb5 Kf5 62.Txc5+ Ke4 63.Te5+ Kd4 64.Td1+ Kxc4 65.Te4+ Kc5 66.Kf3 h4 67.Tb1 Kd6 68.Tb6+ Kd7 69.Kg4 Tf5 70.Td4+ Ke7 71.Tb7+ Kf6 72.Tb5 e5 73.Td6+ Kg7 74.Txa5 Txf4+ 75.Kh3 Kh6 76.Taa6 Kh5 77.Txg6 Txa4 78.Th6+ Kg5 79.Thg6+ Kh5 ½-½"
+
+# Partie 17 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Holländisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 17
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Samuel Reshevsky – Mikhail Botvinnik"
+turnier = "WM-Turnier 1948, Den Haag, 9. Runde, 23. März 1948 · ECO A91"
+loesung = "1.d4 e6 2.c4 f5 3.g3 Sf6 4.Lg2 Le7 5.Sh3 0-0 6.0-0 d6 7.Sc3 De8 8.e4 fxe4 9.Sf4 c6 10.Sxe4 Sxe4 11.Lxe4 e5 12.Sg2 Sd7 13.Se3 exd4 14.Dxd4 Se5 15.f4 Sg4 16.Sxg4 Lxg4 17.Te1 Lf6 18.Dd3 Dh5 19.Ld2 Tfe8 20.Tab1 Te7 21.Lb4 Tae8 22.Lxd6 Te6 23.Te3 Txd6 24.Dxd6 Td8 25.Dc7 Dc5 26.Te1 Tf8 27.Dxb7 Ld4 28.Kf2 Lxe3+ 29.Txe3 Dd4 30.Db3 Dd2+ 31.Kg1 Dc1+ 32.Kf2 Dd2+ 33.Kg1 Dc1+ ½-½"
+
+# Partie 18 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 18
+kapitel = 9
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Max Euwe"
+turnier = "WM-Turnier 1948, Den Haag, 9. Runde, 23. März 1948 · ECO C90"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 Sa5 9.Lc2 c5 10.d4 Dc7 11.Sbd2 Lb7 12.Sf1 cxd4 13.cxd4 Tc8 14.Te2 0-0 15.Sg3 Tfe8 16.b3 Lf8 17.Lb2 g6 18.Dd2 Lg7 19.Tc1 Sd7 20.Tee1 Sc6 21.Lb1 Db6 22.d5 Se7 23.Lc3 La8 24.h4 h5 25.La5 Db8 26.Sf1 Txc1 27.Txc1 Tc8 28.Se1 Sc5 29.Dg5 Kf8 30.De3 Sg8 31.Dh3 Lh6 32.Tc3 Se7 33.Lc2 Sb7 34.Txc8+ Dxc8 35.Dxc8+ Sxc8 36.Lc3 Sc5 37.Lb4 Ke7 38.f3 Kd7 39.Sd3 Sxd3 40.Lxd3 Se7 41.g4 hxg4 42.fxg4 Lc1 43.g5 Lb7 44.Kf2 Sc8 45.Se3 Ke7 46.La5 La3 47.Kg3 Lc5 48.Ld2 Kf8 49.Sc2 Ke7 50.Le2 Sa7 51.La5 Sc8 52.Lg4 f6 53.Le6 fxg5 54.hxg5 Sb6 55.b4 Sc4 56.bxc5 Sxa5 57.cxd6+ Kxd6 58.Lf7 Sc4 59.Lxg6 a5 60.Kg4 b4 61.Lf5 Ke7 62.Le6 Sd6 63.Se3 Sxe4 64.Kf5 Sd6+ 65.Kxe5 Sf7+ 66.Kf4 Sd8 67.Sf5+ Kf8 68.g6 Sxe6+ 69.dxe6 a4 70.Ke5 1-0"
+
+# Partie 19 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Nimzo-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 19
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Paul Keres"
+turnier = "WM-Turnier 1948, Den Haag, 10. Runde, 25. März 1948 · ECO E28"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+ 6.bxc3 Te8 7.Se2 e5 8.Sg3 d6 9.Le2 Sbd7 10.0-0 c5 11.f3 cxd4 12.cxd4 Sb6 13.Lb2 exd4 14.e4 Le6 15.Tc1 Te7 16.Dxd4 Dc7 17.c5 dxc5 18.Txc5 Df4 19.Lc1 Db8 20.Tg5 Sbd7 21.Txg7+ Kxg7 22.Sh5+ Kg6 23.De3 1-0"
+
+# Partie 20 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 20
+kapitel = 10
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Samuel Reshevsky"
+turnier = "WM-Turnier 1948, Den Haag, 10. Runde, 25. März 1948 · ECO C75"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 d6 5.c3 Ld7 6.d4 Sge7 7.h4 h6 8.Le3 exd4 9.cxd4 d5 10.e5 b5 11.Lc2 Sa5 12.Sc3 Lg4 13.a4 c6 14.Dd3 Lf5 15.De2 b4 16.Sd1 Dd7 17.Tc1 Lxc2 18.Dxc2 Sf5 19.g4 Se7 20.Sd2 Dxg4 21.Dc5 Sb7 22.Dxb4 Sd8 23.f3 Dg2 24.Tg1 Dh3 25.Lf2 Dc8 26.Dc3 Sf5 27.Se3 Tb8 28.Sxd5 Dd7 29.Sf4 Lb4 30.Dd3 0-0 31.Kf1 Lxd2 32.Dxd2 Se6 33.Sh5 Kh8 34.Tg4 Tb3 35.Tc3 Tb4 36.d5 a5 37.Dd3 Dxd5 38.Dxf5 Txb2 39.Td3 Da2 40.Le1 Th2 41.Te3 Th1+ 42.Tg1 Dh2 43.Dg4 g6 44.Te2 Txg1+ 45.Dxg1 Dxg1+ 46.Kxg1 gxh5 47.Te4 Kh7 48.Lxa5 Tb8 49.Tb4 Ta8 50.Lb6 Kg6 51.a5 Kf5 52.Te4 Ta6 53.Kf2 Sf4 54.Tc4 c5 55.Kg3 Sd5 56.Ld8 Ta8 57.Lb6 ½-½"
+
+# Partie 21 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 21
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Paul Keres"
+turnier = "WM-Turnier 1948, Moskau, 11. Runde, 11. April 1948 · ECO C74"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 d6 5.c3 f5 6.exf5 Lxf5 7.d4 e4 8.Sg5 d5 9.f3 e3 10.f4 Ld6 11.Df3 Df6 12.Dxe3+ Se7 13.Lxc6+ bxc6 14.0-0 0-0 15.Sd2 Sg6 16.g3 Tae8 17.Df2 Ld3 18.Te1 Txe1+ 19.Dxe1 Lxf4 20.gxf4 Sxf4 21.Sdf3 Se2+ 22.Kg2 h6 23.Dd2 Df5 24.De3 hxg5 25.Ld2 Le4 0-1"
+
+# Partie 22 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 22
+kapitel = 11
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Samuel Reshevsky"
+turnier = "WM-Turnier 1948, Moskau, 11. Runde, 11. April 1948 · ECO C75"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 d6 5.c3 Se7 6.d4 Ld7 7.Lb3 h6 8.Sbd2 Sg6 9.Sc4 Le7 10.0-0 0-0 11.Se3 Lf6 12.Sd5 Te8 13.dxe5 Lxe5 14.Sxe5 dxe5 15.Df3 Le6 16.Td1 Lxd5 17.Txd5 De7 18.Df5 Sf8 19.Le3 Se6 20.Tad1 Ted8 21.g3 Td6 22.Txd6 cxd6 23.Dg4 Kh8 24.Lb6 Sb8 25.Lxe6 fxe6 26.Dh4 Dd7 27.Dd8+ Dxd8 28.Lxd8 Sd7 29.Lc7 Sc5 30.Txd6 Tc8 31.Lb6 Sa4 32.Txe6 Sxb2 33.Txe5 Sc4 34.Te6 Sxb6 35.Txb6 Txc3 36.Txb7 Tc2 37.h4 Txa2 38.Kg2 a5 39.h5 a4 40.Ta7 Kg8 41.g4 a3 42.Kg3 Te2 43.Kf3 Ta2 44.Ke3 Kf8 45.f3 Ta1 46.Kf4 a2 47.e5 Kg8 48.Kf5 Tf1 49.Txa2 Txf3+ 50.Kg6 Kf8 51.Ta8+ Ke7 52.Ta7+ 1-0"
+
+# Partie 23 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Halbslawisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 23
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Max Euwe"
+turnier = "WM-Turnier 1948, Moskau, 12. Runde, 13. April 1948 · ECO D49"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.c4 e6 4.Sc3 c6 5.e3 Sbd7 6.Ld3 dxc4 7.Lxc4 b5 8.Ld3 a6 9.e4 c5 10.e5 cxd4 11.Sxb5 axb5 12.exf6 Db6 13.fxg7 Lxg7 14.0-0 Sc5 15.Lf4 Lb7 16.Te1 Td8 17.Tc1 Td5 18.Le5 Lxe5 19.Txe5 Txe5 20.Sxe5 Sxd3 21.Dxd3 f6 22.Dg3 fxe5 23.Dg7 Tf8 24.Tc7 Dxc7 25.Dxc7 Ld5 26.Dxe5 d3 27.De3 Lc4 28.b3 Tf7 29.f3 Td7 30.Dd2 e5 31.bxc4 bxc4 32.Kf2 Kf7 33.Ke3 Ke6 34.Db4 Tc7 35.Kd2 Tc6 36.a4 1-0"
+
+# Partie 24 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Grünfeld-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 24
+kapitel = 12
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Paul Keres – Vasily Smyslov"
+turnier = "WM-Turnier 1948, Moskau, 12. Runde, 13. April 1948 · ECO D99"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Lg4 8.Le3 Sfd7 9.Db3 Sb6 10.Td1 e5 11.dxe5 S8d7 12.Le2 De7 13.Lg5 De8 14.0-0 Sxe5 15.Sd5 Sxd5 16.exd5 Sxf3+ 17.Lxf3 Lxf3 18.Dxf3 Dd7 19.Td2 Tfe8 20.Tc1 Le5 21.g3 a5 22.Kg2 a4 23.Te2 Ld6 24.Tce1 Txe2 25.Txe2 Te8 26.Txe8+ Dxe8 27.Lf6 Lf8 28.d6 cxd6 29.Dxb7 De6 30.Lc3 Dxa2 31.De4 f5 32.Dd4 Kf7 33.Dh8 Ke8 34.Dxh7 Df7 35.Dh4 Dd5+ 36.Kg1 Dd1+ 37.Kg2 Dd5+ 38.f3 Db5 39.Dd4 De2+ 40.Df2 Dxf2+ 41.Kxf2 Kf7 42.Ke3 Ke6 ½-½"
+
+# Partie 25 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Halbslawisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 25
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Samuel Reshevsky – Paul Keres"
+turnier = "WM-Turnier 1948, Moskau, 13. Runde, 15. April/19. April 1948 · ECO D45"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.e3 a6 6.c5 Sbd7 7.b4 a5 8.b5 e5 9.Da4 Dc7 10.La3 e4 11.Sd2 Le7 12.Le2 h5 13.b6 Dd8 14.h3 Sf8 15.0-0-0 Se6 16.Sdxe4 Sxe4 17.Sxe4 h4 18.Sd2 0-0 19.Thg1 Te8 20.Ld3 Lf8 21.Lb2 Sg5 22.Dc2 a4 23.a3 De7 24.Tde1 Se4 25.Sf1 Dg5 26.f3 Sf6 27.Kb1 Sh5 28.Lc3 Ld7 29.f4 Dh6 30.Df2 Df6 31.Kb2 Lf5 32.Dc2 Le4 33.g4 hxg3 34.Sxg3 Sxg3 35.Txg3 Lxd3 36.Dxd3 Te4 37.Teg1 Tae8 38.Tf1 Dh4 39.Tfg1 T8e6 40.Dd2 f5 41.Dd3 Dh5 42.Ld2 g6 43.Tg5 Dxh3 44.T1g3 Dh2 45.Txg6+ Txg6 46.Txg6+ Kf7 47.Tg5 Le7 48.Txf5+ Lf6 49.Kc3 Dh3 50.Txf6+ Kxf6 51.Dc2 Df1 52.Dxa4 Da1+ 53.Kc2 Te8 54.Db3 Ta8 55.Lc1 Th8 56.e4 Th1 57.e5+ Ke7 58.De3 Da2+ 59.Kc3 Th2 60.Dd3 Da1+ 61.Kb3 Dxc1 62.f5 Db2+ 63.Ka4 Th8 0-1"
+
+# Partie 26 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Sizilianisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 26
+kapitel = 13
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Turnier 1948, Moskau, 13. Runde, 15. April/19. April 1948 · ECO B62"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 d6 6.Lg5 e6 7.Le2 Le7 8.0-0 0-0 9.Sdb5 a6 10.Lxf6 gxf6 11.Sd4 Kh8 12.Kh1 Tg8 13.f4 Ld7 14.Lf3 Tc8 15.Sxc6 bxc6 16.Se2 d5 17.f5 Dc7 18.c4 dxc4 19.Dd4 c5 20.Dxc4 Ld6 21.g3 Lb5 22.Dc2 exf5 23.exf5 Tce8 24.Tf2 Te3 25.Lg2 De7 26.Sg1 Ld3 27.Dd2 c4 28.Tf3 Te8 29.Td1 Lc5 30.b3 Te1 31.bxc4 Lxc4 32.Lf1 Txd1 33.Dxd1 Td8 34.Dc2 Ld5 35.Dc3 Ld4 36.Dd3 De3 37.Dxe3 Lxe3 38.Lg2 Lxf3 39.Lxf3 Td2 40.Se2 Txa2 41.Kg2 0-1"
+
+# Partie 27 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Nimzo-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 27
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Samuel Reshevsky"
+turnier = "WM-Turnier 1948, Moskau, 14. Runde, 18. April 1948 · ECO E29"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 c5 5.a3 Lxc3+ 6.bxc3 Sc6 7.Ld3 0-0 8.Se2 b6 9.e4 Se8 10.Le3 d6 11.0-0 Sa5 12.Sg3 La6 13.De2 Dd7 14.f4 f5 15.Tae1 g6 16.Td1 Df7 17.e5 Tc8 18.Tfe1 dxe5 19.dxe5 Sg7 20.Sf1 Tfd8 21.Lf2 Sh5 22.Lg3 De8 23.Se3 Da4 24.Da2 Sxg3 25.hxg3 h5 26.Le2 Kf7 27.Kf2 Db3 28.Dxb3 Sxb3 29.Ld3 Ke7 30.Ke2 Sa5 31.Td2 Tc7 32.g4 Tcd7 33.gxf5 gxf5 34.Ted1 h4 35.Ke1 Sb3 36.Sd5+ exd5 37.Lxf5 Sxd2 38.Txd2 dxc4 39.Lxd7 Txd7 40.Tf2 Ke6 41.Tf3 Td3 42.Ke2 0-1"
+
+# Partie 28 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Grünfeld-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 28
+kapitel = 14
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Vasily Smyslov"
+turnier = "WM-Turnier 1948, Moskau, 14. Runde, 18. April 1948 · ECO D99"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Lg4 8.Le3 Sfd7 9.Db3 Sb6 10.a4 a5 11.d5 Sa6 12.Le2 e6 13.h3 Lxf3 14.Lxf3 exd5 15.exd5 Dh4 16.Se4 Tae8 17.g3 Dd8 18.d6 Sc8 19.dxc7 Dxc7 20.0-0 Te6 21.Tac1 De5 22.Dxb7 Se7 23.Sg5 Tf6 24.Lf4 Txf4 25.gxf4 Dxf4 26.Dxe7 Lf6 27.De3 Dxe3 28.fxe3 Lxg5 29.Tc3 f5 30.Td1 Sc5 31.b3 Te8 32.Td5 Lxe3+ 33.Kg2 Sa6 34.Td7 Lf4 35.Ta7 Sb4 36.Txa5 Kg7 37.Tb5 Ld2 38.Tc7+ Kf6 39.Td7 Le1 40.Tb6+ Kg5 41.h4+ Kf4 42.Txb4+ 1-0"
+
+# Partie 29 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Französisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 29
+kapitel = 15
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Paul Keres – Mikhail Botvinnik"
+turnier = "WM-Turnier 1948, Moskau, 15. Runde, 20. April 1948 · ECO C08"
+loesung = "1.d4 e6 2.e4 d5 3.Sd2 c5 4.exd5 exd5 5.Sgf3 a6 6.dxc5 Lxc5 7.Sb3 La7 8.Lg5 Sf6 9.Sfd4 0-0 10.Le2 Dd6 11.0-0 Se4 12.Le3 Sc6 13.Sxc6 Lxe3 14.fxe3 bxc6 15.Ld3 Sf6 16.De1 Sg4 17.Dh4 f5 18.Tf4 Se5 19.Dg3 Ta7 20.Taf1 Taf7 21.Sd4 Sxd3 22.cxd3 c5 23.Sf3 Db6 24.Th4 h6 25.Se5 Tf6 26.d4 cxd4 27.Txd4 Dxb2 28.Txd5 Le6 29.Td4 Kh7 30.Sd7 Lxd7 31.Txd7 Tg6 32.Df3 De5 33.Td4 Tb8 34.Df4 De6 35.Td2 Tb5 36.h3 Te5 37.Kh2 Tf6 38.Tfd1 Te4 39.Db8 Txe3 40.Td8 De5+ 41.Dxe5 Txe5 42.T1d2 g5 43.g4 Tf7 44.T8d7 Kg7 45.gxf5 Txf5 46.a3 Tf2+ 47.Kg3 Txd7 48.Txd7+ Tf7 49.Td4 Tf6 50.a4 Kg6 51.h4 Kh5 52.hxg5 hxg5 53.Td3 Tf4 54.Ta3 a5 55.Kh3 Tb4 56.Kg3 Tf4 57.Ta1 Tg4+ 58.Kh3 Te4 59.Ta3 Kg6 60.Kg3 Kf5 61.Kf3 Ke5 62.Kg3 Td4 63.Ta1 Kd5 64.Tb1 Tb4 65.Tf1 Ke5 66.Te1+ Kd4 67.Kh2 Txa4 68.Tg1 Tc4 69.Txg5 a4 70.Kg2 Kc3 71.Kf3 a3 72.Ta5 Kb3 0-1"
+
+# Partie 30 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Réti); Züge: PGN Mentor
+[[aufgabe]]
+nr = 30
+kapitel = 15
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Samuel Reshevsky – Max Euwe"
+turnier = "WM-Turnier 1948, Moskau, 15. Runde, 20. April 1948 · ECO A13"
+loesung = "1.c4 e6 2.Sf3 d5 3.g3 d4 4.e3 Sc6 5.exd4 Sxd4 6.Lg2 Sh6 7.0-0 Shf5 8.d3 Le7 9.Sxd4 Sxd4 10.Sd2 0-0 11.Sf3 Lf6 12.Sxd4 Lxd4 13.Tb1 e5 14.b4 Lf5 15.Lxb7 Lxd3 16.Lxa8 Lxf1 17.Dxf1 Dxa8 18.De2 Dc6 19.Lb2 g6 20.Lxd4 exd4 21.Dd3 Dd6 22.Td1 Dxb4 23.Dxd4 Te8 24.Kg2 Db6 25.a3 Dxd4 26.Txd4 Te6 ½-½"
+
+# Partie 31 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 31
+kapitel = 16
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Paul Keres – Max Euwe"
+turnier = "WM-Turnier 1948, Moskau, 16. Runde, 22. April 1948 · ECO C81"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.De2 Le7 10.Td1 0-0 11.c4 bxc4 12.Lxc4 Lc5 13.Le3 Lxe3 14.Dxe3 Db8 15.Lb3 Sa5 16.Sbd2 Sxd2 17.Txd2 Sxb3 18.axb3 Tc8 19.Tc1 c5 20.Txc5 Txc5 21.Dxc5 Dxb3 22.Sd4 Db7 23.h3 Td8 24.Kh2 g6 25.f4 h5 26.Td3 Dd7 27.Db6 Ta8 28.Ta3 Da7 29.Db4 Dd7 30.Da5 Lf5 31.Tc3 Ta7 32.Tc5 Le4 33.Dc3 De7 34.Sc6 1-0"
+
+# Partie 32 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Slawisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 32
+kapitel = 16
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Samuel Reshevsky – Vasily Smyslov"
+turnier = "WM-Turnier 1948, Moskau, 16. Runde, 22. April 1948 · ECO D19"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.e3 e6 7.Lxc4 Lb4 8.0-0 0-0 9.De2 Lg4 10.h3 Lxf3 11.Dxf3 Sbd7 12.Td1 e5 13.d5 Lxc3 14.dxc6 e4 15.Df5 Le5 16.cxd7 Dc7 17.Lb3 g6 18.Dg5 Kg7 19.f4 exf3 20.gxf3 h6 21.Dg2 Db6 22.Lc2 Tfd8 23.Ta3 Txd7 24.Txd7 Sxd7 25.f4 Lf6 26.Tb3 Dc5 27.Tb5 Dc4 28.Txb7 Tc8 29.Txd7 Dxc2 30.Dxc2 Txc2 31.Ld2 Lxb2 32.Kf1 a6 33.Ke2 Lc1 34.Kd1 Txd2+ 35.Txd2 Lxd2 36.Kxd2 g5 37.Ke2 f5 38.Kf3 Kf6 39.e4 fxe4+ 40.Kxe4 gxf4 41.Kxf4 a5 ½-½"
+
+# Partie 33 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Französisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 33
+kapitel = 17
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Mikhail Botvinnik"
+turnier = "WM-Turnier 1948, Moskau, 17. Runde, 25. April 1948 · ECO C08"
+loesung = "1.e4 e6 2.d4 d5 3.Sd2 c5 4.exd5 exd5 5.Lb5+ Ld7 6.De2+ De7 7.Lxd7+ Sxd7 8.dxc5 Sxc5 9.Sb3 Dxe2+ 10.Sxe2 Sxb3 11.axb3 Lc5 12.Ld2 Se7 13.Lc3 Sc6 14.0-0-0 Lxf2 15.Lxg7 Tg8 16.Lh6 Txg2 17.Txd5 Td8 18.Txd8+ Sxd8 19.Kd2 Se6 20.Le3 Ke7 21.Lxf2 Txf2 22.Ke3 Tf5 23.Ta1 a6 24.Ta4 Th5 25.h4 Te5+ 26.Kf3 Tf5+ 27.Ke3 Te5+ 28.Kf3 Tf5+ 29.Ke3 ½-½"
+
+# Partie 34 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia ([[Damengambit]]); Züge: PGN Mentor
+[[aufgabe]]
+nr = 34
+kapitel = 17
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Paul Keres"
+turnier = "WM-Turnier 1948, Moskau, 17. Runde, 25. April 1948 · ECO D36"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 c6 5.e3 Sbd7 6.cxd5 exd5 7.Ld3 Le7 8.Sf3 0-0 9.Dc2 Te8 10.0-0 Sf8 11.Tab1 Sg6 12.b4 Ld6 13.b5 Ld7 14.bxc6 Lxc6 15.Db3 Le7 16.Lxf6 Lxf6 17.Lb5 Dd6 18.Tfc1 h5 19.Se2 h4 20.Lxc6 bxc6 21.Da4 Se7 22.Tb7 a5 23.h3 Teb8 24.Tcb1 Txb7 25.Txb7 c5 26.Tb5 cxd4 27.Sexd4 Tc8 28.Sb3 Lc3 29.Dxh4 Tc4 30.g4 a4 31.Sbd4 Lxd4 32.Sxd4 De5 33.Sf3 Dd6 34.Ta5 Tc8 35.Txa4 Sg6 36.Dh5 Df6 37.Df5 Dc6 38.Ta7 Tf8 39.Td7 d4 40.Txd4 Ta8 41.a4 1-0"
+
+# Partie 35 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 35
+kapitel = 18
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Paul Keres – Samuel Reshevsky"
+turnier = "WM-Turnier 1948, Moskau, 18. Runde, 27. April 1948 · ECO C81"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.De2 Sc5 10.Td1 Sxb3 11.axb3 Dc8 12.Lg5 h6 13.Lh4 Lc5 14.Sc3 g5 15.Lg3 Db7 16.Sxd5 0-0-0 17.Sf6 g4 18.Se1 Sd4 19.Df1 h5 20.Lf4 h4 21.Le3 h3 22.Td2 hxg2 23.Dxg2 Sf3+ 24.Sxf3 Lxe3 25.Txd8+ Txd8 26.Se1 Ld4 27.Sd3 Lf5 28.Te1 a5 29.Se4 Kb8 30.b4 a4 31.c3 Lxe4 32.Txe4 Lxc3 33.Te3 Dxg2+ 34.Kxg2 Txd3 35.Txd3 Lxb2 36.Td5 c6 37.Td8+ Kc7 38.Ta8 Kb7 39.Tf8 Lxe5 40.Txf7+ Kb6 41.f4 0-1"
+
+# Partie 36 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Grünfeld-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 36
+kapitel = 18
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Turnier 1948, Moskau, 18. Runde, 27. April 1948 · ECO D76"
+loesung = "1.d4 Sf6 2.c4 g6 3.g3 d5 4.cxd5 Sxd5 5.Lg2 Lg7 6.Sf3 0-0 7.0-0 Sb6 8.Sc3 a5 9.Lf4 c6 10.Dc1 Te8 11.Td1 Sa6 12.h3 a4 13.e4 Ld7 14.Se5 Dc8 15.Kh2 Td8 16.Lg5 f6 17.Sxd7 Dxd7 18.Le3 Kh8 19.Lf1 f5 20.d5 c5 21.Lb5 Dc7 22.Lf4 Le5 23.Lxe5+ Dxe5 24.f4 Dg7 25.De3 fxe4 26.Tac1 a3 27.bxa3 Sc8 28.Sxe4 Sd6 29.Lxa6 Sxe4 30.Dxe4 Txa6 31.Txc5 Txa3 32.Td2 Tda8 33.De6 Tc3 34.Txc3 Dxc3 35.De5+ Dxe5 36.fxe5 Kg7 37.Kg2 Kf7 38.Tf2+ Ke8 39.Td2 Ta3 40.Tb2 Td3 41.Tb5 Kd8 42.a4 b6 43.Txb6 Txd5 44.Tb8+ Kd7 45.Th8 Txe5 46.Txh7 Ke6 47.Th4 Te2+ 48.Kf3 Ta2 49.Te4+ Kf6 50.Tf4+ Kg7 51.Tc4 Ta3+ 52.Kg4 e5 53.Kh4 Kh6 54.Tb4 Ta1 55.Kg4 Ta3 56.h4 Kg7 57.h5 gxh5+ 58.Kxh5 Kf6 59.Kh4 Kf5 60.g4+ Kf6 61.Tb6+ Kf7 62.Tb7+ Kg6 63.Tb4 Kf6 64.Tb6+ Kf7 65.Tb7+ Kg6 66.Ta7 e4 67.Ta6+ Kf7 68.g5 e3 69.Kg3 e2+ 70.Kf2 Te3 71.Ke1 Kg7 72.Ta7+ Kg6 73.Ta8 Kg7 74.a5 Te5 75.g6 Kxg6 76.a6 Kg7 77.Ta7+ Kg6 78.Tb7 Ta5 79.Tb6+ Kf7 80.Kxe2 Ke7 ½-½"
+
+# Partie 37 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Französisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 37
+kapitel = 19
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Samuel Reshevsky – Mikhail Botvinnik"
+turnier = "WM-Turnier 1948, Moskau, 19. Runde, 3. Mai 1948 · ECO C18"
+loesung = "1.d4 e6 2.e4 d5 3.Sc3 Lb4 4.e5 c5 5.a3 Lxc3+ 6.bxc3 Dc7 7.Dg4 f5 8.Dg3 cxd4 9.cxd4 Se7 10.Kd2 0-0 11.Ld3 b6 12.Se2 La6 13.Sf4 Dd7 14.Lxa6 Sxa6 15.Dd3 Sb8 16.h4 Sbc6 17.Th3 Tac8 18.Tg3 Kh8 19.h5 Tf7 20.h6 g6 21.Ke1 Tff8 22.Se2 Sb8 23.Kf1 Tc4 24.Kg1 Sbc6 25.Lg5 Sg8 26.Te1 Df7 27.c3 Sa5 28.Sf4 Tc6 29.Lf6+ Sxf6 30.exf6 Sc4 31.Db1 Dxf6 32.a4 g5 33.Sd3 f4 34.Th3 g4 35.Th1 Tc7 36.Dd1 Dg6 37.Th4 f3 38.g3 Tcf7 39.Sf4 Txf4 40.gxf4 Txf4 41.Db1 Tf5 42.Dd3 g3 43.Df1 gxf2+ 44.Kxf2 Tg5 45.Dh3 Tg2+ 46.Kxf3 Sd2+ 47.Ke3 Tg3+ 0-1"
+
+# Partie 38 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 38
+kapitel = 19
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Max Euwe"
+turnier = "WM-Turnier 1948, Moskau, 19. Runde, 3. Mai 1948 · ECO C81"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.De2 Sc5 10.Td1 Sxb3 11.axb3 Dc8 12.c4 dxc4 13.bxc4 Lxc4 14.De4 Se7 15.Sa3 c6 16.Sxc4 bxc4 17.Dxc4 Db7 18.e6 f6 19.Td7 Db5 20.Dxb5 cxb5 21.Sd4 Tc8 22.Le3 Sg6 23.Txa6 Se5 24.Tb7 Lc5 25.Sf5 0-0 26.h3 1-0"
+
+# Partie 39 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Damengambit); Züge: PGN Mentor
+[[aufgabe]]
+nr = 39
+kapitel = 20
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Paul Keres"
+turnier = "WM-Turnier 1948, Moskau, 20. Runde, 4. Mai 1948 · ECO D06"
+loesung = "1.d4 d5 2.Sf3 Lf5 3.c4 e6 4.cxd5 exd5 5.Db3 Sc6 6.Lg5 Le7 7.Lxe7 Sgxe7 8.e3 Dd6 9.Sbd2 0-0 10.Tc1 a5 11.a3 Tfc8 12.Ld3 a4 13.Dc2 Lxd3 14.Dxd3 Sd8 15.0-0 Se6 16.Tc3 b5 17.Dc2 Tcb8 18.Se1 Sc8 19.Tc6 De7 20.Sd3 Sb6 21.Sb4 Td8 22.Df5 Td6 23.Tfc1 Txc6 24.Txc6 Td8 25.Txb6 cxb6 26.Sc6 Dc7 27.Sxd8 Dxd8 28.Dc2 Dc7 29.Dxc7 Sxc7 30.Sb1 Kf8 31.Kf1 Ke7 32.Ke2 Kd6 33.Kd3 Kc6 34.Sc3 Se8 35.Sa2 f6 36.f3 Sc7 37.Sb4+ Kd6 38.e4 dxe4+ 39.fxe4 Se6 40.Ke3 Sc7 41.Kd3 Se6 42.Sd5 Kc6 43.h4 Sd8 44.Sf4 Kd6 45.Sh5 Se6 46.Ke3 Ke7 47.d5 Sc5 48.Sxg7 Kd6 49.Se6 Sd7 50.Kd4 Se5 51.Sg7 Sc4 52.Sf5+ Kc7 53.Kc3 Kd7 54.g4 Se5 55.g5 fxg5 56.hxg5 Sf3 57.Kb4 Sxg5 58.e5 h5 59.e6+ Kd8 60.Kxb5 1-0"
+
+# Partie 40 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Nimzo-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 40
+kapitel = 20
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Samuel Reshevsky"
+turnier = "WM-Turnier 1948, Moskau, 20. Runde, 4. Mai 1948 · ECO E33"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 Sc6 5.Sf3 d6 6.Ld2 0-0 7.a3 Lxc3 8.Lxc3 a5 9.e3 De7 10.Ld3 e5 11.dxe5 dxe5 12.0-0 Te8 13.Lf5 Lxf5 14.Dxf5 De6 15.Dxe6 Txe6 16.b4 Se4 17.Lb2 f6 18.b5 Se7 19.Tfd1 Td6 20.Kf1 Sc8 21.Tdc1 c5 22.Lc3 Sxc3 23.Txc3 e4 24.Sg1 Sb6 25.Se2 f5 26.Ke1 Tad8 27.Tc2 Kf7 28.Sg3 Ke6 29.Sf1 Td3 30.Sg3 g5 31.Se2 Sa4 32.Sg3 Ke5 33.Sf1 h5 34.f3 Tb3 35.fxe4 fxe4 36.Tf2 Sb2 37.Tc2 Sd3+ 38.Ke2 Tf8 39.Sd2 Tf2+ 40.Kd1 Tb2 41.Txb2 Sxb2+ 42.Kc1 Txg2 0-1"
+
+# Partie 41 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Nimzo-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 41
+kapitel = 21
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Paul Keres"
+turnier = "WM-Turnier 1948, Moskau, 21. Runde, 6. Mai 1948 · ECO E32"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 0-0 5.Lg5 h6 6.Lh4 c5 7.dxc5 Sa6 8.e3 Sxc5 9.Se2 d5 10.0-0-0 Ld7 11.cxd5 Tc8 12.Kb1 Sa4 13.dxe6 fxe6 14.Db3 Lxc3 15.Sxc3 Sxc3+ 16.bxc3 De8 17.Td4 Sd5 18.c4 Sb6 19.Ld3 Sa4 20.Lc2 Sc5 21.Dc3 b5 22.Ka1 a5 23.cxb5 Lxb5 24.Db2 Dc6 25.Tg4 Tf7 26.Lf6 Tcc7 27.Td1 Ld3 28.Lxd3 Sxd3 29.Txd3 Txf6 30.f3 Tf5 31.Tgd4 Tc5 32.Td8+ Kh7 33.Td1 Tc2 34.Dd4 Tc1+ 35.Kb2 Dc2+ 0-1"
+
+# Partie 42 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Spanisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 42
+kapitel = 21
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Samuel Reshevsky"
+turnier = "WM-Turnier 1948, Moskau, 21. Runde, 6. Mai 1948 · ECO C81"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.De2 Sc5 10.Td1 b4 11.Le3 Sxb3 12.axb3 Dc8 13.c4 dxc4 14.bxc4 h6 15.Sbd2 Le7 16.Sb3 0-0 17.Lc5 Lg4 18.De4 Lxf3 19.gxf3 De6 20.Lxe7 Sxe7 21.Sc5 Dg6+ 22.Dxg6 Sxg6 23.Sxa6 Sxe5 24.b3 Ta7 25.Sxb4 Txa1 26.Txa1 Tb8 27.Sd5 Txb3 28.f4 Sxc4 29.Tc1 Sd2 30.Txc7 Sf3+ 31.Kg2 Sh4+ 32.Kf1 Tb2 33.Se3 Tb4 34.f5 f6 35.Tc5 Kh7 36.Sd5 Td4 37.Se7 Te4 38.Sg6 Sxg6 39.fxg6+ Kxg6 40.Kg2 h5 41.h3 f5 42.Tc6+ Kg5 43.Tc7 g6 44.Tc6 Td4 45.Ta6 h4 46.Tb6 Td3 47.Ta6 Kh5 48.Ta8 Td6 49.Th8+ Kg5 50.Kf3 Td3+ 51.Kg2 Td4 52.Kf3 Kf6 53.Tf8+ Kg7 54.Ta8 Td3+ 55.Kg2 g5 56.Ta6 Td7 57.Tb6 Te7 58.Ta6 Kf7 59.Th6 Te6 60.Th8 Kg7 61.Th5 Kg6 62.Th8 Tc6 63.Tg8+ Kf6 64.Tf8+ Ke5 65.Tg8 Kf4 66.Th8 Tc5 67.Th5 Tc6 68.Th8 Tg6 69.Th7 Ke5 70.Th8 Kf6 71.Tf8+ Ke6 72.Th8 Kf7 73.f4 ½-½"
+
+# Partie 43 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Damengambit); Züge: PGN Mentor
+[[aufgabe]]
+nr = 43
+kapitel = 22
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Max Euwe"
+turnier = "WM-Turnier 1948, Moskau, 22. Runde, 9. Mai 1948 · ECO D35"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.c4 e6 4.cxd5 exd5 5.Sc3 c6 6.Dc2 g6 7.Lg5 Lg7 8.e3 Lf5 9.Ld3 Lxd3 10.Dxd3 0-0 11.0-0 Sbd7 12.Se5 De8 13.Sxd7 Dxd7 14.b4 Tfe8 ½-½"
+
+# Partie 44 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Englisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 44
+kapitel = 22
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Paul Keres – Vasily Smyslov"
+turnier = "WM-Turnier 1948, Moskau, 22. Runde, 9. Mai 1948 · ECO A16"
+loesung = "1.c4 Sf6 2.Sc3 d5 3.cxd5 Sxd5 4.e4 Sxc3 5.bxc3 g6 6.La3 Sd7 7.Sf3 Lg7 8.Le2 c5 9.0-0 0-0 10.d4 cxd4 11.cxd4 Sb6 12.Db3 Lg4 13.Tad1 Ld7 14.Tc1 La4 15.Db4 e6 16.Lb5 Lxb5 17.Dxb5 Te8 18.Tfd1 Tc8 19.Lc5 Dc7 20.Tb1 Dc6 21.Lxb6 axb6 22.e5 Dxb5 23.Txb5 Tc6 24.g3 Ta8 25.Td2 Lh6 26.Tdb2 Lc1 27.Tb1 Txa2 28.Txb6 Txb6 29.Txb6 Tb2 30.Txb2 Lxb2 31.Kf1 Kf8 32.Ke2 Ke8 33.Kd3 b5 34.Sg5 h5 35.h3 La3 36.f3 Le7 37.Se4 Kd7 38.g4 Kc6 39.Sg3 hxg4 40.fxg4 b4 41.Kc4 g5 42.Se4 b3 43.Sc3 b2 44.Kb3 f6 45.Kxb2 fxe5 46.dxe5 Kc5 47.Kc2 Kd4 48.Sb5+ Kxe5 49.Kd3 ½-½"
+
+# Partie 45 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Nimzo-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 45
+kapitel = 23
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Samuel Reshevsky – Paul Keres"
+turnier = "WM-Turnier 1948, Moskau, 23. Runde, 11. Mai 1948 · ECO E32"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 0-0 5.a3 Lxc3+ 6.Dxc3 b6 7.Lg5 Lb7 8.Sf3 d6 9.e3 Sbd7 10.Dc2 De8 11.Sd2 c5 12.dxc5 bxc5 13.b4 e5 14.bxc5 dxc5 15.Le2 h6 16.Lxf6 Sxf6 17.0-0 Dc6 18.f3 Tfe8 19.Ld3 Tad8 20.Tfd1 Dc7 21.Se4 Te6 22.Sxf6+ Txf6 23.Lh7+ Kh8 24.Txd8+ Dxd8 25.Td1 Td6 26.Txd6 Dxd6 ½-½"
+
+# Partie 46 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia ([[Angenommenes Damengambit]]); Züge: PGN Mentor
+[[aufgabe]]
+nr = 46
+kapitel = 23
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Turnier 1948, Moskau, 23. Runde, 11. Mai 1948 · ECO D22"
+loesung = "1.d4 d5 2.c4 dxc4 3.Sf3 a6 4.e3 Lg4 5.Lxc4 e6 6.Sbd2 Sd7 7.0-0 Sgf6 8.h3 Lh5 9.b3 c5 10.Le2 cxd4 11.Sxd4 Lxe2 12.Dxe2 Lc5 13.Lb2 0-0 14.Tac1 Tc8 15.Tfd1 De7 16.S4f3 Lb4 17.Txc8 Txc8 ½-½"
+
+# Partie 47 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia ([[Vierspringerspiel]]); Züge: PGN Mentor
+[[aufgabe]]
+nr = 47
+kapitel = 24
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Samuel Reshevsky"
+turnier = "WM-Turnier 1948, Moskau, 24. Runde, 13. Mai 1948 · ECO C49"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Sc3 Sf6 4.Lb5 Lb4 5.0-0 0-0 6.d3 Lxc3 7.bxc3 d6 8.Lg5 De7 9.Te1 Sd8 10.d4 Se6 11.Lc1 Td8 12.Lf1 Sf8 13.Sh4 Sg4 14.g3 Df6 15.f3 Sh6 16.Le3 Te8 17.Dd2 Sg6 18.Sg2 Lh3 19.Le2 Lxg2 20.Kxg2 d5 21.exd5 exd4 22.cxd4 Sf5 23.Lf2 Ted8 24.c4 h5 25.h4 b5 26.Dg5 Dxg5 27.hxg5 h4 28.Ld3 hxg3 29.Lxg3 Sxd4 30.Tad1 c5 31.dxc6 Sxc6 32.Le4 Tac8 33.Txd8+ Sxd8 34.Lf5 Ta8 35.Te8+ Kh7 36.cxb5 f6 37.Lc7 Se6 38.Txa8 Sxc7 39.Txa7 Sxb5 40.Td7 fxg5 41.a4 1-0"
+
+# Partie 48 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Grünfeld-Indisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 48
+kapitel = 24
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Vasily Smyslov"
+turnier = "WM-Turnier 1948, Moskau, 24. Runde, 13. Mai 1948 · ECO D99"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Lg4 8.Le3 Sfd7 9.Db3 Sb6 10.a4 a5 11.d5 Lxf3 12.gxf3 Dd6 13.Sb5 Db4+ 14.Dxb4 axb4 15.Sxc7 Txa4 16.Tb1 S6d7 17.Sb5 Tc8 18.Le2 b3 19.Sa3 Lxb2 20.Txb2 Txa3 21.Kd2 Sa6 22.Thb1 Sac5 23.Ld4 e5 24.dxe6 Sxe6 25.Le3 Sdc5 26.Lxc5 Sxc5 27.Kc3 Ta4 28.Kd2 Kg7 29.Ke3 Td8 30.Tc1 b6 31.Lc4 Tda8 32.Ld5 Ta2 33.Tcb1 T8a4 34.Kd2 Td4+ 35.Ke2 Sa4 36.Txa2 bxa2 37.Ta1 Sc3+ 38.Ke3 Td1 0-1"
+
+# Partie 49 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Französisch); Züge: PGN Mentor
+[[aufgabe]]
+nr = 49
+kapitel = 25
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Paul Keres – Mikhail Botvinnik"
+turnier = "WM-Turnier 1948, Moskau, 25. Runde, 16. Mai 1948 · ECO C15"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Lb4 4.Ld2 dxe4 5.Dg4 Sf6 6.Dxg7 Tg8 7.Dh6 Sc6 8.0-0-0 Tg6 9.Dh4 Lxc3 10.Lxc3 Dd5 11.b3 Se7 12.f3 Ld7 13.Lb2 Lc6 14.c4 Df5 15.d5 exd5 16.fxe4 dxe4 17.Sh3 Sg4 18.Dg3 Dc5 19.Dxc7 Tc8 20.Df4 De3+ 21.Td2 Dxf4 22.Sxf4 e3 23.Tc2 Tg5 24.Le2 Sf2 25.Te1 Td8 26.g3 Tf5 27.Lf1 Txf4 28.gxf4 Sd3+ 29.Lxd3 Txd3 30.Tc3 Txc3+ 31.Lxc3 Sf5 32.Ld2 Kd7 33.Lxe3 b6 34.Lf2 f6 35.Kd2 h5 36.Kd3 Sh6 37.Lh4 f5 38.Te7+ Kd6 39.h3 1-0"
+
+# Partie 50 – Paarung, Farben, Ergebnis, ECO: de-Wikipedia (Damengambit); Züge: PGN Mentor
+[[aufgabe]]
+nr = 50
+kapitel = 25
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Samuel Reshevsky – Max Euwe"
+turnier = "WM-Turnier 1948, Moskau, 25. Runde, 16. Mai 1948 · ECO D40"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.e3 c5 5.Sf3 Sc6 6.dxc5 Lxc5 7.a3 a5 8.Le2 0-0 9.0-0 dxc4 10.Dc2 e5 11.Lxc4 Lg4 12.Sg5 Lh5 13.Ld3 h6 14.Sge4 Sxe4 15.Lxe4 La7 16.Ld2 Lg4 17.h3 Le6 18.Sb5 Lb6 19.Tfd1 Dg5 20.Sd6 Lxh3 21.Db3 La7 22.Dxb7 Se7 23.Lf3 f5 24.Kf1 e4 25.gxh3 Tab8 26.Sxe4 fxe4 27.Dxe4 Tf7 28.Lg4 Dh4 29.f4 Kh8 30.Le1 Df6 31.Lc3 Da6+ 32.Le2 Dc8 33.Lg4 Da6+ 34.Kg2 Sf5 35.Lxf5 Txf5 36.Td7 1-0"
