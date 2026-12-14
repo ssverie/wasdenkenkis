@@ -1,0 +1,180 @@
+# Weltmeisterschaftskampf 1981: Anatoly Karpov – Viktor Korchnoi, Meran (Kurhaus), 1.10.–19.11.1981. Gespielt auf sechs Siege; nach 18
+# Partien 6 : 2 Siege (10 Remis) für Karpov, „Massaker von Meran“. Korchnoi gewann die Partien 6 und 13.
+# Angezeigt auf /schach/partien/wm/1981-karpov-korchnoi/ (Sven, 2026-12-14: „Ja, 1981“).
+# Züge: PGN Mentor (pgnmentor.com/events/WorldChamp1981.pgn, ohne Daten). Geprüft gegen die en-Wikipedia („World Chess Championship 1981“,
+# alle 18 Partien mit Zügen) und die de-Wikipedia („Schachweltmeisterschaft 1981“, Partien 1, 2, 4, 6, 9, 13, 14, 18 mit Datum, ECO, Zügen),
+# Ergebnisse und Farben gegen beide Ergebnistabellen. Abweichungen:
+# - Partie 7: PGN Mentor gibt 1-0, beide Tabellen und die en-Partie Remis – Ergebnis auf ½-½ gesetzt (Züge überall gleich).
+# - Partien 4, 5, 14: die en-Wikipedia bricht 3–7 Halbzüge vor dem Ende ab; bei 4 und 14 hat die de-Wikipedia die Züge wie PGN Mentor,
+#   bei 5 (keine de-Partie) PGN Mentor genommen.
+# - Partie 13: de-Wikipedia 31.Kh1 statt Kh2 und ohne 41…Kh7, Partie 18: de mit 41…e5 – beide Male en = PGN Mentor genommen.
+# ECO bei den acht de-Partien nach der de-Wikipedia (Partie 9 D30, PGN Mentor D53), sonst PGN Mentor.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-14\schach\wm-1981\); danach das Ergebnis von Partie 7 von Hand.
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1981.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1981.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Karpov – Korchnoi, Meran 1981"
+slug = "1981-karpov-korchnoi"
+
+# Partie 1 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Meran 1981, Partie 1, 1.10.1981 · ECO D58"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.Sf3 Sf6 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Tc1 Lb7 9.Le2 Sbd7 10.cxd5 exd5 11.0-0 c5 12.dxc5 bxc5 13.Dc2 Tc8 14.Tfd1 Db6 15.Db1 Tfd8 16.Tc2 De6 17.Lg3 Sh5 18.Tcd2 Sxg3 19.hxg3 Sf6 20.Dc2 g6 21.Da4 a6 22.Ld3 Kg7 23.Lb1 Db6 24.a3 d4 25.Se2 dxe3 26.fxe3 c4 27.Sed4 Dc7 28.Sh4 De5 29.Kh1 Kg8 30.Sdf3 Dxg3 31.Txd8+ Lxd8 32.Db4 Le4 33.Lxe4 Sxe4 34.Td4 Sf2+ 35.Kg1 Sd3 36.Db7 Tb8 37.Dd7 Lc7 38.Kh1 Txb2 39.Txd3 cxd3 40.Dxd3 Dd6 41.De4 Dd1+ 42.Sg1 Dd6 43.Shf3 Tb5 0-1"
+
+# Partie 2 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Meran 1981, Partie 2, 3.10.1981 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Le7 6.De2 Sd6 7.Lxc6 bxc6 8.dxe5 Sb7 9.Sc3 0-0 10.Te1 Sc5 11.Le3 Se6 12.Tad1 d5 13.exd6 cxd6 14.Sd4 Ld7 15.Sf5 d5 16.Sxe7+ Dxe7 17.Dd2 Dh4 18.Se2 Tfe8 19.b3 Te7 20.Sg3 Df6 21.f3 Le8 22.Se2 h6 23.Lf2 Dg6 24.Sc1 d4 25.Sd3 Df6 26.Lg3 Td7 27.Te5 Dd8 28.Tde1 Td5 29.Txd5 Dxd5 30.Te5 Dd7 31.De1 Tc8 32.b4 Dd8 33.Ta5 Dd7 34.h3 f6 35.Txa7 Dd5 36.Ta5 Dd7 37.Ta7 Dd5 38.Ta5 Dd7 39.De4 Lf7 40.Df5 Te8 41.Kh2 Db7 42.a3 Td8 43.h4 h5 44.Sf2 Dd7 45.Ta6 De8 46.Da5 Lg6 47.Sd3 Kh7 48.Db6 Tc8 49.a4 Lf5 50.a5 c5 51.bxc5 Lxd3 52.cxd3 Sxc5 53.Ta7 Dg6 54.Tc7 Txc7 55.Lxc7 Sxd3 56.Dxd4 Se5 57.Lxe5 1-0"
+
+# Partie 3 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Meran 1981, Partie 3 · ECO D58"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.Sf3 Sf6 5.Lg5 h6 6.Lh4 0-0 7.e3 b6 8.Tc1 Lb7 9.Le2 dxc4 10.Lxc4 Sbd7 11.0-0 c5 12.De2 a6 13.a4 Se4 14.Sxe4 Lxe4 15.Lg3 Dc8 16.dxc5 bxc5 17.Sd2 Lc6 18.b3 Td8 19.Ld3 Db7 20.f3 Sf6 21.Tfd1 Sd5 22.e4 Sb4 23.Lb1 Le8 24.e5 Sc6 25.Lf2 Sd4 26.Lxd4 Txd4 27.Le4 Lc6 28.Lxc6 Dxc6 29.Sc4 Tad8 30.Txd4 cxd4 31.Dd3 Lb4 32.g3 Tb8 33.Kg2 Lc3 34.Tb1 Dd5 35.h4 h5 36.Kf2 Lb4 37.Kg2 Le7 38.Td1 Db7 39.Tb1 Dd5 40.Tb2 Lb4 41.Tb1 ½-½"
+
+# Partie 4 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Meran 1981, Partie 4, 8.10.1981 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Le7 7.0-0 Sc6 8.Te1 Lf5 9.Lb5 Lf6 10.Sbd2 0-0 11.Sf1 Se7 12.c3 Sg6 13.Ld3 Sd6 14.Lxf5 Sxf5 15.Db3 b6 16.Db5 a6 17.Dd3 Dd7 18.Sg3 Sxg3 19.hxg3 a5 20.Lg5 Lxg5 21.Sxg5 Tfe8 22.b3 Tad8 23.Sf3 f6 24.Sd2 Kf7 25.Sf1 h5 26.Txe8 Txe8 27.Df3 Th8 28.Se3 Se7 29.Te1 g6 30.Df4 Kg7 31.g4 g5 32.Df3 hxg4 33.Sxg4 Dd6 34.g3 c6 35.c4 f5 36.De3 Sg6 37.c5 Dd8 38.Se5 bxc5 39.Sxc6 Df6 40.De6 cxd4 41.Dxd5 d3 42.Dd7+ Df7 43.Se7 Kh7 44.Kg2 Te8 45.Th1+ Sh4+ 46.gxh4 Dxe7 47.Dxf5+ Kg7 48.hxg5 Db7+ 49.f3 Te2+ 50.Kf1 Kg8 51.Dxd3 Te6 52.Dd8+ Kg7 53.Dd4+ 1-0"
+
+# Partie 5 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Meran 1981, Partie 5 · ECO D53"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.Sf3 Sf6 5.Lg5 h6 6.Lh4 0-0 7.Tc1 b6 8.cxd5 Sxd5 9.Sxd5 exd5 10.Lxe7 Dxe7 11.g3 La6 12.e3 c5 13.dxc5 bxc5 14.Lxa6 Sxa6 15.Dxd5 Sb4 16.Dc4 Df6 17.Sh4 Dxb2 18.0-0 Dxa2 19.Dxa2 Sxa2 20.Txc5 Tfc8 21.Ta5 Sc1 22.Sf5 Tc7 23.Sd4 Tb8 24.Ta1 Sd3 25.Tfd1 Se5 26.Ta2 g6 27.Tda1 Tbb7 28.h3 h5 29.Kg2 Kg7 30.Ta5 Sc6 31.Sxc6 Txc6 32.Txa7 Txa7 33.Txa7 Tc2 34.e4 Tc3 35.Ta2 Kf6 36.f3 Tb3 37.Kf2 Tc3 38.Ke2 Tb3 39.Ta6+ Ke7 40.Ta5 Kf6 41.Td5 Ta3 42.Td6+ Kg7 43.h4 Tb3 44.Td3 Tb5 45.Ke3 ½-½"
+
+# Partie 6 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Meran 1981, Partie 6, 15.10.1981 · ECO C82"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.c3 Lc5 10.Sbd2 0-0 11.Lc2 Lf5 12.Sb3 Lg6 13.Sfd4 Lxd4 14.cxd4 a5 15.Le3 a4 16.Sc1 a3 17.b3 f6 18.exf6 Dxf6 19.Se2 Sb4 20.Lb1 De7 21.De1 Tfe8 22.Sf4 Lf7 23.Dc1 c5 24.dxc5 Df6 25.Lxe4 Txe4 26.Se2 d4 27.Sg3 Tee8 28.Dd2 Sc6 29.Lg5 De5 30.Tac1 d3 31.Tfd1 Lg6 32.Le3 Te6 33.Lf4 Df6 34.Te1 Tae8 35.Txe6 Txe6 36.Tb1 h5 37.h3 h4 38.Lg5 Dd4 39.Le3 Dd5 40.Sf1 Le4 41.Lf4 Lxg2 0-1"
+
+# Partie 7 – Züge: PGN Mentor, gleich mit der en-Wikipedia; Ergebnis Remis nach beiden Wikipedia-Tabellen und der en-Partie (PGN Mentor: 1-0)
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Meran 1981, Partie 7 · ECO D53"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.Sf3 Sf6 5.Lg5 h6 6.Lh4 0-0 7.Tc1 b6 8.cxd5 Sxd5 9.Sxd5 exd5 10.Lxe7 Dxe7 11.g3 La6 12.e3 c5 13.dxc5 Lb7 14.Lg2 bxc5 15.0-0 Sd7 16.Db3 Tfb8 17.Da3 De6 18.Tfd1 a5 19.Se1 a4 20.Sd3 d4 21.Lxb7 Txb7 22.exd4 cxd4 23.Te1 Dd5 24.Tc2 Sf8 25.Sf4 Da5 26.Tce2 Db5 27.Df3 Tab8 28.h4 Df5 29.Te5 Df6 30.Dd5 Txb2 31.Tf5 ½-½"
+
+# Partie 8 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Meran 1981, Partie 8 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.c3 Sf6 5.d3 d6 6.Sbd2 a6 7.0-0 0-0 8.Lb3 La7 9.h3 Le6 10.Lc2 d5 11.Te1 dxe4 12.dxe4 Sh5 13.Sf1 Dxd1 14.Txd1 Tad8 15.Le3 f6 16.Lxa7 Sxa7 17.Se3 Sf4 18.h4 Lf7 19.Se1 Sc8 20.f3 Se6 21.Sd3 Td7 22.Lb3 Se7 23.Sd5 Sc6 24.La4 b5 25.Lc2 Tfd8 26.a4 Kf8 27.g3 Td6 28.b4 Se7 29.Se3 Tc6 30.Ta3 Sc8 31.axb5 axb5 32.Kf2 Sb6 33.Sb2 Txd1 34.Lxd1 Td6 35.Le2 Le8 36.Ta5 Td8 37.Ke1 c6 38.Ta6 Tb8 39.Ld1 Sc8 40.Sd3 Sc7 41.Ta5 Ta8 42.f4 exf4 43.gxf4 Sb6 44.Lf3 Td8 45.Le2 Sa4 46.Ta7 Td7 47.Kd2 Se6 48.Txd7 Lxd7 49.Lg4 g6 50.f5 gxf5 51.Lxf5 Kg7 52.e5 Sf8 53.Lxd7 Sxd7 54.e6 Sdb6 55.Sf4 Kf8 56.Kd3 Sc8 57.Sg4 Ke7 58.Sh6 Kd6 59.Kd4 Se7 60.Sf7+ Kc7 61.Sh5 c5+ 62.bxc5 Sc6+ 63.Ke3 Sxc5 64.Sxf6 Sxe6 65.h5 Sf8 66.Ke4 Kb6 67.Sg5 h6 68.Sf7 Se6 69.Se8 Sc5+ 70.Ke3 Sa4 71.Kd2 b4 72.cxb4 Sxb4 73.Sxh6 Sc5 74.Sf5 Sd5 75.h6 Se4+ 76.Kd3 Sg5 77.Kd4 Kc6 78.Sfg7 Se7 79.Sf6 Sg6 80.Sf5 Sf7 81.h7 Sg5 82.Se7+ Kb7 83.Sxg6 Sxh7 84.Sxh7 ½-½"
+
+# Partie 9 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Meran 1981, Partie 9, 24.10.1981 · ECO D30"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.Sf3 Sf6 5.Lg5 h6 6.Lh4 0-0 7.Tc1 dxc4 8.e3 c5 9.Lxc4 cxd4 10.exd4 Sc6 11.0-0 Sh5 12.Lxe7 Sxe7 13.Lb3 Sf6 14.Se5 Ld7 15.De2 Tc8 16.Se4 Sxe4 17.Dxe4 Lc6 18.Sxc6 Txc6 19.Tc3 Dd6 20.g3 Td8 21.Td1 Tb6 22.De1 Dd7 23.Tcd3 Td6 24.De4 Dc6 25.Df4 Sd5 26.Dd2 Db6 27.Lxd5 Txd5 28.Tb3 Dc6 29.Dc3 Dd7 30.f4 b6 31.Tb4 b5 32.a4 bxa4 33.Da3 a5 34.Txa4 Db5 35.Td2 e5 36.fxe5 Txe5 37.Da1 De8 38.dxe5 Txd2 39.Txa5 Dc6 40.Ta8+ Kh7 41.Db1+ g6 42.Df1 Dc5+ 43.Kh1 Dd5+ 0-1"
+
+# Partie 10 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Meran 1981, Partie 10 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.c3 Sf6 5.d3 a6 6.0-0 d6 7.Te1 La7 8.Lb3 0-0 9.Sbd2 Le6 10.Sf1 Lxb3 11.Dxb3 Dc8 12.Sg3 Te8 13.h3 Tb8 14.Le3 De6 15.Dxe6 fxe6 16.Tac1 Lxe3 17.Txe3 Tbd8 18.d4 Td7 19.Kf1 Kf8 20.Td1 h6 21.dxe5 Sxe5 22.Sxe5 dxe5 23.Txd7 Sxd7 24.Ke2 Ke7 25.Sf1 b5 26.Sd2 c5 27.Tg3 Tg8 28.b3 Sb8 29.a4 Sc6 30.axb5 axb5 31.h4 Kf7 32.Tf3+ ½-½"
+
+# Partie 11 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Meran 1981, Partie 11 · ECO D37"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.Sf3 Sf6 5.Lf4 0-0 6.e3 c5 7.dxc5 Lxc5 8.Dc2 Sc6 9.Td1 Da5 10.a3 Le7 11.Sd2 e5 12.Lg5 d4 13.Sb3 Dd8 14.Le2 a5 15.exd4 a4 16.Sxa4 Sxd4 17.Sxd4 exd4 18.b3 Da5+ 19.Dd2 Lxa3 20.Dxa5 Txa5 21.Lxf6 Lb4+ 22.Kf1 gxf6 23.Txd4 Te5 24.g4 b5 25.cxb5 Lb7 26.f3 Tfe8 27.Ld1 Txb5 28.Kg2 Kg7 29.Kf2 La5 30.Tf1 Te7 31.h3 h6 32.Lc2 Tc7 33.Tc4 Txc4 34.bxc4 Tb4 35.c5 Lc6 ½-½"
+
+# Partie 12 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Meran 1981, Partie 12 · ECO A16"
+loesung = "1.c4 Sf6 2.Sc3 d5 3.cxd5 Sxd5 4.Sf3 Sxc3 5.bxc3 g6 6.d4 Lg7 7.e3 c5 8.Lb5+ Sd7 9.0-0 0-0 10.a4 a6 11.Ld3 b6 12.Tb1 Lb7 13.e4 Dc7 14.Te1 e6 15.e5 h6 16.h4 Tfd8 17.Lf4 Sf8 18.Le3 Tab8 19.De2 Lc6 20.Lxa6 cxd4 21.cxd4 Lxa4 22.Sd2 Dc6 23.Tec1 Da8 24.Ld3 Lc6 25.f3 b5 26.Sb3 Tbc8 27.Sc5 Sd7 28.Se4 Lxe4 29.Txc8 Dxc8 30.Lxe4 Dc4 31.Ld3 Dc3 32.Lxb5 Sb6 33.Dd3 Sd5 34.Lf2 h5 35.Dxc3 Sxc3 36.Tb3 Sd1 37.Td3 Sxf2 38.Kxf2 Tb8 39.Lc4 Tb2+ 40.Kg3 Tb4 41.Tc3 Tb8 42.f4 Tc8 43.Kf2 Lf8 44.Ke3 Lb4 45.Tc1 La3 46.Tc2 Lb4 47.Tc1 ½-½"
+
+# Partie 13 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Meran 1981, Partie 13, 5.11.1981 · ECO D31"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.cxd5 exd5 5.Lf4 c6 6.e3 Lf5 7.g4 Le6 8.h3 Sf6 9.Sf3 0-0 10.Ld3 c5 11.Kf1 Sc6 12.Kg2 Tc8 13.Tc1 Te8 14.dxc5 Lxc5 15.Sb5 Lf8 16.Sfd4 Sxd4 17.Txc8 Dxc8 18.exd4 Dd7 19.Sc7 Tc8 20.Sxe6 fxe6 21.Te1 a6 22.g5 Se4 23.Dg4 Lb4 24.Te2 Tf8 25.f3 Df7 26.Le5 Sd2 27.a3 Sxf3 28.g6 hxg6 29.Lg3 Le7 30.Tf2 Se1+ 31.Kh2 Dxf2+ 32.Lxf2 Sxd3 33.Dxe6+ Tf7 34.Lg3 Sxb2 35.Dxd5 Lf6 36.Ld6 g5 37.Db3 Lxd4 38.De6 g6 39.De8+ Kg7 40.Le5+ Lxe5+ 41.Dxe5+ Kh7 1-0"
+
+# Partie 14 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Meran 1981, Partie 14, 9.11.1981 · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.Sbd2 Sc5 10.c3 d4 11.Lxe6 Sxe6 12.cxd4 Scxd4 13.Se4 Le7 14.Le3 Sxf3+ 15.Dxf3 0-0 16.Tfd1 De8 17.Sf6+ Lxf6 18.exf6 Dc8 19.fxg7 Td8 20.h4 c5 21.Tac1 Dc7 22.h5 De5 23.h6 Dxb2 24.Td7 Txd7 25.Dxa8+ Td8 26.Dxa6 De2 27.Tf1 Td1 28.Da8+ Td8 29.Dc6 b4 30.Da4 Dd3 31.Tc1 Dd5 32.Db3 De4 33.Dc2 Dxc2 34.Txc2 f5 35.f4 Kf7 36.g4 Td5 37.gxf5 Txf5 38.Td2 Tf6 39.Td7+ Kg8 40.f5 Txf5 41.Te7 Sxg7 42.Txg7+ Kh8 43.Tc7 Kg8 44.Lxc5 Tg5+ 45.Kf2 Tg6 46.Le3 1-0"
+
+# Partie 15 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Meran 1981, Partie 15 · ECO A29"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.Sf3 Sc6 4.g3 Lb4 5.Sd5 Lc5 6.Lg2 d6 7.0-0 0-0 8.e3 Lg4 9.h3 Lxf3 10.Lxf3 Sxd5 11.cxd5 Se7 12.b3 Dd7 13.Lg2 c6 14.dxc6 Sxc6 15.Lb2 d5 16.Lxe5 Sxe5 17.d4 Ld6 18.dxe5 Lxe5 19.Tc1 d4 20.Tc5 Lf6 21.Td5 Dc7 22.exd4 Tad8 23.Dc1 Db6 24.Txd8 Txd8 25.d5 g6 26.Lf3 Kg7 27.Te1 Td7 28.Df4 Te7 29.Txe7 Lxe7 30.Kg2 a5 31.h4 h5 32.Le2 Lc5 33.Lc4 Df6 34.Dd2 b6 35.a4 De5 36.Dd3 Df6 37.Dd2 De5 38.Le2 De4+ 39.Lf3 De5 40.Ld1 De4+ ½-½"
+
+# Partie 16 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Meran 1981, Partie 16 · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.Sbd2 Sc5 10.c3 d4 11.Lxe6 Sxe6 12.cxd4 Scxd4 13.Se4 Le7 14.Le3 Sf5 15.Dc2 0-0 16.Seg5 Lxg5 17.Sxg5 g6 18.Sxe6 fxe6 19.Tae1 Dd5 20.b3 Tac8 21.Lc5 Tfd8 22.h3 Dc6 23.b4 Td7 24.Td1 Tcd8 25.Txd7 Txd7 26.Te1 Dd5 27.a4 Sh4 28.f3 Sf5 29.axb5 axb5 30.De2 Dc6 31.Tc1 Td8 32.Le3 Dd5 33.Lf2 c6 34.De1 Db3 35.Ta1 Db2 36.Tb1 Da2 37.Td1 Td5 38.Txd5 cxd5 39.g4 Sg7 40.Lc5 h6 41.De3 Dc2 42.Kf1 g5 ½-½"
+
+# Partie 17 – Züge, ECO: PGN Mentor, Züge gegen die en-Wikipedia geprüft
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viktor Korchnoi – Anatoly Karpov"
+turnier = "WM-Kampf Meran 1981, Partie 17 · ECO D53"
+loesung = "1.Sf3 Sf6 2.c4 e6 3.Sc3 d5 4.d4 Le7 5.Lg5 h6 6.Lh4 0-0 7.Tc1 dxc4 8.e3 c5 9.Lxc4 cxd4 10.Sxd4 Ld7 11.Le2 Sc6 12.Sb3 Sd5 13.Lxe7 Scxe7 14.Sxd5 Sxd5 15.Dd4 Lc6 16.Lf3 Se7 17.Lxc6 Sxc6 18.Dxd8 Tfxd8 19.Ke2 Tac8 20.a3 Kf8 21.Tc2 Se7 22.Thc1 Txc2+ 23.Txc2 Ke8 ½-½"
+
+# Partie 18 – Züge aus PGN Mentor, gegen en- und de-Wikipedia geprüft; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Viktor Korchnoi"
+turnier = "WM-Kampf Meran 1981, Partie 18, 18.11.1981 · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.Sbd2 Sc5 10.c3 d4 11.Lxe6 Sxe6 12.cxd4 Scxd4 13.a4 Le7 14.Sxd4 Sxd4 15.Se4 Se6 16.Le3 0-0 17.f4 Dxd1 18.Tfxd1 Tfb8 19.Td7 Lf8 20.f5 Sd8 21.a5 Sc6 22.e6 fxe6 23.f6 Se5 24.Txc7 Tc8 25.Tac1 Txc7 26.Txc7 Td8 27.h3 h6 28.Ta7 Sc4 29.Lb6 Tb8 30.Lc5 Lxc5+ 31.Sxc5 gxf6 32.b4 Td8 33.Txa6 Kf7 34.Ta7+ Kg6 35.Td7 Te8 36.a6 Ta8 37.Tb7 Kf5 38.Txb5 Ke5 39.Tb7 Kd5 40.Tf7 f5 41.Tf6 1-0"
