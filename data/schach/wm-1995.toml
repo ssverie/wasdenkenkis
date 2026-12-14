@@ -1,0 +1,178 @@
+# Weltmeisterschaftskampf 1995 (PCA) in New York, World Trade Center (107. Stock des Südturms): Garry Kasparov – Viswanathan Anand,
+# 11.9.–10.10.1995. Auf 20 Partien angesetzt, wer zuerst 10½ Punkte hat, gewinnt; nach 18 Partien 10½ : 7½ für Kasparov.
+# Acht Remis zum Auftakt, Anand gewinnt Partie 9, Kasparov die Partien 10, 11, 13 und 14.
+# Angezeigt auf /schach/partien/wm/1995-kasparov-anand/ per {{< schachaufgaben daten="wm-1995" kapitel="1" nachspielen="alle" partien="ja" >}}
+# (Sven, 2026-12-14: „Ja, 1995“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/PCAChamp1995.pgn, Event „PCA-World Championship“, ohne Daten).
+# Ergebnisse und Farben aller 18 Partien gegen die Tabellen der en-Wikipedia („Classical World Chess Championship 1995“) und der
+# de-Wikipedia („Schachweltmeisterschaft 1995“) geprüft: gleich. Die de-Wikipedia bringt die Partien 9, 10, 11, 13 und 14 mit Zügen,
+# Datum und ECO: Züge alle gleich; Daten und ECO von dort (Partie 9 B84, PGN Mentor B85). Die übrigen 13 Partien ohne Datum.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-14\schach\wm-1995\).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1995.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1995.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Kasparov – Anand, New York 1995"
+slug = "1995-kasparov-anand"
+
+# Partie 1 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Garry Kasparov"
+turnier = "WM-Kampf New York 1995, Partie 1 · ECO B85"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.a4 Sc6 8.0-0 Le7 9.Le3 0-0 10.f4 Dc7 11.Kh1 Te8 12.Dd2 Ld7 13.Tad1 Tad8 14.Sb3 Lc8 15.Lf3 b6 16.Df2 Sd7 17.Sd4 Lb7 18.Lh5 Tf8 19.Dg3 Sxd4 20.Lxd4 Lf6 21.Le2 e5 22.fxe5 Lxe5 23.Df2 Sc5 24.Lf3 Tfe8 25.h3 a5 26.Tfe1 Lc6 27.b3 h6 ½-½"
+
+# Partie 2 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Viswanathan Anand"
+turnier = "WM-Kampf New York 1995, Partie 2 · ECO E34"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 d5 5.cxd5 Dxd5 6.e3 c5 7.Ld2 Lxc3 8.Lxc3 cxd4 9.Lxd4 Sc6 10.Lxf6 gxf6 11.Se2 Ld7 12.a3 De5 13.Sc3 f5 14.0-0-0 0-0-0 15.g3 Kb8 16.Le2 Se7 17.Dd3 Dc7 18.Dd6 Lc6 19.Dxc7+ Kxc7 20.The1 Txd1+ 21.Txd1 Td8 22.Txd8 Kxd8 23.Kd2 Sc8 24.Kd3 Sd6 25.Kd4 b6 26.b4 Ke7 27.f4 h6 28.a4 f6 29.a5 Ld7 ½-½"
+
+# Partie 3 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Garry Kasparov"
+turnier = "WM-Kampf New York 1995, Partie 3 · ECO B85"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.0-0 Le7 8.a4 Sc6 9.Le3 0-0 10.f4 Dc7 11.Kh1 Te8 12.Ld3 Sb4 13.a5 Ld7 14.Sf3 Lc6 15.Lb6 Dc8 16.De1 Sd7 17.Ld4 Sc5 18.Dg3 f6 19.e5 Tf8 20.Lxc5 dxc5 21.Lc4 Ld5 22.Sxd5 exd5 23.Lb3 c4 24.La4 Sc6 25.c3 fxe5 26.Sxe5 Sxe5 27.fxe5 De6 28.Lc2 Txf1+ 29.Txf1 Tf8 30.Txf8+ Lxf8 31.Df4 g6 32.Ld1 Df7 33.Dd4 Df1+ 34.Dg1 Dxg1+ 35.Kxg1 Kf7 36.Lg4 b6 ½-½"
+
+# Partie 4 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Viswanathan Anand"
+turnier = "WM-Kampf New York 1995, Partie 4 · ECO A17"
+loesung = "1.Sf3 Sf6 2.c4 e6 3.Sc3 Lb4 4.g3 0-0 5.Lg2 d5 6.Db3 c5 7.0-0 Sc6 8.d3 h6 9.e3 Te8 10.a3 dxc4 11.dxc4 Lxc3 12.Dxc3 e5 13.b4 e4 14.Sd2 De7 15.b5 Se5 16.Sxe4 Sf3+ 17.Lxf3 Sxe4 18.Lxe4 Dxe4 19.f3 De7 20.e4 Le6 21.Le3 ½-½"
+
+# Partie 5 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Garry Kasparov"
+turnier = "WM-Kampf New York 1995, Partie 5 · ECO B85"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.0-0 Le7 8.a4 Sc6 9.Le3 0-0 10.f4 Dc7 11.Kh1 Te8 12.Ld3 Sb4 13.a5 Ld7 14.Sf3 Tac8 15.De2 Lc6 16.Lb6 Db8 17.Sd4 Sxd3 18.cxd3 d5 19.Df3 Sd7 20.Sxc6 bxc6 21.Sa4 Dd6 22.De3 Db4 23.Tfc1 c5 24.Df3 Sf6 25.Sc3 Ld8 26.exd5 exd5 27.Sxd5 Sxd5 ½-½"
+
+# Partie 6 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Viswanathan Anand"
+turnier = "WM-Kampf New York 1995, Partie 6 · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.Sbd2 Sc5 10.c3 d4 11.Sg5 dxc3 12.Sxe6 fxe6 13.bxc3 Dd3 14.Sf3 0-0-0 15.De1 Sxb3 16.axb3 Kb7 17.Le3 Le7 18.Lg5 h6 19.Lxe7 Sxe7 20.Sd4 Txd4 21.cxd4 Dxb3 22.De3 Dxe3 23.fxe3 Sd5 24.Kf2 Kb6 25.Ke2 a5 26.Tf7 a4 27.Kd2 c5 28.e4 ½-½"
+
+# Partie 7 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Garry Kasparov"
+turnier = "WM-Kampf New York 1995, Partie 7 · ECO B85"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.0-0 Le7 8.a4 Sc6 9.Le3 0-0 10.f4 Dc7 11.Kh1 Te8 12.Ld3 Sb4 13.a5 Ld7 14.Sf3 Tac8 15.Lb6 Db8 16.e5 dxe5 17.fxe5 Sfd5 18.Sxd5 exd5 19.Te1 h6 20.c3 Sxd3 21.Dxd3 Lc5 22.Dxd5 Le6 23.Dd2 Lxb6 24.axb6 Tc6 25.Ta4 Txb6 ½-½"
+
+# Partie 8 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Viswanathan Anand"
+turnier = "WM-Kampf New York 1995, Partie 8 · ECO C45"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.d4 exd4 4.Sxd4 Sf6 5.Sxc6 bxc6 6.e5 De7 7.De2 Sd5 8.c4 La6 9.b3 g5 10.La3 d6 11.exd6 Dxe2+ 12.Lxe2 Lg7 13.cxd5 Lxe2 14.Kxe2 Lxa1 15.Tc1 0-0-0 16.Txc6 The8+ 17.Kd3 Td7 18.Sc3 Lxc3 19.Kxc3 Te5 20.Kc4 Te4+ 21.Kd3 Te5 22.Kc4 Te4+ ½-½"
+
+# Partie 9 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Garry Kasparov"
+turnier = "WM-Kampf New York 1995, Partie 9, 25.9.1995 · ECO B84"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.0-0 Le7 8.a4 Sc6 9.Le3 0-0 10.f4 Dc7 11.Kh1 Te8 12.Lf3 Ld7 13.Sb3 Sa5 14.Sxa5 Dxa5 15.Dd3 Tad8 16.Tfd1 Lc6 17.b4 Dc7 18.b5 Ld7 19.Tab1 axb5 20.Sxb5 Lxb5 21.Dxb5 Ta8 22.c4 e5 23.Lb6 Dc8 24.fxe5 dxe5 25.a5 Lf8 26.h3 De6 27.Td5 Sxd5 28.exd5 Dg6 29.c5 e4 30.Le2 Te5 31.Dd7 Tg5 32.Tg1 e3 33.d6 Tg3 34.Dxb7 De6 35.Kh2 1-0"
+
+# Partie 10 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Viswanathan Anand"
+turnier = "WM-Kampf New York 1995, Partie 10, 26.9.1995 · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.dxe5 Le6 9.Sbd2 Sc5 10.c3 d4 11.Sg5 dxc3 12.Sxe6 fxe6 13.bxc3 Dd3 14.Lc2 Dxc3 15.Sb3 Sxb3 16.Lxb3 Sd4 17.Dg4 Dxa1 18.Lxe6 Td8 19.Lh6 Dc3 20.Lxg7 Dd3 21.Lxh8 Dg6 22.Lf6 Le7 23.Lxe7 Dxg4 24.Lxg4 Kxe7 25.Tc1 c6 26.f4 a5 27.Kf2 a4 28.Ke3 b4 29.Ld1 a3 30.g4 Td5 31.Tc4 c5 32.Ke4 Td8 33.Txc5 Se6 34.Td5 Tc8 35.f5 Tc4+ 36.Ke3 Sc5 37.g5 Tc1 38.Td6 1-0"
+
+# Partie 11 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Garry Kasparov"
+turnier = "WM-Kampf New York 1995, Partie 11, 28.9.1995 · ECO B78"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 g6 6.Le3 Lg7 7.f3 0-0 8.Dd2 Sc6 9.Lc4 Ld7 10.0-0-0 Se5 11.Lb3 Tc8 12.h4 h5 13.Kb1 Sc4 14.Lxc4 Txc4 15.Sde2 b5 16.Lh6 Da5 17.Lxg7 Kxg7 18.Sf4 Tfc8 19.Scd5 Dxd2 20.Txd2 Sxd5 21.Sxd5 Kf8 22.Te1 Tb8 23.b3 Tc5 24.Sf4 Tbc8 25.Kb2 a5 26.a3 Kg7 27.Sd5 Le6 28.b4 axb4 29.axb4 Tc4 30.Sb6 Txb4+ 31.Ka3 Txc2 0-1"
+
+# Partie 12 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Viswanathan Anand"
+turnier = "WM-Kampf New York 1995, Partie 12 · ECO C78"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 b5 6.Lb3 Lc5 7.a4 Lb7 8.d3 d6 9.Sc3 b4 10.Sd5 Sa5 11.Sxf6+ Dxf6 12.La2 h6 13.c3 bxc3 14.bxc3 0-0 15.Le3 Tad8 16.Tb1 Lc8 17.De2 Le6 18.h3 Lxa2 19.Dxa2 Lxe3 20.fxe3 De6 21.Dxe6 fxe6 22.Tb4 Tb8 23.Tfb1 Sc6 24.Tb7 Tbc8 25.Kf2 Tf7 26.Ke2 Tcf8 27.d4 g5 28.Kd3 Tg7 29.d5 exd5 30.exd5 g4 31.dxc6 e4+ 32.Kxe4 gxf3 33.gxf3 Te7+ 34.Kd4 Txf3 35.e4 Txh3 36.Txc7 Txc7 37.Tb8+ Kf7 38.Tb7 Te7 39.c7 Txc7 40.Txc7+ Ke6 41.Ta7 h5 42.Txa6 Th1 43.Ta8 h4 ½-½"
+
+# Partie 13 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Garry Kasparov"
+turnier = "WM-Kampf New York 1995, Partie 13, 2.10.1995 · ECO B77"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 g6 6.Le3 Lg7 7.Dd2 Sc6 8.f3 0-0 9.Lc4 Ld7 10.h4 h5 11.Lb3 Tc8 12.Sxc6 bxc6 13.Lh6 c5 14.Lc4 Db6 15.Lxg7 Kxg7 16.b3 Le6 17.Sd5 Lxd5 18.exd5 e5 19.dxe6 d5 20.Le2 c4 21.c3 Tce8 22.bxc4 Txe6 23.Kf1 Tfe8 24.Ld3 dxc4 25.Lxc4 Se4 0-1"
+
+# Partie 14 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft: gleich; Datum und ECO von dort
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Viswanathan Anand"
+turnier = "WM-Kampf New York 1995, Partie 14, 3.10.1995 · ECO B01"
+loesung = "1.e4 d5 2.exd5 Dxd5 3.Sc3 Da5 4.d4 Sf6 5.Sf3 c6 6.Se5 Le6 7.Ld3 Sbd7 8.f4 g6 9.0-0 Lg7 10.Kh1 Lf5 11.Lc4 e6 12.Le2 h5 13.Le3 Td8 14.Lg1 0-0 15.Lf3 Sd5 16.Sxd5 exd5 17.Lf2 Dc7 18.Tc1 f6 19.Sd3 Tfe8 20.b3 Sb6 21.a4 Sc8 22.c4 Df7 23.a5 Lf8 24.cxd5 cxd5 25.Lh4 Sd6 26.a6 b6 27.Se5 De6 28.g4 hxg4 29.Sxg4 Lg7 30.Tc7 Se4 31.Se3 Lh3 32.Tg1 g5 33.Lg4 Lxg4 34.Dxg4 Dxg4 35.Txg4 Sd6 36.Lf2 Sb5 37.Tb7 Te4 38.f5 Txg4 39.Sxg4 Tc8 40.Td7 Tc2 41.Txd5 1-0"
+
+# Partie 15 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Garry Kasparov"
+turnier = "WM-Kampf New York 1995, Partie 15 · ECO B76"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 g6 6.Le3 Lg7 7.f3 0-0 8.Dd2 Sc6 9.g4 Le6 10.0-0-0 Sxd4 11.Lxd4 Da5 12.Kb1 Tfc8 13.a3 Tab8 14.Sd5 Dxd2 15.Txd2 Sxd5 16.Lxg7 Se3 ½-½"
+
+# Partie 16 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Viswanathan Anand"
+turnier = "WM-Kampf New York 1995, Partie 16 · ECO B85"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.0-0 Le7 8.a4 Sc6 9.Le3 0-0 10.f4 Dc7 11.Kh1 Te8 12.Ld3 Sb4 13.a5 Ld7 14.Sf3 Tac8 15.Lb6 Db8 16.Ld4 Lc6 17.Dd2 Sxd3 18.cxd3 Sd7 19.Lg1 Dc7 20.Sd4 ½-½"
+
+# Partie 17 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Viswanathan Anand – Garry Kasparov"
+turnier = "WM-Kampf New York 1995, Partie 17 · ECO B78"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 g6 6.Le3 Lg7 7.f3 0-0 8.Dd2 Sc6 9.Lc4 Ld7 10.h4 h5 11.0-0-0 Tc8 12.Lb3 Se5 13.Lg5 Tc5 14.Kb1 Te8 15.The1 Da5 16.a3 b5 17.Lxf6 exf6 18.Sde2 Tc6 19.Sd5 Dxd2 20.Txd2 Sc4 21.Lxc4 bxc4 22.Ted1 f5 23.exf5 Lxf5 24.Sd4 Lxd4 25.Txd4 Te2 26.T4d2 Txd2 27.Txd2 Kf8 28.Kc1 Le6 29.Td4 Lxd5 30.Txd5 Ke7 31.Tb5 Ke6 32.Tb7 Tc5 33.Txa7 g5 34.Ta8 gxh4 35.Te8+ Kd7 36.Te4 c3 37.Txh4 cxb2+ 38.Kxb2 Tg5 39.a4 f5 40.a5 f4 41.a6 Kc7 42.Txf4 Txg2 43.Tf7+ Kb8 44.Kc3 h4 45.Kd3 Tf2 46.c4 Ta2 47.Ke4 Txa6 48.Th7 Ta5 49.f4 Kc8 50.f5 Kd8 51.Kf4 Tc5 52.Kg5 Txc4 53.Kg6 Tg4+ 54.Kf7 d5 55.f6 Kd7 56.Kf8+ Ke6 57.f7 Tf4 58.Kg8 d4 59.f8=D Txf8+ 60.Kxf8 Ke5 61.Txh4 d3 62.Th3 Ke4 63.Txd3 ½-½"
+
+# Partie 18 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Wikipedia-Tabellen geprüft
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Viswanathan Anand"
+turnier = "WM-Kampf New York 1995, Partie 18 · ECO B85"
+loesung = "1.e4 c5 2.Sf3 d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6 6.Le2 e6 7.0-0 Le7 8.a4 Sc6 9.Le3 0-0 10.f4 Dc7 11.Kh1 Te8 12.Lf3 ½-½"
