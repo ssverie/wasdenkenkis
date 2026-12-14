@@ -1,0 +1,237 @@
+# Weltmeisterschaftskampf 1986 (Revanchekampf): Garry Kasparov – Anatoly Karpov, Partien 1–12 in London (28.7.–27.8.),
+# 13–24 in Leningrad (5.9.–8.10.1986). 24 Partien, Kasparov 12½ : 11½ (bei 12 : 12 hätte er den Titel behalten; mit dem Remis in
+# Partie 23 entschieden). Kasparov führte nach 16 Partien mit drei Punkten, Karpov glich mit drei Siegen in Folge (17–19) aus,
+# Kasparov gewann Partie 22. Angezeigt auf /schach/partien/wm/1986-kasparov-karpov/ (Sven, 2026-12-14: „Ja, 1986“).
+# Drei Quellen mit allen 24 Partien (abgerufen 14.12.2026): en-Wikipedia („World Chess Championship 1986“), de-Wikipedia-Unterseite
+# („Schachweltmeisterschaft 1986/Partien“, Partietabelle mit Datum, Weiß, Ergebnis, ECO, Zugzahl und alle Züge) und PGN Mentor
+# (WorldChamp1986.pgn). Ergebnisse und Farben überall gleich. Züge: 18 Partien in allen drei Quellen gleich; in den Partien 4, 7, 14,
+# 19, 21, 23 hat die en-Wikipedia 1 bis 11 Züge mehr als de-Wikipedia und PGN Mentor (bei Partie 23 laut de-Wikipedia Remis nach
+# 32…Kxg7, die en-Wikipedia spielt bis 38.Txd6 weiter) – genommen die Mehrheit (de = PGN Mentor). Partie 18: de schreibt 41…Td8 statt
+# Tgd8, Partie 22: de hat einen Zug mehr in Fett – beide Male en = PGN Mentor genommen. Daten aus der de-Tabelle (ihre Zugzahl bei
+# Partie 6 mit 41 statt 42 vertippt).
+# ECO nach Wikipedia; wo en und de streiten, Mehrheit mit PGN Mentor: Partien 3 und 13 D79 (en E60), 7 D31 (de D35), 8 D35 (en D31),
+# 23 A30 (en A15); Partie 18 drei verschiedene Codes (en E12, de E21, PGN E13) – en genommen. Wo en und de einig sind, Wikipedia
+# (Partien 2 und 4 E21, PGN E20; 9 und 11 D82, PGN D93; 20 E06, PGN E05).
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-14\schach\wm-1986\).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1986.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1986.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Kasparov – Karpov, London/Leningrad 1986"
+slug = "1986-kasparov-karpov"
+
+# Partie 1 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 1 (London), 28.7.1986 · ECO D92"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Lf4 c5 6.dxc5 Da5 7.Tc1 dxc4 8.e3 Dxc5 9.Da4+ Sc6 10.Lxc4 0-0 11.0-0 Ld7 12.Db5 Dxb5 13.Lxb5 Tac8 14.Tfd1 Tfd8 15.h3 h6 16.Kf1 a6 17.Le2 Le6 18.Txd8+ Txd8 19.Se5 Sxe5 20.Lxe5 Td2 21.b3 ½-½"
+
+# Partie 2 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 2 (London), 30.7.1986 · ECO E21"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Sf3 c5 5.g3 Sc6 6.Lg2 d5 7.cxd5 Sxd5 8.Ld2 cxd4 9.Sxd4 Sxd4 10.Sxd5 Lxd2+ 11.Dxd2 Sc6 12.Sf4 Dxd2+ 13.Kxd2 Ld7 14.Thc1 Ke7 15.Sd3 Thc8 16.Sc5 Tab8 17.Tc3 Sd8 18.Tac1 Lc6 19.Sd3 Ld7 20.Se5 Txc3 21.Txc3 Le8 22.b4 a6 23.Le4 h6 24.a3 f6 25.Sd3 Lc6 26.Lxc6 Sxc6 27.Sc5 Se5 28.f4 Sd7 29.Sb3 Kd6 30.e4 g5 31.Ke3 e5 32.fxg5 fxg5 33.Sa5 g4 34.Tc2 h5 35.Tc1 b6 36.Tc6+ Ke7 37.Sc4 Tf8 38.Ke2 Tf3 39.Se3 Sf6 40.Txb6 Sxe4 41.Txa6 Tf2+ 42.Kd3 Sd6 43.Ta7+ Ke6 44.Th7 e4+ 45.Kc3 Sb5+ 46.Kc4 Sxa3+ 47.Kd4 Txh2 48.Th6+ Kd7 49.Sd5 h4 50.Txh4 Txh4 51.gxh4 g3 52.Sf4 Sc2+ ½-½"
+
+# Partie 3 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 3 (London), 1.8.1986 · ECO D79"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sf3 Lg7 4.g3 c6 5.Lg2 d5 6.cxd5 cxd5 7.Sc3 0-0 8.Se5 e6 9.0-0 Sfd7 10.Sf3 Sc6 11.Lf4 Sf6 12.Se5 Ld7 13.Dd2 Sxe5 14.Lxe5 Lc6 15.Tfd1 Sd7 16.Lxg7 Kxg7 17.Tac1 Sf6 18.Df4 Db8 19.Dxb8 Taxb8 20.f3 Tfd8 21.Kf2 Tbc8 22.e3 Se8 23.Td2 Sd6 24.Tdc2 Kf8 25.Lf1 Ke7 26.Ld3 f5 27.h4 h6 28.b3 g5 29.Se2 Ld7 30.Tc5 b6 31.Tc7 Txc7 32.Txc7 Ta8 33.Sg1 Se8 34.Tc1 Tc8 35.Txc8 ½-½"
+
+# Partie 4 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 4 (London), 4.8.1986 · ECO E21"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Sf3 c5 5.g3 cxd4 6.Sxd4 0-0 7.Lg2 d5 8.Db3 Lxc3+ 9.bxc3 Sc6 10.cxd5 Sa5 11.Dc2 Sxd5 12.Dd3 Ld7 13.c4 Se7 14.0-0 Tc8 15.Sb3 Sxc4 16.Lxb7 Tc7 17.La6 Se5 18.De3 Sc4 19.De4 Sd6 20.Dd3 Tc6 21.La3 Lc8 22.Lxc8 Sdxc8 23.Tfd1 Dxd3 24.Txd3 Te8 25.Tad1 f6 26.Sd4 Tb6 27.Lc5 Ta6 28.Sb5 Tc6 29.Lxe7 Sxe7 30.Td7 Sg6 31.Txa7 Sf8 32.a4 Tb8 33.e3 h5 34.Kg2 e5 35.Td3 Kh7 36.Tc3 Tbc8 37.Txc6 Txc6 38.Sc7 Se6 39.Sd5 Kh6 40.a5 e4 1-0"
+
+# Partie 5 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 5 (London), 6.8.1986 · ECO D82"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Lf4 Lg7 5.e3 c5 6.dxc5 Da5 7.Tc1 Se4 8.cxd5 Sxc3 9.Dd2 Dxa2 10.bxc3 Dxd2+ 11.Kxd2 Sd7 12.Lb5 0-0 13.Lxd7 Lxd7 14.e4 f5 15.e5 e6 16.c4 Tfc8 17.c6 bxc6 18.d6 c5 19.h4 h6 20.Sh3 a5 21.f3 a4 22.The1 a3 23.Sf2 a2 24.Sd3 Ta3 25.Ta1 g5 26.hxg5 hxg5 27.Lxg5 Kf7 28.Lf4 Tb8 29.Tec1 Lc6 30.Tc3 Ta5 31.Tc2 Tba8 32.Sc1 1-0"
+
+# Partie 6 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 6 (London), 11.8.1986 · ECO C42"
+loesung = "1.e4 e5 2.Sf3 Sf6 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 6.Ld3 Sc6 7.0-0 Lg4 8.c4 Sf6 9.Sc3 Lxf3 10.Dxf3 Sxd4 11.De3+ Se6 12.cxd5 Sxd5 13.Sxd5 Dxd5 14.Le4 Db5 15.a4 Da6 16.Td1 Le7 17.b4 0-0 18.Dh3 g6 19.Lb2 Dc4 20.Td7 Tae8 21.Ld5 Dxb4 22.Lc3 Sf4 23.Lxb4 Sxh3+ 24.gxh3 Lxb4 25.Txc7 b6 26.Txa7 Kg7 27.Td7 Td8 28.Txd8 Txd8 29.Td1 Td6 30.Td3 h5 31.Kf1 Td7 32.Kg2 Lc5 33.Kf1 h4 34.Lc4 Te7 35.Tf3 Ld6 36.Kg2 Tc7 37.Lb3 f5 38.Td3 Lc5 39.Tc3 Kf6 40.Tc4 g5 41.Tc2 Ke5 42.Lc4 ½-½"
+
+# Partie 7 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 7 (London), 13.8.1986 · ECO D31"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.cxd5 exd5 5.Lf4 c6 6.Dc2 g6 7.e3 Lf5 8.Dd2 Sd7 9.f3 Sb6 10.e4 Le6 11.e5 h5 12.Ld3 Dd7 13.b3 Lh4+ 14.g3 Le7 15.Kf2 Lf5 16.Lf1 Kf8 17.Kg2 a5 18.a3 Dd8 19.Sh3 Lxh3+ 20.Kxh3 Kg7 21.Kg2 Sd7 22.Ld3 Sf8 23.Le3 Se6 24.Se2 Sh6 25.b4 Db6 26.b5 c5 27.Sc3 cxd4 28.Lxh6+ Txh6 29.Sxd5 Dd8 30.Le4 h4 31.Thf1 hxg3 32.hxg3 Tc8 33.Th1 Txh1 34.Txh1 Lg5 35.f4 Tc5 36.fxg5 Txd5 37.Lxd5 Dxd5+ 38.Kh2 Dxe5 39.Tf1 Dxb5 40.Df2 Sxg5 41.Dxd4+ ½-½"
+
+# Partie 8 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 8 (London), 15.8.1986 · ECO D35"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.cxd5 exd5 5.Lf4 Sf6 6.e3 0-0 7.Ld3 c5 8.Sf3 Sc6 9.0-0 Lg4 10.dxc5 Lxc5 11.h3 Lxf3 12.Dxf3 d4 13.Se4 Le7 14.Tad1 Da5 15.Sg3 dxe3 16.fxe3 Dxa2 17.Sf5 De6 18.Lh6 Se8 19.Dh5 g6 20.Dg4 Se5 21.Dg3 Lf6 22.Lb5 Sg7 23.Lxg7 Lxg7 24.Td6 Db3 25.Sxg7 Dxb5 26.Sf5 Tad8 27.Tf6 Td2 28.Dg5 Dxb2 29.Kh1 Kh8 30.Sd4 Txd4 31.Dxe5 1-0"
+
+# Partie 9 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 9 (London), 20.8.1986 · ECO D82"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Lf4 Lg7 5.e3 c5 6.dxc5 Da5 7.Tc1 dxc4 8.Lxc4 0-0 9.Sf3 Dxc5 10.Lb3 Sc6 11.0-0 Da5 12.h3 Lf5 13.Sd4 Ld7 14.De2 Sxd4 15.exd4 e6 16.Ld2 Db6 17.Tfd1 Lc6 18.Le3 Da5 19.Ld2 Db6 20.Le3 Da5 ½-½"
+
+# Partie 10 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 10 (London), 22.8.1986 · ECO D55"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.Sf3 Sf6 5.Lg5 h6 6.Lxf6 Lxf6 7.e3 0-0 8.Tc1 c6 9.Ld3 Sd7 10.0-0 dxc4 11.Lxc4 e5 12.h3 exd4 13.exd4 c5 14.Lb3 cxd4 15.Sd5 b6 16.Sxd4 Lxd4 17.Dxd4 Sc5 18.Lc4 Lb7 19.Tfd1 Tc8 20.Dg4 Lxd5 21.Txd5 De7 22.Tcd1 De4 23.Dxe4 Sxe4 24.La6 Sf6 25.Lxc8 Sxd5 26.La6 Sf6 27.f4 Te8 28.Kf2 Kf8 29.Kf3 Te7 30.Td8+ Te8 31.Txe8+ Sxe8 32.Ke4 Ke7 33.Lc4 Sc7 34.Ke5 f6+ 35.Kf5 Se8 36.Ke4 Sc7 37.h4 Kd6 38.Kf5 Ke7 39.Kg6 Kf8 40.Kf5 Ke7 41.Ke4 Kd6 42.g4 Ke7 43.b4 Kd6 ½-½"
+
+# Partie 11 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 11 (London), 25.8.1986 · ECO D82"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Lf4 Lg7 5.e3 c5 6.dxc5 Da5 7.Tc1 dxc4 8.Lxc4 0-0 9.Sf3 Dxc5 10.Lb3 Sc6 11.0-0 Da5 12.h3 Lf5 13.De2 Se4 14.Sd5 e5 15.Txc6 exf4 16.Tc7 Le6 17.De1 Db5 18.Se7+ Kh8 19.Lxe6 fxe6 20.Db1 Sg5 21.Sh4 Sxh3+ 22.Kh2 Dh5 23.Sexg6+ hxg6 24.Dxg6 De5 25.Tf7 Txf7 26.Dxf7 Sg5 27.Sg6+ Kh7 28.Sxe5 Sxf7 29.Sxf7 Kg6 30.Sd6 fxe3 31.Sc4 exf2 32.Txf2 b5 33.Se3 a5 34.Kg3 a4 35.Tc2 Tf8 36.Kg4 Ld4 37.Te2 Lxe3 38.Txe3 Tf2 39.b3 Txg2+ 40.Kf3 Txa2 41.bxa4 ½-½"
+
+# Partie 12 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 12 (London), 27.8.1986 · ECO D55"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.Sf3 Sf6 5.Lg5 h6 6.Lxf6 Lxf6 7.e3 0-0 8.Tc1 c6 9.Ld3 Sd7 10.0-0 dxc4 11.Lxc4 c5 12.De2 a6 13.Tfd1 cxd4 14.Sxd4 De7 15.Se4 Le5 16.Sf3 Lb8 17.Dd2 b5 18.Le2 Sf6 19.Sxf6+ Dxf6 20.Dd4 Lb7 21.Dxf6 gxf6 22.b3 f5 23.g3 Lxf3 24.Lxf3 Ta7 25.Tc6 Kg7 26.Le2 Le5 27.h3 Lf6 28.Tdd6 Tfa8 29.Kg2 Le7 30.Td2 b4 31.g4 fxg4 32.hxg4 a5 33.f4 Td8 34.Txd8 ½-½"
+
+# Partie 13 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 13 (Leningrad), 5.9.1986 · ECO D79"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sf3 Lg7 4.g3 c6 5.Lg2 d5 6.cxd5 cxd5 7.Sc3 0-0 8.Se5 e6 9.0-0 Sfd7 10.f4 f6 11.Sf3 Sc6 12.Le3 Sb6 13.Lf2 f5 14.Se5 Ld7 15.Dd2 Sc8 16.De3 Kh8 17.Tfd1 Sd6 18.b3 Tc8 19.Tac1 Le8 20.Le1 Lf6 21.Sa4 b6 22.Sb2 Se4 23.Sbd3 g5 24.Sxc6 Lxc6 25.Se5 gxf4 26.gxf4 Le8 27.Dh3 Tg8 28.Kf1 Txc1 29.Txc1 h5 30.Lb4 a5 31.La3 Lxe5 32.dxe5 Tg4 33.Lxe4 dxe4 34.Ld6 Txf4+ 35.Ke1 Tg4 36.De3 Dg5 37.Dxg5 Txg5 38.Tc8 Tg8 39.e3 h4 40.h3 a4 ½-½"
+
+# Partie 14 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 14 (Leningrad), 8.9.1986 · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.d4 Te8 11.Sbd2 Lf8 12.a4 h6 13.Lc2 exd4 14.cxd4 Sb4 15.Lb1 c5 16.d5 Sd7 17.Ta3 c4 18.axb5 axb5 19.Sd4 Txa3 20.bxa3 Sd3 21.Lxd3 cxd3 22.Lb2 Da5 23.Sf5 Se5 24.Lxe5 dxe5 25.Sb3 Db6 26.Dxd3 Ta8 27.Tc1 g6 28.Se3 Lxa3 29.Ta1 Ta4 30.Sg4 Lf8 31.Tc1 Dd6 32.Sc5 Tc4 33.Txc4 bxc4 34.Sxb7 cxd3 35.Sxd6 Lxd6 36.Kf1 Kg7 37.f3 f5 38.Sf2 d2 39.Ke2 Lb4 40.Sd3 Lc3 41.Sc5 1-0"
+
+# Partie 15 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 15 (Leningrad), 12.9.1986 · ECO D98"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Lg4 8.Le3 Sfd7 9.Td1 Sc6 10.Le2 Sb6 11.Dc5 Dd6 12.e5 Dxc5 13.dxc5 Sc8 14.Sb5 Tb8 15.Sxc7 e6 16.Sb5 S8e7 17.Td2 b6 18.cxb6 axb6 19.Lg5 Sf5 20.b3 h6 21.Lf6 Lxf3 22.Lxf3 Sxe5 23.Lxe5 Lxe5 24.0-0 Tfd8 25.Tfd1 Txd2 26.Txd2 Tc8 27.g3 Tc1+ 28.Kg2 Kf8 29.Le4 Ke7 ½-½"
+
+# Partie 16 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 16 (Leningrad), 15.9.1986 · ECO C92"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Lb7 10.d4 Te8 11.Sbd2 Lf8 12.a4 h6 13.Lc2 exd4 14.cxd4 Sb4 15.Lb1 c5 16.d5 Sd7 17.Ta3 c4 18.Sd4 Df6 19.S2f3 Sc5 20.axb5 axb5 21.Sxb5 Txa3 22.Sxa3 La6 23.Te3 Tb8 24.e5 dxe5 25.Sxe5 Sbd3 26.Sg4 Db6 27.Tg3 g6 28.Lxh6 Dxb2 29.Df3 Sd7 30.Lxf8 Kxf8 31.Kh2 Tb3 32.Lxd3 cxd3 33.Df4 Dxa3 34.Sh6 De7 35.Txg6 De5 36.Tg8+ Ke7 37.d6+ Ke6 38.Te8+ Kd5 39.Txe5+ Sxe5 40.d7 Tb8 41.Sxf7 1-0"
+
+# Partie 17 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 17 (Leningrad), 17.9.1986 · ECO D98"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Lg4 8.Le3 Sfd7 9.Td1 Sc6 10.Le2 Sb6 11.Dc5 Dd6 12.e5 Dxc5 13.dxc5 Sc8 14.h3 Lxf3 15.Lxf3 Lxe5 16.Lxc6 bxc6 17.Ld4 Lf4 18.0-0 a5 19.Tfe1 a4 20.Te4 Lh6 21.Le5 a3 22.b3 Sa7 23.Td7 Lc1 24.Txc7 Lb2 25.Sa4 Sb5 26.Txc6 Tfd8 27.Tb6 Td5 28.Lg3 Sc3 29.Sxc3 Lxc3 30.c6 Ld4 31.Tb7 1-0"
+
+# Partie 18 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 18 (Leningrad), 19.9.1986 · ECO E12"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.Sc3 Lb4 5.Lg5 Lb7 6.e3 h6 7.Lh4 Lxc3+ 8.bxc3 d6 9.Sd2 g5 10.Lg3 De7 11.a4 a5 12.h4 Tg8 13.hxg5 hxg5 14.Db3 Sa6 15.Tb1 Kf8 16.Dd1 Lc6 17.Th2 Kg7 18.c5 bxc5 19.Lb5 Sb8 20.dxc5 d5 21.Le5 Kf8 22.Th6 Se8 23.Dh5 f6 24.Th7 Sg7 25.Df3 Kf7 26.Dh5+ Kf8 27.Df3 Kf7 28.Th6 Se8 29.e4 g4 30.Df4 Lxb5 31.Txb5 Sd7 32.Lxc7 Sxc5 33.De3 Sxe4 34.Sxe4 dxe4 35.Lxa5 f5 36.Lb4 Dd7 37.Dd4 Ta7 38.Th7+ Sg7 39.a5 Kg6 40.Dxd7 Txd7 41.Th4 Tgd8 42.c4 Td1+ 43.Ke2 Tc1 44.a6 Tc2+ 45.Ke1 Ta2 46.Tb6 Td3 47.c5 Ta1+ 48.Ke2 Ta2+ 49.Ke1 g3 50.fxg3 Txg3 51.Kf1 Tgxg2 52.Le1 Tgc2 53.c6 Ta1 54.Th3 f4 55.Tb4 Kf5 56.Tb5+ e5 57.Ta5 Td1 58.a7 e3 0-1"
+
+# Partie 19 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 19 (Leningrad), 24.9.1986 · ECO D97"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Sa6 8.Le2 c5 9.d5 e6 10.0-0 exd5 11.exd5 Lf5 12.Lf4 Te8 13.Tad1 Se4 14.Sb5 Df6 15.Ld3 Sb4 16.Sc7 Sxd3 17.Sxe8 Txe8 18.Dxd3 Dxb2 19.Tde1 Db4 20.Sd2 Da4 21.Dc4 Dxc4 22.Sxc4 Lc3 23.Sd2 Lxd2 24.Lxd2 Ld7 25.Lf4 Lb5 26.f3 g5 27.Lxg5 Lxf1 28.Kxf1 Sd6 29.Le7 Sc8 30.Lxc5 Td8 31.Te5 f6 32.Tf5 b6 33.Ld4 Se7 34.Lxf6 Txd5 35.Tg5+ Txg5 36.Lxg5 Sc6 37.Ke2 Kf7 38.Kd3 Ke6 39.Kc4 Se5+ 40.Kd4 Sc6+ 1-0"
+
+# Partie 20 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 20 (Leningrad), 29.9.1986 · ECO E06"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 Le7 5.Sf3 0-0 6.0-0 dxc4 7.Dc2 a6 8.Dxc4 b5 9.Dc2 Lb7 10.Lg5 Sbd7 11.Lxf6 Sxf6 12.Sbd2 Tc8 13.Sb3 c5 14.dxc5 Ld5 15.Tfd1 Lxb3 16.Dxb3 Dc7 17.a4 Dxc5 18.axb5 axb5 19.Sd4 b4 20.e3 Tfd8 21.Td2 Db6 ½-½"
+
+# Partie 21 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 21 (Leningrad), 1.10.1986 · ECO E15"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 La6 5.b3 Lb4+ 6.Ld2 Le7 7.Lg2 0-0 8.0-0 d5 9.Se5 c6 10.Lc3 Sfd7 11.Sxd7 Sxd7 12.Sd2 Tc8 13.e4 dxc4 14.bxc4 b5 15.Te1 bxc4 16.Dc2 Dc7 17.Sf1 e5 18.Se3 exd4 19.Lxd4 Lc5 20.Lxc5 Sxc5 21.Sxc4 Tfd8 22.Tad1 Txd1 23.Txd1 Td8 24.Txd8+ Dxd8 25.h4 Dd4 26.Db2 Dxb2 27.Sxb2 f6 28.f3 Kf7 29.Lf1 Lb5 30.Kf2 Ke6 31.Lc4+ Kd6 32.Ke3 Sd7 33.f4 Sb6 34.Lg8 h6 35.Sd3 Sd7 36.Kd4 c5+ 37.Kc3 Lc6 38.Sf2 Sb6 39.Lb3 Sa8 40.Kd3 Sb6 41.Lc2 Lb5+ 42.Kc3 Sa4+ 43.Kd2 c4 44.e5+ fxe5 45.Se4+ Ke6 ½-½"
+
+# Partie 22 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 22 (Leningrad), 3.10.1986 · ECO D55"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Sc3 Le7 5.Lg5 h6 6.Lxf6 Lxf6 7.e3 0-0 8.Tc1 c6 9.Ld3 Sd7 10.0-0 dxc4 11.Lxc4 e5 12.h3 exd4 13.exd4 Sb6 14.Lb3 Lf5 15.Te1 a5 16.a3 Te8 17.Txe8+ Dxe8 18.Dd2 Sd7 19.Df4 Lg6 20.h4 Dd8 21.Sa4 h5 22.Te1 b5 23.Sc3 Db8 24.De3 b4 25.Se4 bxa3 26.Sxf6+ Sxf6 27.bxa3 Sd5 28.Lxd5 cxd5 29.Se5 Dd8 30.Df3 Ta6 31.Tc1 Kh7 32.Dh3 Tb6 33.Tc8 Dd6 34.Dg3 a4 35.Ta8 De6 36.Txa4 Df5 37.Ta7 Tb1+ 38.Kh2 Tc1 39.Tb7 Tc2 40.f3 Td2 41.Sd7 Txd4 42.Sf8+ Kh6 43.Tb4 Tc4 44.Txc4 dxc4 45.Dd6 c3 46.Dd4 1-0"
+
+# Partie 23 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Anatoly Karpov – Garry Kasparov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 23 (Leningrad), 6.10.1986 · ECO A30"
+loesung = "1.Sf3 Sf6 2.c4 b6 3.g3 c5 4.Lg2 Lb7 5.0-0 g6 6.d4 cxd4 7.Dxd4 Lg7 8.Sc3 d6 9.Td1 Sbd7 10.b3 Tc8 11.Lb2 0-0 12.De3 Te8 13.Tac1 a6 14.La1 Tc5 15.a4 Da8 16.Se1 Tf5 17.Lxb7 Dxb7 18.f3 h5 19.Sg2 Tc5 20.Lb2 Tcc8 21.La3 Sc5 22.Tb1 Se6 23.Dd3 Sc7 24.Sf4 b5 25.cxb5 axb5 26.Sxb5 Sxb5 27.Dxb5 Dxb5 28.axb5 Tb8 29.Lb2 Tb7 30.b6 Teb8 31.b4 Sd7 32.Lxg7 Kxg7 ½-½"
+
+# Partie 24 – Züge: Mehrheit aus en-Wikipedia, de-Wikipedia und PGN Mentor (siehe Kopf); Datum und ECO: Wikipedia
+[[aufgabe]]
+nr = 24
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Garry Kasparov – Anatoly Karpov"
+turnier = "WM-Kampf London/Leningrad 1986, Partie 24 (Leningrad), 8.10.1986 · ECO E16"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 Lb7 5.Lg2 Lb4+ 6.Ld2 a5 7.0-0 0-0 8.Lg5 Le7 9.Dc2 h6 10.Lxf6 Lxf6 11.Sc3 g6 12.Tad1 d6 13.h4 h5 14.e4 Sd7 15.e5 Lg7 16.d5 Sxe5 17.Sxe5 Lxe5 18.dxe6 Lxg2 19.exf7+ Kxf7 20.Kxg2 Lxc3 21.Dxc3 Df6 22.Dxf6+ Kxf6 23.a4 Tae8 24.Tfe1 Txe1 25.Txe1 Td8 26.Td1 c6 27.Kf3 Ke5 28.Ke3 Tf8 29.f3 Th8 30.Te1 Tb8 31.Kd3+ Kf6 32.Te4 d5 33.cxd5 cxd5 34.Te2 b5 35.Kd4 bxa4 36.Kxd5 Tb3 37.Ke4 Tb4+ 38.Kd5 Tb5+ 39.Kd4 Tb4+ 40.Kd5 Tb3 41.Ke4 ½-½"
