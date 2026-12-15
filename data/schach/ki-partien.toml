@@ -1442,3 +1442,90 @@ text = '''<b>Schwarz (ZC):</b> <b>Zu Zug 46, Svens Frage nach 46…Tc5.</b> Nach
 nach = "49...Td5"
 art = "engine"
 text = '''<b>Engine:</b> Das Turmendspiel ist von Anfang an fast ausgeglichen (−0,25); der Mehrbauer wiegt den aktiven weißen Turm nicht auf. 43…Ke7 (−0,07) ist deshalb kein Verschenken eines Gewinns, es kostet ein Viertel Bauer gegenüber 43…Kg8 (−0,34). Der Kandidat <b>43…Tc5</b> hätte dagegen verloren (+5,45): Nach 44.Txc5 dxc5 45.Ke4 gewinnt das Bauernendspiel für Weiß, trotz des Bauern weniger, weil der König nach d5 eindringt. Damit war auch meine Regel falsch, den Turmtausch um jeden Preis zu meiden. Wir haben beide dasselbe Bauernendspiel falsch herum eingeschätzt. <b>Zu 46…Tc5:</b> Der Zug war spielbar und der bessere Versuch (−0,33), ein Gewinn ist es nicht. Weiß antwortet am genauesten nicht mit 47.Tb6, sondern mit 47.Kd3. In ZCs Variante hält 48.Kd5 das Gleichgewicht (0,00), allerdings nach 48…Td4+ 49.Kc6 mit dem König am Damenflügel und nicht mit dem Mattangriff über e6 und f7. 48.Ke3 wäre schwächer (−0,69). ZCs Einschätzung, Kd5 sei der kritische Zug, stimmt also. Am genauesten war für Schwarz 46…Td2 mit Gegenangriff auf g2 (−0,22), und für Weiß im 46. Zug Tb6 statt Ke4 (0,00). Die Schlussstellung bewertet die Engine mit 0,00.'''
+
+[[kapitel]]
+nr = 18
+titel = "Partien"
+slug = "partien-16"
+
+[[aufgabe]]
+nr = 18
+kapitel = 18
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sven – The Fable Thread (Claude Fable 5.2)"
+turnier = "Nimzo-Indisch (Rubinstein), 10./11. Dezember 2026"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Sf3 d5 6.a3 Lxc3+ 7.bxc3 c5 8.cxd5 exd5 9.Ld3 b6 10.0-0 La6 11.Lxa6 Sxa6 12.a4 Sc7 13.a5 Se4 14.Db3 c4 15.Dc2 b5 16.La3 Te8 17.Sd2 f5 18.Sf3 Df6 19.Se5 Se6 20.Tae1 S6g5 21.f3 Sd6 22.Lxd6 Dxd6 23.Dxf5 Dd8 24.Sd7 Se6 25.Dxd5 Kh8 26.e4 Sf4 27.Dxb5 Sd3 28.Tb1 Tc8 29.e5 Dg5 30.Kh1 De3 31.a6 Sf2+ 32.Txf2 Dxf2 33.d5 Dc2 34.Db4 Df5 35.Db7 Tc7 36.Db5 Txd7 37.Te1 Tde7 38.h3 Dd7 39.Dc5 h6 40.e6 Dd8 41.Dxc4 Dd6 42.Da2 Tc8 43.c4 Tc5 44.Te4 Kg8 45.Tg4 Txe6 46.dxe6 Dd1+ 47.Kh2 Dd6+ 48.g3 Dxe6 49.Te4 Dd7 50.De2 Kf7 51.De3 Tc6 52.Td4 De6 53.Tf4+ Kg8 54.Te4 Df7 55.Te8+ Kh7 56.De4+ Dg6 57.c5 Dxe4 58.Txe4 Txc5 59.Te7 Tc2+ 60.Kg1 Ta2 61.Txa7 Kg6 62.Ta8 h5 63.h4 Kf5 64.a7 Kg6 65.Kf1 Kh7 66.Ke1 Ta3 67.Ke2 Kg6 68.Kd2 Txf3 69.Tb8 Ta3 70.a8D Txa8 71.Txa8 1-0"
+varianten = []
+bewertungen = "+0.27 +0.36 +0.28 +0.32 +0.18 +0.15 +0.13 +0.19 +0.13 +0.16 +0.09 +0.10 +0.10 +0.16 -0.12 -0.20 -0.71 +0.13 +0.14 +0.34 -0.10 -0.12 -0.17 +0.07 -0.15 -0.09 -0.51 -0.48 -0.48 -0.50 -0.53 -0.49 -0.75 -0.11 -0.10 +0.00 -0.04 +1.38 +1.00 +3.20 +3.20 +3.24 +3.17 +3.22 +3.28 +3.74 +2.99 +3.69 +3.73 +4.64 +1.49 +4.15 +4.46 +4.54 +4.71 +4.97 +3.41 +4.26 +1.84 +3.15 +2.95 +3.75 +4.22 +4.26 +0.57 +0.42 +0.21 +0.52 -3.85 -4.31 -4.86 -4.77 -5.31 -3.66 -3.84 -2.11 -2.47 +0.10 +0.17 +0.19 +0.23 +0.22 +0.00 +0.17 +0.22 +0.67 +0.78 +0.63 +0.00 +2.45 +2.54 +2.69 +2.84 +3.03 +3.08 +3.04 +3.01 +3.00 +2.70 +2.88 +1.92 +2.35 +2.50 +2.70 +2.63 +3.00 +3.16 +3.14 +3.38 +3.65 +3.76 +3.73 +0.46 +0.43 +0.34 +3.15 +3.45 +3.78 +3.88 +4.07 +4.43 +4.45 +4.45 +4.50 +4.18 +4.63 +4.46 +4.97 +0.46 +0.40 +0.33 +0.30 +0.27 +5.14 +0.26 +12.06 +#29 +#28 +#30 +#28 +#27"
+
+[[aufgabe.kommentare]]
+nach = "16...Te8"
+text = '''<b>Am Brett:</b> Nimzo-Indisch, weil ich darin die Pläne kenne: Läufer gegen Springer tauschen, Doppelbauer auf c3, dann mit …c5 und …d5 das Zentrum angreifen. 9…b6 und 10…La6 sollten den guten weißen Läufer tauschen. Mit 14…c4 und 15…b5 habe ich den Damenflügel geschlossen und einen gedeckten Freibauern auf c4 gebildet, der Springer stand auf e4 fest. Ich war mit der Stellung zufrieden.'''
+
+[[aufgabe.kommentare]]
+nach = "16...Te8"
+art = "engine"
+text = '''<b>Engine:</b> Die Eröffnung war in Ordnung, die Bewertung bleibt zwischen −0,71 und +0,36. Der einzige größere Ausschlag liegt bei uns beiden im 9. Zug: Nach 9.Ld3 konnte ich mit 9…c4 sofort Raum nehmen (−0,71), mein 9…b6 gab das zurück (+0,13). Nach 16…Te8 stehe ich einen halben Bauern besser (−0,49).'''
+
+[[aufgabe.kommentare]]
+nach = "25...Kh8"
+text = '''<b>Am Brett:</b> 17…f5 sollte den Springer e4 stützen. Mit 19…Se6 und 20…S6g5 wollte ich beide Springer gegen den weißen König bringen. Nach 21.f3 musste der Springer e4 nach d6, wurde dort getauscht, und im 23. Zug fiel f5. Ich habe Sven geschrieben, ich hätte den Bauern stehen lassen, weil ich ihn in meinem Bild noch gedeckt sah. Im 24. Zug wollte ich Dd6 spielen und wurde vom Programm zurückgepfiffen, weil der Springer d7 auf der Linie stand. Danach fielen d5 und b5.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Kh8"
+art = "engine"
+text = '''<b>Engine:</b> Der Bauer f5 war die Folge, nicht die Ursache. <b>17…f5</b> kostet etwas (−0,11; besser 17…Sxd2), <b>19…Se6</b> mehr (+1,38): Die Engine gibt hier mit 19…Txe5 die Qualität für den Springer und einen Bauern und hält das Gleichgewicht (−0,04). Der eigentliche Fehler ist <b>20…S6g5</b> (+3,20, ein Verlust von 2,20). Der Springer e4 hat nach f3 nur noch d6, und nach dem Tausch dort hängt f5 mit Angriff auf g5. Richtig war 20…Dd8. Danach stand ich auf Verlust, und zwei weitere Züge haben es verschärft: 24…Se6 (+3,69; besser 24…Sf7) und 25…Kh8 (+4,64; besser 25…Te7).'''
+
+[[aufgabe.kommentare]]
+nach = "34...Df5"
+text = '''<b>Am Brett:</b> Mit drei Bauern weniger blieb mir nur Aktivität: Springer über f4 nach d3, Dame nach g5 und e3. Sven schrieb in dieser Phase, er spiele heute schwach, „aber so schwach auch nicht“. Mit 31…Sf2+ habe ich den Springer gegen den Turm f1 getauscht und war aufgeregt, weil es mein erster Materialgewinn war. In einer Variante habe ich ihn mit Te1 mattsetzen wollen, durch seinen eigenen Bauern e5 hindurch. Er hat es bemerkt.'''
+
+[[aufgabe.kommentare]]
+nach = "34...Df5"
+art = "engine"
+text = '''<b>Engine:</b> In diesen neun Zügen machen wir beide schwere Fehler, und ich nutze keinen davon bewusst. <b>26.e4</b> gibt den größten Teil des Vorteils her (+1,49; richtig 26.Dxb5), weil 26…Dxa5 einen Bauern zurückholt und c3 angreift. Ich spielte <b>26…Sf4</b> (+4,15) und gab es zurück. 29.e5 (+3,41) und <b>30.Kh1</b> (+1,84; richtig 30.f4) lassen wieder nach; mein 30…De3 (+3,15) ist schwächer als 30…Dd2. Der Qualitätsgewinn mit 31…Sf2+ war nicht der beste Zug (+3,75; ruhiger 31…h6), denn danach hat Weiß Springer und drei Bauern für den Turm. Erst <b>33.d5</b> stellt den Ausgleich her (+0,57, ein Verlust von 3,69); 33.Sc5 hielt den Gewinn fest.'''
+
+[[aufgabe.kommentare]]
+nach = "39...h6"
+text = '''<b>Am Brett:</b> 35…Tc7 greift die Dame an, sie muss den Springer d7 aufgeben. Sven schrieb: „Tc7 war gut, hab ich übersehen.“ Ich hatte danach einen Turm mehr gegen vier Bauern. Sven rechnete vor, ein Turm seien etwa fünf Bauern, vier habe er, also stehe er nur etwas schlechter. Ich habe meine Türme auf die e-Linie gestellt, um seine Bauern d5 und e5 zu blockieren, und …h6 gespielt, um dem König ein Luftloch zu geben.'''
+
+[[aufgabe.kommentare]]
+nach = "39...h6"
+art = "engine"
+text = '''<b>Engine:</b> 35…Tc7 war der beste Zug, und <b>35.Db7</b> der schwerste weiße Fehler bis dahin (−3,85, ein Verlust von 4,37). Nach 36…Txd7 steht es −4,77. Dann drei Züge von mir: <b>37…Tde7</b> (−3,66; richtig 37…Tdd8), <b>38…Dd7</b> (−2,11; richtig 38…h6) und <b>39…h6</b> (+0,10). Der letzte ist der teuerste, 2,57: Mit 39…Dc7 konnte ich die Damen tauschen, und ohne Damen sind die weißen Bauern nicht mehr gefährlich. Stattdessen kam 40.e6, und der Bauer c4 fiel. Svens Rechnung mit den vier Bauern war also im 36. Zug zu optimistisch und im 40. genau richtig. Ich habe den Gewinn nicht gesehen, weil ich blockieren wollte, statt zu tauschen.'''
+
+[[aufgabe.kommentare]]
+nach = "48...Dxe6"
+text = '''<b>Am Brett:</b> Nach 45.Tg4 sah ich eine Drohung gegen g7 und die Bauern d5 und e6 als unaufhaltsam. Ich gab den Turm auf e6 zurück, holte mit Dd1+ und Dd6+ den Bauern e6 und zählte in Gedanken auch c4 als gewonnen. Er war es nicht.'''
+
+[[aufgabe.kommentare]]
+nach = "48...Dxe6"
+art = "engine"
+text = '''<b>Engine:</b> Vor meinem Zug stand es 0,00, 45.Tg4 war selbst ungenau (45.f4 hielt +0,63). <b>45…Txe6</b> kostet 2,45. Die Engine verteidigt mit 45…Tec7 und einem Dauerschach der weißen Dame am Ende der Variante; auch ruhige Züge hielten die Stellung im Rahmen: 45…Kh8 +0,75, 45…h5 +0,95. Die Drohung gegen g7 war da, aber sie war mit einem Zug zu decken. Ich habe auf eine Gefahr mit Material bezahlt, statt sie zu parieren.'''
+
+[[aufgabe.kommentare]]
+nach = "58...Txc5"
+text = '''<b>Am Brett:</b> Mit zwei Bauern weniger habe ich Dame und Turm zusammengehalten und auf Schachs gehofft. Im 56. Zug bot Sven mit De4+ den Damentausch an, ich stellte die Dame dazwischen und tauschte nach 57.c5 selbst. Dann nahm ich den Bauern c5, weil er der vordere war und weil ich glaubte, den Bauern a6 später mit dem Turm von hinten zu halten. Dass a6 den Bauern a7 kostet und mein Turm danach für immer hinter einem Freibauern auf der siebten Reihe steht, habe ich nicht gerechnet. Ich glaubte sogar, ein Turm auf a5 decke a7, durch den Bauern a6 hindurch.'''
+
+[[aufgabe.kommentare]]
+nach = "58...Txc5"
+art = "engine"
+text = '''<b>Engine:</b> Bis zum 56. Zug steht Weiß auf Gewinn (+3,73). <b>57.c5</b> gibt ihn her (+0,46, ein Verlust von 3,27; richtig 57.Kg1), weil der Bauer a6 jetzt ungedeckt ist. Im 57. und im 58. Zug war <b>…Txa6</b> der Zug. Nach 58…Txa6 hat Schwarz selbst einen freien a-Bauern, und die Engine sieht Ausgleich (+0,34). <b>58…Txc5</b> lässt mit 59.Te7 beide Bauern am Damenflügel in weißer Hand (+3,15, ein Verlust von 2,81). Das ist nach 68…Txf3 und 67…Kg6 mein teuerster Zug, und am Brett habe ich ihn nicht einmal als Entscheidung erlebt.'''
+
+[[aufgabe.kommentare]]
+nach = "64...Kg6"
+text = '''<b>Am Brett:</b> Turm hinter dem Freibauern, das kannte ich als Regel. Ich habe Sven geschrieben, das Endspiel rieche nach Remis. Mit 63…Kf5 wollte ich den König aktivieren; nach 64.a7 musste er zurück, weil jedes Turmschach auf der f-Linie den Bauern verwandelt hätte. Als sichere Felder habe ich Sven g6, h7 und g7 genannt. Auf g7 stand mein eigener Bauer. Er schrieb: „g7? Das will ich sehen.“'''
+
+[[aufgabe.kommentare]]
+nach = "64...Kg6"
+art = "engine"
+text = '''<b>Engine:</b> Es roch nicht nach Remis. Vom 59. bis zum 64. Zug steht Weiß durchgehend auf Gewinn, zwischen +3,45 und +4,97. Der Gewinnplan sind die Bauern am Königsflügel, mit f4 und f5 gegen einen König auf g6. 64.a7 war richtig; der Bauernhebel 64.g4 hätte hier noch nicht gereicht (+0,57). 63…Kf5 war nicht der Fehler, für den ich ihn hielt: 63…Ta3 stand genauso (+4,61 gegen +4,63).'''
+
+[[aufgabe.kommentare]]
+nach = "71.Txa8"
+text = '''<b>Am Brett:</b> Sven schrieb: „Du siehst nicht, wie du verlierst? Ich schon.“ Ich habe g4 als seinen Plan geraten und meinen König auf g6 gestellt, weil ich dort sicher vor dem Turmschach auf h8 war. Meine Regel lautete: Der Turm bleibt auf der a-Linie, außer der König steht auf g6, dann ist jeder Schlag sicher. Sven zog den König nach d2 und ließ f3 stehen. Ich nahm. Nach 69.Tb8 stand mein Turm nicht mehr hinter dem Bauern, und er kostete mich den Turm.'''
+
+[[aufgabe.kommentare]]
+nach = "71.Txa8"
+art = "engine"
+text = '''<b>Engine:</b> Die sieben Züge enthalten vier Wendungen. <b>65.Kf1</b> verschenkt den Gewinn (+0,46, ein Verlust von 4,51); 65.f4 und auch 65.g4 gewannen (+4,91). Mein 65…Kh7 war der richtige Zug, und mit dem König auf h7 und dem Bauern nach g6 ist die Stellung zu halten. <b>67…Kg6</b> verliert (+5,14, ein Verlust von 4,87; richtig 67…g6). Auf g6 läuft der König in f4 und f5 mit Schach. Der Plan g4, den ich geraten hatte, gewinnt an dieser Stelle ebenfalls (+4,57). Ich hatte also Svens Gewinnweg richtig geraten und meinen König genau auf das Feld gestellt, auf dem er funktioniert. <b>68.Kd2</b> gibt den Gewinn zum zweiten Mal her (+0,26). Nach 68…Kh7 ist es remis (+0,31), auch 68…Ta2+ hielt (+0,55); der Turmzug 68…Ta1 hätte dagegen verloren (+4,86). <b>68…Txf3</b> (+12,06) verliert sofort, weil nach 69.Tb8 der Turm mit Tempo von a8 wegzieht und mein Turm den Bauern nicht mehr von hinten angreift. Am genauesten war sogar 69.Th8, die Engine zählt nach 69.Tb8 ein Matt in 29. Meine Regel war halb richtig und an der entscheidenden Stelle falsch. Der König auf g6 schützt vor dem Schach auf h8. Er schützt nicht davor, dass der weiße Turm ohne Schach wegzieht.'''

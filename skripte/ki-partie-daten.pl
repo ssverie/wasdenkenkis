@@ -57,8 +57,7 @@ for my $t (@tok) {
     if ($tiefe == 0) { push @haupt, deutsch($t) }
     elsif ($tiefe == 1) { push @{ $aktvar->[1] }, deutsch($t) }
 }
-die "Bewertungen: " . scalar(grep { defined } @bew) . " für " . scalar(@haupt) . " Halbzüge\n"
-    unless @bew == @haupt && !grep { !defined } @bew;
+$#bew = $#haupt;   # PGN darf nur einzelne Bewertungen tragen (2026-12-15, The Fable Thread: 17 von 141) – Rest siehe unten
 
 sub linie {   # Züge ab Halbzug-Index $i mit Nummern
     my ($i, @z) = @_;
@@ -107,6 +106,18 @@ my @ist;
 for my $z (@mvzuege) { push @ist, $z }
 my $gleich = join(' ', map { s/^\d+\.(\.\.)?//r } @ist) eq join(' ', @haupt);
 die "Zugzeilen der Seite ≠ PGN-Hauptlinie\n" unless $gleich;
+# Fehlen in der PGN Bewertungen, kommen sie von der Seite – vorausgesetzt, die Seite hat je Halbzug eine
+# und jede Bewertung der PGN steht genauso auf der Seite.
+if (grep { !defined } @bew) {
+    die "Bewertungen: PGN " . scalar(grep { defined } @bew) . ", Seite " . scalar(@mvbew) . " für " . scalar(@haupt) . " Halbzüge\n"
+        unless @mvbew == @haupt;
+    for my $i (0 .. $#bew) {
+        next unless defined $bew[$i];
+        die "Bewertung Halbzug $i: PGN $bew[$i], Seite $mvbew[$i]\n" unless $bew[$i] eq $mvbew[$i];
+    }
+    printf STDERR "Bewertungen: %d aus der PGN, %d von der Seite ergänzt\n", scalar(grep { defined } @bew), scalar(grep { !defined } @bew);
+    @bew = @mvbew;
+}
 die "Bewertungen der Seite ≠ PGN (" . scalar(@mvbew) . " gegen " . scalar(@bew) . ")\n"
     unless join(' ', @mvbew) eq join(' ', @bew);
 for (@komm) { die "Kommentar enthält ''' – von Hand setzen\n" if $_->[2] =~ /'''/ }
