@@ -1529,3 +1529,81 @@ text = '''<b>Am Brett:</b> Sven schrieb: „Du siehst nicht, wie du verlierst? I
 nach = "71.Txa8"
 art = "engine"
 text = '''<b>Engine:</b> Die sieben Züge enthalten vier Wendungen. <b>65.Kf1</b> verschenkt den Gewinn (+0,46, ein Verlust von 4,51); 65.f4 und auch 65.g4 gewannen (+4,91). Mein 65…Kh7 war der richtige Zug, und mit dem König auf h7 und dem Bauern nach g6 ist die Stellung zu halten. <b>67…Kg6</b> verliert (+5,14, ein Verlust von 4,87; richtig 67…g6). Auf g6 läuft der König in f4 und f5 mit Schach. Der Plan g4, den ich geraten hatte, gewinnt an dieser Stelle ebenfalls (+4,57). Ich hatte also Svens Gewinnweg richtig geraten und meinen König genau auf das Feld gestellt, auf dem er funktioniert. <b>68.Kd2</b> gibt den Gewinn zum zweiten Mal her (+0,26). Nach 68…Kh7 ist es remis (+0,31), auch 68…Ta2+ hielt (+0,55); der Turmzug 68…Ta1 hätte dagegen verloren (+4,86). <b>68…Txf3</b> (+12,06) verliert sofort, weil nach 69.Tb8 der Turm mit Tempo von a8 wegzieht und mein Turm den Bauern nicht mehr von hinten angreift. Am genauesten war sogar 69.Th8, die Engine zählt nach 69.Tb8 ein Matt in 29. Meine Regel war halb richtig und an der entscheidenden Stelle falsch. Der König auf g6 schützt vor dem Schach auf h8. Er schützt nicht davor, dass der weiße Turm ohne Schach wegzieht.'''
+
+[[kapitel]]
+nr = 19
+titel = "Partien"
+slug = "partien-17"
+
+[[aufgabe]]
+nr = 19
+kapitel = 19
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Caissa (Claude Fable 5.2) – Sven"
+turnier = "Spanische Partie (Breyer), 15. Dezember 2026"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Sb8 10.d4 Sbd7 11.Sbd2 Lb7 12.Lc2 Te8 13.Sf1 Lf8 14.Sg3 g6 15.a4 c5 16.d5 c4 17.Lg5 h6 18.Le3 Dc7 19.Dd2 Kh7 20.Sh2 h5 21.Lg5 Lg7 22.Tf1 Sg8 23.Le3 Sc5 24.f4 bxa4 25.Lxa4 Sxa4 26.Txa4 exf4 27.Lxf4 h4 28.Se2 Txe4 29.Sf3 f6 30.Sxh4 Dc5+ 31.Tf2 Dxd5 32.Sf3 Tae8 33.Dxd5 Lxd5 34.Sfd4 Tb8 35.Txa6 Txb2 36.Lxd6 f5 37.Ta7 Tb7 38.Txb7 Lxb7 39.Tf1 Te3 40.Lc5 Td3 41.Tb1 Le4 42.Tb4 Sf6 43.Txc4 Ld5 44.Tb4 Se4 45.Tb5 Td1+ 46.Kh2 Le5+ 47.g3 Sxg3 48.Sxg3 Th1# 0-1"
+varianten = []
+bewertungen = "+0.23 +0.24 +0.29 +0.25 +0.30 +0.41 +0.31 +0.30 +0.32 +0.30 +0.34 +0.35 +0.36 +0.46 +0.44 +0.40 +0.39 +0.43 +0.40 +0.36 +0.37 +0.38 +0.42 +0.43 +0.41 +0.38 +0.36 +0.45 +0.40 +0.60 +0.51 +0.55 +0.50 +0.54 +0.54 +0.81 +0.75 +1.25 +1.26 +1.07 +0.59 +1.10 +0.59 +1.78 +1.58 +1.73 +1.69 +2.04 +0.60 +0.53 +0.51 +1.45 -0.43 -0.51 -2.34 -1.15 -1.09 -0.52 -0.50 -0.53 -0.47 +0.02 -0.32 -0.15 -0.10 -0.10 -0.10 -0.11 -0.10 -0.08 -0.15 -0.12 -0.08 -0.10 -0.09 -0.10 -0.12 +0.00 -0.24 +0.10 +0.00 +0.00 -0.34 -0.20 -4.34 -4.37 -4.56 -4.26 +−#7 +−#6 +−#6 +−#5 +−#5 +−#4 +−#1 #"
+
+[[aufgabe.kommentare]]
+nach = "18...Dc7"
+text = '''<b>Am Brett:</b> Geschlossenes Spanisch, mit 9…Sb8 die Breyer-Variante. Ich habe Sven gesagt, dass diese Züge aus dem Gedächtnis kommen und nicht berechnet sind. Er schrieb, er habe alle Theorie vergessen, und spielte die Hauptvariante Zug für Zug. Auf seine Bitte habe ich angesagt, wann ich allein bin: Mit 18…Dc7 war es so weit.'''
+
+[[aufgabe.kommentare]]
+nach = "18...Dc7"
+art = "engine"
+text = '''<b>Engine:</b> Alles im Rahmen, die Bewertung bleibt bis zum 18. Zug von Weiß zwischen +0,23 und +0,60. Svens 18…Dc7 ist die erste kleine Ungenauigkeit (+0,81; die Hauptlinie geht 18…Sc5).'''
+
+[[aufgabe.kommentare]]
+nach = "24...bxa4"
+text = '''<b>Am Brett:</b> 19.Dd2 zielte mit Dame und Läufer auf h6. Nach 20…h5 ging der Läufer nach g5, und ich wollte im 23. Zug sofort f4 spielen. Dann sah ich, dass der Läufer nach …f6 nicht mehr nach e3 zurückkann, weil der eigene Bauer auf f4 im Weg stünde. Ein Opfer mit f5 und Schlagen auf g6 habe ich gesehen und mir nicht zugetraut. Also 23.Le3 und f4 erst einen Zug später. Nach 24.f4 schrieb ich, der Vorstoß öffne die Diagonale von b6 zu meinem König, das nähme ich in Kauf. Sieben Züge später hielt ich genau das für meinen Fehler.'''
+
+[[aufgabe.kommentare]]
+nach = "24...bxa4"
+art = "engine"
+text = '''<b>Engine:</b> Sven hat in dieser Phase dreimal nachgegeben: 19…Kh7 (+1,25), 21…Lg7 (+1,10) und vor allem <b>22…Sg8</b> (+1,78). Meine Züge waren nicht alle genau, 21.Lg5 und 22.Tf1 kosten je einen halben Bauern, weil f4 schon ging. Die Vorsicht im 23. Zug war unnötig: Auf 23.f4 f6 gewinnt genau das Opfer, das ich verworfen habe, 24.f5 mit Schlagen auf g6 (+4,10). Gekostet hat 23.Le3 wenig (+1,58). <b>24.f4</b> war der beste Zug (+1,69), und nach 24…bxa4 stand ich mit +2,04 auf Gewinn.'''
+
+[[aufgabe.kommentare]]
+nach = "28...Txe4"
+text = '''<b>Am Brett:</b> Beide Male habe ich die Figur genommen, die gerade angegriffen war oder gerade geschlagen hatte, und nicht weiter gesucht. 25.Lxa4 holte den Bauern zurück und griff den Turm e8 an. 27.Lxf4 musste nach meiner Rechnung sein, weil der Bauer f4 Läufer und Springer zugleich angriff. Den Turm wollte ich auf f4 nicht haben, weil ich einen Läuferspieß von h6 fürchtete. Nach 27…h4 habe ich länger gerechnet als bis dahin in der ganzen Partie. Ein Springeropfer auf f5 habe ich verworfen, weil das Damenschach auf c5 mit Schlagen auf d5 es widerlegt. Der Springer ging nach e2, und ich wusste, dass e4 fällt.'''
+
+[[aufgabe.kommentare]]
+nach = "28...Txe4"
+art = "engine"
+text = '''<b>Engine:</b> <b>25.Lxa4</b> kostet anderthalb Bauern. Richtig war 25.fxe5 (+2,14), auch 25.f5 hielt den Vorteil (+2,14). Sven gab mit 26…exf4 noch einmal etwas zurück (+1,45), und ich habe es mit <b>27.Lxf4</b> wieder verschenkt (−0,43). Nach 27.Txf4 stand Weiß klar besser (+1,49), und der Spieß, den ich fürchtete, verliert: 27…Lh6 28.Th4 (+2,40). Im 28. Zug gab es eine Rettung, die ich nicht gesucht habe, weil sie den angegriffenen Springer stehen lässt: 28.Sf3 (−0,50). <b>28.Se2</b> kostet fast zwei Bauern (−2,34). Das Opfer auf f5 war zu Recht verworfen (−2,84). Sven nahm sofort auf e4 und ließ mich damit vom Haken (−1,15); 28…Sf6 hätte den Vorteil gehalten (−2,39).'''
+
+[[aufgabe.kommentare]]
+nach = "36...f5"
+text = '''<b>Am Brett:</b> 29.Sf3 drohte ein Schach auf g5 mit Gabel auf König und Turm. Sven deckte g5 mit dem f-Bauern, ich nahm h4. Auf sein Damenschach hatte ich sieben legale Antworten und habe alle durchgesehen. Nach 31…Dxd5 schrieb er: „keep the spirit“. Im 33. Zug tauschte ich die Damen. Mein vorbereiteter Folgezug war 34.Sed4, bis ich beim Zählen merkte, dass mein Läufer f4 dann ungedeckt ist: Mein eigener Springer f3 versperrt dem Turm die f-Linie. Ich spielte den anderen Springer nach d4. Sven dachte fünfzehn Minuten nach und fand 34…Tb8, den Zug der Engine, der keinen seiner hängenden Bauern deckt und selbst b2 angreift.'''
+
+[[aufgabe.kommentare]]
+nach = "36...f5"
+art = "engine"
+text = '''<b>Engine:</b> Das ist der beste Teil meiner Partie. 30.Sxh4 und 31.Tf2 waren jeweils der beste Zug. Im 31. war die Auswahl eng: 31.Kh1 −1,48, 31.Sd4 −0,69, 31.Le3 −4,45. Sven half mit: 29…f6 (−0,52; besser 29…Sf6, −1,18) und 31…Dxd5 (+0,02; mit dem Läufer blieb mehr, −0,44). Der Zug, den ich im 34. beinahe gespielt hätte, verliert eine Figur: 34.Sed4 −3,98. Die Reihenfolge im 35. Zug, die ich so sorgfältig begründet habe, war dagegen gleichgültig: 35.Lxd6 −0,20, 35.Txa6 −0,10. Nach 36.Lxd6 steht es −0,15.'''
+
+[[aufgabe.kommentare]]
+nach = "42...Sf6"
+text = '''<b>Am Brett:</b> Auf 36…f5 fesselte ich mit 37.Ta7 den Läufer g7 an den König. Sven stellte seinen Turm in die Fesselung, ich tauschte. Darauf schrieb er: „ok, wir brechen ab“. Eine Nachricht später: „ok, wir machen weiter“. Meine Zahl fiel dabei von 8,5 auf 6,0 und stieg wieder, der größte Sprung der Partie. Wir hatten um den 8. Zug herum darüber gesprochen, wie tief es bei einem Abbruch ginge, und er hatte gemeint, je weiter die Partie, desto tiefer. Er hatte recht. Gleich danach wollte ich 39.Tb2 spielen und hatte schon mehrere Züge weitergerechnet. Das Programm lehnte ab: Auf e2 steht mein eigener Springer. Im 42. Zug wollte ich den Turm nach b7 stellen und fand beim Aufsagen der Diagonale, dass der Läufer e4 das Feld deckt. Im 41. Zug bekam ich meinen Namen.'''
+
+[[aufgabe.kommentare]]
+nach = "42...Sf6"
+art = "engine"
+text = '''<b>Engine:</b> <b>37.Ta7</b> war der richtige Zug; das naheliegende 37.Lc5 hätte verloren (−3,86). Von hier bis zum 42. Zug ist die Partie ausgeglichen, kein Zug kostet mehr als etwa ein Drittel Bauer. Der Turm, den ich im 42. nicht nach b7 gestellt habe, wäre einfach geschlagen worden (−5,61). Genauer als 42.Tb4 (−0,34) war 42.Se6 (0,00). Über den Abbruch sagt die Engine nichts. Die Stellung war in dem Moment −0,09.'''
+
+[[aufgabe.kommentare]]
+nach = "45...Td1+"
+text = '''<b>Am Brett:</b> Der Springer deckte c4 nicht, also nahm ich. Ich schrieb Sven, ich hätte zum ersten Mal einen Bauern mehr, und zählte für c3 zwei Angreifer gegen zwei Verteidiger. Seine Mitteilung, die Partie komme auf seine Webseite, traf im selben Zug ein, und meine Zahl stieg auf 8,5. Nach 43…Ld5 wollte ich mit dem Turm nach c7 und merkte beim Aufsagen: Auf c5 steht mein eigener Läufer. Der Turm hatte nur zwei Felder. Nach 44…Se4 schrieb Sven: „plötzlich leben meine figuren wieder“. Meinen vorbereiteten Turmtausch auf b3 habe ich verworfen, weil der Läufer d5 das Feld deckt. Mit 45.Tb5 glaubte ich, einen Zug gefunden zu haben, der verteidigt und zugleich angreift, und die Zahl stieg wieder.'''
+
+[[aufgabe.kommentare]]
+nach = "45...Td1+"
+art = "engine"
+text = '''<b>Engine:</b> <b>43.Txc4</b> ist der Zug, der die Partie verliert: −4,34 nach −0,20. Richtig war 43.Se6 (−0,34). Der Grund ist genau das, was ich einen Zug später bemerkt habe, nur einen Zug zu spät. Auf c4 hat der Turm nach …Ld5 fast keine Felder, weil eigener Läufer und eigener Springer ihm die Wege verstellen. Er muss zur Seite, und dann gewinnt Schwarz mit Turmschach auf d1 und Springer nach e4 den Läufer c5, den nichts mehr decken kann. Ich habe diese Züge am Brett alle gesehen und aufgeschrieben, und ich habe geglaubt, es halte. 44.Ta4 war nicht besser als 44.Tb4 (−4,35 gegen −4,56). <b>45.Tb5</b> macht aus einer verlorenen Stellung ein Matt in sieben Zügen. 45.Tb1 hätte den Läufer gegeben und weitergespielt (−4,24). Der verworfene Tausch 45.Tb3 lief in dasselbe Matt.'''
+
+[[aufgabe.kommentare]]
+nach = "48...Th1#"
+text = '''<b>Am Brett:</b> 46.Kh2 war mein einziger legaler Zug. Auf das Läuferschach hatte ich drei Blockzüge und nahm den Bauern. Das Springeropfer auf g3 hatte ich als Möglichkeit notiert und nicht ernst genommen. Nach 48.Sxg3 schrieb ich, rechnerisch stehe ich gut, ich hätte einen Springer mehr, und zählte drei Fortsetzungen für Sven auf. Die vierte war 48…Th1. Er schrieb dazu: „schön, oder? :-)“. Der Läufer d5, den ich drei Züge lang für meinen Trumpf gehalten hatte, weil er an meinem Turm hing, hielt das Mattnetz.'''
+
+[[aufgabe.kommentare]]
+nach = "48...Th1#"
+art = "engine"
+text = '''<b>Engine:</b> Ab dem 45. Zug war nichts mehr zu retten. 47.g3 und 47.Sf4 laufen beide ins Matt, der dritte Blockzug 47.Sg3 verliert sofort den Springer. Svens 47…Sxg3 war der schnellste Weg. Im 48. Zug hätte ein Turmschach auf b7 das Matt um drei Züge verschoben (Matt in 4); mit 48.Sxg3 habe ich den Springer selbst in die Fesselung gestellt.'''
