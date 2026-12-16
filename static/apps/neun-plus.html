@@ -60,6 +60,23 @@
   .overlay.show { display:flex; }
   .overlay .end { font-size:24px; font-weight:700; background:var(--panel); padding:22px 30px; border-radius:12px; text-align:center; }
   .overlay .end button { margin-top:14px; }
+  /* Umwandlung mit Auswahl (wasdenkenkis.de, 2026-12-16, wie Schach 960) */
+  .overlay .promo { display:flex; gap:6px; background:var(--panel); padding:12px; border-radius:10px; }
+  .overlay .promo div { font-size:42px; cursor:pointer; padding:4px 8px; border-radius:8px; }
+  .overlay .promo div:hover { background:var(--accent); }
+  /* Zugliste zum Blättern (wasdenkenkis.de, 2026-12-16, wie Schach 960): aktueller Zug hervorgehoben, spätere blass */
+  .moves { max-height:220px; overflow-y:auto; font-size:13px; font-variant-numeric:tabular-nums; margin-bottom:14px; }
+  .moves .m { display:flex; gap:8px; padding:2px 0; }
+  .moves .num { color:var(--muted); width:24px; }
+  .moves .z { cursor:pointer; padding:0 4px; border-radius:4px; }
+  .moves .z:hover { background:rgba(255,255,255,.08); }
+  .moves .z.akt { background:var(--accent); color:#fff; }
+  .moves .z.zukunft { opacity:.45; }
+  .moves .leer { color:var(--muted); }
+  .row.nav { gap:6px; }
+  .row.nav button { padding:8px 0; font-size:15px; }
+  button:disabled { opacity:.4; cursor:default; }
+  .navhint { font-size:11px; color:var(--muted); margin:-6px 0 14px; line-height:1.5; }
   /* Figuren als Bild (wasdenkenkis.de): Größe folgt der Schriftgröße der Stelle (Brett, Reserve, Geschlagene, Umwandlung) */
   .fig { width: 1.22em; height: 1.22em; display: inline-block; vertical-align: middle; pointer-events: none; }
   .piece { text-shadow: none; }
@@ -88,13 +105,23 @@
     <h3 id="trayTitleB">Reserve Schwarz</h3>
     <div class="tray" id="trayB"></div>
     <div class="row"><button id="newBtn" class="sec">Neues Spiel</button></div>
+    <div class="row nav">
+      <button id="anfang" class="sec" title="Zur Ausgangsstellung" aria-label="Zur Ausgangsstellung">|◀</button>
+      <button id="zurueck" class="sec" title="Einen Zug zurück (Pfeil links)" aria-label="Einen Zug zurück">◀</button>
+      <button id="vor" class="sec" title="Einen Zug vor (Pfeil rechts)" aria-label="Einen Zug vor">▶</button>
+      <button id="ende" class="sec" title="Zum letzten Zug" aria-label="Zum letzten Zug">▶|</button>
+    </div>
+    <p class="navhint">Züge lassen sich zurück- und vorblättern oder in der Liste anklicken. Erst ein neuer Zug ersetzt die folgenden.</p>
+    <h3>Züge</h3>
+    <div class="moves" id="moves"></div>
     <h3>Regeln</h3>
     <div class="rules">
       <b>Start:</b> König + 8 Bauern, ganz normal aufgestellt.<br><br>
       <b>Dein Zug – zwei Möglichkeiten:</b><br>
       1) Eine Figur auf dem Brett <b>ziehen</b> (normale Schachregeln), oder<br>
       2) eine <b>Reservefigur einsetzen</b> – Figur in der Reserve anklicken, dann ein freies Feld in deinen <b>Reihen 1–3</b> (blau angezeigt).<br><br>
-      Einsetzen kostet den Zug. Bauern verwandeln sich in eine Dame.<br><br>
+      Einsetzen kostet den Zug. In der Zugliste steht es als Figur@Feld, z. B. T@a1.<br><br>
+      <b>Umwandlung:</b> Ein Bauer auf der letzten Reihe wird zu Dame, Turm, Läufer oder Springer – die Auswahl erscheint auf dem Brett. Der Computer nimmt immer die Dame.<br><br>
       <b>En passant:</b> wie im Schach – zieht ein Bauer zwei Felder vor und landet neben einem gegnerischen Bauern, darf dieser ihn im direkt folgenden Zug schräg auf das übersprungene Feld schlagen.<br><br>
       <b>Rochade:</b> wie im Schach – König anklicken, zwei Felder Richtung Turm. Der König darf noch nicht gezogen haben, der Turm muss <b>direkt auf die Ecke</b> (a1/h1 bzw. a8/h8) eingesetzt worden sein und dort stehen geblieben sein.<br><br>
       <b>Es gelten die Schachregeln:</b> Schach muss pariert werden – durch Ziehen, Schlagen <b>oder Einsetzen</b> einer Reservefigur als Block. Der König kann nicht geschlagen werden.<br><br>
@@ -132,6 +159,12 @@
   const overlay = document.getElementById('overlay');
 
   let board, turn, reserve, selSq, legal, selReserve, dropTargets, winner, aiThinking = false;
+  // Zugliste und Blättern (wasdenkenkis.de, 2026-12-16, wie Schach 960): positions[k] = Stellung nach k Halbzügen
+  // (Brett mit Merkzeichen und en-passant-Feld, beide Reserven, wer am Zug ist), moveList[k] = Notation des Zugs
+  // von positions[k] nach positions[k+1], cur = angezeigte Stellung. Blättern ändert nur cur; erst ein neuer Zug
+  // schneidet die späteren ab. promoOffen = Umwandlungs-Auswahl wird gerade gezeigt.
+  let positions, moveList, cur, promoOffen = false;
+  const DE = { k:'K', q:'D', r:'T', b:'L', n:'S', p:'' };   // deutsche Figurenbuchstaben
   const VALUE = { p:100, n:320, b:330, r:500, q:900, k:20000 };
   const aiMode = () => document.getElementById('mode').value === 'ai';
   const aiTurn = () => aiMode() && turn === 'b';
@@ -144,11 +177,14 @@
     board[7][4] = {t:'k',c:'w'}; board[0][4] = {t:'k',c:'b'};
     for (let c=0;c<8;c++){ board[6][c]={t:'p',c:'w'}; board[1][c]={t:'p',c:'b'}; }
     reserve = { w:{q:1,r:2,b:2,n:2}, b:{q:1,r:2,b:2,n:2} };
-    turn = 'w'; winner = null; aiThinking = false;
+    turn = 'w'; winner = null; aiThinking = false; promoOffen = false;
     selSq = null; legal = null; selReserve = null; dropTargets = null;
+    positions = [snapshot()]; moveList = []; cur = 0;
     overlay.classList.remove('show');
     render();
   }
+
+  function snapshot() { return { bd: cloneBd(board), res: cloneRes(reserve), turn }; }
 
   // ---------- Zugerzeugung ----------
   function pieceMoves(r,c) {
@@ -191,7 +227,8 @@
   // En passant (ergänzt für wasdenkenkis.de, 2026-11-12): das übersprungene Feld steht als bd.ep am Brett-Array,
   // gesetzt nach jedem Bauern-Doppelschritt, gelöscht nach jeder anderen Aktion (auch nach dem Einsetzen).
   // Ein Bauer, der schräg auf ein leeres Feld zieht, schlägt en passant: der geschlagene Bauer steht neben dem Startfeld.
-  function movePiece(bd,fr,fc,tr,tc) {
+  // promo = Umwandlungsfigur (q, r, b, n); fehlt sie, wird es eine Dame (Computer-Suche) – wasdenkenkis.de, 2026-12-16
+  function movePiece(bd,fr,fc,tr,tc,promo) {
     const p = bd[fr][fc];
     if (p.t==='p' && fc!==tc && !bd[tr][tc]) bd[fr][tc] = null;   // en passant
     bd.ep = (p.t==='p' && Math.abs(tr-fr)===2) ? [(fr+tr)/2, fc] : null;
@@ -200,7 +237,7 @@
       const rc = tc>fc ? 7 : 0, nc = tc>fc ? 5 : 3;
       bd[fr][nc] = bd[fr][rc]; bd[fr][rc] = null; bd[fr][nc].m = true;
     }
-    if (p.t==='p' && ((p.c==='w'&&tr===0)||(p.c==='b'&&tr===7))) bd[tr][tc] = {t:'q',c:p.c,m:true}; // Umwandlung
+    if (p.t==='p' && ((p.c==='w'&&tr===0)||(p.c==='b'&&tr===7))) bd[tr][tc] = {t:promo||'q',c:p.c,m:true}; // Umwandlung
   }
 
   // ---------- Schach-Erkennung ----------
@@ -276,10 +313,46 @@
   }
 
   // ---------- Aktionen ----------
-  function doGameMove(fr,fc,tr,tc) {
-    movePiece(board,fr,fc,tr,tc);   // inkl. Umwandlung und Rochade (wasdenkenkis.de)
+  const feld = (r,c) => files[c] + (8-r);
+
+  // Notation (wasdenkenkis.de, 2026-12-16): lang und deutsch wie in Schach 960 (Lf1xb5, e7-e8=S, O-O),
+  // Einsetzen als Figur@Feld (T@a1); vor dem Ausführen aufrufen, damit Schlagen erkannt wird
+  function zugText(fr,fc,tr,tc,promo) {
+    const p = board[fr][fc];
+    if (p.t==='k' && Math.abs(tc-fc)===2) return tc>fc ? 'O-O' : 'O-O-O';
+    const cap = board[tr][tc] || (p.t==='p' && fc!==tc);
+    const umw = p.t==='p' && (tr===0 || tr===7);
+    return DE[p.t] + feld(fr,fc) + (cap?'x':'-') + feld(tr,tc) + (umw ? '=' + DE[promo||'q'] : '');
+  }
+
+  // Zug des Menschen: Erreicht ein Bauer die letzte Reihe, erst die Umwandlungsfigur wählen lassen
+  function humanMove(fr,fc,tr,tc) {
+    const p = board[fr][fc];
+    if (p.t==='p' && (tr===0 || tr===7)) askPromotion(p.c, t => doGameMove(fr,fc,tr,tc,t));
+    else doGameMove(fr,fc,tr,tc);
+  }
+
+  function askPromotion(color, cb) {
+    promoOffen = true;
+    overlay.innerHTML = '';
+    const box = document.createElement('div');
+    box.className = 'promo';
+    for (const t of ['q','r','b','n']) {
+      const d = document.createElement('div');
+      d.title = NAME[t];
+      d.innerHTML = `<span class="piece ${color}">${GLYPH[color][t]}</span>`;
+      d.onclick = () => { promoOffen = false; overlay.classList.remove('show'); cb(t); };
+      box.appendChild(d);
+    }
+    overlay.appendChild(box);
+    overlay.classList.add('show');
+  }
+
+  function doGameMove(fr,fc,tr,tc,promo) {
+    const text = zugText(fr,fc,tr,tc,promo);
+    movePiece(board,fr,fc,tr,tc,promo);   // inkl. Umwandlung und Rochade (wasdenkenkis.de)
     clearSel();
-    nextTurn();
+    nextTurn(text);
   }
 
   function deploy(r,c) {
@@ -288,20 +361,31 @@
     if (inCheckBd(board, turn)) { board[r][c] = null; return; }   // Schach nicht pariert -> unzulässig
     board.ep = null;   // en passant verfällt
     reserve[turn][selReserve]--;
+    const text = DE[selReserve] + '@' + feld(r,c);
     clearSel();
-    nextTurn();
+    nextTurn(text);
   }
 
-  function nextTurn() {
+  // Matt oder Patt für die Seite am Zug? Liefert den Text oder null
+  function spielende() {
+    if (hasAnyAction(turn)) return null;
+    return inCheckBd(board, turn) ? (turn==='w'?'Schwarz':'Weiß')+' gewinnt – Schachmatt!' : 'Patt – Remis.';
+  }
+
+  function nextTurn(text) {
     turn = turn==='w'?'b':'w';
+    // Zug in die Partie eintragen: Steht man nicht am Ende, fallen die späteren Züge weg
+    positions.length = cur + 1;
+    moveList.length = cur;
+    moveList.push(text);
+    positions.push(snapshot());
+    cur++;
     render();
-    if (!hasAnyAction(turn)) {
-      if (inCheckBd(board, turn)) endGame((turn==='w'?'Schwarz':'Weiß')+' gewinnt – Schachmatt!');
-      else endGame('Patt – Remis.');
-      return;
-    }
+    const ende = spielende();
+    if (ende) { endGame(ende); return; }
     if (!winner && aiTurn()) {
       aiThinking = true;
+      renderMoves();   // Blättern sperren, solange der Computer rechnet
       statusEl.innerHTML = '<b>Computer denkt …</b>';
       setTimeout(aiMove, 300);
     }
@@ -405,7 +489,7 @@
     if (!choices.length) return;   // Matt/Patt hat nextTurn bereits gemeldet
     const act = choices[Math.floor(Math.random()*choices.length)];
     if (act.move) doGameMove(act.move[0],act.move[1],act.move[2],act.move[3]);
-    else { board[act.r][act.c] = { t:act.deploy, c:'b' }; board.ep = null; reserve.b[act.deploy]--; clearSel(); nextTurn(); }
+    else { board[act.r][act.c] = { t:act.deploy, c:'b' }; board.ep = null; reserve.b[act.deploy]--; clearSel(); nextTurn(DE[act.deploy] + '@' + feld(act.r,act.c)); }
   }
 
   function clearSel() { selSq=null; legal=null; selReserve=null; dropTargets=null; }
@@ -419,20 +503,20 @@
 
   // ---------- Interaktion ----------
   function onSquareClick(r,c) {
-    if (winner || aiThinking || aiTurn()) return;
+    if (winner || aiThinking || promoOffen || aiTurn()) return;
     // Reservefigur einsetzen?
     if (selReserve) {
       if (dropTargets && dropTargets.some(m=>m[0]===r&&m[1]===c)) { deploy(r,c); return; }
       selReserve = null; dropTargets = null;   // daneben -> Auswahl aufheben
     }
     const p = board[r][c];
-    if (selSq && legal && legal.some(m=>m[0]===r&&m[1]===c)) { doGameMove(selSq[0],selSq[1],r,c); return; }
+    if (selSq && legal && legal.some(m=>m[0]===r&&m[1]===c)) { humanMove(selSq[0],selSq[1],r,c); return; }
     if (p && p.c===turn) { selSq=[r,c]; legal=legalPieceMoves(r,c); selReserve=null; dropTargets=null; render(); }
     else { clearSel(); render(); }
   }
 
   function selectReserve(type) {
-    if (winner || aiThinking || aiTurn() || reserve[turn][type]<=0) return;
+    if (winner || aiThinking || promoOffen || aiTurn() || reserve[turn][type]<=0) return;
     selReserve = (selReserve===type) ? null : type;
     selSq = null; legal = null;
     dropTargets = selReserve ? legalDeploySquares(turn) : null;
@@ -441,11 +525,11 @@
 
   // Drag & Drop
   function onDrop(r,c,data) {
-    if (winner || aiThinking || aiTurn()) return;
+    if (winner || aiThinking || promoOffen || aiTurn()) return;
     if (data.from==='reserve') { selReserve=data.type; dropTargets=legalDeploySquares(turn); deploy(r,c); }
     else if (data.from==='board') {
       const moves = legalPieceMoves(data.r,data.c);
-      if (moves.some(m=>m[0]===r&&m[1]===c)) doGameMove(data.r,data.c,r,c);
+      if (moves.some(m=>m[0]===r&&m[1]===c)) humanMove(data.r,data.c,r,c);
     }
   }
 
@@ -480,6 +564,36 @@
     }
     renderTray();
     renderStatus();
+    renderMoves();
+  }
+
+  function renderMoves() {
+    const el = document.getElementById('moves');
+    let html = '';
+    for (let i = 0; i < moveList.length; i += 2) {
+      html += `<div class="m"><span class="num">${i/2+1}.</span>`;
+      for (const k of [i, i+1]) if (k < moveList.length)
+        html += `<span class="z${k === cur-1 ? ' akt' : ''}${k >= cur ? ' zukunft' : ''}" data-k="${k}">${moveList[k]}</span>`;
+      html += '</div>';
+    }
+    el.innerHTML = html || '<span class="leer">noch keine</span>';
+    const akt = el.querySelector('.akt');
+    if (akt) akt.scrollIntoView({ block: 'nearest' }); else if (cur === moveList.length) el.scrollTop = el.scrollHeight;
+    const sperre = aiThinking || promoOffen;
+    document.getElementById('anfang').disabled = document.getElementById('zurueck').disabled = sperre || cur === 0;
+    document.getElementById('vor').disabled = document.getElementById('ende').disabled = sperre || cur === moveList.length;
+  }
+
+  // Zu Stellung k blättern (0 = Ausgangsstellung, moveList.length = letzter Zug); Matt/Patt nur in der Statuszeile
+  function zeige(k) {
+    if (aiThinking || promoOffen || k < 0 || k > moveList.length || k === cur && !winner) return;
+    cur = k;
+    const s = positions[k];
+    board = cloneBd(s.bd); reserve = cloneRes(s.res); turn = s.turn;
+    clearSel();
+    overlay.classList.remove('show');
+    winner = spielende();
+    render();
   }
 
   function paint() {
@@ -541,11 +655,25 @@
     const side = turn==='w'?'<span class="w">Weiß</span>':'<span class="b">Schwarz</span>';
     const chk = inCheckBd(board, turn) ? ' – <b style="color:#ff6b6b">Schach!</b>' : '';
     if (selReserve) statusEl.innerHTML = `${side}: ${NAME[selReserve]} auf ein blaues Feld setzen (Reihen 1–3)` + chk;
+    else if (aiTurn() && !aiThinking) statusEl.innerHTML = `${side} am Zug (Computer – weiterblättern mit ▶)` + chk;
     else statusEl.innerHTML = `${side} am Zug – ziehen oder Reserve einsetzen` + chk;
   }
 
   document.getElementById('newBtn').addEventListener('click', newGame);
   document.getElementById('mode').addEventListener('change', newGame);
+  // Blättern: Knöpfe, Klick in die Zugliste, Pfeiltasten (wasdenkenkis.de, 2026-12-16)
+  document.getElementById('anfang').addEventListener('click', () => zeige(0));
+  document.getElementById('zurueck').addEventListener('click', () => zeige(cur - 1));
+  document.getElementById('vor').addEventListener('click', () => zeige(cur + 1));
+  document.getElementById('ende').addEventListener('click', () => zeige(moveList.length));
+  document.getElementById('moves').addEventListener('click', e => {
+    const z = e.target.closest('.z'); if (z) zeige(+z.dataset.k + 1);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.target.closest && e.target.closest('input, select, textarea')) return;
+    if (e.key === 'ArrowLeft') { zeige(cur - 1); e.preventDefault(); }
+    if (e.key === 'ArrowRight') { zeige(cur + 1); e.preventDefault(); }
+  });
   newGame();
 </script>
 </body>
