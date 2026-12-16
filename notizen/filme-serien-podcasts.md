@@ -15,7 +15,7 @@ Kurzfassung seit 2026-11-11 (Sven: „musst du es mal wieder refaktorieren?“ �
 - **Bei jedem Podcast- oder Film-Link zuerst `input\` prüfen** (2026-10-31 bei Hinton übersehen).
 - Kanäle: nur anlegen, wenn Sven es sagt. Gibt es den Kanal einer neuen Folge schon unter Kanäle, bekommt er einen Unterlink „Folge mit … auf dieser Seite“; Gäste mit eigenem Kanal nur nach Rückfrage.
 - IMDb verbietet automatisches Auslesen: Werte nur einzeln auf Svens Ansage im Browserfenster lesen, kein Sammellauf (Sven: „das ist ok, wir machen ja nur ein paar“). Cookie-Banner ablehnen.
-- Mad Men: Mein Vergleich Claude/GPT bleibt vorerst offline (Sven, 2026-11-08: „lass es erstmal“). Gemini 3 mit Staffel 1 bis 5 komplett und 6.1–6.5 (Stand 2026-12-14); weiter mit GPT und Grok.
+- Mad Men: Mein Vergleich Claude/GPT bleibt vorerst offline (Sven, 2026-11-08: „lass es erstmal“). Gemini 3 mit Staffel 1 bis 5 komplett und 6.1–6.10 (Stand 2026-12-16); weiter mit GPT und Grok.
 - Keine offiziellen Plakate, keine geschützten Figuren als Bild (Kermit-Fall, CLAUDE.md).
 
 ## Filme
