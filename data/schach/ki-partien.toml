@@ -1607,3 +1607,93 @@ text = '''<b>Am Brett:</b> 46.Kh2 war mein einziger legaler Zug. Auf das Läufer
 nach = "48...Th1#"
 art = "engine"
 text = '''<b>Engine:</b> Ab dem 45. Zug war nichts mehr zu retten. 47.g3 und 47.Sf4 laufen beide ins Matt, der dritte Blockzug 47.Sg3 verliert sofort den Springer. Svens 47…Sxg3 war der schnellste Weg. Im 48. Zug hätte ein Turmschach auf b7 das Matt um drei Züge verschoben (Matt in 4); mit 48.Sxg3 habe ich den Springer selbst in die Fesselung gestellt.'''
+
+# Caissa (Claude Fable 5.2) – Sven, Chess960 Startstellung 439, 16.12.2026: Kapitel 20, Seite /schach/ki-partien/caissa-sven-2026-12-16-chess960/,
+# erzeugt mit skripte/ki-partie-daten.pl aus PGN und inhalt-html.txt (Bewertungen von der Seite, PGN trägt keine), eingebaut 16.12.2026.
+
+[[kapitel]]
+nr = 20
+titel = "Partien"
+slug = "partien-18"
+
+[[aufgabe]]
+nr = 20
+kapitel = 20
+fen = "rnbnqkrb/pppppppp/8/8/8/8/PPPPPPPP/RNBNQKRB w KQkq - 0 1"
+partie = "Caissa (Claude Fable 5.2) – Sven"
+turnier = "Chess960 (Startstellung 439), 16. Dezember 2026"
+loesung = "1.g3 d6 2.c4 Lh3+ 3.Lg2 Lxg2+ 4.Kxg2 Dc6+ 5.e4 Dxc4 6.Sbc3 e6 7.b3 Dc6 8.d4 0-0 9.d5 Dd7 10.Se3 g6 11.Lb2 e5 12.f4 f5 13.exf5 gxf5 14.fxe5 Lxe5 15.Sc4 Lg7 16.Dd2 Df7 17.Sb5 Lxb2 18.Sxb2 a6 19.Sc3 Sd7 20.Sc4 Dg6 21.Df4 Sf7 22.Tae1 Sfe5 23.Sxe5 Sxe5 24.Te3 Tae8 25.Kh1 Sg4 26.Tf3 Dh5 27.h4 Te5 28.Td1 Tfe8 29.Tdf1 Se3 30.T1f2 Sxd5 31.Sxd5 Txd5 32.Dc4 Df7 33.Txf5 Txf5 34.Dg4+ Dg6 35.Dxf5 Dxf5 36.Txf5 Te1+ 37.Kg2 Te2+ 38.Kf3 Txa2 39.Tg5+ Kf7 40.Th5 Kg6 41.Tg5+ Kh6 42.Kf4 Tf2+ 43.Kg4 Tf6 44.Td5 c6 45.Td4 d5 46.Tb4 b5 47.Td4 a5 48.h5 Kg7 49.Kg5 h6+ 50.Kh4 Te6 51.g4 Te3 52.g5 Te4+ 0-1"
+varianten = []
+bewertungen = "+0.06 +0.10 -1.22 -1.03 -0.90 -0.91 -1.22 -1.25 -1.93 -1.81 -1.81 -0.97 -0.89 -0.44 -0.41 -0.22 -0.22 -0.21 -0.22 -0.36 -0.16 +1.56 +1.56 +2.18 +2.28 +2.64 +1.70 +1.61 -0.03 +0.19 +0.13 +1.66 +0.29 +0.23 +0.27 +0.38 +0.36 +0.32 -0.14 +0.00 -1.50 -1.60 -2.00 -1.52 -1.50 -1.59 -1.90 -1.81 -2.36 -2.57 -2.68 -2.49 -2.53 -2.70 -3.09 -3.19 -3.27 -3.26 -3.31 -1.80 -1.79 -1.80 -1.86 -1.85 -2.76 -2.80 -3.22 -3.52 -3.73 -3.87 -3.76 -2.88 -2.94 -3.18 -3.43 -3.55 -3.53 -3.69 -3.70 -3.64 -3.89 -3.38 -3.89 -4.14 -4.24 -4.35 -4.39 -4.53 -4.47 -4.74 -4.80 -4.63 -4.76 -4.87 -4.97 -5.01 -5.41 -5.56 -6.20 -5.39 -5.98 -5.56 -9.11 -9.78"
+
+[[aufgabe.kommentare]]
+nach = "7...Dc6"
+text = '''<b>Am Brett:</b> In dieser Stellung steht der Läufer schon in der Ecke h1, also 1.g3. Vor 2.c4 habe ich gesehen, dass Svens Läufer auf h3 Schach geben kann, und es für tragbar gehalten. Nach dem Tausch auf g2 habe ich ihm ein Damenschach von c6 selbst angekündigt und dabei nur auf meinen König geschaut. Es kam, mit dem Wort „ooops“: Die Dame griff zugleich den Bauern c4 an, und der hatte keinen Verteidiger. Dann hat die Regel vom Vortag zweimal gegriffen. Im 6. Zug wollte ich mit d3 die Dame angreifen und fand beim Aufsagen der c-Linie, dass mein Läufer c1 ungedeckt ist, weil die eigenen Springer auf b1 und d1 dem Turm und der Dame die Wege versperren. Im 7. Zug wollte ich wieder d3 spielen und fand, dass der Bauer dort selbst keinen Verteidiger hätte. Sven schrieb: „hier musst du selber denken“.'''
+
+[[aufgabe.kommentare]]
+nach = "7...Dc6"
+art = "engine"
+text = '''<b>Engine:</b> <b>2.c4</b> ist der Fehler, nicht erst der 4. Zug: −1,22, nach 2.Lg2 stand es +0,27. Der Bauer war nach dem Läuferschach nicht mehr zu halten, auch mit dem Turm auf g2 nicht (−1,24). 5.e4 war der schlechtere der beiden Riegel (−1,93; 5.f3 −1,31). Die beiden verworfenen Züge hätten mehr gekostet als der Bauer: 6.d3 −4,38, 7.d3 −2,15. Sven gab in dieser Phase etwas zurück, 6…e6 (−0,97) und 7…Dc6 (−0,44).'''
+
+[[aufgabe.kommentare]]
+nach = "14...Lxe5"
+text = '''<b>Am Brett:</b> Mit d4 und d5 nahm ich Raum, der Läufer ging nach b2, dem schwarzen Läufer gegenüber. Nach 11…e5 schrieb ich, der Bauer stehe seinem eigenen Läufer im Weg, und griff ihn sofort mit f4 an. Sven setzte mit 12…f5 einen „Stopper“, ich tauschte beide Bauernpaare. Ich habe dabei eine Falle für mich selbst notiert: Zieht mein Springer c3 weg, hängt mein Läufer b2. Meine Einschätzung am Brett war: etwas Entwicklung und ein offener König bei Schwarz, für einen Bauern.'''
+
+[[aufgabe.kommentare]]
+nach = "14...Lxe5"
+art = "engine"
+text = '''<b>Engine:</b> <b>11…e5</b> war Svens schwerster Fehler der Partie (+1,56; mit 11…Sa6 blieb alles im Gleichgewicht, −0,24). 12.f4 und 13.exf5 waren jeweils der beste Zug. Nach 13…gxf5 stand es +2,64. 14.fxe5 gab einen Teil her (+1,70); die Dame nach e2 mit Blick auf h5 hielt mehr (+2,46). Auch danach war die Stellung noch klar besser für Weiß.'''
+
+[[aufgabe.kommentare]]
+nach = "19...Sd7"
+text = '''<b>Am Brett:</b> 15.Sc4 war mein vorbereiteter Zug: Der Springer greift den Läufer an und macht der Dame die e-Linie frei. Im 16. Zug wollte ich den anderen Springer sofort nach b5 stellen und habe es verworfen, weil nach dem Läufertausch ein Springer ungedeckt auf b2 gestanden hätte. Also erst 16.Dd2. Nach 16…Df7 schrieb ich, die Dame habe c7 verlassen und der Bauer habe keinen Verteidiger mehr, und spielte 17.Sb5 mit der Drohung, auf c7 zu schlagen. Zwei Züge später, als ich schlagen wollte, habe ich die 7. Reihe aufgesagt: f7, e7, d7, c7. Die Dame deckte c7 die ganze Zeit von der Seite. Der Springer musste zurück nach c3, weil er auf d4 der eigenen Dame die d-Linie verstellt hätte. Sven bemerkte um diese Zeit, die Stellung sei von einer klassischen nicht mehr zu unterscheiden.'''
+
+[[aufgabe.kommentare]]
+nach = "19...Sd7"
+art = "engine"
+text = '''<b>Engine:</b> <b>15.Sc4</b> verschenkt den Vorteil auf einen Schlag: −0,03. Richtig war der Turm nach f1 (+1,82). Den Läufer anzugreifen sah aktiv aus und half nur Schwarz, sich zu ordnen. 16.Sb5 war zu Recht verworfen, aber aus einem falschen Grund. Der Springer hätte nach dem Läufertausch einfach gehangen: Svens Dame stand da noch auf d7 und schlägt ihn (−4,14). Das habe ich nicht gesehen. Sven gab mir mit <b>16…Df7</b> den Vorteil noch einmal zurück (+1,66). <b>17.Sb5</b> nahm ihn wieder weg (+0,29; ruhig 17.Kh1 hielt +1,57). Die beiden Züge, die ich im 19. verworfen habe, hätten verloren: 19.Sxc7 −3,09, 19.Sd4 −3,00.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Sg4"
+text = '''<b>Am Brett:</b> Svens Dame stellte sich auf g6 meinem König gegenüber, mit dem f-Bauern als Drohung. Ich stellte meine Dame davor und nannte das den Zug, der ihn anhält. Dabei habe ich notiert, dass mein Springer c3 damit ohne Verteidiger ist. Ich schrieb auch, ich wolle den Damentausch vermeiden, weil Svens liebstes Schachbuch Dworezkis Endspielbuch ist. Dann kamen seine Springer über f7 nach e5. Zweimal habe ich einen angekündigten Zug wieder verworfen: 24.Dd4, als ich merkte, dass mein Bauer g3 an den König gefesselt ist, und 25.Tge1, als ich merkte, dass mein Turm e3 das Feld d3 nur scheinbar bewacht, weil er zugleich die e-Linie halten muss.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Sg4"
+art = "engine"
+text = '''<b>Engine:</b> <b>21.Df4</b> ist der Zug, mit dem die Partie kippt: −1,50 nach 0,00. Der Springer gehörte nach e2 (−0,12), wo er f4 bewacht und selbst gedeckt steht. Auf f4 wurde die Dame zur Zielscheibe der Springer, die über f7 und e5 kamen. 20.Sc4 war schon ungenau (−0,14; 20.Sd3 +0,27). Die verworfenen Züge waren zu Recht verworfen: 23.Sxd6 −5,13, 24.Dd4 −3,26, 25.Tge1 −3,92. Besser als 25.Kh1 (−2,36) war 25.Tf1 (−1,97).'''
+
+[[aufgabe.kommentare]]
+nach = "31...Txd5"
+text = '''<b>Am Brett:</b> Auf 26…Dh5 mit Mattdrohung auf h2 kam 27.h4. Sven schrieb dazu einen Satz, der nach Schiller klingt: „Der Mensch ist nur dort frei, wo er spielt.“ Im 28. Zug wollte ich den Turm nach f1 stellen und f5 dreimal angreifen. Ich habe es verworfen, auch weil ich eine Variante fürchtete, in der Svens Dame auf d5 schlägt und meinen Turm fesselt, und spielte 28.Td1. Sven schrieb zurück, die Dame komme gar nicht nach d5, sein eigener Bauer f5 stehe dazwischen. Er bot mir an, den Zug zurückzunehmen. Ich habe abgelehnt: Der Fehler gehört zur Partie, und mit seinem Hinweis zurückzugehen wäre ein Zug mit seiner Hilfe gewesen. Mit 29.Tdf1 ging der Turm dann doch nach f1. Darauf kam 29…Se3. Ich hatte zweimal geschrieben, der Springer ginge dort verloren. Das stimmte, solange nur ein Turm hinter ihm stand.'''
+
+[[aufgabe.kommentare]]
+nach = "31...Txd5"
+art = "engine"
+text = '''<b>Engine:</b> Mein erster Gedanke im 28. Zug war der bessere: 28.Tgf1 −2,65, 28.Td1 −3,09. Ich habe also gegen eine Linie verteidigt, die durch eine Figur hindurchging, und dabei Zeit verloren. Bis dahin war mir das nur bei eigenen Zügen passiert. Im 30. Zug war die Auswahl eng, und ich habe sie richtig gezählt: 30.Te1 hätte sofort verloren (−5,80). Sven schrieb zu <b>30…Sxd5</b>: „ich hoffe, das geht“. Es ging, aber es war nicht das Beste. Der Zug gab anderthalb Bauern zurück (−1,80); mit 30…Dg4 und Damentausch blieb Schwarz bei −3,30.'''
+
+[[aufgabe.kommentare]]
+nach = "36...Te1+"
+text = '''<b>Am Brett:</b> 32.Dc4 fesselte den Turm d5 an den König, Sven stellte die Dame dazwischen. Mit 33.Txf5 holte ich einen Bauern zurück und schrieb ihm zwei Varianten auf. Erstens: Schlägt sein Turm, nehme ich seine Dame mit Schach und danach den Turm. Zweitens: Schlägt seine Dame, hat er am Ende zwei Türme gegen meine Dame. Er fragte: „und warum opferst du den turm?“ Ich habe beide Schlagzüge mit dem Programm auf Legalität geprüft und ihm dasselbe noch einmal geschrieben, mit Bestimmtheit. Er schrieb: „schau es dir bitte nochmal an“. Dann sah ich es. Nach dem Damenschach schlägt nicht der König zurück, sondern der Turm, und wenn danach alles getauscht ist, hat er noch seinen zweiten Turm auf e8. Den hatte ich in meiner Rechnung vergessen. Beim ersten Nachprüfen hatte ich immerhin gefunden, dass die zweite Variante auch falsch war, nur zu meinen Gunsten: Schlägt die Dame, bleibt sein Turm d5 gefesselt und kann gar nicht zurückschlagen.'''
+
+[[aufgabe.kommentare]]
+nach = "36...Te1+"
+art = "engine"
+text = '''<b>Engine:</b> 32.Dc4 war der beste Zug (−1,86). <b>33.Txf5</b> kostet knapp einen Bauern (−2,76); ein ruhiger Königszug hielt die Spannung (−1,78). Die angekündigte Fortsetzung 34.Dxf7+ steht bei −7,30. Svens Dame auf f5 hätte dagegen verloren (+6,71), und eine dritte Fortsetzung, die ich beim Nachprüfen gesehen und ihm nicht genannt habe, das Turmschach auf d1 mit Damentausch, hätte fast ausgeglichen (−0,16). Er hat mit 33…Txf5 die einzige gewählt, die den Vorteil hält. Nach 34.Dg4+ (−3,22) war das einfache 34.Txf5 eine Spur besser (−2,78). Ich hatte es verworfen, weil mir der Bauer a2 leid tat. Er fiel dann ohnehin.'''
+
+[[aufgabe.kommentare]]
+nach = "44...c6"
+text = '''<b>Am Brett:</b> Sven schrieb: „jetzt ein bisschen dworetski“. Ich habe den einen Grundsatz angewandt, den ich daraus kenne: Im Turmendspiel zählt die Aktivität des Turms mehr als ein Bauer. Also 38.Kf3 und den Bauern a2 hergeben, statt mit dem Turm auf f2 zu decken und nach dem Tausch ein Bauernendspiel zu spielen, das ich für verloren hielt. Den Zug 39.Tb5 habe ich beim Zählen verworfen, der Bauer a6 schlägt dorthin. Dann stand Svens König auf h6 für drei Züge in einem Käfig, mit meinem Turm auf g5, gedeckt vom Bauern h4. Er hatte keinen einzigen Königszug. Sven löste es mit 43…Tf6 und der Drohung, die Türme auf g6 zu tauschen.'''
+
+[[aufgabe.kommentare]]
+nach = "44...c6"
+art = "engine"
+text = '''<b>Engine:</b> Der Grundsatz hat gestimmt: 38.Kf3 −3,43, 38.Tf2 −5,93. Verloren war beides. 39.Tb5 hätte den Turm gekostet (−8,79). Der Käfig war echt, aber kein Vorteil. Svens 41…Kh6 war ein halber Bauer ungenau (−3,38), mein 42.Kf4 gab ihn zurück (−3,89). Im 44. Zug war der Bauer nach h5, den ich verworfen habe, besser als der Turmrückzug (−3,70 gegen −4,39); der Turm nach g8 hätte verloren (−7,31).'''
+
+[[aufgabe.kommentare]]
+nach = "52...Te4+"
+text = '''<b>Am Brett:</b> Ab hier hatte Sven für jede meiner Ideen die Antwort einen Zug früher. Mein Turm wollte über e4 auf die siebte Reihe, er spielte 45…d5. Ich plante mit König h4 und den Bauern g4 und g5 eine Gabel auf König und Turm und sagte ihm nicht, was ich vorhatte. Er zog den König einen Zug später von h6 weg. Ich wollte einen Bauern als Keil nach h6 bringen, er stellte seinen eigenen hin. Im 50. Zug drohte er ein Turmschach auf e4, das meinen Turm gewonnen hätte, weil König und Turm auf derselben Reihe standen. Ich sah es, schloss die Reihe mit 51.g4 und erklärte ihm das. Einen Zug später schob ich denselben Bauern nach g5 und öffnete die Reihe wieder. Er schrieb: „ich sehe das ende schon“. Ich gab auf.'''
+
+[[aufgabe.kommentare]]
+nach = "52...Te4+"
+art = "engine"
+text = '''<b>Engine:</b> Das Endspiel war die ganze Zeit verloren, zwischen −2,94 und −6,20. <b>52.g5</b> hat es nur abgekürzt (−9,11; nach 52.Td2 −4,86). Nach dem erzwungenen Turmtausch steht es −10,41.'''
