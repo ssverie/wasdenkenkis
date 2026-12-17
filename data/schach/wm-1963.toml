@@ -1,0 +1,213 @@
+# Weltmeisterschaftskampf 1963: Mikhail Botvinnik – Tigran Petrosian, Moskau, 23.3.–20.5.1963. 24 Partien angesetzt, bei 12 : 12 hätte
+# Botvinnik den Titel behalten. Petrosian gewinnt nach 22 Partien 12½ : 9½ (5 Siege, 2 Niederlagen, 15 Remis) und wird neunter Weltmeister.
+# Botvinnik gewann die Partien 1 und 14, Petrosian 5, 7, 15, 18, 19. Ein Rückkampfrecht wie 1957 und 1960 gab es nicht mehr.
+# Angezeigt auf /schach/partien/wm/1963-botvinnik-petrosian/ (Sven, 2026-12-17: „Ja, 1963“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1963.pgn, ohne Daten). Ergebnisse und Farben aller 22 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1963“, ohne Partien) und der de-Wikipedia („Schachweltmeisterschaft
+# 1963“) geprüft: gleich. Die de-Wikipedia bringt die Partien 1, 5, 7, 14, 15, 18, 19 mit Datum und Zügen: alle Zug für Zug gleich.
+# ECO bei diesen sieben nach der de-Wikipedia (Partie 1 E34, PGN E35; 7 A10, PGN A21; 15 D81, PGN D97), sonst PGN Mentor.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-17\schach\wm-1963\).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1963.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1963.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Botvinnik – Petrosian, Moskau 1963"
+slug = "1963-botvinnik-petrosian"
+
+# Partie 1 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 1, 23.3.1963 · ECO E34"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 d5 5.cxd5 exd5 6.Lg5 h6 7.Lxf6 Dxf6 8.a3 Lxc3+ 9.Dxc3 c6 10.e3 0-0 11.Se2 Te8 12.Sg3 g6 13.f3 h5 14.Le2 Sd7 15.Kf2 h4 16.Sf1 Sf8 17.Sd2 Te7 18.The1 Lf5 19.h3 Tae8 20.Sf1 Se6 21.Dd2 Sg7 22.Tad1 Sh5 23.Tc1 Dd6 24.Tc3 Sg3 25.Kg1 Sh5 26.Ld1 Te6 27.Df2 De7 28.Lb3 g5 29.Ld1 Lg6 30.g4 hxg3 31.Sxg3 Sf4 32.Dh2 c5 33.Dd2 c4 34.La4 b5 35.Lc2 Sxh3+ 36.Kf1 Df6 37.Kg2 Sf4+ 38.exf4 Txe1 39.fxg5 De6 40.f4 Te2+ 0-1"
+
+# Partie 2 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 2 · ECO D27"
+loesung = "1.d4 d5 2.c4 dxc4 3.Sf3 Sf6 4.e3 c5 5.Lxc4 e6 6.0-0 a6 7.a4 Sc6 8.De2 cxd4 9.Td1 Le7 10.exd4 0-0 11.Lg5 Sd5 12.Lxe7 Scxe7 13.Se5 Ld7 14.Sd2 Lc6 15.Se4 Sf4 16.Df3 Lxe4 17.Dxe4 Sfd5 18.Ta3 Tc8 19.Th3 Sg6 20.Lxd5 exd5 21.Df5 Dd6 22.Tb3 Tc7 23.g3 b6 24.Te1 Se7 25.Df4 Tc2 26.Sd3 Dd8 27.Dg5 Sc8 28.Dxd8 Txd8 29.a5 bxa5 30.Tb8 Tf8 31.Ta1 Se7 32.Txf8+ Kxf8 33.Txa5 Td2 34.Txa6 Txd3 35.Ta8+ Sc8 ½-½"
+
+# Partie 3 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 3 · ECO E18"
+loesung = "1.d4 Sf6 2.Sf3 e6 3.g3 b6 4.Lg2 Lb7 5.c4 Le7 6.0-0 0-0 7.Sc3 Se4 8.Sxe4 Lxe4 9.Se1 Lxg2 10.Sxg2 d5 11.Da4 c5 12.Le3 Dd7 13.Dxd7 Sxd7 14.cxd5 exd5 15.Sf4 Sf6 16.dxc5 bxc5 17.Tac1 d4 18.Ld2 a5 19.Sd3 Sd7 20.e3 dxe3 21.Lxe3 Tab8 22.Tfd1 a4 23.Kg2 h6 24.Td2 Tb5 25.Sf4 Sf6 26.Kf3 Tfb8 27.Sd3 Sd7 28.Lf4 T8b7 29.Le3 f6 30.h4 h5 31.Tc4 Sb6 32.Tcc2 c4 33.Lxb6 cxd3 34.Tc8+ Kf7 35.Ld4 g5 36.Tc4 Tb4 37.Txb4 Txb4 38.Lc3 Tc4 39.hxg5 fxg5 40.Txd3 Lf6 41.a3 h4 42.gxh4 Lxc3 43.Txc3 Txh4 44.Tc5 Kf6 45.Tb5 Tf4+ 46.Ke3 Th4 47.Tb4 Ke5 48.Kd3 Ke6 49.Tb5 Kf6 50.Ke2 Te4+ 51.Kf1 Th4 52.Kg2 Tg4+ 53.Kh2 Th4+ 54.Kg2 Tg4+ 55.Kh3 Th4+ 56.Kg3 Td4 57.Kf3 Tf4+ 58.Ke3 Th4 59.Tb8 Ke6 60.Te8+ Kf6 61.Kd2 Kf7 62.Te3 Tf4 63.f3 Th4 64.Kc3 Th3 65.Kd4 Th2 66.b4 axb3 67.Txb3 Ke6 68.Kc5 Kd7 69.Kd5 Te2 70.a4 Kc7 71.a5 Ta2 72.Tb5 Ta4 73.Ke5 g4 74.f4 g3 75.Tb3 Txa5+ 76.Ke6 Ta6+ 77.Ke7 Tg6 78.Tc3+ Kb6 79.Tc1 g2 80.Tg1 Kc7 81.f5 Tg3 82.f6 Te3+ 83.Kf7 Tg3 84.Ke6 Te3+ 85.Kf5 Tg3 86.f7 Tf3+ ½-½"
+
+# Partie 4 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 4 · ECO A35"
+loesung = "1.c4 c5 2.Sc3 Sc6 3.Sf3 g6 4.e3 Sf6 5.d4 cxd4 6.exd4 d5 7.cxd5 Sxd5 8.Db3 Sxc3 9.Lc4 e6 10.bxc3 Lg7 11.La3 Lf8 12.Lc1 Lg7 13.Lb5 Ld7 14.La3 Lf8 15.Lxf8 Kxf8 16.0-0 Kg7 17.Le2 b6 18.c4 Df6 19.De3 The8 20.Se5 Tad8 21.Tad1 De7 22.c5 Sxe5 23.Dxe5+ Df6 24.cxb6 axb6 ½-½"
+
+# Partie 5 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 5, 1.4.1963 · ECO D94"
+loesung = "1.c4 g6 2.d4 Sf6 3.Sc3 d5 4.Sf3 Lg7 5.e3 0-0 6.Le2 dxc4 7.Lxc4 c5 8.d5 e6 9.dxe6 Dxd1+ 10.Kxd1 Lxe6 11.Lxe6 fxe6 12.Ke2 Sc6 13.Td1 Tad8 14.Txd8 Txd8 15.Sg5 Te8 16.Sge4 Sxe4 17.Sxe4 b6 18.Tb1 Sb4 19.Ld2 Sd5 20.a4 Tc8 21.b3 Lf8 22.Tc1 Le7 23.b4 c4 24.b5 Kf7 25.Lc3 La3 26.Tc2 Sxc3+ 27.Txc3 Lb4 28.Tc2 Ke7 29.Sd2 c3 30.Se4 La5 31.Kd3 Td8+ 32.Kc4 Td1 33.Sxc3 Th1 34.Se4 Txh2 35.Kd4 Kd7 36.g3 Lb4 37.Ke5 Th5+ 38.Kf6 Le7+ 39.Kg7 e5 40.Tc6 Th1 41.Kf7 Ta1 42.Te6 Ld8 43.Td6+ Kc8 44.Ke8 Lc7 45.Tc6 Td1 46.Sg5 Td8+ 47.Kf7 Td7+ 48.Kg8 1-0"
+
+# Partie 6 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 6 · ECO D27"
+loesung = "1.d4 d5 2.c4 dxc4 3.Sf3 Sf6 4.e3 e6 5.Lxc4 c5 6.0-0 a6 7.a4 Sc6 8.De2 Le7 9.dxc5 Lxc5 10.e4 Sg4 11.Lf4 Df6 12.Lg3 Sge5 13.Sxe5 Sxe5 14.Sd2 0-0 15.Tad1 b6 16.Dh5 Sxc4 17.Sxc4 a5 18.Se5 De7 19.Td2 f6 20.Sd3 e5 21.Sxc5 Dxc5 22.Dd1 Le6 23.Te1 Tac8 24.h3 Db4 25.Te3 Tc4 26.b3 Tc6 27.Kh2 b5 ½-½"
+
+# Partie 7 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 7, 6.4.1963 · ECO A10"
+loesung = "1.c4 g6 2.Sf3 Lg7 3.Sc3 e5 4.g3 Se7 5.Lg2 0-0 6.d4 exd4 7.Sxd4 Sbc6 8.Sxc6 Sxc6 9.0-0 d6 10.Ld2 Lg4 11.h3 Le6 12.b3 Dd7 13.Kh2 Tae8 14.Tc1 f5 15.Sd5 Kh8 16.Le3 Lg8 17.Dd2 Sd8 18.Tfd1 Se6 19.Sf4 Sxf4 20.Lxf4 Dc8 21.h4 Te7 22.Lf3 Lf7 23.Da5 Le8 24.c5 d5 25.Ld6 Dd7 26.Lxe7 Dxe7 27.Txd5 f4 28.Dd2 Lc6 29.Td3 Lb5 30.Td4 fxg3+ 31.fxg3 Lxd4 32.Dxd4+ Dg7 33.Dxg7+ Kxg7 34.Tc2 Te8 35.Kg2 Kf6 36.Kf2 Lc6 37.Lxc6 bxc6 38.Tc4 Ke5 39.Ta4 Ta8 40.Ta6 Kd5 41.b4 Kc4 42.a3 Kb5 43.Ta5+ Kc4 44.Ke3 a6 45.Kf4 Kd5 46.Kg5 Te8 47.Txa6 Txe2 48.Ta7 Te5+ 49.Kf4 Te7 50.Tb7 Ke6 51.a4 Kd7 52.Tb8 1-0"
+
+# Partie 8 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 8 · ECO D27"
+loesung = "1.d4 d5 2.c4 dxc4 3.Sf3 Sf6 4.e3 e6 5.Lxc4 c5 6.0-0 a6 7.a4 Sc6 8.De2 Le7 9.dxc5 Lxc5 10.e4 Sg4 11.e5 Sd4 12.Sxd4 Dxd4 13.Sa3 Lxa3 14.Txa3 Sxe5 15.b3 Dc5 16.Ta2 Sxc4 17.bxc4 Ld7 18.La3 Df5 19.Td2 Lc6 20.Te1 h5 21.De3 f6 22.Dxe6+ Dxe6 23.Txe6+ Kf7 24.Te7+ Kg6 25.a5 Tad8 26.Ld6 The8 27.Txe8 Txe8 28.f3 Te1+ 29.Kf2 Ta1 30.Lb4 Tb1 31.La3 Tb3 32.Ld6 Tc3 33.Td4 Tc2+ 34.Kg3 Ld7 35.h4 Le6 36.c5 Lc4 37.Kf4 Lb5 38.g4 Tc3 39.Te4 Lc6 40.Te3 Tc4+ 41.Kg3 Ta4 42.Lc7 hxg4 43.fxg4 Ld7 44.Lf4 Kf7 45.Tb3 Lc8 46.g5 fxg5 47.hxg5 Txa5 48.Le3 Kg6 49.Tb6+ Kf5 50.c6 bxc6 51.Txc6 Ta3 52.Tc5+ Kg6 53.Tc6+ Kh5 54.Kf4 Ta4+ 55.Kg3 ½-½"
+
+# Partie 9 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 9 · ECO E08"
+loesung = "1.c4 e6 2.g3 d5 3.Lg2 Sf6 4.Sf3 Le7 5.0-0 0-0 6.d4 Sbd7 7.Dc2 c6 8.Lf4 Se4 9.Sc3 g5 10.Lc1 f5 11.b3 Lf6 12.Lb2 Lg7 13.Tad1 Tf7 14.Sxe4 fxe4 15.Se1 Sf8 16.f3 exf3 17.Lxf3 Ld7 18.Sd3 Le8 19.Dc1 Tc8 20.De3 Tcc7 21.Se5 Tf5 22.Lg2 Txf1+ 23.Txf1 De7 24.Lh3 h5 25.Lg2 Sg6 26.Sd3 Lf7 27.Df2 b6 28.e4 dxc4 29.bxc4 c5 30.dxc5 bxc5 31.Lxg7 Kxg7 32.e5 Sf8 33.Df6+ Dxf6 34.exf6+ Kg8 35.Se5 Sd7 36.Sf3 Sxf6 37.Sxg5 Kg7 38.Te1 Td7 39.Sxe6+ Lxe6 40.Txe6 Td1+ 41.Lf1 a5 42.Te3 Sg4 43.Ta3 a4 44.h3 Sh2 45.Kxh2 Txf1 46.Txa4 Tf2+ 47.Kg1 Tc2 48.Ta3 Txc4 49.Tf3 Tc2 50.a4 Ta2 51.Tf4 Ta3 52.Kf2 Ta2+ 53.Ke1 Ta3 54.Tf5 h4 55.gxh4 Txa4 ½-½"
+
+# Partie 10 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 10 · ECO D27"
+loesung = "1.d4 d5 2.c4 dxc4 3.Sf3 Sf6 4.e3 e6 5.Lxc4 c5 6.0-0 a6 7.a4 Sc6 8.De2 cxd4 9.Td1 Le7 10.exd4 0-0 11.Sc3 Sb4 12.Lg5 Ld7 13.d5 exd5 14.Sxd5 Sbxd5 15.Lxd5 Sxd5 16.Txd5 Lxg5 17.Sxg5 h6 18.Dd2 hxg5 19.Txd7 Df6 20.Txb7 Tad8 21.Da5 Td6 22.Db4 Tfd8 23.Tf1 Td4 24.Db3 Td3 25.Dc2 Td2 26.Dc7 Df4 27.Dxf4 gxf4 28.h4 Tc8 29.Tb4 f3 30.gxf3 Tcc2 31.b3 Tb2 32.Kg2 Td3 33.Tb8+ Kh7 34.Tb7 f6 35.Te1 Tdxb3 36.Txb3 Txb3 37.Te6 Tb4 38.Txa6 Txh4 39.Kg3 g5 40.Kg2 Kg6 41.Ta8 Tf4 42.a5 Ta4 43.a6 Kf5 ½-½"
+
+# Partie 11 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 11 · ECO D32"
+loesung = "1.c4 c5 2.Sf3 Sf6 3.Sc3 e6 4.e3 d5 5.d4 Sc6 6.cxd5 exd5 7.Lb5 Ld6 8.dxc5 Lxc5 9.0-0 0-0 10.b3 Le6 11.Lb2 De7 12.Se2 Tac8 13.a3 Tfd8 14.Sed4 Lg4 15.Le2 Se4 16.Dd3 Ld6 17.g3 Sc5 18.Db1 Se4 19.Dd3 Sc5 20.Dd1 Se6 21.Te1 Lc5 22.Sxc6 bxc6 23.b4 Lb6 24.Da4 De8 25.Tad1 f6 26.Td2 Dh5 27.Dd1 c5 28.Sd4 Lxe2 29.Dxe2 Dxe2 30.Sxe2 Sg5 31.Kg2 Se4 32.Tdd1 cxb4 33.axb4 Tc2 34.Ld4 Lxd4 35.Txd4 Tb2 36.h4 Tc8 37.Txd5 Tcc2 38.Kf3 Sd2+ 39.Kg2 Se4 40.Kf3 Sd2+ 41.Kg2 Sc4 ½-½"
+
+# Partie 12 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 12 · ECO D31"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.cxd5 exd5 5.Lf4 c6 6.e3 Lf5 7.g4 Le6 8.Ld3 Sd7 9.h3 h5 10.gxh5 Sdf6 11.h6 Sxh6 12.Dc2 Sh5 13.Le5 f6 14.Lh2 Ld6 15.Lg6+ Lf7 16.Sf3 Lxg6 17.Dxg6+ Sf7 18.Sh4 Lxh2 19.Txh2 Dc7 20.Sf3 0-0-0 21.Dg4+ Kb8 22.h4 Sd6 23.0-0-0 f5 24.Dg1 f4 25.Se5 Sf7 26.Sg6 The8 27.Th3 fxe3 28.fxe3 Sf6 29.Tf1 a6 30.h5 Se4 31.Sxe4 Txe4 32.Kb1 Sd6 33.Se5 Te8 34.Tg3 Te7 35.Tf8+ Ka7 36.Tf1 Sc4 37.Sxc4 dxc4 38.Tf5 Dd7 39.Tff3 c5 40.Tf1 cxd4 41.exd4 Dxd4 42.Td1 Dxg1 43.Tdxg1 T7e5 44.Tg5 Te1+ 45.Kc2 T1e2+ 46.Kb1 Kb6 47.Txe5 Txe5 48.Txg7 Txh5 49.Kc2 Th3 50.b3 Th2+ 51.Kc3 Txa2 52.Kxc4 Tc2+ 53.Kb4 ½-½"
+
+# Partie 13 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 13 · ECO E18"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 Lb7 5.Lg2 Le7 6.0-0 0-0 7.Sc3 Se4 8.Sxe4 Lxe4 9.d5 Lf6 10.Se1 Lxg2 11.Sxg2 exd5 12.cxd5 c5 13.dxc6 dxc6 14.Dc2 c5 15.Td1 De8 16.Lf4 Sc6 17.Ld6 Le7 18.e3 Td8 19.Lxe7 Dxe7 20.Sf4 g6 21.Da4 Se5 22.Txd8 Txd8 23.Td1 c4 24.e4 b5 25.Txd8+ Dxd8 26.Dxb5 Dd1+ 27.Kg2 Df3+ 28.Kg1 Dd1+ 29.Kg2 Df3+ 30.Kg1 Dxe4 31.Dd5 Dxd5 32.Sxd5 Sd3 33.b4 cxb3 34.axb3 f5 35.b4 Kf7 36.b5 Se5 37.b6 a5 38.Kf1 Ke6 39.b7 Sc6 40.Sc7+ Kd6 41.Sa6 a4 42.Ke2 a3 43.Sb4 Sb8 44.Kd3 Kc7 45.Kc2 Kxb7 46.Kb3 Kb6 47.Kxa3 Kc5 48.Kb3 Kd4 49.Kc2 Ke4 50.Kd2 Kf3 51.Ke1 Kg2 52.h4 Kf3 53.Sd3 Sd7 54.Kf1 ½-½"
+
+# Partie 14 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 14, 24.4.1963 · ECO D31"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.cxd5 exd5 5.Lf4 c6 6.e3 Lf5 7.g4 Le6 8.h3 Sf6 9.Ld3 c5 10.Sf3 Sc6 11.Kf1 0-0 12.Kg2 cxd4 13.Sxd4 Sxd4 14.exd4 Sd7 15.Dc2 Sf6 16.f3 Tc8 17.Le5 Ld6 18.Tae1 Lxe5 19.Txe5 g6 20.Df2 Sd7 21.Te2 Sb6 22.The1 Sc4 23.Lxc4 Txc4 24.Td2 Te8 25.Te3 a6 26.b3 Tc6 27.Sa4 b6 28.Sb2 a5 29.Sd3 f6 30.h4 Lf7 31.Txe8+ Lxe8 32.De3 Lf7 33.g5 Le6 34.Sf4 Lf7 35.Sd3 Le6 36.gxf6 Dxf6 37.Dg5 Dxg5+ 38.hxg5 a4 39.bxa4 Tc4 40.a5 bxa5 41.Sc5 Lf5 42.Kg3 a4 43.Kf4 a3 44.Ke5 Tb4 45.Sd3 Tb5 46.Kd6 Kf7 47.Kc6 Lxd3 48.Txd3 Tb2 49.Txa3 Tg2 50.Kxd5 Txg5+ 51.Kc6 h5 52.d5 Tg2 53.d6 Tc2+ 54.Kd7 h4 55.f4 Tf2 56.Kc8 Txf4 57.Ta7+ 1-0"
+
+# Partie 15 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 15, 29.4.1963 · ECO D81"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Db3 dxc4 5.Dxc4 Lg7 6.e4 0-0 7.Le2 Sc6 8.Sf3 Sd7 9.Le3 Sb6 10.Dc5 Lg4 11.d5 Sd7 12.Da3 Lxf3 13.Lxf3 Sd4 14.0-0-0 Sxf3 15.gxf3 Sb6 16.Db3 Dd7 17.h4 h5 18.f4 e6 19.dxe6 Dxe6 20.Dxe6 fxe6 21.Thg1 Kh7 22.Sb5 Tf7 23.Sd4 Te8 24.Sf3 Lh6 25.Sg5+ Lxg5 26.Txg5 Sc4 27.Tdg1 Tg8 28.Kc2 b6 29.b3 Sd6 30.f3 Td7 31.T5g2 Tdd8 32.a4 Sf7 33.Lc1 e5 34.Le3 exf4 35.Lxf4 Td7 36.Td2 Txd2+ 37.Kxd2 Td8+ 38.Ke2 c5 39.a5 Td7 40.axb6 axb6 41.Ta1 Kg7 42.Ta6 Tb7 43.Ta8 Kf6 44.Tc8 Se5 45.Ke3 Sd7 46.Tc6+ Kf7 47.e5 Sf8 48.Tf6+ Kg7 49.Ke4 b5 50.Tc6 Kf7 51.Txc5 Se6 52.Td5 Ke7 53.Le3 Tb8 54.Td6 b4 55.Ta6 Tb5 56.Ta7+ Ke8 57.f4 Kf8 58.f5 1-0"
+
+# Partie 16 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 16 · ECO D27"
+loesung = "1.d4 d5 2.c4 dxc4 3.Sf3 Sf6 4.e3 e6 5.Lxc4 c5 6.0-0 a6 7.a4 Sc6 8.De2 cxd4 9.Td1 Le7 10.exd4 0-0 11.Sc3 Sd5 12.Ld3 Scb4 13.Lb1 Ld7 14.De4 g6 15.Se5 Lf6 16.Df3 Lg7 17.Dg3 Le8 18.h4 Sc6 19.Sf3 f6 20.Sxd5 exd5 21.h5 Se7 22.hxg6 Lxg6 23.Sh4 Lxb1 24.Txb1 Dd7 25.b3 Tf7 26.Df3 f5 27.Dg3 Sc6 28.Sf3 Te7 29.Lf4 Te4 30.Se5 Sxe5 31.dxe5 Te8 32.f3 Te2 33.Te1 Ta2 34.Lg5 d4 35.Lf6 Df7 36.Tbd1 Dg6 37.Dxg6 hxg6 38.Lxg7 Kxg7 39.e6 Tc8 40.Kh2 Tcc2 41.Tg1 Td2 42.Tde1 Kf8 43.e7+ Ke8 44.Kg3 d3 45.Te3 Tab2 46.Kf4 Txg2 47.Td1 Tbd2 48.Txd2 Txd2 49.Kg5 Td1 50.Kf6 f4 51.Te4 Tc1 52.Td4 Tc6+ 53.Kg5 Tc3 54.Kf6 ½-½"
+
+# Partie 17 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 17 · ECO E14"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.e3 Lb7 5.a3 d5 6.b4 dxc4 7.Lxc4 Le7 8.Sbd2 0-0 9.Tb1 Sbd7 10.0-0 Tb8 11.b5 c5 12.bxc6 Lxc6 13.a4 Dc7 14.Lb2 Db7 15.Tc1 a6 16.Te1 b5 17.axb5 axb5 18.Ld3 Tfc8 19.e4 Sb6 20.De2 Sa4 21.La1 Le8 22.Txc8 Txc8 23.d5 Sh5 24.g3 Sc5 25.Sd4 Sxd3 26.Dxd3 Db6 27.dxe6 fxe6 28.e5 Lb4 29.Tb1 Lg6 30.Se4 Db7 31.f3 Lxe4 32.Dxe4 Dxe4 33.fxe4 Lc5 34.Txb5 g5 35.Kf1 Lxd4 36.Lxd4 Tc1+ 37.Kg2 g4 38.Le3 Tc2+ 39.Kg1 Tc4 ½-½"
+
+# Partie 18 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 18, 8.5.1963 · ECO D31"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Le7 4.cxd5 exd5 5.Lf4 c6 6.e3 Lf5 7.g4 Le6 8.h3 Sf6 9.Sf3 Sbd7 10.Ld3 Sb6 11.Dc2 Sc4 12.Kf1 Sd6 13.Sd2 Dc8 14.Kg2 Sd7 15.f3 g6 16.Tac1 Sb6 17.b3 Dd7 18.Se2 Sdc8 19.a4 a5 20.Lg3 Ld6 21.Sf4 Se7 22.Sf1 h5 23.Le2 h4 24.Lh2 g5 25.Sd3 Dc7 26.Dd2 Sd7 27.Lg1 Sg6 28.Lh2 Se7 29.Ld1 b6 30.Kg1 f6 31.e4 Lxh2+ 32.Dxh2 Dxh2+ 33.Txh2 Td8 34.Kf2 Kf7 35.Ke3 The8 36.Td2 Kg7 37.Kf2 dxe4 38.fxe4 Sf8 39.Se1 Sfg6 40.Sg2 Td7 41.Lc2 Lf7 42.Sfe3 c5 43.d5 Se5 44.Tf1 Lg6 45.Ke1 Sc8 46.Tdf2 Tf7 47.Kd2 Sd6 48.Sf5+ Lxf5 49.exf5 c4 50.Tb1 b5 51.b4 c3+ 52.Kxc3 Tc7+ 53.Kd2 Sec4+ 54.Kd1 Sa3 55.Tb2 Sdc4 56.Ta2 axb4 57.axb5 Sxb5 58.Ta6 Sc3+ 59.Kc1 Sxd5 60.La4 Tec8 61.Se1 Sf4 0-1"
+
+# Partie 19 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 19, 11.5.1963 · ECO E19"
+loesung = "1.c4 Sf6 2.Sc3 e6 3.Sf3 b6 4.g3 Lb7 5.Lg2 Le7 6.0-0 0-0 7.d4 Se4 8.Dc2 Sxc3 9.Dxc3 f5 10.b3 Lf6 11.Lb2 d6 12.Tad1 Sd7 13.Se1 Lxg2 14.Sxg2 Lg5 15.Dc2 Lh6 16.e4 f4 17.Se1 De7 18.e5 dxe5 19.dxe5 Tad8 20.De2 Dg5 21.Kg2 a5 22.Sf3 Dh5 23.La3 Tfe8 24.Td4 Sb8 25.Tfd1 Txd4 26.Txd4 fxg3 27.hxg3 Df7 28.De4 g6 29.Db7 Lg7 30.c5 bxc5 31.Lxc5 Sd7 32.Dxc7 Sxe5 33.Dxf7+ Sxf7 34.Ta4 Lc3 35.Tc4 Lf6 36.Lb6 Ta8 37.Ta4 Lc3 38.Ld4 Lb4 39.a3 Ld6 40.b4 Lc7 41.Lc3 Kf8 42.b5 Ke8 43.Tc4 Kd7 44.a4 Tc8 45.Sd2 Sd6 46.Td4 Ke7 47.Td3 Sb7 48.Se4 e5 49.Lb2 Lb6 50.La3+ Ke6 51.Sg5+ Kf5 52.Sxh7 e4 53.g4+ Kf4 54.Td7 Tc7 55.Txc7 Lxc7 56.Sf6 Ld8 57.Sd7 Kxg4 58.b6 Lg5 59.Sc5 Sxc5 60.Lxc5 Lf4 61.b7 Lb8 62.Le3 g5 63.Ld2 Kf5 64.Kh3 Ld6 65.Lxa5 g4+ 66.Kg2 1-0"
+
+# Partie 20 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 20 · ECO D27"
+loesung = "1.d4 d5 2.c4 dxc4 3.Sf3 Sf6 4.e3 c5 5.Lxc4 e6 6.0-0 a6 7.Lb3 Sc6 8.De2 cxd4 9.Td1 Le7 10.exd4 Sa5 11.Lc2 b5 12.Sc3 Lb7 13.Lg5 0-0 14.Tac1 Tc8 15.Lb1 Sc4 16.Se5 Sb6 17.Dd3 g6 18.Lh6 Te8 19.Dh3 Sc4 20.Sxc4 Txc4 21.Se2 Db6 ½-½"
+
+# Partie 21 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1963, Partie 21 · ECO A16"
+loesung = "1.c4 Sf6 2.Sf3 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.dxc3 Dxd1+ 7.Kxd1 Lg4 8.Le2 Sd7 9.Le3 e5 10.Sd2 ½-½"
+
+# Partie 22 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1963, Partie 22 · ECO D23"
+loesung = "1.d4 d5 2.c4 dxc4 3.Sf3 Sf6 4.Da4+ Sc6 5.Sc3 Sd5 6.e4 Sb6 7.Dd1 Lg4 8.d5 Se5 9.Lf4 Sg6 10.Le3 e6 ½-½"
