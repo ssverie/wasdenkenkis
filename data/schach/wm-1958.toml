@@ -1,0 +1,225 @@
+# Weltmeisterschaftskampf 1958: Vasily Smyslov – Mikhail Botvinnik, Moskau, 4.3.–9.5.1958, Rückkampf nach der WM 1957. 24 Partien
+# angesetzt, bei 12 : 12 hätte Smyslov den Titel behalten. Botvinnik gewinnt nach 23 Partien 12½ : 10½ (7 Siege, 5 Niederlagen, 11 Remis)
+# und ist wieder Weltmeister. Botvinnik gewann die Partien 1, 2, 3, 6, 12, 14, 18, Smyslov 5, 11, 15, 19, 22. Die 23. Partie wurde
+# abgebrochen und nicht fortgesetzt: Botvinnik nahm Smyslovs Remisangebot an.
+# Angezeigt auf /schach/partien/wm/1958-smyslov-botvinnik/ (Sven, 2026-12-17: „mach die nächste wm“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1958.pgn, ohne Daten). Ergebnisse und Farben aller 23 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1958“) und der de-Wikipedia („Schachweltmeisterschaft 1958“)
+# geprüft: gleich. Zugzeilen: en-Wikipedia 19 Partien (alle außer 12, 16, 19, 20), de-Wikipedia 12 (1, 2, 3, 5, 6, 11, 12, 14, 15, 18, 19, 22).
+#   Alle gleich bis auf Partie 18: en und de haben 73…Tb4, PGN Mentor 73…Tb5 – beide regelgerecht, nach Mehrheit Tb4 genommen.
+#   Ohne Wikipedia-Zugzeile, also nur PGN Mentor: 16 und 20.
+# ECO bei den zwölf de-Partien nach der de-Wikipedia (abweichend 3 B18/B19, 5 B58/B72, 6 E80/E81, 11 D98/D99), sonst PGN Mentor.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-17\schach\wm-1958\, dort auch de-test.toml mit den Wikipedia-Fassungen von Partie 18).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1958.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1958.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Smyslov – Botvinnik, Moskau 1958"
+slug = "1958-smyslov-botvinnik"
+
+# Partie 1 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 1, 4.3.1958 · ECO B11"
+loesung = "1.e4 c6 2.Sc3 d5 3.Sf3 Lg4 4.h3 Lxf3 5.Dxf3 Sf6 6.d3 e6 7.Le2 Sbd7 8.Dg3 g6 9.0-0 Lg7 10.Lf4 Db6 11.Tab1 0-0 12.Lc7 Dd4 13.Lf3 e5 14.Ld6 Tfe8 15.La3 dxe4 16.dxe4 b5 17.Tfd1 Db6 18.b3 Sc5 19.Lc1 Dc7 20.Le3 Se6 21.a4 a6 22.b4 Tad8 23.Le2 De7 24.axb5 axb5 25.Txd8 Txd8 26.Lb6 Ta8 27.f3 Ta3 28.De1 Lh6 29.Lf1 Sd4 30.Lc5 De6 31.Ld3 Sd7 32.Lxd4 exd4 33.Se2 Le3+ 34.Kh1 Se5 35.Df1 Dd6 36.f4 Sxd3 37.cxd3 Txd3 38.Df3 Td2 39.Tf1 Dxb4 40.e5 Dc4 41.Sg3 Tc2 42.f5 Tc1 43.e6 fxe6 44.fxg6 Txf1+ 45.Sxf1 hxg6 46.Df6 b4 47.Kh2 g5 48.Sxe3 dxe3 49.Dxg5+ Kf7 50.Dxe3 b3 51.De5 c5 52.Dc7+ Kg6 53.Db8 Kf5 54.Df8+ Ke4 55.Df6 Dd5 56.Df3+ Kd4 57.Dd1+ Ke5 58.De2+ Kd6 59.Da6+ Ke7 60.Da7+ Kf6 61.Dh7 De5+ 62.Kh1 b2 0-1"
+
+# Partie 2 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 2, 6.3.1958 · ECO E81"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.f3 0-0 6.Le3 a6 7.Ld3 Sc6 8.Sge2 Tb8 9.a3 Sd7 10.Lb1 Sa5 11.La2 b5 12.cxb5 axb5 13.b4 Sc4 14.Lxc4 bxc4 15.0-0 c6 16.Dd2 Sb6 17.Lh6 Lxh6 18.Dxh6 f6 19.a4 Sa8 20.Tfb1 f5 21.De3 fxe4 22.fxe4 Sc7 23.d5 cxd5 24.exd5 Lb7 25.Tf1 Dd7 26.Dd4 e6 27.dxe6 Sxe6 28.Dg4 Tfe8 29.Sd4 Dg7 30.Tad1 Sc7 31.Df4 Te5 32.Sc6 Lxc6 33.Dxc4+ d5 34.Dxc6 Td8 35.Db6 De7 36.Dd4 Dd6 37.Tfe1 Tde8 38.Txe5 Txe5 39.b5 Se6 40.Da7 d4 41.Se4 1-0"
+
+# Partie 3 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 3, 11.3.1958 · ECO B18"
+loesung = "1.e4 c6 2.Sc3 d5 3.d4 dxe4 4.Sxe4 Lf5 5.Sg3 Lg6 6.h4 h6 7.Sf3 Sd7 8.Ld3 Lxd3 9.Dxd3 Dc7 10.Ld2 Sgf6 11.0-0-0 e6 12.Kb1 0-0-0 13.c4 c5 14.Lc3 cxd4 15.Sxd4 a6 16.De2 Ld6 17.Se4 Sxe4 18.Dxe4 Sf6 19.De2 Td7 20.Tc1 Dc5 21.Sb3 Df5+ 22.Tc2 Lc7 23.c5 Td5 24.c6 Lb6 25.Sd2 Dd3 26.Sc4 Lc7 27.Dxd3 Txd3 28.Se5 Txc3 29.cxb7+ Kxb7 30.Txc3 Lxe5 31.Tb3+ Ka7 32.Tc1 Tb8 33.Txb8 Kxb8 34.Tc4 Sd5 35.Kc2 h5 36.b4 Kb7 37.Kb3 Ld6 38.a3 Lc7 39.Tc2 Lb6 40.Kc4 Sf4 41.g3 Sh3 42.f3 Sg1 43.f4 Sf3 44.a4 Sd4 45.Td2 Sf5 46.a5 Le3 47.Td8 Lf2 48.b5 Kc7 49.Tg8 axb5+ 50.Kxb5 Lxg3 51.a6 Lf2 52.Ka5 g6 53.Ta8 Le1+ 54.Kb5 Sd6+ 55.Ka4 Sc8 56.Kb5 Lf2 57.Ka5 La7 58.Kb5 f6 59.Kb4 e5 60.fxe5 fxe5 61.Kc3 Lb8 62.Kd3 Sb6 63.a7 Sxa8 64.axb8=D+ Kxb8 65.Ke4 Sb6 66.Kxe5 Sd7+ 0-1"
+
+# Partie 4 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 4 · ECO D98"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Lg4 8.Le3 Sfd7 9.Le2 Sb6 10.Dc5 c6 11.Td1 S8d7 12.Da5 e5 13.d5 cxd5 14.Sxd5 Sxd5 15.Dxd5 Le6 16.Dd2 Sf6 17.Db4 a5 18.Db5 De8 19.Sd2 Dxb5 20.Lxb5 Lxa2 21.Ke2 Le6 22.f3 Tfc8 23.Tc1 Se8 24.Ld3 Sd6 25.Txc8+ Txc8 26.Ta1 Ta8 27.Lb6 a4 28.Sb1 Sc4 29.Lxc4 Lxc4+ 30.Ke1 Lf8 31.Sa3 Lb3 32.Tc1 Ta6 33.Le3 Tc6 34.Txc6 bxc6 35.Kd2 f5 36.Kc3 fxe4 37.fxe4 Kf7 38.Sc4 Ke6 39.La7 La2 40.Lb8 Lh6 41.Lc7 Lb1 42.Sd2 Lxd2+ 43.Kxd2 Lxe4 44.g3 Kd5 45.Kc3 Lg2 46.h4 Lf3 47.Lb8 c5 48.Lc7 Le4 49.Lb8 Lb1 50.Lc7 e4 51.Lf4 Ld3 52.Le3 c4 53.Lf4 Ke6 54.Kd2 Kf5 55.Ld6 Kg4 56.Ke3 Lb1 57.Le5 c3 58.Lxc3 Kxg3 59.Lf6 Kg4 60.Le7 Kf5 61.Lg5 Ke5 62.Lh6 Lc2 63.Lg5 Lb3 64.Lh6 Ld5 65.Lg5 Kf5 66.Lh6 Kg4 67.Lg5 Kg3 68.Ld8 Kg2 69.Le7 Kf1 70.Lb4 h6 71.Lf8 g5 72.h5 g4 73.Lxh6 g3 74.Lf4 g2 75.Lh2 Lf7 76.Kxe4 Lxh5 77.Kd3 g1=D 78.Lxg1 Kxg1 79.Kc2 Lg6+ 80.Kc3 Lf7 81.Kc2 La2 82.b4 ½-½"
+
+# Partie 5 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 5, 18.3.1958 · ECO B58"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 d6 6.Le2 g6 7.Le3 Lg7 8.h4 0-0 9.h5 d5 10.hxg6 hxg6 11.exd5 Sxd5 12.Sxc6 bxc6 13.Sxd5 Dxd5 14.Dxd5 cxd5 15.0-0-0 Lb7 16.f4 d4 17.Lxd4 Lxg2 18.Thg1 Le4 19.Lxg7 Kxg7 20.Td7 Kf6 21.Td4 Lf5 22.Tgd1 Tac8 23.T1d2 Tc7 24.b3 Th8 25.Lc4 Th3 26.Kb2 Te3 27.a4 e5 28.fxe5+ Kxe5 29.a5 Le6 30.Lxe6 Kxe6 31.Td8 Ke7 32.Tb8 Te6 33.c4 a6 34.Kc3 f5 35.Tdd8 f4 36.Te8+ Kf6 37.Txe6+ Kxe6 38.Kd4 Tf7 39.Ke4 Kd6 40.Tb6+ Kc5 41.Kd3 1-0"
+
+# Partie 6 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 6, 20.3.1958 · ECO E80"
+loesung = "1.c4 g6 2.e4 Lg7 3.d4 d6 4.Sc3 a6 5.Le3 Sf6 6.f3 c6 7.Ld3 b5 8.Dd2 bxc4 9.Lxc4 d5 10.Lb3 dxe4 11.Sxe4 0-0 12.Se2 a5 13.0-0 a4 14.Lc4 Sbd7 15.Tac1 Tb8 16.Sxf6+ Lxf6 17.Sc3 Sb6 18.Le2 Le6 19.Tfd1 Lg7 20.Lh6 Lxh6 21.Dxh6 f6 22.Td2 Lf7 23.h4 Dd7 24.a3 Tfd8 25.Se4 De8 26.Lf1 Ld5 27.Sc5 Df8 28.Dxf8+ Kxf8 29.Sa6 Tbc8 30.Sb4 Lb3 31.Txc6 Txc6 32.Sxc6 Td6 33.Sa5 La2 34.Sb7 Td5 35.Sc5 e5 36.Se4 Txd4 37.Txd4 exd4 38.Sxf6 Ke7 39.Sxh7 Lb1 40.La6 Sd5 41.Kf2 Se3 42.Le2 Ke6 43.Sg5+ Kd5 44.Se4 Lxe4 45.fxe4+ Kxe4 46.g4 Kf4 47.h5 gxh5 48.gxh5 Kg5 49.Kf3 1-0"
+
+# Partie 7 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 7 · ECO B72"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 d6 6.Le2 g6 7.Le3 Lg7 8.h4 0-0 9.h5 d5 10.hxg6 fxg6 11.exd5 Sxd5 12.Sxd5 Dxd5 13.Lf3 Dc4 14.c3 Sxd4 15.cxd4 Le6 16.Db3 ½-½"
+
+# Partie 8 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 8 · ECO E69"
+loesung = "1.c4 Sf6 2.Sc3 e5 3.g3 c6 4.Sf3 d6 5.Lg2 g6 6.0-0 Lg7 7.d4 Sbd7 8.e4 0-0 9.h3 Se8 10.Lg5 f6 11.Le3 f5 12.Dd2 Df6 13.exf5 gxf5 14.Lg5 Df7 15.b3 f4 16.dxe5 Sxe5 17.Lxf4 Sxf3+ 18.Lxf3 Lxh3 19.Lg2 Lxg2 20.Kxg2 Sf6 21.Dd3 d5 22.Tad1 Sh5 23.Ld2 dxc4 24.Dxc4 Dxc4 25.bxc4 Tad8 26.Se2 Sf6 27.Sf4 Tfe8 28.Lc1 Kf7 29.Le3 b6 30.Th1 h6 31.Txd8 Txd8 32.Kf3 c5 33.a4 Td6 34.Tc1 Sd7 35.Ke2 Se5 36.Ld2 Sc6 37.Sd5 Te6+ 38.Le3 Ld4 39.Th1 Lg7 40.Tc1 Sd4+ 41.Kd3 ½-½"
+
+# Partie 9 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 9 · ECO B72"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 d6 6.Le2 g6 7.Le3 Lg7 8.h4 h5 9.f3 0-0 10.Dd2 d5 11.Sxc6 bxc6 12.e5 Se8 13.f4 f6 14.0-0-0 fxe5 15.fxe5 Lxe5 16.g4 Lxg4 17.Lxg4 hxg4 18.h5 g5 19.Lxg5 Dd6 20.Th4 Sf6 21.Lxf6 Dxf6 22.Txg4+ Kh8 23.Kb1 Tg8 24.Tb4 a5 25.Tb6 Lxc3 26.bxc3 Tab8 27.Txb8 Txb8+ 28.Ka1 Tg8 29.De3 Tg4 30.a3 Te4 31.Dd3 De5 32.Kb2 Te3 33.Dd4 Dxd4 34.cxd4 Kg7 35.Tg1+ Kf7 36.h6 Th3 37.Tg7+ Kf6 38.Th7 Th4 39.Kc3 Th3+ 40.Kb2 Th4 ½-½"
+
+# Partie 10 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 10 · ECO A16"
+loesung = "1.c4 Sf6 2.Sc3 d5 3.cxd5 Sxd5 4.g3 g6 5.Lg2 Sxc3 6.bxc3 Lg7 7.La3 Sd7 8.Sf3 c5 9.Da4 0-0 10.Tb1 a6 11.c4 Tb8 12.0-0 Dc7 13.d3 Td8 14.Lb2 Sf8 15.Lxg7 Kxg7 16.Tb2 Se6 17.Tfb1 b5 18.cxb5 axb5 19.De4 Ld7 20.Se5 Le8 21.Sc6 Lxc6 22.Dxc6 Dxc6 23.Lxc6 b4 24.Tc1 Sd4 25.La4 Ta8 26.Lb3 Ta5 27.Kf1 e6 28.Ke1 Kf6 29.Lc4 Ke7 30.h4 Tda8 31.e3 Sb5 32.d4 Sd6 33.Lb3 cxd4 34.exd4 Td8 35.Tc7+ Kf6 36.Td2 Se4 37.Td3 Tf5 38.f4 Sc5 39.Td1 Sxb3 40.axb3 Tfd5 41.Tc4 Tb8 42.Ta1 Kf5 43.Kf2 Kg4 44.Ta7 ½-½"
+
+# Partie 11 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 11, 1.4.1958 · ECO D98"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.Sf3 Lg7 5.Db3 dxc4 6.Dxc4 0-0 7.e4 Lg4 8.Le3 Sfd7 9.Td1 Sb6 10.Db3 Sc6 11.d5 Se5 12.Le2 Sxf3+ 13.gxf3 Lh5 14.h4 Dd7 15.a4 a5 16.Sb5 Sc8 17.Ld4 Sd6 18.Lxg7 Kxg7 19.Sd4 Kg8 20.Tg1 Dh3 21.De3 c5 22.dxc6 bxc6 23.Dg5 c5 24.Sc6 1-0"
+
+# Partie 12 – Züge aus PGN Mentor; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 12, 3.4.1958 · ECO A12"
+loesung = "1.c4 Sf6 2.g3 c6 3.Sf3 d5 4.b3 Lf5 5.Lg2 e6 6.Lb2 Sbd7 7.0-0 h6 8.d3 Le7 9.Sbd2 0-0 10.a3 a5 11.Dc2 Lh7 12.Lc3 b5 13.cxb5 cxb5 14.b4 Dc7 15.Db2 Sb6 16.Le5 Dd7 17.Sb3 axb4 18.axb4 Txa1 19.Txa1 Sa4 20.Dd2 Tc8 21.Tc1 Txc1+ 22.Sxc1 Se8 23.Sd4 Kf8 24.Lh3 Lg8 25.Sdb3 f6 26.La1 Da7 27.d4 Sd6 28.Da2 Sc4 29.Sc5 Lxc5 30.dxc5 e5 31.Db1 d4 32.Df5 Dc7 33.Sd3 Lf7 34.Dh7 Lg8 35.De4 Lf7 36.Da8+ Le8 37.Lg2 Ke7 38.f4 Se3 39.fxe5 fxe5 40.De4 Sxg2 41.Sxe5 1-0"
+
+# Partie 13 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 13 · ECO D47"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.e3 Sbd7 6.Ld3 dxc4 7.Lxc4 b5 8.Ld3 b4 9.Se4 Sxe4 10.Lxe4 Lb7 11.0-0 Ld6 12.Ld2 0-0 13.Tc1 Tc8 14.De2 Db6 15.Tfd1 Le7 16.Le1 Sf6 17.Lb1 c5 18.dxc5 Txc5 19.Txc5 Dxc5 20.Sd4 Td8 21.Sb3 Db6 22.Txd8+ Lxd8 23.f3 Ld5 24.Lf2 Lxb3 25.axb3 Le7 26.Ld3 Lc5 27.Lc4 Se8 28.Kf1 Sd6 29.Ld3 g6 30.Dd2 f5 31.Lc4 Kf7 32.Lg3 Dc6 33.Dd3 a5 34.Ke2 Ke7 35.Lh4+ Kf7 36.Lg3 Ke7 37.Lf4 Lb6 38.Lxd6+ Dxd6 39.Dxd6+ Kxd6 40.Lb5 Ld8 41.f4 ½-½"
+
+# Partie 14 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 14, 8.4.1958 · ECO A16"
+loesung = "1.c4 Sf6 2.Sc3 d5 3.cxd5 Sxd5 4.g3 g6 5.Lg2 Sxc3 6.bxc3 Lg7 7.Tb1 Sd7 8.c4 0-0 9.Sf3 Tb8 10.0-0 b6 11.d4 e5 12.La3 Te8 13.dxe5 Lb7 14.Dc2 Sxe5 15.Tfd1 Dc8 16.Sxe5 Lxg2 17.Kxg2 Txe5 18.Td5 De6 19.Txe5 Lxe5 20.Td1 Te8 21.De4 Lf6 22.Dxe6 Txe6 23.Kf3 Tc6 24.Tc1 Ld4 25.e3 Lc5 26.Lb2 f5 27.Ke2 Kf7 28.h3 Le7 29.a4 h5 30.Kd3 h4 31.g4 Tc5 32.Lc3 Tc6 33.Tg1 Td6+ 34.Kc2 Lf6 35.gxf5 gxf5 36.Lxf6 Kxf6 37.Tg8 Tc6 38.Kc3 a6 39.Th8 Kg5 40.Tg8+ Kf6 41.Th8 Kg5 42.Kd4 Tc5 43.Th7 Kg6 44.Td7 Kf6 45.Td5 Tc6 46.Kc3 Te6 47.Td4 Kg5 48.Td7 Tc6 49.Kb4 Kf6 50.Td4 Kg5 51.Td8 Te6 52.Tc8 f4 53.exf4+ Kxf4 54.Txc7 Kf3 55.Th7 Te4 56.Th6 b5 57.axb5 axb5 58.Tf6+ Kg2 59.Kxb5 Te2 60.c5 Tb2+ 61.Ka6 Ta2+ 62.Kb7 Tb2+ 63.Tb6 Tc2 64.c6 Kxh3 65.c7 Kg2 66.Tc6 Tb2+ 67.Tb6 Tc2 68.f4 1-0"
+
+# Partie 15 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 15, 10.4.1958 · ECO B12"
+loesung = "1.e4 c6 2.d4 d5 3.f3 e6 4.Sc3 Sf6 5.Lg5 h6 6.Lh4 Db6 7.a3 c5 8.Sge2 Sc6 9.dxc5 Lxc5 10.Sa4 Da5+ 11.Sec3 Le7 12.Lxf6 Lxf6 13.exd5 Sd4 14.Ld3 exd5 15.0-0 0-0 16.f4 g6 17.De1 Lg7 18.Kh1 Ld7 19.b4 Dd8 20.Td1 b6 21.Df2 Le6 22.La6 Df6 23.Td2 Tad8 24.Sd1 Sf5 25.Sac3 d4 26.Se4 De7 27.Ld3 a5 28.bxa5 bxa5 29.a4 Db4 30.Te2 Ld5 31.Sg3 Sxg3+ 32.Dxg3 Tde8 33.Tef2 Lf6 34.Dh3 Kg7 35.Lb5 Te1 36.Dd3 Le4 37.Db3 Txf1+ 38.Txf1 Dd2 39.Sf2 La8 40.Dd3 Dxf4 41.h3 h5 42.De2 De3 43.Dxe3 dxe3 44.Sd1 Tc8 45.Sxe3 Tc3 46.Ld3 Tc5 47.Sc4 Tg5 48.Tf2 Lc6 49.Sd6 Te5 50.Sc4 Tg5 51.Sd6 Td5 52.Sb5 Te5 53.Te2 Txe2 54.Lxe2 Le7 55.Kg1 1-0"
+
+# Partie 16 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 16 · ECO A16"
+loesung = "1.c4 Sf6 2.Sc3 d5 3.cxd5 Sxd5 4.g3 g6 5.Lg2 Sxc3 6.bxc3 Lg7 7.Tb1 Sd7 8.Sf3 0-0 9.0-0 e5 10.d4 c6 11.e4 Da5 12.Dc2 exd4 13.cxd4 Sb6 14.Ld2 Da4 15.Dxa4 Sxa4 16.Tfc1 Sb6 17.Le3 f5 18.Se5 fxe4 19.Lxe4 Lf5 20.Lxf5 Txf5 21.g4 Tff8 22.a4 Tae8 23.a5 Sd5 24.Txb7 Sxe3 25.fxe3 Lxe5 26.dxe5 Txe5 27.Txc6 Tf7 28.a6 Txe3 29.Tcc7 Te1+ 30.Kg2 Te2+ 31.Kg3 Te3+ 32.Kg2 Te2+ 33.Kg3 Te3+ 34.Kh4 Txc7 35.Txc7 h6 36.g5 h5 ½-½"
+
+# Partie 17 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 17 · ECO B10"
+loesung = "1.e4 c6 2.Sc3 d5 3.Sf3 dxe4 4.Sxe4 Sf6 5.Sxf6+ gxf6 6.Lc4 Lg7 7.h3 Lf5 8.0-0 e6 9.Te1 0-0 10.d4 Sd7 11.Lf4 Te8 12.Dd2 Lg6 13.c3 Sb6 14.Lb3 a5 15.a3 Sd5 16.Lh6 Db6 17.Lxg7 Kxg7 18.La2 Tad8 19.c4 Se7 20.Tad1 Dc7 21.Dc3 Lh5 22.Td3 Lg6 23.Td2 Td7 24.Sh2 h5 25.Sf3 Ted8 26.Ted1 b6 27.Sh4 Sf5 28.Sxg6 fxg6 29.Lb1 c5 30.Lxf5 cxd4 31.Txd4 Txd4 32.Txd4 Txd4 33.Dxd4 gxf5 34.b4 axb4 35.axb4 Kf7 36.Kf1 Ke7 37.Ke2 Db7 38.c5 Da6+ 39.Dd3 Da2+ 40.Kf3 Da8+ 41.Kg3 bxc5 42.bxc5 h4+ 43.Kh2 Db8+ 44.Kg1 Dc7 45.Da3 Kf7 46.Db4 Dc6 47.Db6 De4 48.Da5 Db1+ 49.Kh2 Db8+ ½-½"
+
+# Partie 18 – Züge aus PGN Mentor, aber 73…Tb4 statt Tb5 nach en- und de-Wikipedia; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 18, 19.4.1958 · ECO A16"
+loesung = "1.c4 Sf6 2.Sc3 d5 3.cxd5 Sxd5 4.g3 g6 5.Lg2 Sxc3 6.bxc3 Lg7 7.Db3 Sc6 8.Sf3 0-0 9.0-0 Sa5 10.Dc2 c5 11.d3 Lf5 12.e4 Ld7 13.Lg5 Tc8 14.Dd2 Lb5 15.Tfd1 La4 16.Te1 f6 17.Lh6 Lxh6 18.Dxh6 Dxd3 19.e5 Sc6 20.Te3 Dc2 21.exf6 exf6 22.Tae1 Tcd8 23.Lh3 Se5 24.Sxe5 fxe5 25.f4 Lc6 26.Dg5 Tde8 27.Txe5 Dxc3 28.Txe8 Lxe8 29.De5 Dxe5 30.Txe5 b6 31.Te7 a5 32.Tb7 Tf6 33.Tb8 Kf7 34.Kf2 Td6 35.Ke3 La4 36.Tb7+ Kg8 37.Tb8+ Kg7 38.Tb7+ Kg8 39.Tb8+ Kf7 40.Tb7+ Kf8 41.Txh7 c4 42.Tc7 b5 43.Ke4 b4 44.Txc4 Td2 45.Ke5 Txa2 46.Tc8+ Le8 47.Ld7 Te2+ 48.Kf6 g5 49.fxg5 Tf2+ 50.Ke5 Te2+ 51.Kf4 b3 52.Tb8 b2 53.Lxe8 Txe8 54.Txb2 a4 55.Ta2 Ta8 56.Ta3 Kf7 57.h4 Kg6 58.Ke4 Kh5 59.Kd4 Td8+ 60.Kc4 Te8 61.Kd5 Td8+ 62.Ke5 Ta8 63.Kd5 Td8+ 64.Kc5 Tb8 65.Txa4 Tb3 66.Kd6 Txg3 67.Ke7 Tb3 68.Ta6 Tb7+ 69.Kf6 Tb4 70.Td6 Ta4 71.Te6 Tb4 72.Kf7 Tb7+ 73.Te7 Tb4 74.Kg7 1-0"
+
+# Partie 19 – Züge aus PGN Mentor; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 19, 22.4.1958 · ECO B11"
+loesung = "1.e4 c6 2.Sc3 d5 3.Sf3 Lg4 4.h3 Lxf3 5.Dxf3 Sf6 6.d3 e6 7.a3 Le7 8.g4 Sfd7 9.d4 Sf8 10.Le3 Sg6 11.Dg3 Lh4 12.Dh2 Sd7 13.0-0-0 Db8 14.f4 dxe4 15.Sxe4 Sf6 16.Sxf6+ Lxf6 17.Df2 Lh4 18.Df3 Se7 19.Ld3 g6 20.f5 exf5 21.Lf4 Dd8 22.gxf5 Dd5 23.Dg4 Lf6 24.The1 h5 25.Dg3 h4 26.Dg4 gxf5 27.Lxf5 Kf8 28.Le4 Da2 29.c3 Td8 30.Tf1 Sd5 31.Ld2 Td6 32.Dc8+ Ke7 33.Dxb7+ Td7 34.Tde1 Da1+ 35.Lb1+ 1-0"
+
+# Partie 20 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 20 · ECO A30"
+loesung = "1.c4 c5 2.Sf3 f5 3.d4 cxd4 4.Sxd4 g6 5.g3 Lg7 6.Lg2 Sc6 7.Sb5 Sf6 8.S5c3 0-0 9.0-0 b6 10.b3 Lb7 11.Lb2 Tf7 12.Dd2 Df8 13.Sa3 Td8 14.Tad1 Sa5 15.Lxb7 Sxb7 16.Sab5 a6 17.Sd4 Lh6 18.Dc2 f4 19.Sf3 d6 20.Sd4 Ta8 21.Sd5 Sxd5 22.cxd5 Tc8 23.Db1 De8 24.La3 Sd8 25.De4 Dd7 26.Kg2 Dg4 27.f3 Dh5 28.Se6 Df5 29.Sd4 Dxe4 30.fxe4 fxg3 31.Txf7 Kxf7 32.hxg3 Lg7 33.Lb2 b5 34.Td2 Ke8 35.Kf2 Kd7 36.Sf3 Lxb2 37.Txb2 Sf7 38.Ke3 Tc3+ 39.Kd2 b4 40.Tb1 h5 41.a3 a5 42.axb4 axb4 43.Ta1 Sh6 44.Ta7+ Ke8 45.Ta8+ Kf7 46.e5 dxe5 47.Sg5+ Kg7 48.Se6+ ½-½"
+
+# Partie 21 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 21 · ECO B34"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 g6 6.Sxc6 dxc6 7.Dxd8+ Kxd8 8.Lc4 Ke8 9.a4 e5 10.f4 Le6 11.Lxe6 fxe6 12.Tf1 Lh6 13.f5 Lxc1 14.Txc1 Ke7 15.Td1 gxf5 16.exf5 Tad8 17.Txd8 Txd8 18.b3 Tg8 19.g3 h5 20.fxe6 Kxe6 21.Tf2 h4 22.gxh4 Th8 23.Sd1 ½-½"
+
+# Partie 22 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gegen die de-Wikipedia geprüft, Datum und ECO von dort
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Vasily Smyslov"
+turnier = "WM-Kampf Moskau 1958, Partie 22, 3.5.1958 · ECO A95"
+loesung = "1.d4 f5 2.g3 Sf6 3.Lg2 e6 4.Sf3 Le7 5.0-0 0-0 6.c4 c6 7.Sc3 d5 8.Lg5 Sbd7 9.e3 De8 10.Dc2 Kh8 11.Se2 h6 12.Lxf6 Lxf6 13.cxd5 exd5 14.Sf4 g5 15.Sd3 Tg8 16.Dc3 Le7 17.Sfe5 Sf6 18.f3 Le6 19.Sc5 Lxc5 20.Dxc5 Sd7 21.Sxd7 Dxd7 22.Tae1 Tg7 23.Tf2 b6 24.Dc3 Dd6 25.Tc2 Ld7 26.b4 h5 27.Kh1 h4 28.gxh4 gxh4 29.f4 Tag8 30.Lf3 Le8 31.Dd2 Dh6 32.De2 h3 33.Tcc1 Tg2 34.Lxg2 Txg2 35.Df3 Dh4 36.b5 Lh5 37.Dxg2 hxg2+ 38.Kg1 c5 0-1"
+
+# Partie 23 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Vasily Smyslov – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1958, Partie 23 · ECO A05"
+loesung = "1.Sf3 Sf6 2.g3 g6 3.b4 b6 4.Lb2 Lb7 5.Sa3 Lg7 6.Lg2 0-0 7.0-0 d6 8.c4 c5 9.Sc2 Dc7 10.d3 Sbd7 11.e4 e6 12.Se3 Sg4 13.Lxg7 Sxe3 14.fxe3 Kxg7 15.Sg5 Tae8 16.a3 d5 17.bxc5 bxc5 18.Db3 d4 19.exd4 cxd4 20.c5 h6 21.Sf3 e5 22.Tac1 Lc6 23.Sh4 Tb8 24.Dd1 Dd8 25.Lh3 Sf6 26.Sf3 De7 27.Dc2 Tb7 28.Sd2 Tc7 29.Dc4 Sh7 30.Sf3 Tb8 31.Tf2 Sg5 32.Sxg5 hxg5 33.a4 Le8 34.Lg4 a5 35.Ld1 Tbc8 36.Tfc2 Ld7 37.Le2 Kg8 38.Kg2 Kg7 39.Kg1 Kf8 40.Ld1 Kg8 41.Db3 ½-½"
