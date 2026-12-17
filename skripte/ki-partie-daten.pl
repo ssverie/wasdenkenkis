@@ -11,6 +11,7 @@
 # - Kommentare aus der Seite der Instanz: jeder <p> ohne Klasse und jede <div class="korr"> nach einer Zugzeile
 #   (<span class="mv">) hängt am letzten Zug dieser Zeile; Engine-Kästen mit art = "engine"; h2, Diagramme, Bildunterschriften
 #   (p.cap) übersprungen; ab der Überschrift „Was ich mitnehme“ bzw. „Was die Partie zeigt“ (Partie 7, 2026-11-22) nichts mehr.
+# - Ergebnis aus [Result]; „1/2-1/2“ wird als „½-½“ geschrieben (seit 2026-12-17).
 # - Prüft: Züge der Zugzeilen = PGN-Hauptlinie, Bewertungen der Zugzeilen = PGN-Bewertungen. Abweichung = Abbruch.
 use strict; use warnings; use utf8;
 use Encode qw(decode);
@@ -32,6 +33,7 @@ sub deutsch {
 # --- PGN zerlegen ---
 my $pgn = lies($pgnf);
 my ($ergebnis) = $pgn =~ /\[Result "([^"]+)"\]/;
+$ergebnis =~ s{^1/2-1/2$}{½-½} if defined $ergebnis;   # Remis immer als „½-½“ (Sven, 2026-12-17; loesung-nachspielen kennt nur das)
 $pgn =~ s/^\[.*\]\s*$//mg;
 my @tok;
 while ($pgn =~ /\G\s*(\{[^}]*\}|\(|\)|\$\d+|\d+\.(?:\.\.)?|[^\s(){}]+)/gc) { push @tok, $1 }
