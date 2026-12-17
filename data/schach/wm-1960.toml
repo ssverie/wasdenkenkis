@@ -1,0 +1,209 @@
+# Weltmeisterschaftskampf 1960: Mikhail Botvinnik – Mikhail Tal, Moskau, 15.3.–7.5.1960. 24 Partien angesetzt, bei 12 : 12 hätte
+# Botvinnik den Titel behalten. Tal gewinnt nach 21 Partien 12½ : 8½ (6 Siege, 2 Niederlagen, 13 Remis) und wird mit 23 Jahren achter
+# Weltmeister. Tal gewann die Partien 1, 6, 7, 11, 17, 19, Botvinnik 8 und 9. Botvinnik hatte als Weltmeister das Recht auf einen Rückkampf
+# (WM 1961).
+# Angezeigt auf /schach/partien/wm/1960-botvinnik-tal/ (Sven, 2026-12-17: „Ja, 1960“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1960.pgn, ohne Daten). Ergebnisse und Farben aller 21 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1960“) und der de-Wikipedia („Schachweltmeisterschaft 1960“)
+# geprüft: gleich. Zugzeilen: en-Wikipedia Partien 1, 6, 17 (Kurznotation), de-Wikipedia 1, 6, 7, 8, 9, 11, 17, 19.
+#   1, 8, 17, 19: gleich (1 und 17 auch mit en). 9: gleich (de schreibt einmal „Nxb3“ für Sxb3).
+#   6: en und de haben am Schluss 47.Td7, PGN Mentor endet nach 46…Kd4 – nach Mehrheit ergänzt (Gegenprobe: regelgerecht).
+#   7: de hat 30.Se6 statt Sh6 – regelwidrig (kein weißer Springer erreicht e6, Gegenprobe mit loesung-nachspielen), PGN Mentor genommen.
+#   11: de hat drei andere Züge (27…Tg7 statt Tef7, 52…Db1 statt De1, 64…Ke6 statt Kf6), alle regelgerecht; ohne dritte Quelle PGN Mentor.
+# ECO bei den acht de-Partien nach der de-Wikipedia (abweichend 8 A70, PGN A60; 11 A05, PGN D78), sonst PGN Mentor.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-17\schach\wm-1960\, dort auch de-test.toml mit den de-Fassungen).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1960.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1960.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Botvinnik – Tal, Moskau 1960"
+slug = "1960-botvinnik-tal"
+
+# Partie 1 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 1, 15.3.1960 · ECO C18"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Lb4 4.e5 c5 5.a3 Lxc3+ 6.bxc3 Dc7 7.Dg4 f5 8.Dg3 Se7 9.Dxg7 Tg8 10.Dxh7 cxd4 11.Kd1 Ld7 12.Dh5+ Sg6 13.Se2 d3 14.cxd3 La4+ 15.Ke1 Dxe5 16.Lg5 Sc6 17.d4 Dc7 18.h4 e5 19.Th3 Df7 20.dxe5 Scxe5 21.Te3 Kd7 22.Tb1 b6 23.Sf4 Tae8 24.Tb4 Lc6 25.Dd1 Sxf4 26.Txf4 Sg6 27.Td4 Txe3+ 28.fxe3 Kc7 29.c4 dxc4 30.Lxc4 Dg7 31.Lxg8 Dxg8 32.h5 1-0"
+
+# Partie 2 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Mikhail Tal"
+turnier = "WM-Kampf Moskau 1960, Partie 2 · ECO A61"
+loesung = "1.d4 Sf6 2.c4 c5 3.d5 e6 4.Sc3 exd5 5.cxd5 d6 6.Sf3 g6 7.Lg5 Lg7 8.Sd2 h6 9.Lh4 g5 10.Lg3 Sh5 11.Sc4 Sxg3 12.hxg3 0-0 13.e3 De7 14.Le2 Td8 15.0-0 Sd7 16.a4 Se5 17.Sxe5 Dxe5 18.a5 Tb8 19.Ta2 Ld7 20.Sb5 Lxb5 21.Lxb5 b6 22.a6 Tbc8 23.Dd3 Tc7 24.b3 Dc3 25.Dxc3 Lxc3 26.Tc2 Lf6 27.g4 Te7 28.Tc4 Tc8 29.g3 Lg7 30.Td1 Tf8 31.Td3 Kh7 32.Kg2 Kg6 33.Td1 h5 34.gxh5+ Kxh5 35.g4+ Kg6 36.Tc2 Th8 37.Ld3+ Kf6 38.Kg3 Tee8 39.Lb5 Te4 40.Tc4 Txc4 41.bxc4 Ke7 42.La4 Le5+ 43.Kf3 Th4 44.Tg1 f5 ½-½"
+
+# Partie 3 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 3 · ECO B11"
+loesung = "1.e4 c6 2.Sc3 d5 3.Sf3 Lg4 4.h3 Lxf3 5.gxf3 e6 6.d4 Sd7 7.Lf4 Lb4 8.h4 Sgf6 9.e5 Sh5 10.Lg5 Da5 11.Ld2 Db6 12.a3 Le7 13.Le3 g6 14.Sa4 Dd8 15.Dd2 Sg7 16.Lg5 h6 17.Lxh6 Sf5 18.Lf4 Txh4 19.Txh4 Sxh4 20.0-0-0 b5 21.Sc5 Sxc5 22.dxc5 Lxc5 23.Le2 Le7 24.Kb1 Dc7 25.Th1 0-0-0 26.Lg3 Sf5 27.Th7 Tf8 28.Lf4 Dd8 29.Ld3 Th8 30.Txh8 Dxh8 31.Da5 Dh1+ 32.Ka2 Dxf3 33.Da6+ Kb8 34.Dxc6 Dxf4 35.Lxb5 Dxe5 36.De8+ Kb7 37.Dc6+ Kb8 ½-½"
+
+# Partie 4 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Mikhail Tal"
+turnier = "WM-Kampf Moskau 1960, Partie 4 · ECO E27"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.a3 Lxc3+ 5.bxc3 0-0 6.f3 d5 7.cxd5 exd5 8.e3 Lf5 9.Se2 Sbd7 10.Sg3 Lg6 11.Ld3 c5 12.0-0 Te8 13.Te1 Dc7 14.Lxg6 hxg6 15.e4 cxd4 16.cxd4 Tac8 17.Lg5 Dc2 18.Lxf6 Dxd1 19.Texd1 Sxf6 20.e5 Sh5 21.Se2 Tc2 22.Kf1 g5 23.Tdc1 Tec8 24.g3 f6 25.Txc2 Txc2 26.Tb1 b6 27.Tb5 fxe5 28.dxe5 Tc5 29.Sd4 Kf7 30.Ke2 g6 31.Kd3 Sg7 32.Tb1 Ta5 33.Sc2 Se6 34.Tb4 Tc5 35.h4 gxh4 36.Txh4 d4 37.Sxd4 Txe5 38.Sxe6 Kxe6 39.a4 Tg5 40.Te4+ Kf6 ½-½"
+
+# Partie 5 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 5 · ECO B18"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Lf5 5.Sg3 Lg6 6.S1e2 e6 7.h4 h6 8.Sf4 Lh7 9.Lc4 Sf6 10.De2 Ld6 11.Le3 Sbd7 12.Sgh5 Sxh5 13.Sxh5 Tg8 14.g4 Dc7 15.g5 Lg6 16.0-0-0 0-0-0 17.Sg3 hxg5 18.Lxg5 Lf4+ 19.Lxf4 Dxf4+ 20.De3 Dh6 21.Ld3 Lxd3 22.Txd3 Sb6 23.Dxh6 gxh6 24.Tf3 f5 25.Te1 Td6 26.c3 Tg4 27.Se2 Sd5 28.Th1 Td8 29.Tg3 Txg3 30.fxg3 Tg8 31.Kd2 Tg4 32.Ke1 Kd7 33.Kf2 Te4 34.Te1 Kd6 35.Sc1 Txe1 36.Kxe1 c5 37.Kf2 cxd4 38.cxd4 Sf6 39.Ke3 Sh5 40.Se2 e5 41.a4 Sf6 42.dxe5+ Kxe5 43.b4 ½-½"
+
+# Partie 6 – Züge aus PGN Mentor, Schlusszug 47.Td7 nach en- und de-Wikipedia ergänzt; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Mikhail Tal"
+turnier = "WM-Kampf Moskau 1960, Partie 6, 26.3.1960 · ECO E69"
+loesung = "1.c4 Sf6 2.Sf3 g6 3.g3 Lg7 4.Lg2 0-0 5.d4 d6 6.Sc3 Sbd7 7.0-0 e5 8.e4 c6 9.h3 Db6 10.d5 cxd5 11.cxd5 Sc5 12.Se1 Ld7 13.Sd3 Sxd3 14.Dxd3 Tfc8 15.Tb1 Sh5 16.Le3 Db4 17.De2 Tc4 18.Tfc1 Tac8 19.Kh2 f5 20.exf5 Lxf5 21.Ta1 Sf4 22.gxf4 exf4 23.Ld2 Dxb2 24.Tab1 f3 25.Txb2 fxe2 26.Tb3 Td4 27.Le1 Le5+ 28.Kg1 Lf4 29.Sxe2 Txc1 30.Sxd4 Txe1+ 31.Lf1 Le4 32.Se2 Le5 33.f4 Lf6 34.Txb7 Lxd5 35.Tc7 Lxa2 36.Txa7 Lc4 37.Ta8+ Kf7 38.Ta7+ Ke6 39.Ta3 d5 40.Kf2 Lh4+ 41.Kg2 Kd6 42.Sg3 Lxg3 43.Lxc4 dxc4 44.Kxg3 Kd5 45.Ta7 c3 46.Tc7 Kd4 47.Td7+ 0-1"
+
+# Partie 7 – Züge aus PGN Mentor; die de-Wikipedia hat 30.Se6 (regelwidrig, kein Springer erreicht e6); Datum und ECO von dort
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 7, 29.3.1960 · ECO B18"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Lf5 5.Sg3 Lg6 6.S1e2 Sd7 7.h4 h6 8.Sf4 Lh7 9.Lc4 e5 10.De2 De7 11.dxe5 Dxe5 12.Le3 Lc5 13.Lxc5 Dxe2+ 14.Kxe2 Sxc5 15.The1 Sf6 16.b4 Scd7 17.Kf1+ Kf8 18.Lb3 g5 19.hxg5 hxg5 20.Sh3 Tg8 21.Ted1 a5 22.bxa5 Txa5 23.Td6 Ke7 24.Tad1 Te5 25.Sh5 Lg6 26.Txd7+ Sxd7 27.Txd7+ Kxd7 28.Sf6+ Kd6 29.Sxg8 Tc5 30.Sh6 f6 31.Sg4 Lxc2 32.Sxf6 Lxb3 33.axb3 Tb5 34.Sxg5 Txb3 35.f4 Tb1+ 36.Ke2 Tb2+ 37.Kf3 Tb3+ 38.Kg4 Tb2 39.g3 b5 40.Sfe4+ Kd5 41.f5 b4 42.f6 Ta2 43.f7 Ta8 44.Sh7 b3 45.Sd2 b2 46.Kf3 Kd4 47.Ke2 c5 48.f8=D Txf8 49.Sxf8 c4 50.Se6+ Kd5 51.Sf4+ Kd4 52.Sb1 1-0"
+
+# Partie 8 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Mikhail Tal"
+turnier = "WM-Kampf Moskau 1960, Partie 8, 31.3.1960 · ECO A70"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 c5 4.d5 exd5 5.cxd5 g6 6.Sc3 Lg7 7.Lg5 0-0 8.e3 Te8 9.Sd2 d6 10.Le2 a6 11.a4 Sbd7 12.0-0 Dc7 13.Dc2 Sb6 14.Lf3 c4 15.Lxf6 Lxf6 16.a5 Sd7 17.Sce4 Le5 18.Dxc4 Dd8 19.Da2 f5 20.Sc3 g5 21.Sc4 g4 22.Le2 Df6 23.Sa4 Kh8 24.g3 h5 25.f4 Ld4 26.Da3 Tb8 27.Sab6 h4 28.Tad1 Lxb6 29.axb6 Sc5 30.gxh4 Ld7 31.Dc3 Dxc3 32.bxc3 Lb5 33.Tfe1 Se4 34.Tc1 Tbc8 35.Sa5 Lxe2 36.Txe2 Sxc3 37.Txc3 Txc3 38.Sxb7 Texe3 39.Txe3 Txe3 40.Sxd6 Td3 41.Sf7+ 1-0"
+
+# Partie 9 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 9, 2.4.1960 · ECO B18"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Lf5 5.Sg3 Lg6 6.S1e2 Sf6 7.h4 h6 8.Sf4 Lh7 9.Lc4 e6 10.0-0 Ld6 11.Sxe6 fxe6 12.Lxe6 Dc7 13.Te1 Sbd7 14.Lg8+ Kf8 15.Lxh7 Txh7 16.Sf5 g6 17.Lxh6+ Kg8 18.Sxd6 Dxd6 19.Lg5 Te7 20.Dd3 Kg7 21.Dg3 Txe1+ 22.Txe1 Dxg3 23.fxg3 Tf8 24.c4 Sg4 25.d5 cxd5 26.cxd5 Sdf6 27.d6 Tf7 28.Tc1 Td7 29.Tc7 Kf7 30.Lxf6 Sxf6 31.Kf2 Ke6 32.Txd7 Kxd7 33.Kf3 Kxd6 34.Kf4 Ke6 35.g4 Sd5+ 36.Ke4 Sf6+ 37.Kf4 Sd5+ 38.Ke4 Sb4 39.a3 Sc6 40.h5 g5 41.h6 Kf6 42.Kd5 Kg6 43.Ke6 Sa5 44.a4 Sb3 45.Kd6 a5 46.Kd5 Kxh6 47.Kc4 Sc1 48.Kb5 Sd3 49.b3 Sc1 50.Kxa5 Sxb3+ 51.Kb4 Sc1 52.Kc3 Kg6 53.Kc2 Se2 54.Kd3 Sc1+ 55.Kc2 Se2 56.Kd3 Sf4+ 57.Kc4 Kf6 58.g3 Se2 0-1"
+
+# Partie 10 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Mikhail Tal"
+turnier = "WM-Kampf Moskau 1960, Partie 10 · ECO E89"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 Lg7 4.e4 d6 5.f3 0-0 6.Le3 e5 7.d5 c6 8.Dd2 cxd5 9.cxd5 a6 10.g4 Sbd7 11.Sge2 h5 12.Lg5 hxg4 13.fxg4 Sc5 14.Sg3 Lxg4 15.b4 Scd7 16.h3 Lf3 17.Th2 a5 18.b5 Db6 19.Df2 Dxf2+ 20.Txf2 Lh5 21.b6 Tfc8 22.Sb5 Se8 23.Sxh5 gxh5 24.Le3 Sc5 25.Lxc5 Txc5 26.Ld3 Tac8 27.Ke2 Tc1 28.Txc1 Txc1 29.Tf1 Tc5 30.Tb1 Lf6 31.Sa3 Ld8 32.Sc4 f5 33.Se3 fxe4 34.Lxe4 Kh8 35.Kd3 Sf6 36.Lg2 Kg8 37.a4 Le7 38.Lf3 Lf8 39.Tg1+ Kh7 40.Le4+ Sxe4 41.Kxe4 Lh6 42.Sf5 Tc4+ 43.Kd3 Txa4 44.Sxd6 Td4+ 45.Ke2 Txd5 46.Se4 Kh8 47.Sf6 Td2+ 48.Kf3 Td8 49.Tg6 a4 50.Txh6+ Kg7 51.Th7+ Kxf6 52.Txb7 Td3+ 53.Kg2 Tb3 54.Ta7 a3 55.b7 Kf5 56.Txa3 Txb7 57.Ta4 Tb2+ 58.Kf3 Tb3+ 59.Kg2 Te3 60.Th4 ½-½"
+
+# Partie 11 – Züge aus PGN Mentor; die de-Wikipedia hat drei andere Züge (27…Tg7, 52…Db1, 64…Ke6), ohne dritte Quelle PGN Mentor; Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 11, 7.4.1960 · ECO A05"
+loesung = "1.Sf3 Sf6 2.g3 g6 3.Lg2 Lg7 4.0-0 0-0 5.c4 c6 6.b3 Se4 7.d4 d5 8.Lb2 Le6 9.Sbd2 Sxd2 10.Dxd2 Sa6 11.Tac1 Dd6 12.Se5 Tfd8 13.Tfd1 Tac8 14.Da5 dxc4 15.Sxc4 Dc7 16.De1 Db8 17.e4 Lxc4 18.Txc4 Sc7 19.Lh3 e6 20.Lc1 Da8 21.Lg5 Te8 22.Dd2 f5 23.Lh6 Lxh6 24.Dxh6 Te7 25.Te1 Tf8 26.Tc5 Dd8 27.Te5 Tef7 28.Dd2 Dd6 29.Lf1 Td7 30.exf5 Txf5 31.T5e4 Tf6 32.h4 Kg7 33.h5 gxh5 34.Th4 Kg8 35.Ld3 Tg7 36.Te5 Tff7 37.Dh6 De7 38.Texh5 Sd5 39.Dd2 Sf6 40.Th6 Dd6 41.Tf4 Df8 42.De3 Sd5 43.Txf7 Dxf7 44.De5 Sc7 45.Dc5 Df3 46.Lxh7+ Txh7 47.Dg5+ Kh8 48.Dd8+ Kg7 49.Txh7+ Kxh7 50.Dxc7+ Kg6 51.Dxb7 De4 52.Da6 De1+ 53.Kg2 De4+ 54.Kf1 Db1+ 55.Ke2 Dc2+ 56.Kf3 Df5+ 57.Ke3 Dg5+ 58.Ke2 Dh5+ 59.Kd2 Kf6 60.Dxc6 Da5+ 61.Dc3 Dxa2+ 62.Ke3 Kf7 63.d5 exd5 64.Dc7+ Kf6 65.Dc6+ Ke7 66.Dxd5 Da1 67.De4+ Kf7 68.Kf4 Dc1+ 69.Kg4 Da1 70.Dd5+ Kf8 71.Kf5 Db1+ 72.Kf6 1-0"
+
+# Partie 12 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Mikhail Tal"
+turnier = "WM-Kampf Moskau 1960, Partie 12 · ECO D40"
+loesung = "1.c4 Sf6 2.d4 e6 3.Sf3 d5 4.Sc3 c5 5.e3 Sc6 6.a3 Ld6 7.dxc5 Lxc5 8.b4 Ld6 9.Lb2 0-0 10.cxd5 exd5 11.Sb5 Lb8 12.Le2 a5 13.bxa5 Sxa5 14.0-0 Ta6 15.Le5 Lxe5 16.Sxe5 Te8 17.Sd3 Se4 18.Sf4 Te5 19.Tc1 Th6 20.Sd4 Sc6 21.g3 g5 22.Sd3 Te8 23.Lg4 Lxg4 24.Dxg4 Sxd4 25.exd4 Df6 26.Se5 Sd2 27.Tfd1 Txe5 28.Txd2 Te4 29.Dc8+ Kg7 30.Dxb7 De6 31.Tf1 Te1 32.Db5 Dh3 33.f3 De6 34.Tf2 Tf6 35.Txe1 Dxe1+ 36.Kg2 g4 37.Dd3 h5 38.Tf1 De6 39.fxg4 Txf1 40.Kxf1 hxg4 41.a4 Db6 42.Kf2 Db4 43.Ke3 Dxa4 44.Kf4 Da2 45.De3 Dxh2 46.De5+ Kf8 47.Dd6+ Kg7 48.Dxd5 Df2+ 49.Kxg4 f5+ 50.Kg5 Dxg3+ 51.Kxf5 Dg6+ 52.Kf4 Df6+ 53.Ke3 Kf8 54.Kd3 Df1+ 55.Ke4 Dg2+ 56.Ke5 Dg5+ 57.Ke6 De7+ 58.Kf5 Dc7 59.Da8+ Ke7 60.De4+ Kd8 61.Dh4+ Kc8 62.Dh8+ Kb7 63.De5 Df7+ 64.Ke4 Dg6+ 65.Df5 Dd6 66.Df7+ Kc8 67.Df5+ Kd8 68.Da5+ Ke8 69.d5 Ke7 70.Da7+ Kd8 71.Da8+ Kd7 72.Kf5 Ke7 ½-½"
+
+# Partie 13 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 13 · ECO A30"
+loesung = "1.c4 c5 2.Sf3 Sf6 3.g3 b6 4.Lg2 Lb7 5.0-0 g6 6.d4 cxd4 7.Dxd4 Lg7 8.Sc3 Sc6 9.Dh4 h6 10.Sd5 e6 11.Sxf6+ Dxf6 12.Dxf6 Lxf6 13.Tb1 Sa5 14.b3 Le4 15.Lb2 Lxb2 16.Txb2 ½-½"
+
+# Partie 14 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Mikhail Tal"
+turnier = "WM-Kampf Moskau 1960, Partie 14 · ECO E24"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.a3 Lxc3+ 5.bxc3 Se4 6.Sh3 c5 7.e3 Da5 8.Ld2 cxd4 9.cxd4 Sxd2 10.Dxd2 Dxd2+ 11.Kxd2 b6 12.Ld3 La6 13.Thc1 Sc6 14.Tab1 Ke7 15.c5 Lxd3 16.Kxd3 Tab8 17.Tb5 bxc5 18.Tcxc5 a6 19.Txb8 Txb8 20.Kc2 Tc8 21.Sf4 d6 22.Tc3 g5 ½-½"
+
+# Partie 15 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 15 · ECO B18"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Lf5 5.Sg3 Lg6 6.Lc4 e6 7.S1e2 Ld6 8.h4 h6 9.Sf4 Lxf4 10.Lxf4 Sf6 11.Dd2 Sbd7 12.0-0-0 Sd5 13.Tde1 S7b6 14.Lb3 Sxf4 15.Dxf4 Sd5 16.De5 0-0 17.Se4 Db8 18.Sd6 Td8 19.Sc4 Sb6 20.Dxb8 Taxb8 21.Se5 Lh7 22.Th3 Sd7 23.c3 Sxe5 24.Txe5 b6 25.The3 Tbc8 26.Lc4 Tc7 27.b4 Kf8 28.g4 Lg8 29.Lb3 Lh7 30.f4 Lg8 31.Kb2 Lh7 32.h5 Tdc8 33.Lc2 Lg8 34.g5 f6 35.T5e4 c5 36.Lb3 cxb4 37.cxb4 hxg5 38.fxg5 fxg5 39.Tg3 Tf7 40.Txg5 Tf2+ 41.Ka3 Tc7 ½-½"
+
+# Partie 16 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Mikhail Tal"
+turnier = "WM-Kampf Moskau 1960, Partie 16 · ECO E24"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.a3 Lxc3+ 5.bxc3 Se4 6.Dc2 f5 7.Sh3 d6 8.f3 Sf6 9.e4 fxe4 10.fxe4 e5 11.Sf2 0-0 12.Le2 c5 13.dxe5 dxe5 14.0-0 Sc6 15.Lg5 De8 16.Sd1 Dg6 17.Lxf6 Txf6 18.Se3 Txf1+ 19.Txf1 Le6 20.Dd3 Td8 21.Sd5 Tf8 22.Sc7 Txf1+ 23.Lxf1 Df7 24.Dd6 Lc8 25.Sa6 Df4 26.Dd5+ Kh8 27.Dxc5 Le6 28.Sc7 Lg8 29.Df2 Dxe4 30.Se8 Dg6 31.Df8 e4 32.Sd6 Se5 33.c5 Sd3 34.Sf5 Se5 35.Se7 Df7 36.Dxf7 Lxf7 37.Kf2 Lc4 38.Lxc4 Sxc4 39.c6 bxc6 40.Sxc6 a5 41.a4 ½-½"
+
+# Partie 17 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 17, 26.4.1960 · ECO B18"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Lf5 5.Sg3 Lg6 6.Lc4 e6 7.S1e2 Sf6 8.Sf4 Ld6 9.Sxg6 hxg6 10.Lg5 Sbd7 11.0-0 Da5 12.f4 0-0-0 13.a3 Dc7 14.b4 Sb6 15.Le2 Le7 16.Dd3 Sfd5 17.Lxe7 Dxe7 18.c4 Sf6 19.Tab1 Dd7 20.Tbd1 Kb8 21.Db3 Dc7 22.a4 Th4 23.a5 Sc8 24.De3 Se7 25.De5 Thh8 26.b5 cxb5 27.Dxb5 a6 28.Db2 Td7 29.c5 Ka8 30.Lf3 Sc6 31.Lxc6 Dxc6 32.Tf3 Da4 33.Tfd3 Tc8 34.Tb1 Dxa5 35.Tb3 Dc7 36.Da3 Ka7 37.Tb6 Dxf4 38.Se2 De4 39.Db3 Dd5 40.Txa6+ Kb8 41.Da4 1-0"
+
+# Partie 18 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Mikhail Tal"
+turnier = "WM-Kampf Moskau 1960, Partie 18 · ECO E24"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.a3 Lxc3+ 5.bxc3 Se4 6.Dc2 f5 7.Sh3 0-0 8.f3 Sf6 9.c5 b6 10.cxb6 cxb6 11.e3 Dc7 12.Ld2 Se8 13.c4 La6 14.Tc1 Sd6 15.Da4 Dc6 16.Dxc6 Sxc6 17.Lb4 Sxb4 18.axb4 Lxc4 19.Lxc4 Tfc8 20.Lxe6+ dxe6 21.Kd2 Kf7 22.Sf4 a5 23.bxa5 bxa5 24.Kd3 a4 25.Txc8 Txc8 26.Ta1 Sc4 27.Tb1 a3 28.Tb7+ Kf6 29.Ta7 g5 30.Sh5+ Kg6 31.g4 Sb2+ 32.Kd2 Sc4+ 33.Kd3 Sb2+ 34.Kd2 Sc4+ 35.Ke2 Tc6 36.h3 e5 37.dxe5 fxg4 38.hxg4 Sxe5 39.Txa3 Tc2+ 40.Kf1 Kf7 41.e4 Td2 42.Ke1 Tg2 43.Tb3 Ke7 44.Sg7 Sxf3+ 45.Txf3 Txg4 46.Sf5+ Ke6 47.Sg3 h5 48.Sxh5 Txe4+ 49.Kf2 Ke5 50.Kg3 Th4 51.Sg7 Tf4 52.Ta3 Td4 53.Ta6 Td6 54.Ta7 Td4 55.Tf7 Tf4 56.Te7+ Kf6 57.Ta7 Te4 58.Sh5+ Kg6 59.Kf3 Tb4 60.Sg3 Tf4+ 61.Ke3 Tf7 62.Ta5 Tf6 63.Se4 Tf5 64.Ta6+ Kg7 65.Sg3 Te5+ 66.Kd4 Tb5 67.Ke4 Kf7 68.Sf5 Tb4+ 69.Sd4 Tb1 70.Sf3 Tb4+ 71.Sd4 Tb1 72.Sc6 Kg6 73.Se5+ Kh5 74.Ta5 Te1+ 75.Kf3 Tf1+ 76.Kg3 Tf4 ½-½"
+
+# Partie 19 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 19, 3.5.1960 · ECO A87"
+loesung = "1.c4 f5 2.Sf3 Sf6 3.g3 g6 4.Lg2 Lg7 5.d4 d6 6.Sc3 e6 7.0-0 0-0 8.Dc2 Sc6 9.Td1 De7 10.Tb1 a5 11.a3 Sd8 12.e4 fxe4 13.Sxe4 Sxe4 14.Dxe4 Sf7 15.Lh3 Df6 16.Ld2 d5 17.De2 dxc4 18.Lf4 Sd6 19.Sg5 Te8 20.Lg2 Ta6 21.Se4 Sxe4 22.Lxe4 b5 23.b3 cxb3 24.Dxb5 Tf8 25.Dxb3 Tb6 26.De3 Txb1 27.Lxb1 Lb7 28.La2 Ld5 29.Lxd5 exd5 30.Lxc7 a4 31.Td3 Df5 32.Le5 Lh6 33.De2 Tc8 34.Tf3 Dh3 35.Lc7 Lf8 36.Db5 De6 37.Le5 Dc6 38.Da5 Ta8 39.Dd2 Tc8 40.Kg2 Dd7 41.h4 Dg4 1-0"
+
+# Partie 20 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – Mikhail Tal"
+turnier = "WM-Kampf Moskau 1960, Partie 20 · ECO E24"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.a3 Lxc3+ 5.bxc3 Se4 6.e3 f5 7.Dh5+ g6 8.Dh6 d6 9.f3 Sf6 10.e4 e5 11.Lg5 De7 12.Ld3 Tf8 13.Se2 Df7 14.Dh4 fxe4 15.fxe4 Sg4 16.h3 Df2+ 17.Kd2 Dxh4 18.Lxh4 Sf2 19.Thf1 Sxd3 20.Txf8+ Kxf8 21.Kxd3 Le6 22.Sg3 Sd7 23.Sf1 a6 24.Lf2 Kg7 25.Sd2 Tf8 26.Le3 b6 27.Tb1 Sf6 ½-½"
+
+# Partie 21 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Tal – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1960, Partie 21 · ECO E19"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 Lb7 5.Lg2 Le7 6.0-0 0-0 7.Sc3 Se4 8.Dc2 Sxc3 9.Dxc3 f5 10.b3 Lf6 11.Lb2 d6 12.Tad1 De7 13.Se1 Lxg2 14.Sxg2 Sc6 15.Df3 Dd7 16.Sf4 Tae8 17.d5 Sd8 ½-½"
