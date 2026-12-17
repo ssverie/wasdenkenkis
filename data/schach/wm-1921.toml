@@ -1,0 +1,147 @@
+# Weltmeisterschaftskampf 1921: Emanuel Lasker – José Raúl Capablanca, Havanna, März/April 1921. Angesetzt auf 24 Partien; Sieger, wer
+# zuerst 12½ Punkte oder 8 Siege hat (en: bei 12 : 12 hätte Capablanca den Titel bekommen, Lasker galt als Herausforderer, weil er den
+# Titel 1920 niedergelegt hatte). Nach 14 Partien (Capablanca 4 Siege, 10 Remis, 9 : 5) gab Lasker den Kampf auf; Capablanca wird dritter
+# Weltmeister. Capablanca gewann die Partien 5, 10, 11, 14. Beginn laut de-Wikipedia 15. März, laut en-Wikipedia 18. März; letzte Partie
+# laut de 20. April. Nächster Kampf: WM 1927 gegen Alekhine.
+# Angezeigt auf /schach/partien/wm/1921-lasker-capablanca/ (Sven, 2026-12-17: „Ja, 1921“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1921.pgn, ohne Daten). Ergebnisse und Farben aller 14 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1921“) und der de-Wikipedia („Schachweltmeisterschaft 1921“)
+# geprüft: gleich. Zugzeilen: en-Wikipedia alle 14 – gleich; de-Wikipedia die vier Gewinnpartien (5, 10, 11, 14) – 2 gleich, 2 mit je
+# einem abweichenden Zug. Dort stehen PGN Mentor und en-Wikipedia gegen die de-Wikipedia, also bleibt PGN Mentor:
+#   5: de 41...Dd7, PGN und en 41...Qd2 (beides regelgerecht, gleiches Ergebnis).
+#   10: de 41.Se3, PGN und en 41.Nc3 (beides regelgerecht, gleiches Ergebnis).
+# Ort aller Partien Havanna (de: „Gespielt wurde in Havanna“); Datum und ECO bei den vier de-Partien nach der de-Wikipedia (abweichend
+# nur 11: de D63, PGN D64), sonst ECO von PGN Mentor.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-17\schach\wm-1921\, dort auch test.toml mit den de-Fassungen als 205 und 210).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1921.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1921.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Lasker – Capablanca, Havanna 1921"
+slug = "1921-lasker-capablanca"
+
+# Partie 1 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Emanuel Lasker"
+turnier = "WM-Kampf 1921, Partie 1, Havanna · ECO D63"
+loesung = "1.d4 d5 2.Sf3 e6 3.c4 Sf6 4.Lg5 Le7 5.e3 Sbd7 6.Sc3 0-0 7.Tc1 b6 8.cxd5 exd5 9.Lb5 Lb7 10.Da4 a6 11.Lxd7 Sxd7 12.Lxe7 Dxe7 13.Db3 Dd6 14.0-0 Tfd8 15.Tfd1 Tab8 16.Se1 Sf6 17.Tc2 c5 18.dxc5 bxc5 19.Se2 Se4 20.Da3 Tbc8 21.Sg3 Sxg3 22.hxg3 Db6 23.Tcd2 h6 24.Sf3 d4 25.exd4 Lxf3 26.Dxf3 Txd4 27.Tc2 Txd1+ 28.Dxd1 Td8 29.De2 Dd6 30.Kh2 Dd5 31.b3 Df5 32.g4 Dg5 33.g3 Td6 34.Kg2 g6 35.Dc4 Te6 36.Dxc5 Dxg4 37.f3 Dg5 38.Dxg5 hxg5 39.Kf2 Td6 40.Ke3 Te6+ 41.Kd4 Td6+ 42.Ke3 Te6+ 43.Kf2 Td6 44.g4 Td1 45.Ke2 Ta1 46.Kd3 Kg7 47.b4 Tf1 48.Ke3 Tb1 49.Tc6 Txb4 50.Txa6 Tb2 ½-½"
+
+# Partie 2 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – José Raúl Capablanca"
+turnier = "WM-Kampf 1921, Partie 2, Havanna · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Sf3 Sbd7 5.e3 Le7 6.Ld3 0-0 7.0-0 dxc4 8.Lxc4 c5 9.De2 a6 10.Td1 b5 11.Ld3 Lb7 12.e4 cxd4 13.Sxd4 Se5 14.Sb3 Sxd3 15.Txd3 Dc7 16.e5 Sd5 17.Tg3 Sxc3 18.Txc3 Dd7 19.Tg3 Tfd8 20.Lh6 g6 21.Le3 Dd5 22.Sa5 Tac8 23.Sxb7 Dxb7 24.Lh6 Dd5 25.b3 Dd4 26.Tf1 Td5 27.Te3 La3 28.g3 Db2 29.Te1 Tc2 30.Df3 Le7 31.T3e2 Txe2 32.Txe2 Db1+ 33.Kg2 Lf8 34.Lf4 h6 35.h4 b4 36.De4 Dxe4+ 37.Txe4 Kg7 38.Tc4 Lc5 39.Kf3 g5 40.hxg5 hxg5 41.Lxg5 ½-½"
+
+# Partie 3 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Emanuel Lasker"
+turnier = "WM-Kampf 1921, Partie 3, Havanna · ECO C66"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Sc3 Sf6 4.Lb5 d6 5.d4 Ld7 6.0-0 Le7 7.Te1 exd4 8.Sxd4 0-0 9.Lxc6 bxc6 10.Lg5 h6 11.Lh4 Te8 12.Dd3 Sh7 13.Lxe7 Txe7 14.Te3 Db8 15.b3 Db6 16.Tae1 Tae8 17.Sf3 Da5 18.Dd2 Sg5 19.Sxg5 hxg5 20.h3 Te5 21.Td1 Lc8 22.Td3 Db6 23.Kh2 T8e6 24.Tg3 Tf6 25.Kg1 Kf8 26.Sa4 Da5 27.Dxa5 Txa5 28.Tc3 Lb7 29.f3 Te6 30.Tcd3 La6 31.Td4 f6 32.Tc1 c5 33.Td2 Lb5 34.Sc3 Lc6 35.a4 Ta6 36.Kf2 Tb6 37.Sd1 Kf7 38.Se3 Tb8 39.Th1 Tee8 40.Tdd1 Th8 41.g4 Ld7 42.Sd5 Tb7 43.Kg3 Th4 44.Td3 Le6 45.c4 Th8 46.Tc1 Ke8 47.Se3 Kd7 48.Sg2 Tbb8 49.Te1 Kc6 50.Se3 Tbe8 51.Tb1 Th7 52.Td2 Tb8 53.Td3 Tbh8 54.Th1 Kb6 55.Th2 Kc6 56.Th1 Tb8 57.Th2 Tf8 58.Th1 Kd7 59.Th2 Lf7 60.Sf5 Tfh8 61.Se3 Ke6 62.Sd5 Tc8 63.Se3 ½-½"
+
+# Partie 4 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – José Raúl Capablanca"
+turnier = "WM-Kampf 1921, Partie 4, Havanna · ECO D61"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.e3 0-0 6.Sf3 Sbd7 7.Dc2 c6 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.0-0 Sxc3 12.bxc3 b6 13.Ld3 g6 14.a4 Lb7 15.a5 c5 16.Sd2 e5 17.Le4 Lxe4 18.Dxe4 Tae8 19.axb6 axb6 20.Ta7 exd4 21.Dc6 Td8 22.cxd4 cxd4 23.exd4 Df6 24.Dxf6 Sxf6 25.Sf3 Sd5 26.Tb1 f6 27.Kf1 Tf7 28.Tba1 Tdd7 29.Txd7 Txd7 30.g3 ½-½"
+
+# Partie 5 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Emanuel Lasker"
+turnier = "WM-Kampf 1921, Partie 5, Havanna, 29.3.1921 · ECO D63"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.c4 e6 4.Lg5 Sbd7 5.e3 Le7 6.Sc3 0-0 7.Tc1 b6 8.cxd5 exd5 9.Da4 c5 10.Dc6 Tb8 11.Sxd5 Lb7 12.Sxe7+ Dxe7 13.Da4 Tbc8 14.Da3 De6 15.Lxf6 Dxf6 16.La6 Lxf3 17.Lxc8 Txc8 18.gxf3 Dxf3 19.Tg1 Te8 20.Dd3 g6 21.Kf1 Te4 22.Dd1 Dh3+ 23.Tg2 Sf6 24.Kg1 cxd4 25.Tc4 dxe3 26.Txe4 Sxe4 27.Dd8+ Kg7 28.Dd4+ Sf6 29.fxe3 De6 30.Tf2 g5 31.h4 gxh4 32.Dxh4 Sg4 33.Dg5+ Kf8 34.Tf5 h5 35.Dd8+ Kg7 36.Dg5+ Kf8 37.Dd8+ Kg7 38.Dg5+ Kf8 39.b3 Dd6 40.Df4 Dd1+ 41.Df1 Dd2 42.Txh5 Sxe3 43.Df3 Dd4 44.Da8+ Ke7 45.Db7+ Kf8 46.Db8+ 1-0"
+
+# Partie 6 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – José Raúl Capablanca"
+turnier = "WM-Kampf 1921, Partie 6, Havanna · ECO C66"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 d6 5.d4 Ld7 6.Sc3 Le7 7.Te1 exd4 8.Sxd4 0-0 9.Lxc6 bxc6 10.Lg5 Te8 11.Dd3 h6 12.Lh4 Sh7 13.Lxe7 Txe7 14.Dc4 De8 15.Te2 Tb8 16.b3 c5 17.Sf3 Lb5 18.Sxb5 Dxb5 19.Dxb5 Txb5 20.Kf1 Sg5 21.Sd2 Se6 22.c3 f6 23.Sc4 Sf4 24.Te3 Sg6 25.Sd2 Tb8 26.g3 a5 27.a4 Se5 28.f4 Sd7 29.Ke2 Sb6 30.Kd3 c6 31.Tae1 Kf7 32.Sc4 Sxc4 33.Kxc4 Te6 34.e5 fxe5 35.fxe5 d5+ 36.Kxc5 Txb3 37.c4 dxc4 38.Te4 c3 39.Tc4 h5 40.Te3 Tb2 41.Tcxc3 Txh2 42.Kb6 Tb2+ 43.Kxa5 g5 ½-½"
+
+# Partie 7 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Emanuel Lasker"
+turnier = "WM-Kampf 1921, Partie 7, Havanna · ECO D61"
+loesung = "1.d4 d5 2.Sf3 e6 3.c4 Sf6 4.Lg5 Le7 5.e3 Sbd7 6.Sc3 0-0 7.Tc1 c6 8.Dc2 c5 9.Td1 Da5 10.cxd5 Sxd5 11.Lxe7 Sxe7 12.Ld3 Sf6 13.0-0 cxd4 14.Sxd4 Ld7 15.Se4 Sed5 16.Sb3 Dd8 17.Sxf6+ Sxf6 18.Dc5 Db6 19.Tc1 Tfc8 20.Dxb6 axb6 21.Txc8+ Txc8 22.Tc1 Txc1+ 23.Sxc1 Kf8 ½-½"
+
+# Partie 8 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – José Raúl Capablanca"
+turnier = "WM-Kampf 1921, Partie 8, Havanna · ECO D12"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.c4 c6 4.e3 Lf5 5.Sc3 e6 6.Ld3 Lxd3 7.Dxd3 Sbd7 8.0-0 Ld6 9.e4 dxe4 10.Sxe4 Sxe4 11.Dxe4 0-0 12.Ld2 Df6 13.Tad1 Dg6 14.Dxg6 hxg6 15.Lc3 Tfd8 16.Tfe1 Lc7 17.Kf1 Sf8 18.Ld2 f6 19.h4 Kf7 20.g3 Sd7 21.Le3 Sb6 22.Tc1 Sc8 23.Te2 Se7 24.Tc3 a6 25.a4 Tab8 26.b4 b5 27.cxb5 axb5 28.a5 Ld6 29.Tb3 Sd5 30.Ld2 Tdc8 ½-½"
+
+# Partie 9 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Emanuel Lasker"
+turnier = "WM-Kampf 1921, Partie 9, Havanna · ECO D34"
+loesung = "1.d4 d5 2.Sf3 e6 3.c4 c5 4.cxd5 exd5 5.Sc3 Sc6 6.g3 Sf6 7.Lg2 Le6 8.0-0 Le7 9.dxc5 Lxc5 10.Lg5 d4 11.Se4 Le7 12.Sxf6+ Lxf6 13.Lxf6 Dxf6 14.Da4 0-0 15.Db5 Tab8 16.Tfd1 h6 17.Se1 Tfe8 18.Td2 Lg4 19.Tc1 Te5 20.Dd3 Tbe8 21.Lf3 Lxf3 ½-½"
+
+# Partie 10 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – José Raúl Capablanca"
+turnier = "WM-Kampf 1921, Partie 10, Havanna, 8.4.1921 · ECO D61"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.e3 0-0 6.Sf3 Sbd7 7.Dc2 c5 8.Td1 Da5 9.Ld3 h6 10.Lh4 cxd4 11.exd4 dxc4 12.Lxc4 Sb6 13.Lb3 Ld7 14.0-0 Tac8 15.Se5 Lb5 16.Tfe1 Sbd5 17.Lxd5 Sxd5 18.Lxe7 Sxe7 19.Db3 Lc6 20.Sxc6 bxc6 21.Te5 Db6 22.Dc2 Tfd8 23.Se2 Td5 24.Txd5 cxd5 25.Dd2 Sf5 26.b3 h5 27.h3 h4 28.Dd3 Tc6 29.Kf1 g6 30.Db1 Db4 31.Kg1 a5 32.Db2 a4 33.Dd2 Dxd2 34.Txd2 axb3 35.axb3 Tb6 36.Td3 Ta6 37.g4 hxg3 38.fxg3 Ta2 39.Sc3 Tc2 40.Sd1 Se7 41.Sc3 Tc1+ 42.Kf2 Sc6 43.Sd1 Tb1 44.Ke2 Txb3 45.Ke3 Tb4 46.Sc3 Se7 47.Se2 Sf5+ 48.Kf2 g5 49.g4 Sd6 50.Sg1 Se4+ 51.Kf1 Tb1+ 52.Kg2 Tb2+ 53.Kf1 Tf2+ 54.Ke1 Ta2 55.Kf1 Kg7 56.Te3 Kg6 57.Td3 f6 58.Te3 Kf7 59.Td3 Ke7 60.Te3 Kd6 61.Td3 Tf2+ 62.Ke1 Tg2 63.Kf1 Ta2 64.Te3 e5 65.Td3 exd4 66.Txd4 Kc5 67.Td1 d4 68.Tc1+ Kd5 0-1"
+
+# Partie 11 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Emanuel Lasker"
+turnier = "WM-Kampf 1921, Partie 11, Havanna, 13.4.1921 · ECO D63"
+loesung = "1.d4 d5 2.Sf3 e6 3.c4 Sf6 4.Lg5 Sbd7 5.e3 Le7 6.Sc3 0-0 7.Tc1 Te8 8.Dc2 c6 9.Ld3 dxc4 10.Lxc4 Sd5 11.Lxe7 Txe7 12.0-0 Sf8 13.Tfd1 Ld7 14.e4 Sb6 15.Lf1 Tc8 16.b4 Le8 17.Db3 Tec7 18.a4 Sg6 19.a5 Sd7 20.e5 b6 21.Se4 Tb8 22.Dc3 Sf4 23.Sd6 Sd5 24.Da3 f6 25.Sxe8 Dxe8 26.exf6 gxf6 27.b5 Tbc8 28.bxc6 Txc6 29.Txc6 Txc6 30.axb6 axb6 31.Te1 Dc8 32.Sd2 Sf8 33.Se4 Dd8 34.h4 Tc7 35.Db3 Tg7 36.g3 Ta7 37.Lc4 Ta5 38.Sc3 Sxc3 39.Dxc3 Kf7 40.De3 Dd6 41.De4 Ta4 42.Db7+ Kg6 43.Dc8 Db4 44.Tc1 De7 45.Ld3+ Kh6 46.Tc7 Ta1+ 47.Kg2 Dd6 48.Dxf8+ 1-0"
+
+# Partie 12 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – José Raúl Capablanca"
+turnier = "WM-Kampf 1921, Partie 12, Havanna · ECO C66"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 d6 5.d4 Ld7 6.Sc3 Le7 7.Te1 exd4 8.Sxd4 0-0 9.Lf1 Te8 10.f3 Lf8 11.Lg5 h6 12.Lh4 g6 13.Sd5 Lg7 14.Sb5 g5 15.Sdxc7 gxh4 16.Sxa8 Dxa8 17.Sc7 Dd8 18.Sxe8 Sxe8 19.Tb1 Le6 20.c3 Lxa2 21.Ta1 Le6 22.Dd2 a6 23.Df2 h5 24.f4 Lh6 25.Le2 Sf6 26.Dxh4 Sxe4 27.Dxd8+ Sxd8 28.Lxa6 d5 29.Le2 Lxf4 30.Lxh5 Lc7 31.Tad1 ½-½"
+
+# Partie 13 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Emanuel Lasker"
+turnier = "WM-Kampf 1921, Partie 13, Havanna · ECO D63"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.c4 e6 4.Lg5 Le7 5.e3 Sbd7 6.Sc3 0-0 7.Tc1 Te8 8.Dc2 h6 9.Lh4 c5 10.cxd5 Sxd5 11.Lxe7 Sxe7 12.dxc5 Sxc5 13.Lb5 Ld7 14.0-0 Db6 15.Lxd7 Sxd7 16.Tfd1 Ted8 17.h3 Tac8 18.Da4 Sc6 19.Db5 a6 20.Dxb6 Sxb6 21.Txd8+ Sxd8 22.Se2 Kf8 23.Txc8 Sxc8 ½-½"
+
+# Partie 14 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – José Raúl Capablanca"
+turnier = "WM-Kampf 1921, Partie 14, Havanna, 20.4.1921 · ECO C66"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 d6 5.d4 Ld7 6.Sc3 Le7 7.Lxc6 Lxc6 8.Dd3 exd4 9.Sxd4 Ld7 10.Lg5 0-0 11.Tae1 h6 12.Lh4 Sh7 13.Lxe7 Dxe7 14.Sd5 Dd8 15.c4 Te8 16.f4 c6 17.Sc3 Db6 18.b3 Tad8 19.Kh1 Sf6 20.h3 Lc8 21.Td1 Te7 22.Tfe1 Tde8 23.Te2 Da5 24.Tf1 Dh5 25.Kg1 a6 26.Tff2 Dg6 27.Tf3 Dh5 28.f5 Dh4 29.Kh2 Sg4+ 30.Kh1 Se5 31.Dd2 Sxf3 32.Sxf3 Df6 33.a4 g6 34.fxg6 fxg6 35.Te3 Lf5 36.Dd3 g5 37.Sd2 Lg6 38.b4 De6 39.b5 axb5 40.axb5 Ta8 41.Db1 De5 42.De1 Kh7 43.bxc6 bxc6 44.Dg3 Dxg3 45.Txg3 Ta3 46.Kh2 Tb7 47.c5 dxc5 48.Sc4 Ta1 49.Se5 Tc1 50.h4 Te7 51.Sxc6 Te6 52.Sd8 gxh4 53.Td3 Tf6 54.Td7+ Kh8 55.Sd5 Tff1 56.Kh3 Lxe4 0-1"
