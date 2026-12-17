@@ -1,0 +1,327 @@
+# Weltmeisterschaftskampf 1927: José Raúl Capablanca – Alexander Alekhine, Buenos Aires, 16.9.–29.11.1927. Sieger, wer zuerst sechs
+# Partien gewinnt, ohne Begrenzung der Partienzahl (ob es eine Zusatzregel für 5 : 5 gab, ist nicht sicher belegt). Alekhine gewinnt nach
+# 34 Partien 6 : 3 bei 25 Remis (18½ : 15½) und wird vierter Weltmeister; Capablanca gab die 34. Partie am 29.11. per Brief auf. Alekhine
+# gewann die Partien 1, 11, 12, 21, 32, 34, Capablanca 3, 7, 29. Bis auf die 1. und 3. Partie wurde immer das Abgelehnte Damengambit
+# gespielt. Längster WM-Kampf bis zur abgebrochenen WM 1984. Nächster Kampf: WM 1929 gegen Bogoljubov.
+# Angezeigt auf /schach/partien/wm/1927-capablanca-alekhine/ (Sven, 2026-12-17: „Ja, 1927“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1927.pgn, ohne Daten). Ergebnisse und Farben aller 34 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1927“, Remis als „=“) und der de-Wikipedia
+# („Schachweltmeisterschaft 1927“, zwei Blöcke 1–17 und 18–34) geprüft: gleich. Zugzeilen: en-Wikipedia keine; de-Wikipedia die neun
+# Gewinnpartien (1, 3, 7, 11, 12, 21, 29, 32, 34) – 8 gleich, 1 abweichend; dort steht nur die de-Wikipedia gegen PGN Mentor, also bleibt
+# PGN Mentor:
+#   7: de 4.Lg5 Sbd7 5.e3 c6 6.Sf3, PGN 4.Sf3 Sbd7 5.Lg5 c6 6.e3 – Zugumstellung, regelgerecht, dieselbe Stellung nach dem 6. Zug.
+# Ort aller Partien Buenos Aires (de: „Gespielt wurde in Buenos Aires“); Datum und ECO bei den neun de-Partien nach der de-Wikipedia
+# (abweichend nur 32: de D51, PGN D35), sonst ECO von PGN Mentor.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-17\schach\wm-1927\, dort auch test.toml mit der de-Fassung als 207).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1927.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1927.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Capablanca – Alekhine, Buenos Aires 1927"
+slug = "1927-capablanca-alekhine"
+
+# Partie 1 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 1, Buenos Aires, 16.9.1927 · ECO C01"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Lb4 4.exd5 exd5 5.Ld3 Sc6 6.Se2 Sge7 7.0-0 Lf5 8.Lxf5 Sxf5 9.Dd3 Dd7 10.Sd1 0-0 11.Se3 Sxe3 12.Lxe3 Tfe8 13.Sf4 Ld6 14.Tfe1 Sb4 15.Db3 Df5 16.Tac1 Sxc2 17.Txc2 Dxf4 18.g3 Df5 19.Tce2 b6 20.Db5 h5 21.h4 Te4 22.Ld2 Txd4 23.Lc3 Td3 24.Le5 Td8 25.Lxd6 Txd6 26.Te5 Df3 27.Txh5 Dxh5 28.Te8+ Kh7 29.Dxd3+ Dg6 30.Dd1 Te6 31.Ta8 Te5 32.Txa7 c5 33.Td7 De6 34.Dd3+ g6 35.Td8 d4 36.a4 Te1+ 37.Kg2 Dc6+ 38.f3 Te3 39.Dd1 De6 40.g4 Te2+ 41.Kh3 De3 42.Dh1 Df4 43.h5 Tf2 0-1"
+
+# Partie 2 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 2, Buenos Aires · ECO D65"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Le7 5.e3 0-0 6.Sf3 Sbd7 7.Tc1 c6 8.Dc2 a6 9.cxd5 Sxd5 10.Lxe7 Dxe7 11.Le2 Te8 12.0-0 Sxc3 13.Dxc3 e5 14.Tfd1 exd4 15.Sxd4 Sf6 16.Lf3 Lg4 17.Lxg4 Sxg4 18.Sf5 Df6 19.Dxf6 Sxf6 ½-½"
+
+# Partie 3 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 3, Buenos Aires, 21.9.1927 · ECO A47"
+loesung = "1.d4 Sf6 2.Sf3 b6 3.g3 Lb7 4.Lg2 c5 5.0-0 cxd4 6.Sxd4 Lxg2 7.Kxg2 d5 8.c4 e6 9.Da4+ Dd7 10.Sb5 Sc6 11.cxd5 exd5 12.Lf4 Tc8 13.Tc1 Lc5 14.b4 Lxb4 15.Txc6 Txc6 16.Dxb4 Se4 17.Sd2 Sxd2 18.Dxd2 0-0 19.Td1 Tc5 20.Sd4 Te8 21.Sb3 Tcc8 22.e3 Da4 23.Dxd5 Tc2 24.Td2 Txa2 25.Txa2 Dxa2 26.Dc6 Tf8 27.Sd4 Kh8 28.Le5 f6 29.Se6 Tg8 30.Ld4 h6 31.h4 Db1 32.Sxg7 Dg6 33.h5 Df7 34.Sf5 Kh7 35.De4 Te8 36.Df4 Df8 37.Sd6 Te7 38.Lxf6 Da8+ 39.e4 Tg7 40.Lxg7 Kxg7 41.Sf5+ Kf7 42.Dc7+ 1-0"
+
+# Partie 4 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 4, Buenos Aires · ECO D64"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Le7 5.e3 0-0 6.Sf3 Sbd7 7.Tc1 c6 8.a3 a6 9.Dc2 Te8 10.Ld3 h6 11.Lf4 dxc4 12.Lxc4 b5 13.La2 Lb7 14.0-0 c5 15.dxc5 Sxc5 16.Tfd1 Db6 17.Le5 Tac8 18.De2 Sce4 19.Ld4 Lc5 20.Sxe4 Lxd4 21.Sxd4 Lxe4 22.Lb1 Txc1 23.Txc1 Lxb1 24.Txb1 Tc8 25.De1 Dc7 26.h3 Se4 27.Se2 De5 28.Tc1 Txc1 29.Dxc1 Dc5 30.Dxc5 Sxc5 31.Sd4 Kf8 32.b4 Sa4 33.Kf1 Sb6 34.Sb3 Sc4 35.Sc5 Sxa3 36.Sxa6 Ke7 37.Ke2 Kd6 38.Kd3 Sc4 39.Sc5 f5 40.Kc3 Kd5 41.Sa6 Kd6 42.Sc5 Sb6 43.Sd3 e5 44.Kb3 Sc4 45.Kc3 Kd5 46.Sc5 Sd6 47.Kd3 g5 48.Sa6 e4+ 49.Kc3 Kc6 ½-½"
+
+# Partie 5 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 5, Buenos Aires · ECO D51"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 c6 6.a3 Le7 7.Sf3 0-0 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.Tc1 Sxc3 12.Txc3 e5 13.dxe5 Sxe5 14.Sxe5 Dxe5 15.0-0 Le6 16.Lxe6 Dxe6 17.Td3 Df6 18.Db3 De7 19.Tfd1 Tad8 20.h3 Txd3 21.Txd3 g6 22.Dd1 De5 23.Dd2 a5 24.Td7 b5 25.Dc3 Dxc3 26.bxc3 Tc8 27.Kf1 Kg7 28.Ta7 a4 29.c4 Kf6 30.Ta5 Ke6 31.Ke2 bxc4 32.Tc5 Kd6 33.Txc4 Ta8 34.Td4+ Ke6 35.Kd3 c5 36.Th4 h5 37.g4 hxg4 38.Txg4 Kd6 39.Tf4 f5 40.Th4 Kd5 41.Kc2 Ta6 42.Kc3 ½-½"
+
+# Partie 6 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 6, Buenos Aires · ECO D67"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 c6 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.Se4 Db4+ 12.Dd2 Dxd2+ 13.Kxd2 Td8 14.Thd1 S5f6 15.Sxf6+ Sxf6 16.Lb3 Kf8 17.Ke2 Ke7 18.Se5 Ld7 19.f3 Le8 20.e4 Sd7 21.Sc4 Sb6 22.Se3 Td7 23.a4 Tad8 24.a5 Sa8 25.d5 cxd5 26.exd5 Tc7 27.dxe6 Txd1 28.Sf5+ Kf6 29.Txd1 fxe6 30.Sd6 Lg6 31.Td4 Tc5 32.Tb4 b6 33.axb6 Sxb6 34.Kd2 Ke7 35.Se4 Lxe4 36.Txe4 Sd5 37.Lxd5 Txd5+ 38.Kc3 a5 39.Tc4 h5 40.h4 ½-½"
+
+# Partie 7 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 7, Buenos Aires, 30.9.1927 · ECO D52"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Sf3 Sbd7 5.Lg5 c6 6.e3 Da5 7.Sd2 Lb4 8.Dc2 0-0 9.Lh4 c5 10.Sb3 Da4 11.Lxf6 Sxf6 12.dxc5 Se4 13.cxd5 Lxc3+ 14.bxc3 Sxc5 15.Td1 exd5 16.Txd5 Sxb3 17.axb3 Dc6 18.Td4 Te8 19.Ld3 Dxg2 20.Lxh7+ Kf8 21.Le4 Dh3 22.Dd2 Le6 23.c4 a5 24.Tg1 Dxh2 25.Th1 Dc7 26.Db2 Dc5 27.Ld5 Ta6 28.Te4 Td6 29.Th7 Ke7 30.Dxg7 Kd8 31.Lxe6 fxe6 32.Dxb7 Db4+ 33.Dxb4 axb4 34.c5 Tc6 35.Txb4 Txc5 36.Ta7 1-0"
+
+# Partie 8 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 8, Buenos Aires · ECO D62"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sc3 0-0 7.Dc2 c5 8.cxd5 cxd4 9.Sxd4 Sxd5 10.Lxe7 Dxe7 11.Sxd5 exd5 12.Ld3 Db4+ 13.Dd2 Se5 14.Le2 Dxd2+ 15.Kxd2 Ld7 16.Tac1 Tfc8 17.b3 Kf8 18.f4 Sc6 19.Lb5 Ke7 20.Lxc6 bxc6 21.Tc5 a5 22.Thc1 Kd6 23.T1c3 Ta6 24.Sb5+ Ke7 25.Sd4 Kd6 26.e4 dxe4 27.Ke3 Tb8 28.Sf5+ Lxf5 29.Txf5 f6 30.Tc4 Tb5 31.Td4+ Ke6 32.Txb5 cxb5 33.Txe4+ Kf7 34.Td4 Tc6 35.Td7+ Kg6 36.Kd2 Tc5 37.Ta7 b4 38.g4 h5 39.h3 h4 40.f5+ Kh6 41.Ta8 Kh7 42.Ke3 Tc3+ ½-½"
+
+# Partie 9 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 9, Buenos Aires · ECO D51"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 c6 6.Dc2 Da5 7.cxd5 Sxd5 8.e4 Sxc3 9.Ld2 Da4 10.Dxc3 a5 11.Sf3 Lb4 12.Dc1 0-0 13.a3 Lxd2+ 14.Dxd2 e5 15.Tc1 exd4 16.Tc4 Db5 17.Txd4 Dc5 18.Le2 De7 19.0-0 Sc5 20.De3 Lg4 21.h3 Lxf3 22.Lxf3 Tfd8 23.Tfd1 Se6 24.Txd8+ Txd8 25.Da7 Txd1+ 26.Lxd1 Dc7 27.Lb3 h6 28.Lxe6 fxe6 29.Dd4 c5 30.Dc4 De5 31.f4 Dxf4 32.Dxe6+ Kh7 33.Dd5 Dc1+ 34.Kh2 Df4+ ½-½"
+
+# Partie 10 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 10, Buenos Aires · ECO D62"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Dc2 c5 8.cxd5 Sxd5 9.Sxd5 exd5 10.Lxe7 Dxe7 11.Ld3 g6 12.dxc5 Sxc5 13.Tc1 Sxd3+ 14.Dxd3 Lf5 15.Dd4 Le4 16.0-0 Lxf3 17.gxf3 Dg5+ 18.Kh1 Df5 19.Kg2 Dg5+ 20.Kh1 Df5 ½-½"
+
+# Partie 11 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 11, Buenos Aires, 7.10.1927 · ECO D52"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 c6 6.Sf3 Da5 7.Sd2 Lb4 8.Dc2 dxc4 9.Lxf6 Sxf6 10.Sxc4 Dc7 11.a3 Le7 12.Le2 0-0 13.0-0 Ld7 14.b4 b6 15.Lf3 Tac8 16.Tfd1 Tfd8 17.Tac1 Le8 18.g3 Sd5 19.Sb2 Db8 20.Sd3 Lg5 21.Tb1 Db7 22.e4 Sxc3 23.Dxc3 De7 24.h4 Lh6 25.Se5 g6 26.Sg4 Lg7 27.e5 h5 28.Se3 c5 29.bxc5 bxc5 30.d5 exd5 31.Sxd5 De6 32.Sf6+ Lxf6 33.exf6 Txd1+ 34.Txd1 Lc6 35.Te1 Df5 36.Te3 c4 37.a4 a5 38.Lg2 Lxg2 39.Kxg2 Dd5+ 40.Kh2 Df5 41.Tf3 Dc5 42.Tf4 Kh7 43.Td4 Dc6 44.Dxa5 c3 45.Da7 Kg8 46.De7 Db6 47.Dd7 Dc5 48.Te4 Dxf2+ 49.Kh3 Df1+ 50.Kh2 Df2+ 51.Kh3 Tf8 52.Dc6 Df1+ 53.Kh2 Df2+ 54.Kh3 Df1+ 55.Kh2 Kh7 56.Dc4 Df2+ 57.Kh3 Dg1 58.Te2 Df1+ 59.Kh2 Dxf6 60.a5 Td8 61.a6 Df1 62.De4 Td2 63.Txd2 cxd2 64.a7 d1=D 65.a8=D Dg1+ 66.Kh3 Ddf1+ 0-1"
+
+# Partie 12 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 12, Buenos Aires, 11.10.1927 · ECO D64"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 c6 8.Dc2 a6 9.a3 h6 10.Lh4 Te8 11.Td1 b5 12.cxb5 cxb5 13.Ld3 Lb7 14.0-0 Tc8 15.Db1 Da5 16.Se2 Sb6 17.Se5 Sc4 18.Lxf6 Lxf6 19.Lh7+ Kf8 20.Sd7+ Ke7 21.Sc5 Db6 22.Sxb7 Dxb7 23.Ld3 Tc7 24.Da2 Tec8 25.b3 Sd6 26.Dd2 Db6 27.Tc1 Kd7 28.Txc7+ Txc7 29.Lb1 Le7 30.Sf4 Kc8 31.De2 g6 32.Sd3 Se4 33.b4 Tc3 34.Db2 Dc7 35.Sc5 Lxc5 36.dxc5 De5 37.f4 Dg7 38.Lxe4 dxe4 39.Kf2 Df6 40.g3 g5 41.Tc1 1-0"
+
+# Partie 13 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 13, Buenos Aires · ECO D63"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 a6 8.a3 h6 9.Lh4 dxc4 10.Lxc4 c5 11.dxc5 Sxc5 12.Le2 b6 13.0-0 Lb7 14.Sd4 Sd5 15.Lxe7 Sxe7 16.b4 Se4 17.Sxe4 Lxe4 18.Lf3 Lxf3 19.Dxf3 Dd7 20.Sc6 Tac8 21.Sxe7+ Dxe7 22.Tc6 Db7 23.Tfc1 Tfd8 24.h3 Txc6 25.Dxc6 Dxc6 26.Txc6 Td1+ 27.Kh2 Td3 ½-½"
+
+# Partie 14 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 14, Buenos Aires · ECO D65"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 Sd7 4.Sc3 Sgf6 5.Lg5 Le7 6.e3 0-0 7.Tc1 c6 8.Dc2 a6 9.a3 h6 10.Lh4 Te8 11.cxd5 exd5 12.Ld3 Sh5 13.Lxe7 Txe7 14.0-0 Shf6 15.h3 Se8 16.Se2 Sd6 17.Sg3 Sf8 18.Se5 f6 19.Sg6 Sxg6 20.Lxg6 Le6 21.Se2 Dd7 22.Sf4 Lf5 23.Lxf5 Dxf5 24.Dxf5 Sxf5 25.Sd3 Sd6 ½-½"
+
+# Partie 15 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 15, Buenos Aires · ECO D63"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 a6 8.a3 h6 9.Lh4 dxc4 10.Lxc4 c5 11.dxc5 Sxc5 12.Le2 b6 13.Dxd8 Lxd8 14.0-0 Sb3 15.Tcd1 Lb7 16.Sd2 Sxd2 17.Txd2 Se4 18.Sxe4 Lxh4 19.Sd6 Ld5 20.e4 Tfd8 21.Sxf7 Kxf7 22.exd5 Txd5 23.Txd5 exd5 24.Td1 Lf6 25.Lf3 Tc8 26.Lxd5+ Ke7 27.b3 Lb2 28.a4 Tc1 29.Txc1 Lxc1 30.Lc4 ½-½"
+
+# Partie 16 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 16, Buenos Aires · ECO D67"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 c6 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.Se4 S5f6 12.Sg3 Db4+ 13.Dd2 Dxd2+ 14.Kxd2 b6 15.e4 Td8 16.e5 Se8 17.Ke3 Lb7 18.Thd1 c5 19.d5 exd5 20.Lxd5 Lxd5 21.Txd5 Sc7 22.Td2 Sf8 23.Tcd1 Txd2 24.Txd2 ½-½"
+
+# Partie 17 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 17, Buenos Aires · ECO D63"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 a6 8.a3 b6 9.cxd5 exd5 10.Ld3 Lb7 11.0-0 c5 12.dxc5 bxc5 13.De2 Te8 14.Lc2 Db6 15.Tfd1 Tad8 16.Sa4 Db5 17.Dxb5 axb5 18.Sc3 Lc6 19.Ld3 c4 20.Lf5 b4 21.axb4 Lxb4 22.Sd4 Lb7 23.Lxd7 Txd7 24.Lxf6 gxf6 25.Sde2 Ld6 26.Tc2 Le5 27.Tcd2 Tc7 28.Ta1 Kg7 29.g3 Tc5 30.Ta7 Tb8 31.Sd4 Kg6 32.f4 Lc7 33.Kf2 Ta5 34.Txa5 Lxa5 35.g4 h5 36.gxh5+ Kxh5 37.Kf3 Tg8 38.Tg2 Txg2 39.Kxg2 Kg4 40.h3+ Kh4 41.Sf5+ Kh5 42.Kg3 Lb4 43.Sd4 Kg6 44.Kg4 f5+ 45.Kg3 Kf6 46.Sf3 Lc5 47.Kf2 Lb4 48.Se5 Ld6 49.Sf3 Lb4 50.h4 Kg6 51.Se2 Lc8 52.Sg3 Le6 53.h5+ Kh6 54.Ke2 Le7 55.Kd2 Ld8 56.Sd4 Lc8 57.Kc2 La5 58.Kd1 Lb4 59.Ke2 Ld7 ½-½"
+
+# Partie 18 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 18, Buenos Aires · ECO D67"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 c6 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.Se4 S5f6 12.Sg3 Db4+ 13.Dd2 Dxd2+ 14.Kxd2 Td8 15.Ke2 b6 16.Thd1 Lb7 17.Td2 Kf8 18.Tcd1 Ke7 19.e4 h6 20.h3 g6 21.Td3 c5 22.dxc5 Sxc5 23.Txd8 Txd8 24.Txd8 Kxd8 25.Se5 Ke7 26.f3 Sfd7 27.Sxd7 Sxd7 28.Kd3 ½-½"
+
+# Partie 19 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 19, Buenos Aires · ECO D63"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 a6 8.a3 h6 9.Lh4 dxc4 10.Lxc4 c5 11.Le2 cxd4 12.Sxd4 Sb6 13.Lg3 Sbd5 14.Sxd5 Sxd5 15.0-0 Lf6 16.Db3 Lxd4 17.exd4 b6 18.Lf3 Lb7 19.Lc7 Dd7 20.Lxd5 Dxd5 21.Dxd5 Lxd5 ½-½"
+
+# Partie 20 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 20, Buenos Aires · ECO D67"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Le7 5.e3 0-0 6.Sf3 Sbd7 7.Tc1 c6 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.Se4 S5f6 12.Sg3 Db4+ 13.Dd2 Dxd2+ 14.Kxd2 Td8 15.Ld3 e5 16.dxe5 Sg4 17.e6 Sde5 18.Sxe5 Sxe5 19.exf7+ Kxf7 20.Tc3 b5 21.f4 b4 22.fxe5 bxc3+ 23.Kxc3 Ke6 24.Se2 Kxe5 25.Sd4 Lb7 26.Lxh7 c5 27.Sf3+ Kf6 28.Ld3 Te8 29.Te1 Lxf3 30.gxf3 Th8 31.Te2 Th4 32.Le4 Td8 33.a4 g5 34.a5 g4 35.fxg4 Txg4 36.Ld3 Ta4 37.Tf2+ Ke7 38.a6 Tf8 39.Tg2 c4 40.Lxc4 Tc8 41.b3 Txa6 42.e4 Ta1 43.Kd4 Th8 ½-½"
+
+# Partie 21 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 21, Buenos Aires, 26.10.1927 · ECO D63"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 a6 8.a3 h6 9.Lh4 dxc4 10.Lxc4 b5 11.Le2 Lb7 12.0-0 c5 13.dxc5 Sxc5 14.Sd4 Tc8 15.b4 Scd7 16.Lg3 Sb6 17.Db3 Sfd5 18.Lf3 Tc4 19.Se4 Dc8 20.Txc4 Sxc4 21.Tc1 Da8 22.Sc3 Tc8 23.Sxd5 Lxd5 24.Lxd5 Dxd5 25.a4 Lf6 26.Sf3 Lb2 27.Te1 Td8 28.axb5 axb5 29.h3 e5 30.Tb1 e4 31.Sd4 Lxd4 32.Td1 Sxe3 0-1"
+
+# Partie 22 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 22, Buenos Aires · ECO D67"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 c6 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.Se4 S5f6 12.Sg3 Db4+ 13.Dd2 Dxd2+ 14.Kxd2 Td8 15.Thd1 b6 16.e4 Lb7 17.e5 Se8 18.Ke3 Kf8 19.Sg5 h6 20.S5e4 Ke7 21.f4 f5 22.Sc3 Sc7 23.Sge2 g5 24.h4 g4 25.Sg3 a5 26.Lb3 Tac8 27.a3 Tf8 28.Td2 La8 29.Tdc2 c5 30.dxc5 Sxc5 31.Sa4 S7a6 32.Lxe6 Kxe6 33.Sxb6 Tb8 34.Sxa8 Tb3+ 35.Tc3 Txc3+ 36.bxc3 Txa8 37.Td1 Tf8 38.Td6+ Ke7 39.Txh6 Sc7 40.Th7+ Kd8 41.c4 S7e6 42.Ta7 Sc7 43.Txa5 S5e6 44.h5 Kd7 45.h6 Sxf4 46.Kxf4 Se6+ 47.Ke3 f4+ 48.Kf2 fxg3+ 49.Kxg3 Th8 50.Td5+ Ke7 51.c5 Txh6 52.c6 Sf8 53.Tc5 Kd8 54.Kxg4 Tg6+ 55.Kf3 Kc7 56.g4 Se6 57.Td5 Sd8 58.Tc5 Se6 59.Td5 Sf8 60.Ta5 Txc6 61.Ke4 Tc1 62.Ta7+ Kc6 63.Ta6+ Kd7 64.Ta7+ Ke6 65.Ta6+ Ke7 66.a4 Sd7 67.Th6 Te1+ 68.Kd4 Sxe5 69.a5 Sxg4 70.Th7+ Kd6 71.a6 Ta1 72.a7 Sf6 73.Tb7 Sd7 74.Tb2 Txa7 75.Td2 Sc5 76.Kc4+ Kc6 77.Th2 Ta4+ 78.Kc3 Tg4 79.Kd2 Tg3 80.Th5 Kb5 81.Ke2 Kc4 82.Th4+ Kc3 83.Kf2 Td3 84.Tf4 Kd2 85.Kg2 Td5 86.Kf3 Kd3 ½-½"
+
+# Partie 23 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 23, Buenos Aires · ECO D63"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 a6 8.cxd5 exd5 9.Ld3 c6 10.0-0 Se8 11.Lxe7 Dxe7 12.e4 dxe4 13.Sxe4 Sdf6 14.Dc2 Sxe4 15.Lxe4 Sf6 16.Lf5 Lxf5 17.Dxf5 Tad8 18.Tfe1 Db4 19.Dc2 Tfe8 20.a3 Dd6 21.Db3 Txe1+ 22.Txe1 Dd7 23.h3 h6 24.Te3 Sd5 25.Se5 Dc7 26.Te1 Db6 27.Dxb6 Sxb6 28.Sf3 Kf8 29.Te3 Sc4 30.Tc3 Sd6 31.Kf1 f6 32.Ke2 Sb5 33.Tc4 Ke7 34.Kd3 Ke6 35.Tc1 Td5 36.a4 Sc7 37.Sd2 Ke7 38.Sb3 Se6 39.Ke3 Kd6 40.Tc2 h5 41.h4 g6 42.f3 b6 43.g4 a5 44.Tg2 g5 45.Th2 hxg4 46.fxg4 gxh4 47.Txh4 Tg5 48.Sd2 ½-½"
+
+# Partie 24 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 24
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 24, Buenos Aires · ECO D67"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 c6 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.Se4 S5f6 12.Sg3 Db4+ 13.Dd2 Dxd2+ 14.Kxd2 Td8 15.Thd1 b6 16.e4 Lb7 17.e5 Se8 18.Ke3 Kf8 19.Sg5 h6 20.S5e4 Ke7 21.f4 f5 22.Sc3 Sc7 23.Sge2 g5 24.h4 g4 25.Sg3 a5 26.Lb3 b5 27.d5 cxd5 28.Sce2 Tac8 29.Sd4 Sb6 30.Tc5 a4 31.Lc2 Sd7 32.Tc3 b4 33.Tc6 Lxc6 34.Sxc6+ Ke8 35.Sxd8 Kxd8 36.Lxa4 Sb6 37.Lb3 Sa6 38.Se2 Kd7 39.Td4 Tc5 40.Kd2 Tc8 41.Ke3 ½-½"
+
+# Partie 25 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 25
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 25, Buenos Aires · ECO D65"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 a6 8.cxd5 exd5 9.Ld3 c6 10.Dc2 Te8 11.0-0 Sf8 12.Tfe1 Le6 13.Sa4 S6d7 14.Lxe7 Dxe7 15.Sc5 Sxc5 16.Dxc5 Dc7 17.b4 Sd7 18.Dc2 h6 19.a4 Dd6 20.Tb1 Tec8 21.Tec1 Lg4 22.Sd2 Tc7 23.Sb3 Lh5 24.Sc5 Sxc5 25.Dxc5 Df6 26.b5 axb5 27.axb5 Lg6 28.Lxg6 Dxg6 29.Ta1 Tac8 30.b6 Td7 31.Ta7 Kh7 32.Tca1 f5 33.Dc2 Te7 34.g3 Tce8 35.Ta8 Te4 36.Txe8 Txe8 37.Ta7 Tb8 38.h4 h5 39.Kg2 De6 40.Dd3 Kg6 ½-½"
+
+# Partie 26 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 26
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 26, Buenos Aires · ECO D64"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 c6 8.Dc2 a6 9.a3 Te8 10.Ld3 h6 11.Lf4 dxc4 12.Lxc4 b5 13.Le2 Lb7 14.0-0 c5 15.dxc5 Sxc5 16.Tfd1 Db6 17.Le5 Tac8 18.Ld4 Lxf3 19.Lxf3 Db8 20.Lxc5 Txc5 21.Db1 Tec8 22.Se4 ½-½"
+
+# Partie 27 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 27
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 27, Buenos Aires · ECO D65"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 a6 8.cxd5 exd5 9.Ld3 c6 10.Dc2 h6 11.Lh4 Se8 12.Lg3 Ld6 13.0-0 Lxg3 14.hxg3 Sd6 15.Sa4 Te8 16.Tfe1 Sf6 17.Se5 Sfe4 18.Db3 Le6 19.Sc5 Sxc5 20.dxc5 Sb5 21.a4 Sc7 22.Lb1 Lc8 23.Sf3 Se6 24.e4 dxe4 25.Txe4 Te7 26.Tce1 Ld7 27.Dc2 g6 28.La2 Df8 29.Se5 Dg7 30.Sxd7 Txd7 31.Lxe6 fxe6 32.Tg4 Kh7 33.Txe6 Tg8 34.De4 Tf7 35.f4 Df8 36.Tgxg6 Dxc5+ 37.Kf1 Dc1+ 38.Kf2 Dd2+ ½-½"
+
+# Partie 28 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 28
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 28, Buenos Aires · ECO D67"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 c6 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.Se4 S5f6 12.Sg3 Db4+ 13.Dd2 Dxd2+ 14.Kxd2 Td8 15.Thd1 b6 16.e4 Lb7 17.e5 Se8 18.Ke3 Kf8 19.h4 Ke7 20.h5 h6 21.Sh4 c5 22.f4 Sc7 23.dxc5 Sxc5 24.Txd8 Txd8 25.b4 S5a6 26.a3 b5 27.Lb3 Ld5 28.Lxd5 Sxd5+ 29.Ke4 Sb6 30.f5 Sc4 31.fxe6 fxe6 32.Sg6+ Ke8 33.Se2 Sd2+ 34.Kf4 Sc4 35.Ke4 Sd2+ 36.Kf4 Sc4 37.Kg4 Sc7 38.a4 a6 39.axb5 axb5 40.Ta1 Td3 41.Sef4 Tb3 42.Ta7 Kd8 43.g3 ½-½"
+
+# Partie 29 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 29
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 29, Buenos Aires, 14.11.1927 · ECO D52"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 c6 6.Sf3 Da5 7.Sd2 Lb4 8.Dc2 dxc4 9.Lxf6 Sxf6 10.Sxc4 Dc7 11.a3 Le7 12.g3 0-0 13.Lg2 Ld7 14.b4 b6 15.0-0 a5 16.Se5 axb4 17.axb4 Txa1 18.Txa1 Tc8 19.Sxd7 Dxd7 20.Sa4 Dd8 21.Db3 Sd5 22.b5 cxb5 23.Dxb5 Ta8 24.Tc1 Ta5 25.Dc6 La3 26.Tb1 Lf8 27.Lxd5 Txd5 28.Sxb6 Td6 29.Db7 h5 30.Sc4 Td7 31.De4 Tc7 32.Se5 Dc8 33.Kg2 Ld6 34.Ta1 Tb7 35.Sd3 g6 36.Ta6 Lf8 37.Tc6 Tc7 38.Txc7 Dxc7 39.Se5 Lg7 40.Da8+ Kh7 41.Sf3 Lf6 42.Da6 Kg7 43.Dd3 Db7 44.e4 Dc6 45.h3 Dc7 46.d5 exd5 47.exd5 Dc3 48.Dxc3 Lxc3 49.Kf1 Kf6 50.Ke2 Lb4 51.Sd4 Lc5 52.Sc6 Kf5 53.Kf3 Kf6 54.g4 hxg4+ 55.hxg4 Kg5 56.Se5 Ld4 57.Sxf7+ Kf6 58.Sd8 Lb6 59.Sc6 Lc5 60.Kf4 Lxf2 61.g5+ Kf7 62.Se5+ Ke7 63.Sxg6+ Kd6 64.Ke4 Lg3 65.Sf4 Ke7 66.Ke5 Le1 67.d6+ Kd7 68.g6 Lb4 69.Kd5 Ke8 70.d7+ 1-0"
+
+# Partie 30 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 30
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 30, Buenos Aires · ECO D67"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 Le7 6.Sf3 0-0 7.Tc1 c6 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.Se4 S5f6 12.Sg3 Db4+ 13.Dd2 Dxd2+ 14.Kxd2 Td8 15.Thd1 b6 16.e4 Lb7 17.e5 Se8 18.Ke3 Kf8 19.h4 Ke7 20.h5 Sc7 21.Se4 c5 22.dxc5 Lxe4 23.Kxe4 Sxc5+ 24.Ke3 Txd1 25.Txd1 b5 26.Lb3 Tc8 27.Sd4 Sxb3 28.axb3 Sd5+ 29.Ke4 a6 30.Ta1 Sb4 31.g4 f6 32.f4 fxe5 33.Kxe5 Tc5+ 34.Ke4 h6 35.f5 exf5+ 36.Sxf5+ Kf6 37.Td1 Te5+ 38.Kf3 Td5 39.Txd5 Sxd5 40.Ke4 Sb4 ½-½"
+
+# Partie 31 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 31
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 31, Buenos Aires · ECO D51"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 c6 6.Ld3 Da5 7.Lh4 dxc4 8.Lxc4 b5 9.Lb3 Lb7 10.Sf3 c5 11.dxc5 Lxc5 12.0-0 0-0 13.Sd4 a6 14.De2 b4 15.Sa4 Lxd4 16.exd4 Sd5 17.Lg3 Lc6 18.Dc2 Lxa4 19.Lxa4 Tac8 20.Dd1 S7b6 21.Lc2 Sc4 22.b3 Sa3 23.Ld3 Sb5 24.Le5 f5 25.Lc4 Tfd8 26.Te1 Db6 27.Dd2 Db7 28.Lxd5 Dxd5 29.Dxb4 Tc2 30.De7 Dd7 31.Dxd7 Txd7 32.Kf1 Kf7 33.a4 Sc3 34.Tac1 Txc1 35.Txc1 Sd5 36.Tc6 Ta7 37.a5 g5 38.h3 h5 39.Ke2 g4 40.Tc8 Tb7 41.Tb8 Txb8 42.Lxb8 ½-½"
+
+# Partie 32 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 32
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 32, Buenos Aires, 22.11.1927 · ECO D51"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 d5 4.Lg5 Sbd7 5.e3 c6 6.cxd5 exd5 7.Ld3 Le7 8.Sge2 0-0 9.Sg3 Se8 10.h4 Sdf6 11.Dc2 Le6 12.Sf5 Lxf5 13.Lxf5 Sd6 14.Ld3 h6 15.Lf4 Tc8 16.g4 Sfe4 17.g5 h5 18.Lxe4 Sxe4 19.Sxe4 dxe4 20.Dxe4 Da5+ 21.Kf1 Dd5 22.Dxd5 cxd5 23.Kg2 Tc2 24.Thc1 Tfc8 25.Txc2 Txc2 26.Tb1 Kh7 27.Kg3 Kg6 28.f3 f6 29.gxf6 Lxf6 30.a4 Kf5 31.a5 Te2 32.Tc1 Txb2 33.Tc5 Ke6 34.e4 Lxd4 35.Txd5 Lc3 36.Txh5 a6 37.Lc7 Le1+ 38.Kg4 Tg2+ 39.Kh3 Tf2 40.Kg4 Tg2+ 41.Kh3 Tf2 42.f4 Tf3+ 43.Kg2 Tf2+ 44.Kh3 Tf3+ 45.Kg2 Tf2+ 46.Kg1 Tc2 47.Lb6 Tc4 48.Kg2 g6 49.Te5+ Kd7 50.h5 gxh5 51.Kf3 h4 52.Th5 Tc3+ 53.Kg4 Tc4 54.Kf5 Lxa5 55.Th7+ Kc6 56.Lxa5 Tc5+ 57.Ke6 Txa5 58.f5 Ta3 59.f6 Tf3 60.f7 b5 61.Th5 h3 62.Tf5 Txf5 63.exf5 1-0"
+
+# Partie 33 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 33
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "José Raúl Capablanca – Alexander Alekhine"
+turnier = "WM-Kampf 1927, Partie 33, Buenos Aires · ECO D51"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 c6 6.Ld3 Da5 7.Lh4 dxc4 8.Lxc4 b5 9.Ld3 Lb7 10.Se2 a6 11.Lxf6 Sxf6 12.a3 Db6 13.Se4 Sxe4 14.Lxe4 c5 15.dxc5 Lxc5 16.Lxb7 Dxb7 17.0-0 0-0 18.Tc1 Tac8 ½-½"
+
+# Partie 34 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 34
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – José Raúl Capablanca"
+turnier = "WM-Kampf 1927, Partie 34, Buenos Aires, 26.11.1927 · ECO D51"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Sbd7 5.e3 c6 6.a3 Le7 7.Sf3 0-0 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.Se4 S5f6 12.Sg3 c5 13.0-0 Sb6 14.La2 cxd4 15.Sxd4 g6 16.Tc1 Ld7 17.De2 Tac8 18.e4 e5 19.Sf3 Kg7 20.h3 h6 21.Dd2 Le6 22.Lxe6 Dxe6 23.Da5 Sc4 24.Dxa7 Sxb2 25.Txc8 Txc8 26.Dxb7 Sc4 27.Db4 Ta8 28.Ta1 Dc6 29.a4 Sxe4 30.Sxe5 Dd6 31.Dxc4 Dxe5 32.Te1 Sd6 33.Dc1 Df6 34.Se4 Sxe4 35.Txe4 Tb8 36.Te2 Ta8 37.Ta2 Ta5 38.Dc7 Da6 39.Dc3+ Kh7 40.Td2 Db6 41.Td7 Db1+ 42.Kh2 Db8+ 43.g3 Tf5 44.Dd4 De8 45.Td5 Tf3 46.h4 Dh8 47.Db6 Da1 48.Kg2 Tf6 49.Dd4 Dxd4 50.Txd4 Kg7 51.a5 Ta6 52.Td5 Tf6 53.Td4 Ta6 54.Ta4 Kf6 55.Kf3 Ke5 56.Ke3 h5 57.Kd3 Kd5 58.Kc3 Kc5 59.Ta2 Kb5 60.Kb3 Kc5 61.Kc3 Kb5 62.Kd4 Td6+ 63.Ke5 Te6+ 64.Kf4 Ka6 65.Kg5 Te5+ 66.Kh6 Tf5 67.f4 Tc5 68.Ta3 Tc7 69.Kg7 Td7 70.f5 gxf5 71.Kh6 f4 72.gxf4 Td5 73.Kg7 Tf5 74.Ta4 Kb5 75.Te4 Ka6 76.Kh6 Txa5 77.Te5 Ta1 78.Kxh5 Tg1 79.Tg5 Th1 80.Tf5 Kb6 81.Txf7 Kc6 82.Te7 1-0"
