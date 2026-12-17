@@ -1,0 +1,243 @@
+# Weltmeisterschaftskampf 1951: Mikhail Botvinnik – David Bronstein, Moskau, 16.3.–11.5.1951 (Partiedaten; die de-Wikipedia nennt als Beginn den 15.3.). 24 Partien
+# angesetzt, bei 12 : 12 behält der Weltmeister den Titel. Endstand 12 : 12 (je 5 Siege, 14 Remis), Botvinnik bleibt Weltmeister.
+# Botvinnik gewann die Partien 6, 7, 12, 19, 23, Bronstein 5, 11, 17, 21, 22. Erster Titelkampf seit dem WM-Turnier 1948; danach WM 1954.
+# Angezeigt auf /schach/partien/wm/1951-botvinnik-bronstein/ (Sven, 2026-12-17: „51“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1951.pgn, ohne Daten). Ergebnisse und Farben aller 24 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1951“) und der de-Wikipedia („Schachweltmeisterschaft 1951“)
+# geprüft: gleich. Zugzeilen: en-Wikipedia alle 24 (mit Datum), de-Wikipedia 10 (5, 6, 7, 11, 12, 17, 19, 21, 22, 23).
+#   5: beide Wikipedias 39.Txd7 Sce3+ (die en-Wikipedia zeigt auch die Schlussstellung so), PGN Mentor 39.Txd3 Sge3+ – nach Mehrheit
+#      steht hier der Wikipedia-Schluss.
+#   Abweichungen nur zur en-Wikipedia, alle regelgerecht (Gegenprobe mit loesung-nachspielen; in 14 fehlt dort nur ein „+“),
+#   ohne dritte Quelle bleibt PGN Mentor:
+#   3: en Zugumstellung 1.d4 … 2.e4 statt 1.e4 … 2.d4 und vier Züge länger (63…Ke6 bis 67…Kf5).
+#   10: en 54…Kf6 55.Kd3 statt 54…Kf7.
+#   14: en 9…h6 und 11…a6 statt 9…a6 und 11…h6, 52…Ta6 statt Ta3.
+#   15: en 21…Td8 statt Tee8.
+#   18: en 53…Kh7 statt Kg7.
+#   13 und 17: en 5.Sge2, PGN Mentor 5.Se2 – derselbe Zug (der Springer c3 ist gefesselt), nicht als Abweichung gezählt.
+# Daten aller 24 Partien aus der en-Wikipedia (die zehn de-Daten gleich). ECO bei den zehn de-Partien nach der de-Wikipedia
+# (abweichend 5 E47/E43, 12 A84/A85, 23 E60/D71), sonst PGN Mentor.
+# Erzeugt mit bauen.pl und zusammen.pl (Archiv input-arc\2026-12-17\schach\wm-1951\, dort auch de-test.toml mit den Wikipedia-Fassungen
+# 3, 5, 10, 14, 15, 18 als 103–118 und 205).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1951.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1951.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Botvinnik – Bronstein, Moskau 1951"
+slug = "1951-botvinnik-bronstein"
+
+# Partie 1 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 1, 16.3.1951 · ECO A91"
+loesung = "1.d4 e6 2.c4 f5 3.g3 Sf6 4.Lg2 Le7 5.Sc3 0-0 6.e3 d6 7.Sge2 c6 8.0-0 e5 9.d5 De8 10.e4 Dh5 11.exf5 Lxf5 12.f3 Dg6 13.Le3 Sbd7 14.Dd2 cxd5 15.cxd5 Ld8 16.Tac1 La5 17.g4 Ld3 18.Tfd1 Lc4 19.Dc2 Dxc2 20.Txc2 Sb6 21.Tcd2 La6 22.Lf2 Sc4 23.Tc2 Lb6 24.Lxb6 axb6 25.Te1 Se3 26.Td2 Sc4 27.Tc2 Se3 28.Td2 Sc4 29.Tc2 ½-½"
+
+# Partie 2 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 2, 18.3.1951 · ECO D87"
+loesung = "1.d4 Sf6 2.c4 g6 3.Sc3 d5 4.cxd5 Sxd5 5.e4 Sxc3 6.bxc3 c5 7.Lc4 Lg7 8.Se2 0-0 9.0-0 Sd7 10.Lg5 h6 11.Le3 Dc7 12.Tc1 a6 13.Dd2 Kh7 14.Ld3 b5 15.Sf4 e5 16.Sd5 Dd6 17.dxc5 Sxc5 18.c4 Sxd3 19.Dxd3 Td8 20.c5 Dc6 21.Tfd1 Le6 22.Td2 Td7 23.Tcd1 a5 24.a3 Tad8 25.Db3 Tb8 26.f3 Tdb7 27.Db2 b4 28.Sb6 Lf8 29.axb4 axb4 30.Tc1 b3 31.Sd5 Lg7 32.Td3 Tb5 33.h4 T8b7 34.Kh2 f5 35.Tcc3 fxe4 36.fxe4 Tb4 37.Sxb4 Txb4 38.Td6 Dxe4 39.Lf2 Df4+ 40.Lg3 Df5 41.Tf3 Dg4 42.c6 g5 43.c7 Tc4 44.Txb3 e4 45.Df2 gxh4 46.Lf4 Txc7 47.Txe6 Dxe6 48.Lxc7 Dxb3 49.Df5+ ½-½"
+
+# Partie 3 – Züge aus PGN Mentor; Abweichung zur en-Wikipedia, siehe Kopf; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 3, 20.3.1951 · ECO C08"
+loesung = "1.e4 e6 2.d4 d5 3.Sd2 c5 4.exd5 exd5 5.Lb5+ Ld7 6.De2+ Le7 7.dxc5 Sf6 8.Sgf3 0-0 9.0-0 Te8 10.Sb3 Lxc5 11.Dd3 a6 12.Lxd7 Sbxd7 13.Lg5 Lf8 14.Tad1 Dc7 15.c3 h6 16.Lh4 Te4 17.Lg3 Db6 18.Sfd2 Tee8 19.Dc2 Tac8 20.Sf3 g6 21.Tfe1 Lg7 22.Txe8+ Txe8 23.Lf4 Lf8 24.h3 Kh7 25.Sh2 Se5 26.Le3 Dc7 27.Ld4 Se4 28.Lxe5 Dxe5 29.Sg4 Df4 30.Dc1 Dd6 31.Dc2 Sf6 32.Sxf6+ Dxf6 33.Dd3 Td8 34.De3 Lg7 35.g3 h5 36.Kg2 Td6 37.Sd4 Td7 38.Sf3 Lh6 39.Dd4 Dxd4 40.Sxd4 Lg7 41.Sc2 a5 42.a4 Td8 43.Kf3 Lf6 44.Sd4 Kg7 45.Sb5 Kf8 46.Sc7 d4 47.c4 Le7 48.Sd5 Lc5 49.Ke2 Te8+ 50.Kd3 b6 51.g4 Kg7 52.Th1 h4 53.g5 Te5 54.Tg1 Kf8 55.f3 Kg7 56.f4 Te8 57.Kd2 Te6 58.Te1 Txe1 59.Kxe1 Kf8 60.Ke2 Ke8 61.Kd3 Kd7 62.Ke4 Kd6 63.Sf6 Ke6 ½-½"
+
+# Partie 4 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 4, 23.3.1951 · ECO D90"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.Sf3 g6 5.cxd5 cxd5 6.Lf4 Lg7 7.e3 0-0 8.Le2 Sc6 9.h3 Se4 10.Tc1 Le6 11.0-0 Tc8 12.Sd2 Sxd2 13.Dxd2 Da5 14.a3 a6 15.Ta1 Lf5 16.Tfd1 Tcd8 17.b4 Db6 18.Sa4 Da7 19.Lc7 Td7 20.Lb6 Db8 21.f4 Sa7 22.g4 Le6 23.Lxa7 Dxa7 24.Sc5 Td6 25.Sxe6 Txe6 26.Tac1 Db8 27.Kg2 Tc8 28.Lf3 Td6 29.Tc5 e6 30.Tdc1 Txc5 31.Txc5 Lf8 32.Dc2 Td8 33.Tc3 Ld6 34.h4 Kg7 35.Dc1 h6 36.Tc2 g5 37.fxg5 hxg5 38.h5 Kh6 39.De1 Tf8 40.e4 dxe4 41.Dxe4 Tc8 42.Ld1 Txc2+ 43.Lxc2 Dh8 44.Ld3 Dg7 45.Kf3 a5 46.bxa5 Lxa3 47.Kg2 Ld6 ½-½"
+
+# Partie 5 – Züge aus PGN Mentor bis 38…Txf5, Schluss 39.Txd7 Sce3+ nach en- und de-Wikipedia (PGN Mentor 39.Txd3 Sge3+); Datum aus der en-Wikipedia, ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 5, 25.3.1951 · ECO E47"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Ld3 c5 6.Sf3 b6 7.0-0 Lb7 8.Sa4 cxd4 9.a3 Le7 10.exd4 Dc7 11.b4 Sg4 12.g3 f5 13.Sc3 a6 14.Te1 Sc6 15.Lf1 Sd8 16.Lf4 Ld6 17.Lxd6 Dxd6 18.Lg2 Sf7 19.c5 Dc7 20.Tc1 Tae8 21.Sa4 b5 22.Sc3 f4 23.d5 fxg3 24.fxg3 exd5 25.Dd4 Sf6 26.Sh4 Te5 27.Txe5 Dxe5 28.Dxe5 Sxe5 29.Sf5 Sc4 30.Td1 Kh8 31.Te1 Sxa3 32.Sd6 Lc6 33.Ta1 Sc2 34.Txa6 d4 35.Scxb5 Lxg2 36.Kxg2 Sg4 37.Sf5 d3 38.Td6 Txf5 39.Txd7 Sce3+ 0-1"
+
+# Partie 6 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia; Datum aus der en-Wikipedia, ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 6, 26.3.1951 · ECO B63"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 d6 6.Lg5 e6 7.Dd2 h6 8.Lxf6 gxf6 9.0-0-0 a6 10.f4 Ld7 11.Kb1 Le7 12.Le2 Sxd4 13.Dxd4 Da5 14.Thf1 h5 15.Tf3 Dc5 16.Dd2 Lc6 17.Te3 Da5 18.Lf3 0-0-0 19.Dd3 Td7 20.h4 Kb8 21.a3 Ld8 22.Ka2 Dc5 23.Te2 a5 24.a4 Lb6 25.b3 Tc8 26.Dc4 Dxc4 27.bxc4 Th8 28.Kb3 Tdd8 29.Td3 Lg1 30.Ted2 Kc7 31.Se2 Lf2 32.Td1 Lc5 33.Sg3 Tdg8 34.Se2 Th7 35.f5 e5 36.Sc3 Ld4 37.Txd4 exd4 38.Txd4 Thg7 39.Se2 Txg2 40.Lxg2 Txg2 41.Sf4 Tg3+ 42.Kb2 Tg4 43.Sxh5 Txh4 44.Sxf6 Kb6 45.Txd6 Kc5 46.e5 Td4 47.Txd4 Kxd4 48.Sg4 Lxa4 49.e6 fxe6 50.f6 Le8 51.Kb3 e5 52.c3+ Ke4 53.Sh6 Kf4 54.f7 Lxf7 55.Sxf7 e4 56.Sd8 e3 57.Kc2 Kg3 0-1"
+
+# Partie 7 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia; Datum aus der en-Wikipedia, ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 7, 30.3.1951 · ECO A94"
+loesung = "1.d4 d5 2.c4 e6 3.Sf3 c6 4.g3 f5 5.Lg2 Sf6 6.0-0 Le7 7.b3 0-0 8.La3 b6 9.Lxe7 Dxe7 10.Se5 Lb7 11.Sd2 Sbd7 12.Sxd7 Sxd7 13.e3 Tac8 14.Tc1 c5 15.De2 Sf6 16.cxd5 Lxd5 17.Lxd5 exd5 18.Sf3 Tc7 19.Tc2 Tfc8 20.Tfc1 Se4 21.Se5 Sf6 22.Dd3 g6 23.Da6 Kg7 24.De2 Dd6 25.a4 Se8 26.Dd2 Sf6 27.Dc3 Se4 28.Dd3 cxd4 29.exd4 a5 30.Kg2 Sf6 31.De2 f4 32.gxf4 Sh5 33.Txc7+ Txc7 34.Txc7+ Dxc7 35.Dg4 Sf6 36.De6 Sh5 37.Dd7+ Dxd7 38.Sxd7 Sxf4+ 39.Kf3 Sd3 40.Sxb6 Sb4 41.Kf4 Kf6 42.Sd7+ Ke7 43.Se5 Ke6 44.Ke3 Kf5 45.f3 g5 46.Kd2 h5 47.Sd3 Sa6 48.Sc5 Sb4 49.Sd3 Sa6 50.h3 Sc7 51.Ke3 Sa6 52.Ke2 Ke6 53.Kd2 Ke7 54.Kc3 Kd6 55.b4 axb4+ 56.Sxb4 Sc7 57.a5 Sb5+ 58.Kd3 Ke6 59.Ke3 Sa7 60.a6 Sb5 61.Sc6 Sc7 62.Sb4 Kf5 63.a7 Ke6 64.Kf2 h4 65.f4 gxf4 66.Kf3 1-0"
+
+# Partie 8 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 8, 1.4.1951 · ECO D49"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.Sf3 e6 5.e3 Sbd7 6.Ld3 dxc4 7.Lxc4 b5 8.Ld3 a6 9.e4 c5 10.e5 cxd4 11.Sxb5 Sxe5 12.Sxe5 axb5 13.Df3 Lb4+ 14.Ke2 Tb8 15.Sc6 Lb7 16.Lf4 Ld6 17.Sxd8 Lxf3+ 18.Kxf3 Txd8 19.Lxb5+ Ke7 20.Ld2 Tb8 21.a4 Sd5 22.b3 f5 23.Thc1 e5 24.Ke2 e4 25.Tc6 Thc8 26.Tac1 Txc6 27.Txc6 Tb6 28.Txb6 Sxb6 29.a5 Sd5 30.a6 Lc5 31.b4 La7 32.Lc6 Kd6 33.Lb7 h6 34.h4 g5 35.hxg5 hxg5 36.Lxg5 Sxb4 37.Lc8 Ke5 38.Ld2 Sd5 39.Lb7 Sc3+ 40.Lxc3 dxc3 41.g3 ½-½"
+
+# Partie 9 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 9, 3.4.1951 · ECO A91"
+loesung = "1.d4 e6 2.c4 f5 3.g3 Sf6 4.Lg2 Le7 5.Sc3 0-0 6.d5 Lb4 7.Ld2 e5 8.e3 d6 9.Sge2 a6 10.Dc2 De8 11.f3 b5 12.Db3 Lc5 13.cxb5 Ld7 14.Sa4 La7 15.b6 Lxa4 16.b7 Lxb3 17.bxa8=D Lb6 18.axb3 Db5 19.Sc3 Dxb3 20.Txa6 Sxa6 21.Dxa6 Sxd5 22.Da4 Dxa4 23.Sxa4 Lxe3 24.Lf1 Ta8 25.b3 Lxd2+ 26.Kxd2 Kf8 27.Ld3 g6 28.Tc1 Tb8 29.Sc3 Sb4 30.Le2 Ta8 31.Sa4 c6 32.Tc4 Tb8 33.Ld1 Ke7 34.Sb2 d5 35.Th4 h5 36.g4 hxg4 37.fxg4 f4 38.g5 Tf8 39.Th7+ Kd6 40.Tg7 e4 41.Txg6+ Ke5 ½-½"
+
+# Partie 10 – Züge aus PGN Mentor; Abweichung zur en-Wikipedia, siehe Kopf; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 10, 6.4.1951 · ECO A85"
+loesung = "1.d4 e6 2.c4 f5 3.Sc3 Lb4 4.Dc2 Sf6 5.e3 0-0 6.Ld3 d6 7.Se2 c5 8.a3 Lxc3+ 9.Sxc3 Sc6 10.dxc5 dxc5 11.b3 Ld7 12.Lb2 Se5 13.Le2 Lc6 14.f3 Sh5 15.Sd1 Sg6 16.Dc3 Dg5 17.g3 e5 18.Sf2 Tad8 19.Tg1 De7 20.Td1 Sf6 21.Td2 a6 22.Kd1 b5 23.Kc1 b4 24.Dc2 Txd2 25.Dxd2 Td8 26.Dc2 f4 27.gxf4 exf4 28.e4 a5 29.Sd3 Sd7 30.axb4 axb4 31.La1 Sdf8 32.Td1 Se6 33.Se5 Sxe5 34.Lxe5 Dg5 35.Txd8+ Dxd8 36.Dd2 Dxd2+ 37.Kxd2 g5 38.Kd3 Kf7 39.Lf1 h5 40.Le2 Ke7 41.Lf1 Ld7 42.Lh3 Sd8 43.Lxd7 Kxd7 44.h3 Ke7 45.Lg7 Kf7 46.Le5 Ke7 47.Lg7 Sb7 48.Lh6 Kf6 49.Lf8 Kf7 50.Lh6 Kg6 51.Lf8 Kf6 52.Ke2 Kf7 53.Lh6 Kg6 54.Lf8 Kf7 ½-½"
+
+# Partie 11 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia; Datum aus der en-Wikipedia, ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 11, 8.4.1951 · ECO E17"
+loesung = "1.d4 e6 2.Sf3 Sf6 3.c4 b6 4.g3 Lb7 5.Lg2 Le7 6.0-0 0-0 7.b3 d5 8.cxd5 exd5 9.Lb2 Sbd7 10.Sc3 Te8 11.Se5 Lf8 12.Tc1 Sxe5 13.dxe5 Txe5 14.Sb5 Te7 15.Lxf6 gxf6 16.e4 dxe4 17.Dg4+ Lg7 18.Tfd1 Df8 19.Sd4 Lc8 20.Dh4 f5 21.Sc6 Te8 22.Lh3 Lh6 23.Tc2 e3 24.fxe3 Lxe3+ 25.Kh1 Le6 26.Lg2 a5 27.Lf3 Kh8 28.Sd4 Tad8 29.Txc7 Ld5 30.Te1 Dd6 31.Tc2 Te4 32.Lxe4 Lxe4+ 33.Dxe4 fxe4 34.Sf5 Db4 35.Txe3 Td1+ 36.Kg2 Td2+ 37.Txd2 Dxd2+ 38.Kh3 Df2 39.Kg4 f6 0-1"
+
+# Partie 12 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia; Datum aus der en-Wikipedia, ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 12, 10.4.1951 · ECO A84"
+loesung = "1.d4 e6 2.c4 f5 3.e3 Sf6 4.Sc3 d5 5.Sh3 c6 6.Ld2 Ld6 7.Dc2 0-0 8.0-0-0 De7 9.f3 dxc4 10.e4 fxe4 11.Sxe4 b5 12.Sxd6 Dxd6 13.f4 Sa6 14.Le2 c5 15.Lf3 Tb8 16.Lc3 Sb4 17.dxc5 Sxa2+ 18.Kb1 Sxc3+ 19.Dxc3 Dxc5 20.The1 h6 21.Te5 Dc7 22.g4 Lb7 23.Lxb7 Txb7 24.g5 Sd5 25.Tdxd5 exd5 26.Dd4 c3 27.b3 Dd7 28.Sf2 c2+ 29.Kc1 hxg5 30.Txg5 De6 31.Te5 Dd6 32.Kxc2 Tc7+ 33.Kd2 Dc5 34.Dxc5 Txc5 35.Sd3 Tc6 36.Txd5 a6 37.h4 Th6 38.h5 Thf6 39.b4 Tf5 40.Td6 T8f6 0-1"
+
+# Partie 13 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 13, 13.4.1951 · ECO E44"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 b6 5.Se2 Lb7 6.a3 Lxc3+ 7.Sxc3 0-0 8.Ld3 c5 9.d5 b5 10.0-0 bxc4 11.Lxc4 exd5 12.Sxd5 Sc6 13.b3 Sxd5 14.Lxd5 Tb8 15.Lb2 Se7 16.Dg4 Sg6 17.Lxb7 Txb7 18.b4 a5 19.Lc3 axb4 20.axb4 cxb4 21.Lxb4 Te8 22.Lc3 Dh4 23.Df3 Tc7 24.Ld4 Sf8 25.Ta5 Se6 26.Le5 Tc6 27.Lg3 Dc4 28.Td5 Sc5 29.Td4 De6 30.Dd5 h6 31.h3 Ta8 32.Tfd1 Dxd5 33.Txd5 Se4 34.Txd7 Sxg3 35.fxg3 Ta2 36.T1d2 Txd2 37.Txd2 Kf8 38.g4 Ke7 39.Kf2 Tf6+ 40.Ke2 Ta6 41.Td5 Ta2+ 42.Kf3 g5 43.Tf5 Kf8 44.Tf6 Kg7 45.Td6 Tb2 46.g3 Ta2 47.h4 Th2 48.Td1 Kf6 49.e4 Kg6 50.h5+ Kf6 51.Td6+ Kg7 52.e5 Th1 53.e6 fxe6 54.Txe6 Tf1+ 55.Ke4 Te1+ 56.Kd5 Td1+ ½-½"
+
+# Partie 14 – Züge aus PGN Mentor; Abweichung zur en-Wikipedia, siehe Kopf; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 14, 15.4.1951 · ECO A08"
+loesung = "1.Sf3 e6 2.g3 d5 3.Lg2 c5 4.0-0 Sc6 5.d3 g6 6.e4 Lg7 7.De2 Sge7 8.e5 Dc7 9.Te1 a6 10.c3 Ld7 11.Sa3 h6 12.Tb1 Sf5 13.Sc2 Tc8 14.h4 Da5 15.a3 Dd8 16.Lf4 0-0 17.Se3 Sxe3 18.Dxe3 Kh7 19.Sh2 Se7 20.Sg4 Sg8 21.Dd2 Lc6 22.d4 cxd4 23.Dxd4 Lb5 24.b3 a5 25.a4 La6 26.Dd2 De7 27.b4 Lc4 28.bxa5 La6 29.Lf1 Dc5 30.Lb5 Dxc3 31.Dxc3 Txc3 32.Lxa6 bxa6 33.Tb6 Tc4 34.Sh2 Se7 35.Txa6 Sc6 36.Sf3 Sb4 37.Tb6 Sd3 38.Ta1 Sxf4 39.gxf4 Txf4 40.Kg2 g5 41.hxg5 hxg5 42.Sxg5+ Kg6 43.Sf3 Tg8 44.Ta3 Lf8 45.Td3 Txa4 46.Kf1 Ta1+ 47.Ke2 Ta2+ 48.Td2 Txa5 49.Tb8 Th8 50.Sd4 Lg7 51.Txh8 Lxh8 52.f4 Ta3 53.Td1 Ta2+ 54.Kf3 Ta3+ 55.Kg4 Lg7 56.Kh4 Lf8 57.f5+ exf5 58.Tg1+ Kh7 59.Sxf5 Ta6 60.Tg5 Lh6 61.Tg3 Te6 62.Tf3 Txe5 63.Sxh6 Kxh6 64.Txf7 Kg6 65.Tf4 Tf5 66.Kg4 ½-½"
+
+# Partie 15 – Züge aus PGN Mentor; Abweichung zur en-Wikipedia, siehe Kopf; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 15, 17.4.1951 · ECO C08"
+loesung = "1.d4 e6 2.e4 d5 3.Sd2 c5 4.exd5 exd5 5.Sgf3 Sf6 6.Lb5+ Ld7 7.Lxd7+ Sbxd7 8.0-0 Le7 9.dxc5 Sxc5 10.Sd4 Dd7 11.S2f3 0-0 12.Se5 Dc8 13.Lg5 Te8 14.Sd3 Sxd3 15.Dxd3 Dg4 16.Le3 Lc5 17.h3 Dg6 18.Dxg6 hxg6 19.Tad1 Te4 20.c3 b6 21.Sc2 Tee8 22.Td3 Kf8 23.Tfd1 Ke7 24.Kf1 Kd7 25.Lg5 Kc6 26.b4 Lf8 27.Se3 Te5 28.f4 Te4 29.f5 Te5 30.Lf4 Te4 31.Lg5 Te5 32.Lf4 Te4 33.Lg5 ½-½"
+
+# Partie 16 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 16, 20.4.1951 · ECO A91"
+loesung = "1.d4 e6 2.c4 f5 3.g3 Sf6 4.Lg2 Le7 5.Sc3 0-0 6.e3 d5 7.Sge2 c6 8.b3 Ld6 9.0-0 De7 10.Dc2 Se4 11.Sd1 Sa6 12.Sb2 Ld7 13.c5 Lc7 14.Sd3 Le8 15.b4 Sb8 16.Lb2 a5 17.a3 Sd7 18.Se5 Sef6 19.Sc1 g5 20.f3 g4 21.Scd3 gxf3 22.Lxf3 Se4 23.Tae1 Sdf6 24.Sf4 Kh8 25.Te2 Sg5 26.Lg2 Tg8 27.Lc3 Sge4 28.Le1 axb4 29.axb4 Sh5 30.Sfd3 Shf6 31.Db1 Lh5 32.Tb2 Le8 33.Ta2 Txa2 34.Dxa2 Lb8 35.Db2 h6 36.Sf4 Kh7 37.Kh1 Sg4 38.Sxg4 Txg4 39.Lh3 Tg5 40.Da1 Lf7 41.Lg2 Tg8 42.Lf3 Sf6 43.Db2 Sg4 44.De2 Sf6 45.Tg1 Se4 46.Tf1 De8 47.Dd3 Lxf4 48.exf4 Lh5 49.Da3 Lxf3+ 50.Txf3 Tg7 51.Kg2 Dd8 52.Kf1 Df6 53.Td3 h5 54.h4 Tg8 55.Td1 Dg7 56.Df3 Kh6 57.Kg2 Ta8 58.Td3 Ta2+ 59.Kf1 Ta1 60.Dg2 Dg4 61.Dh2 Dg8 62.b5 Da8 63.Db2 Da5 64.Te3 cxb5 65.Te2 Da4 66.Kg2 Td1 67.Lf2 Dc4 68.c6 Dxc6 69.Db4 De8 70.Tc2 Td3 71.Le1 Dg8 72.De7 Txg3+ 73.Lxg3 Dxg3+ 74.Kh1 De1+ 75.Kh2 ½-½"
+
+# Partie 17 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia; Datum aus der en-Wikipedia, ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 17, 22.4.1951 · ECO E45"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 b6 5.Se2 La6 6.a3 Le7 7.Sg3 d5 8.cxd5 Lxf1 9.Sxf1 exd5 10.Sg3 Dd7 11.Df3 Sc6 12.0-0 g6 13.Ld2 0-0 14.Sce2 h5 15.Tfc1 h4 16.Sf1 Se4 17.Sf4 a5 18.Tc2 Ld8 19.Le1 Se7 20.De2 Sd6 21.f3 g5 22.Sd3 De6 23.a4 Sg6 24.h3 f5 25.Lc3 Lf6 26.Te1 Tae8 27.Dd1 Tf7 28.b3 Tfe7 29.Lb2 f4 30.Se5 Lxe5 31.dxe5 Sf7 32.exf4 Sxf4 33.Sh2 c5 34.Sg4 d4 35.Sf6+ Dxf6 0-1"
+
+# Partie 18 – Züge aus PGN Mentor; Abweichung zur en-Wikipedia, siehe Kopf; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 18, 24.4.1951 · ECO D15"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.Sf3 e6 5.e3 a6 6.Ld3 b5 7.b3 Sbd7 8.0-0 Lb7 9.c5 Le7 10.a3 a5 11.Lb2 0-0 12.Dc2 g6 13.b4 axb4 14.axb4 Dc7 15.Tae1 Tfe8 16.Se2 Lf8 17.h3 Lg7 18.Se5 Sf8 19.f3 S6d7 20.f4 f6 21.Sf3 Te7 22.Sc3 f5 23.Ta1 Tee8 24.Se5 Txa1 25.Txa1 Ta8 26.Db1 Dc8 27.Lxb5 Sxe5 28.fxe5 Lh6 29.Lc1 cxb5 30.Sxb5 Sd7 31.Sd6 Txa1 32.Dxa1 Da8 33.Dc3 Lf8 34.b5 Lxd6 35.exd6 Da4 36.Db2 Kf7 37.Kh2 h6 38.e4 f4 39.e5 g5 40.De2 Kg7 41.Dd3 Sb8 42.h4 Dc4 43.Dh3 Dxb5 44.hxg5 hxg5 45.Dxe6 Dd3 46.Df6+ Kh7 47.Df7+ Kh8 48.Df6+ Kh7 49.Lxf4 gxf4 50.Df7+ Kh8 51.De8+ Kg7 52.De7+ Kh8 53.De8+ Kg7 54.De7+ Kh8 55.Df8+ Kh7 56.Df7+ Kh8 57.Dxb7 Dg3+ 58.Kh1 ½-½"
+
+# Partie 19 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia; Datum aus der en-Wikipedia, ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 19, 27.4.1951 · ECO D74"
+loesung = "1.d4 Sf6 2.c4 g6 3.g3 Lg7 4.Lg2 d5 5.cxd5 Sxd5 6.Sf3 0-0 7.0-0 c5 8.e4 Sf6 9.e5 Sd5 10.dxc5 Sb4 11.Sc3 S8c6 12.a3 Sd3 13.Le3 Lg4 14.h3 Lxf3 15.Dxf3 Sdxe5 16.De4 Dd3 17.Da4 Dc4 18.Tad1 Tad8 19.Ld5 Dxa4 20.Sxa4 e6 21.La2 Sf3+ 22.Kg2 Sfd4 23.g4 h6 24.Td2 Kh7 25.f4 f5 26.Sc3 e5 27.fxe5 Lxe5 28.Sd5 fxg4 29.hxg4 Txf1 30.Kxf1 Tf8+ 31.Tf2 Txf2+ 32.Lxf2 a6 33.Kg2 Kg7 34.Lc4 Se6 35.b4 Lb2 36.a4 Se5 37.Le2 Ld4 38.Lg3 a5 39.bxa5 Sxc5 40.Sc7 Sc6 41.a6 bxa6 42.Sxa6 Se4 43.Lc7 Sc3 44.Lf3 Se5 45.a5 h5 46.g5 Sc4 47.Sb4 Sb5 48.Ld8 Kf8 49.Sc6 Lc5 50.Le2 Se3+ 51.Kf3 Sd4+ 52.Sxd4 Lxd4 53.Ld3 Sg4 54.Lxg6 Se5+ 55.Ke4 Sc6 56.Lb6 Lxb6 57.axb6 h4 58.Lf5 Ke7 59.Kf4 Kd6 60.Le4 1-0"
+
+# Partie 20 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 20, 29.4.1951 · ECO A14"
+loesung = "1.c4 e6 2.Sf3 Sf6 3.g3 b6 4.Lg2 Lb7 5.0-0 Le7 6.b3 0-0 7.Lb2 d5 8.cxd5 exd5 9.Dc2 Te8 10.e3 Sbd7 11.d3 Lf8 12.Sc3 a6 13.Tad1 b5 14.a4 b4 15.Se2 c5 16.Sd2 Se5 17.Sf4 Tc8 18.Db1 a5 19.Tfe1 Tc7 20.d4 Sg6 21.Sxg6 hxg6 22.dxc5 Lxc5 23.Da1 De7 24.Tc1 Sg4 25.Ld4 Tec8 26.Sf3 Sf6 27.Lh3 Lxd4 28.Sxd4 Txc1 29.Txc1 Txc1+ 30.Dxc1 Se4 31.Lc8 Sc3 32.Lxb7 Dxb7 33.f3 Kf8 34.Df1 Dc8 35.Kg2 g5 36.g4 g6 37.De1 De8 38.Dd2 De5 39.Dd3 Df6 40.Sc2 Ke7 41.Dd4 Dxd4 42.Sxd4 Sd1 43.Sc2 Sb2 44.Sd4 Sd1 45.Sc2 Sb2 46.Sd4 ½-½"
+
+# Partie 21 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia; Datum aus der en-Wikipedia, ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 21, 4.5.1951 · ECO E69"
+loesung = "1.d4 Sf6 2.c4 d6 3.Sc3 e5 4.Sf3 Sbd7 5.g3 g6 6.Lg2 Lg7 7.0-0 0-0 8.e4 c6 9.h3 Sh5 10.Le3 De7 11.Sh2 Kh8 12.Te1 a6 13.a3 Tb8 14.Lf1 Shf6 15.Dd2 b5 16.cxb5 axb5 17.Tad1 Sb6 18.Lh6 Lxh6 19.Dxh6 Le6 20.Sf3 Lb3 21.Td2 Sfd7 22.De3 Lc4 23.Lg2 f6 24.Tc2 Lb3 25.Tce2 Sc4 26.Dd3 Sa5 27.Td2 Sb6 28.Db1 Sbc4 29.Tde2 b4 30.axb4 Txb4 31.h4 Sb6 32.Sa2 Lxa2 33.Dxa2 Sbc4 34.h5 Tfb8 35.hxg6 hxg6 36.Db1 Kg7 37.dxe5 fxe5 38.Dc1 Sxb2 39.Dc3 Sa4 40.Dc1 Tc4 41.Dg5 Dxg5 42.Sxg5 Sb3 43.f4 Sd4 44.Ta2 Tb2 45.Txb2 Sxb2 46.Kh2 Sd3 47.Te3 Tc3 48.Lf1 Tc2+ 49.Kh3 Sf2+ 50.Kh4 Tc1 51.Lg2 Tg1 52.Lh3 Th1 53.fxe5 dxe5 54.Ta3 Kf6 55.Sh7+ Ke7 56.Sg5 Kd6 57.Sf7+ Ke7 58.Kg5 Kxf7 59.Ta7+ Ke8 60.Ld7+ Kd8 61.Kxg6 Sxe4 62.g4 Tf1 63.Lf5 Sxf5 64.gxf5 Ke8 0-1"
+
+# Partie 22 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia; Datum aus der en-Wikipedia, ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 22, 6.5.1951 · ECO A91"
+loesung = "1.d4 e6 2.c4 f5 3.g3 Sf6 4.Lg2 Le7 5.Sc3 0-0 6.e3 d5 7.Sge2 c6 8.b3 Se4 9.0-0 Sd7 10.Lb2 Sdf6 11.Dd3 g5 12.cxd5 exd5 13.f3 Sxc3 14.Lxc3 g4 15.fxg4 Sxg4 16.Lh3 Sh6 17.Sf4 Ld6 18.b4 a6 19.a4 De7 20.Tab1 b5 21.Lg2 Sg4 22.Ld2 Sf6 23.Tb2 Ld7 24.Ta1 Se4 25.Le1 Tfe8 26.Db3 Kh8 27.Tba2 Df8 28.Sd3 Tab8 29.axb5 axb5 30.Ta7 Te7 31.Se5 Le8 32.g4 fxg4 33.Lxe4 dxe4 34.Lh4 Txe5 35.dxe5 Lxe5 36.Tf1 Dg8 37.Lg3 Lg7 38.Dxg8+ 1-0"
+
+# Partie 23 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia; Datum aus der en-Wikipedia, ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Botvinnik – David Bronstein"
+turnier = "WM-Kampf Moskau 1951, Partie 23, 8.5.1951 · ECO E60"
+loesung = "1.d4 Sf6 2.c4 g6 3.g3 c6 4.Lg2 d5 5.cxd5 cxd5 6.Sc3 Lg7 7.Sh3 Lxh3 8.Lxh3 Sc6 9.Lg2 e6 10.e3 0-0 11.Ld2 Tc8 12.0-0 Sd7 13.Se2 Db6 14.Lc3 Tfd8 15.Sf4 Sf6 16.Db3 Se4 17.Dxb6 axb6 18.Le1 Sa5 19.Sd3 Lf8 20.f3 Sd6 21.Lf2 Lh6 22.Tac1 Sac4 23.Tfe1 Sa5 24.Kf1 Lg7 25.g4 Sc6 26.b3 Sb5 27.Ke2 Lf8 28.a4 Sc7 29.Lg3 Sa6 30.Lf1 f6 31.Ted1 Sa5 32.Txc8 Txc8 33.Tc1 Txc1 34.Sxc1 La3 35.Kd1 Lxc1 36.Kxc1 Sxb3+ 37.Kc2 Sa5 38.Kc3 Kf7 39.e4 f5 40.gxf5 gxf5 41.Ld3 Kg6 42.Ld6 Sc6 43.Lb1 Kf6 44.Lg3 fxe4 45.fxe4 h6 46.Lf4 h5 47.exd5 exd5 48.h4 Sab8 49.Lg5+ Kf7 50.Lf5 Sa7 51.Lf4 Sbc6 52.Ld3 Sc8 53.Le2 Kg6 54.Ld3+ Kf6 55.Le2 Kg6 56.Lf3 S6e7 57.Lg5 1-0"
+
+# Partie 24 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Datum aus der en-Wikipedia
+[[aufgabe]]
+nr = 24
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Bronstein – Mikhail Botvinnik"
+turnier = "WM-Kampf Moskau 1951, Partie 24, 11.5.1951 · ECO D44"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.Sf3 e6 5.Lg5 dxc4 6.a4 Lb4 7.e4 c5 8.Lxc4 cxd4 9.Sxd4 h6 10.Le3 Sxe4 11.0-0 Sf6 12.Df3 0-0 13.Tad1 De7 14.Tfe1 Sc6 15.Dg3 Kh8 16.Sxc6 bxc6 17.Ld4 Td8 18.Td3 Lb7 19.Tee3 Txd4 20.Txd4 Lc5 21.Td1 Lxe3 22.Dxe3 ½-½"
