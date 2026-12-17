@@ -1,0 +1,234 @@
+# Weltmeisterschaftskampf 1966: Tigran Petrosian – Boris Spassky, Moskau, 9.4.–9.6.1966. 24 Partien angesetzt, bei 12 : 12 hätte
+# Petrosian den Titel behalten. Petrosian gewinnt 12½ : 11½ (4 Siege, 3 Niederlagen, 17 Remis) und bleibt Weltmeister; nach der 22. Partie
+# stand es 12 : 10, die letzten beiden Partien wurden trotzdem gespielt. Petrosian gewann die Partien 7, 10, 20, 22, Spassky 13, 19, 23.
+# Angezeigt auf /schach/partien/wm/1966-petrosian-spassky/ (Sven, 2026-12-17: „dann weiter mit den wms“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1966.pgn, ohne Daten). Ergebnisse und Farben aller 24 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1966“, ohne Partien) und der de-Wikipedia („Schachweltmeisterschaft
+# 1966“) geprüft: gleich. Die de-Wikipedia bringt die Partien 7, 10, 13, 19, 20, 22, 23 mit Datum und Zügen: 7, 10, 19, 20 gleich; bei 13, 22
+# und 23 hat PGN Mentor am Ende einen schwarzen Zug mehr (91…Lg7, 35…Db8, 31…Kd8), die de-Wikipedia endet mit dem weißen Zug davor (auch
+# im Enddiagramm). Eine dritte Quelle war nicht zu bekommen (Chessgames sperrt Skripte, die ru-Wikipedia bringt nur Partie 7, gleich) –
+# wie bei der WM 1969 PGN Mentor genommen. ECO bei diesen sieben nach der de-Wikipedia (Partie 7 A46, PGN D03; 10 E63, PGN E66;
+# 13 B18, PGN B19), sonst PGN Mentor.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-17\schach\wm-1966\).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1966.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1966.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Petrosian – Spassky, Moskau 1966"
+slug = "1966-petrosian-spassky"
+
+# Partie 1 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 1 · ECO B19"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Lf5 5.Sg3 Lg6 6.h4 h6 7.Sf3 Sd7 8.Ld3 Lxd3 9.Dxd3 Dc7 10.Ld2 e6 11.0-0-0 0-0-0 12.c4 Sgf6 13.Kb1 c5 14.Lc3 cxd4 15.Sxd4 a6 16.Sf3 Lc5 17.De2 Ld6 18.Se4 Le7 19.Sxf6 Lxf6 20.Lxf6 Sxf6 21.Se5 Txd1+ 22.Txd1 Td8 23.Txd8+ Kxd8 24.Dd3+ Ke7 25.Dd4 h5 26.a3 Sd7 27.Sxd7 Dxd7 28.Dc5+ Dd6 29.Dg5+ Ke8 30.De3 Dc6 31.Dg3 g6 32.b3 De4+ 33.Kb2 e5 34.De3 Dxg2 35.Dxe5+ Kf8 36.Dh8+ Ke7 37.De5+ ½-½"
+
+# Partie 2 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 2 · ECO D59"
+loesung = "1.c4 e6 2.Sc3 d5 3.d4 Le7 4.Sf3 Sf6 5.Lg5 0-0 6.e3 h6 7.Lh4 b6 8.cxd5 Sxd5 9.Lxe7 Dxe7 10.Sxd5 exd5 11.Tc1 Le6 12.Da4 c5 13.Da3 Tc8 14.Le2 a5 15.0-0 Sa6 16.dxc5 bxc5 17.Sd4 Ld7 18.Lxa6 Txa6 19.Se2 a4 20.Tfd1 Dd6 21.Td2 Le6 22.h3 Tc7 23.Sf4 c4 24.Dxd6 Txd6 25.Se2 a3 26.bxa3 Lf5 27.Sc3 Tcd7 28.Td4 Kf8 29.f3 Ke7 30.Tcd1 Le6 31.Tb1 Ta6 32.a4 Kd6 33.Kf2 Kc5 34.Td2 Ta5 35.Ke2 Lf5 36.e4 dxe4 37.fxe4 Txd2+ 38.Kxd2 Ld7 39.Tb7 Kc6 40.Tb8 Kc5 41.Tf8 Le6 42.Tb8 Ld7 43.Tb7 Kc6 44.Tb2 Kc5 45.Ke3 Ta7 46.Td2 Lc6 47.g4 Tb7 48.Tf2 Td7 49.Td2 Tb7 50.h4 f6 ½-½"
+
+# Partie 3 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 3 · ECO D26"
+loesung = "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Sf6 5.Sc3 e6 6.Sf3 Le7 7.cxd5 Sxd5 8.Lc4 Sf6 9.0-0 0-0 10.De2 Sc6 11.Le3 Sa5 12.Ld3 b6 13.Lg5 Lb7 14.Tad1 Tc8 15.Tfe1 h6 16.Lc1 Lb4 17.Ld2 Lxc3 18.bxc3 Dd5 19.Df1 Dxa2 20.Se5 Sb3 21.Te2 Sxd2 22.Texd2 Dd5 23.c4 Dd6 24.De2 Tfd8 25.h3 Sd7 26.Sg4 h5 27.Se3 g6 28.Ta2 Ta8 29.Dc2 Kg7 30.Le4 Lxe4 31.Dxe4 Sf6 32.Dh4 Td7 33.Tad2 Tad8 34.Td3 a6 35.Dg5 Se4 36.Dh4 Sf6 37.Tb3 Dc7 38.d5 De5 39.Txb6 exd5 40.Sxd5 Sxd5 41.cxd5 Txd5 42.Dxd8 Txd8 43.Txd8 De1+ ½-½"
+
+# Partie 4 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 4 · ECO E08"
+loesung = "1.c4 e6 2.g3 d5 3.Lg2 Sf6 4.Sf3 Le7 5.0-0 0-0 6.d4 c6 7.b3 b6 8.Lb2 Lb7 9.Sc3 Sbd7 10.Dc2 Tc8 11.Tad1 b5 12.c5 b4 13.Sa4 La6 14.Se1 Lb5 15.Sd3 a5 16.a3 bxa3 17.Lxa3 Tb8 18.Tb1 Te8 19.Sc3 La6 20.Tfd1 Lf8 21.e4 dxe4 22.Sxe4 Lxd3 23.Dxd3 Sd5 24.Tdc1 S7f6 25.Sd6 Lxd6 26.cxd6 Dd7 27.Da6 Tec8 28.Dxa5 Se8 29.Dc5 Tb5 30.Dc4 Tbb8 31.Dc5 Tb5 32.Dc4 h6 33.Tc2 Tbb8 34.Tbc1 Sxd6 35.Lxd6 Dxd6 36.Lxd5 exd5 37.Da4 Tb6 38.Tc5 De6 39.b4 Tcb8 40.Txc6 Txc6 41.Dxc6 Dxc6 42.Txc6 Txb4 43.Kf1 Txd4 44.Ke2 ½-½"
+
+# Partie 5 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 5 · ECO B14"
+loesung = "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Sf6 5.Sc3 g6 6.Db3 Lg7 7.cxd5 0-0 8.g3 Sa6 9.Lg2 Db6 10.Dxb6 axb6 11.Sge2 Sb4 12.0-0 Td8 13.d6 Txd6 14.Lf4 Td7 15.Tfd1 Sbd5 16.Le5 Lh6 17.a3 e6 18.Sxd5 Sxd5 19.Td3 Lg5 20.Lxd5 exd5 21.h4 Ld8 22.Tc1 Te7 23.Sf4 Le6 24.Tdc3 Ld7 25.Sxd5 Te6 26.Lc7 Kg7 27.Lxd8 Txd8 28.Se3 b5 29.d5 Tb6 30.Sc2 h6 31.Sb4 g5 32.hxg5 hxg5 33.Kg2 Tf6 34.Te3 Th8 35.Sd3 Td6 36.Se5 Lh3+ 37.Kf3 Txd5 38.Tc7 Le6 39.Txb7 Tc5 40.Ta7 Ld5+ 41.Kg4 Tc2 42.Kxg5 Txf2 43.Sd3 Tf3 44.Tae7 Txe3 45.Txe3 f6+ 46.Kf4 Kf7 47.Sb4 Lc4 48.Tc3 Th2 49.b3 Le6 50.Sd3 Ta2 51.Tc7+ Kg6 52.Sc5 Lf7 53.Tb7 Txa3 54.Txb5 Ta1 55.Se4 Tf1+ 56.Ke3 Te1+ 57.Kf3 Tf1+ 58.Ke2 Tb1 59.Sd2 Tg1 60.Kf2 Tc1 61.b4 Tc2 62.Ke3 Tc3+ 63.Kf4 Td3 64.Sf3 Ld5 65.Sh4+ Kf7 66.Tb8 Td4+ 67.Ke3 Te4+ 68.Kf2 Ke7 69.Sg6+ Kd7 70.Sf4 Lc6 71.Sd3 Kc7 72.Tf8 Lb5 73.Sf4 Kd7 74.Tf7+ Ke8 75.Tb7 Txb4 76.Sd5 Tb2+ 77.Ke3 Tb3+ 78.Kf4 Lc4 79.Sxf6+ Kf8 ½-½"
+
+# Partie 6 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 6 · ECO D41"
+loesung = "1.c4 e6 2.d4 Sf6 3.Sf3 d5 4.Sc3 c5 5.cxd5 Sxd5 6.g3 Sc6 7.Lg2 Sxc3 8.bxc3 cxd4 9.cxd4 Lb4+ 10.Ld2 Le7 11.0-0 0-0 12.Tb1 Sxd4 13.Sxd4 Dxd4 14.Dc2 Dc5 15.Dxc5 Lxc5 ½-½"
+
+# Partie 7 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 7, 25.4.1966 · ECO A46"
+loesung = "1.d4 Sf6 2.Sf3 e6 3.Lg5 d5 4.Sbd2 Le7 5.e3 Sbd7 6.Ld3 c5 7.c3 b6 8.0-0 Lb7 9.Se5 Sxe5 10.dxe5 Sd7 11.Lf4 Dc7 12.Sf3 h6 13.b4 g5 14.Lg3 h5 15.h4 gxh4 16.Lf4 0-0-0 17.a4 c4 18.Le2 a6 19.Kh1 Tdg8 20.Tg1 Tg4 21.Dd2 Thg8 22.a5 b5 23.Tad1 Lf8 24.Sh2 Sxe5 25.Sxg4 hxg4 26.e4 Ld6 27.De3 Sd7 28.Lxd6 Dxd6 29.Td4 e5 30.Td2 f5 31.exd5 f4 32.De4 Sf6 33.Df5+ Kb8 34.f3 Lc8 35.Db1 g3 36.Te1 h3 37.Lf1 Th8 38.gxh3 Lxh3 39.Kg1 Lxf1 40.Kxf1 e4 41.Dd1 Sg4 42.fxg4 f3 43.Tg2 fxg2+ 0-1"
+
+# Partie 8 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 8 · ECO A33"
+loesung = "1.c4 c5 2.Sf3 Sf6 3.Sc3 Sc6 4.d4 cxd4 5.Sxd4 e6 6.e3 Le7 7.Le2 0-0 8.0-0 d6 9.b3 a6 10.Lb2 Ld7 11.Dd2 Dc7 12.Tac1 Tac8 13.Tfd1 Db8 14.Sf3 Tfd8 15.Ld3 Le8 16.De2 d5 17.cxd5 Sxd5 18.Sxd5 Txd5 19.a3 Tcd8 20.Le4 Txd1+ 21.Txd1 Txd1+ 22.Dxd1 Dd8 23.Dxd8 Lxd8 ½-½"
+
+# Partie 9 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 9 · ECO D42"
+loesung = "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Sf6 5.Sc3 e6 6.Sf3 Le7 7.cxd5 Sxd5 8.Ld3 Sc6 9.0-0 0-0 10.Te1 Lf6 11.Le4 Sce7 12.Dc2 g6 13.Lh6 Lg7 14.Lg5 f6 15.Ld2 Ld7 16.Db3 Lc6 17.Lxd5 exd5 18.Se4 Tf7 19.Sc5 Sf5 20.h3 Lf8 21.Se6 Dd7 22.Sxf8 Tfxf8 23.Lb4 Tfe8 24.Txe8+ Txe8 25.Te1 Txe1+ 26.Lxe1 ½-½"
+
+# Partie 10 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 10, 2.5.1966 · ECO E63"
+loesung = "1.Sf3 Sf6 2.g3 g6 3.c4 Lg7 4.Lg2 0-0 5.0-0 Sc6 6.Sc3 d6 7.d4 a6 8.d5 Sa5 9.Sd2 c5 10.Dc2 e5 11.b3 Sg4 12.e4 f5 13.exf5 gxf5 14.Sd1 b5 15.f3 e4 16.Lb2 exf3 17.Lxf3 Lxb2 18.Dxb2 Se5 19.Le2 f4 20.gxf4 Lh3 21.Se3 Lxf1 22.Txf1 Sg6 23.Lg4 Sxf4 24.Txf4 Txf4 25.Le6+ Tf7 26.Se4 Dh4 27.Sxd6 Dg5+ 28.Kh1 Ta7 29.Lxf7+ Txf7 30.Dh8+ 1-0"
+
+# Partie 11 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 11 · ECO C10"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Sd7 5.Sf3 Sgf6 6.Sxf6+ Sxf6 7.Lg5 Le7 8.Ld3 c5 9.dxc5 Da5+ 10.c3 Dxc5 11.De2 Ld7 12.Se5 Lc6 13.h4 Td8 14.0-0-0 Sd7 15.Sxc6 Lxg5+ 16.hxg5 Dxg5+ 17.Kc2 bxc6 18.Th5 Df4 19.Le4 Dc7 20.Dc4 c5 21.Db5 g6 22.Th4 0-0 23.Dc6 Dxc6 24.Lxc6 Se5 25.Txd8 Txd8 26.Lb5 ½-½"
+
+# Partie 12 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 12 · ECO A42"
+loesung = "1.Sf3 g6 2.c4 Lg7 3.d4 d6 4.Sc3 Sd7 5.e4 e6 6.Le2 b6 7.0-0 Lb7 8.Le3 Se7 9.Dc2 h6 10.Tad1 0-0 11.d5 e5 12.Dc1 Kh7 13.g3 f5 14.exf5 Sxf5 15.Ld3 Lc8 16.Kg2 Sf6 17.Se4 Sh5 18.Ld2 Ld7 19.Kh1 Se7 20.Sh4 Lh3 21.Tg1 Ld7 22.Le3 De8 23.Tde1 Df7 24.Dc2 Kh8 25.Sd2 Sf5 26.Sxf5 gxf5 27.g4 e4 28.gxh5 f4 29.Txg7 Dxg7 30.Tg1 De5 31.Sf3 exd3 32.Sxe5 dxc2 33.Ld4 dxe5 34.Lxe5+ Kh7 35.Tg7+ Kh8 36.Tf7+ Kg8 37.Tg7+ Kh8 38.Tg6+ Kh7 39.Tg7+ ½-½"
+
+# Partie 13 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 13, 11.5.1966 · ECO B18"
+loesung = "1.e4 c6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Lf5 5.Sg3 Lg6 6.h4 h6 7.Sf3 Sd7 8.h5 Lh7 9.Ld3 Lxd3 10.Dxd3 Dc7 11.Ld2 e6 12.De2 Sgf6 13.0-0-0 0-0-0 14.Se5 Sxe5 15.dxe5 Sd7 16.f4 Le7 17.Se4 Sc5 18.Sc3 f6 19.exf6 Lxf6 20.Dc4 Db6 21.b4 Sa6 22.Se4 Sc7 23.The1 Td4 24.Db3 Db5 25.c3 Txe4 26.Txe4 Dxh5 27.Dc4 Df5 28.De2 h5 29.Le1 Te8 30.g3 a5 31.bxa5 Dxa5 32.Dc2 Df5 33.Ta4 g5 34.fxg5 Lxg5+ 35.Kb1 Dxc2+ 36.Kxc2 e5 37.Te4 Sd5 38.Lf2 Sf6 39.Ta4 Kc7 40.Lc5 Sd5 41.Te4 b6 42.Lg1 Ld8 43.Tf1 Sf6 44.Te2 c5 45.Tf5 Kd6 46.a4 Kd5 47.Kd3 Sg4 48.Tb2 Th8 49.a5 c4+ 50.Ke2 Ke4 51.Tf7 bxa5 52.Tb8 a4 53.Tc8 Lf6 54.Txc4+ Kf5 55.Ta7 a3 56.Txa3 Tb8 57.Tb4 Tc8 58.c4 Le7 59.c5 e4 60.Ta7 Lf6 61.Th7 Kg6 62.Td7 Kf5 63.Td5+ Le5 64.Tb6 e3 65.Kf3 Sf6 66.Td3 Txc5 67.Lxe3 Tc2 68.Td8 Tc3 69.Ke2 Tc2+ 70.Kd1 Tc3 71.Lf2 Se4 72.Tf8+ Kg5 73.Tb5 Td3+ 74.Ke2 Td5 75.Txd5 Sc3+ 76.Kf3 Sxd5 77.Ta8 Kf5 78.Ta5 Ke6 79.Le1 Sf6 80.Tb5 Sd5 81.Ld2 Lg7 82.Lc1 Le5 83.Lb2 Lc7 84.Tc5 Ld6 85.Tc1 Se7 86.Te1+ Kf5 87.Ta1 Sc6 88.Ta6 Le5 89.Txc6 Lxb2 90.Tc5+ Kg6 91.Kf4 Lg7 1-0"
+
+# Partie 14 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 14 · ECO A05"
+loesung = "1.Sf3 Sf6 2.g3 b5 3.a4 b4 4.d3 Lb7 5.e4 d6 6.Lg2 Sbd7 7.0-0 e6 8.a5 Tb8 9.Sbd2 Le7 10.Sc4 0-0 11.Te1 a6 12.Lf4 La8 13.De2 Te8 14.h3 Lf8 15.Scd2 g6 16.Lg5 h6 17.Le3 Lg7 18.Kh2 De7 19.Ta2 Kh7 20.Sg1 d5 21.f4 e5 22.fxe5 Dxe5 23.d4 De6 24.e5 Se4 25.Taa1 c5 26.Sxe4 dxe4 27.c3 bxc3 28.bxc3 cxd4 29.cxd4 f6 30.exf6 Sxf6 31.Tab1 Sd5 32.Dd2 Txb1 33.Txb1 Dd6 34.Se2 Da3 35.Lg1 Dd3 36.De1 Lc6 37.Td1 Da3 38.Sf4 Sxf4 39.gxf4 Lb5 40.Le3 Ld3 41.h4 Dd6 42.h5 g5 43.Dg3 Lxd4 44.Lxd4 Dxd4 45.fxg5 De5 46.Dxe5 Txe5 47.gxh6 Txa5 48.Kg3 Tg5+ 49.Kf2 a5 50.Ta1 Kxh6 51.Lh1 Txh5 52.Ke3 Lc2 53.Tc1 Th3+ 54.Kd4 a4 55.Lxe4 Lxe4 56.Kxe4 a3 57.Kd4 ½-½"
+
+# Partie 15 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 15 · ECO B25"
+loesung = "1.e4 c5 2.Sc3 Sc6 3.g3 g6 4.Lg2 Lg7 5.d3 d6 6.Sh3 Sf6 7.0-0 Lg4 8.f3 Lxh3 9.Lxh3 0-0 10.Le3 Se8 11.Dd2 Sc7 12.Tae1 b6 13.Sd1 d5 14.De2 e6 15.f4 f5 16.Lc1 Tf7 17.Lg2 Dd7 18.Sf2 Td8 19.c3 b5 20.exd5 exd5 21.Ld2 c4 22.Df3 Se7 23.dxc4 bxc4 24.b3 Sc8 25.bxc4 dxc4 26.Lc1 Da4 27.Td1 Tdf8 28.Le3 Sb6 29.Lc5 Tc8 30.Lb4 Sa6 31.Ld6 Da5 32.g4 Dxc3 33.De2 Df6 34.Tfe1 Td7 35.Le7 Txe7 36.Dxe7 Dxe7 37.Txe7 Sc5 38.gxf5 c3 39.fxg6 hxg6 40.Te2 Tc7 41.Se4 Se6 42.Sxc3 Sd4 43.Te5 Lxe5 44.fxe5 Txc3 45.Txd4 Kf7 46.Td6 Tc5 47.Tf6+ Kg7 48.Le4 Txe5 49.Txg6+ Kf7 50.Lc2 Te1+ 51.Kf2 Ta1 52.Tc6 Txa2 53.h4 Sd5 54.Kf3 Ta3+ 55.Ke4 Tc3 ½-½"
+
+# Partie 16 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 16 · ECO B06"
+loesung = "1.d4 g6 2.e4 Lg7 3.Sf3 d6 4.Le2 e6 5.c3 Sd7 6.0-0 Se7 7.Sbd2 b6 8.a4 a6 9.Te1 Lb7 10.Ld3 0-0 11.Sc4 De8 12.Ld2 f6 13.De2 Kh8 14.Kh1 Df7 15.Sg1 e5 16.dxe5 fxe5 17.f3 Sc5 18.Se3 De8 19.Lc2 a5 20.Sh3 Lc8 21.Sf2 Le6 22.Dd1 Df7 23.Ta3 Ld7 24.Sd3 Sxd3 25.Lxd3 Lh6 26.Lc4 Dg7 27.Te2 Sg8 28.Lxg8 Txg8 29.Sd5 Lxd2 30.Txd2 Le6 31.b4 Df7 32.De2 Ta7 33.Ta1 Tf8 34.b5 Taa8 35.De3 Tab8 36.Tf1 Dg7 37.Dd3 Tf7 38.Kg1 Tbf8 39.Se3 g5 40.Tdf2 h5 41.c4 Dg6 42.Sd5 Tg8 43.De3 Kh7 44.Dd2 Tgg7 45.De3 Kg8 46.Td2 Kh7 47.Tdf2 Tf8 48.Dd2 Tgf7 49.De3 ½-½"
+
+# Partie 17 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 17 · ECO B25"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.Sc3 g6 4.g3 Lg7 5.Lg2 Sf6 6.d3 0-0 7.Sh4 Tb8 8.f4 d6 9.0-0 Ld7 10.f5 b5 11.Lg5 b4 12.Sd5 a5 13.Kh1 Se5 14.Dd2 Lc6 15.Tae1 a4 16.De2 Dd7 17.Lc1 Db7 18.Se3 e6 19.fxe6 fxe6 20.Sf3 Sxf3 21.Txf3 d5 22.exd5 exd5 23.Sg4 Tbe8 24.Sxf6+ Lxf6 25.Te3 Txe3 26.Dxe3 Te8 27.Df2 Txe1+ 28.Dxe1 Kf7 29.De2 De7 ½-½"
+
+# Partie 18 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 18 · ECO E12"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.Sc3 Lb7 5.a3 Lxf3 6.gxf3 Le7 7.f4 d5 8.f5 exf5 9.Lg2 0-0 10.cxd5 Ld6 11.Dd3 g6 12.Lg5 Te8 13.h4 Sbd7 14.h5 Tb8 15.hxg6 fxg6 16.0-0-0 b5 17.Sxb5 Dc8 18.Td2 Db7 19.Sc3 Db3 20.Dc2 Kg7 21.Lf3 h5 22.Dxb3 Txb3 23.Tc2 Teb8 24.e3 Kf7 25.Td1 Sb6 26.Lxf6 Kxf6 27.Le2 h4 28.f4 Te8 29.Kd2 Txc3 30.Txc3 Sxd5 31.Lb5 Sxc3 32.Lxe8 Sxd1 33.Kxd1 ½-½"
+
+# Partie 19 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 19, 27.5.1966 · ECO C11"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.e5 Sfd7 5.Sf3 c5 6.dxc5 Sc6 7.Lf4 Lxc5 8.Ld3 f6 9.exf6 Sxf6 10.0-0 0-0 11.Se5 Ld7 12.Sxc6 Lxc6 13.De2 De7 14.Tae1 Tae8 15.Lg3 a6 16.a3 Df7 17.b4 Ld4 18.Le5 Lxe5 19.Dxe5 Sd7 20.Dg3 e5 21.f3 Df4 22.Dxf4 Txf4 23.Tf2 g6 24.Td2 Sb6 25.Tde2 Sd7 26.Sd1 b5 27.c3 Tf7 28.Lc2 Kg7 29.Lb3 h5 30.Se3 Sb6 31.Sc2 Sd7 32.Te3 h4 33.h3 Tf6 34.Sd4 Lb7 35.a4 Td8 36.Se2 bxa4 37.Lxa4 Sb6 38.Lb3 e4 39.Sd4 Kh6 40.Td1 Tc8 41.fxe4 dxe4 42.Se6 Sc4 43.Lxc4 Txc4 44.Sc5 Tf7 45.Ta1 Kg5 46.Ta5 Kf4 47.Kf2 Ld5 48.Sb3 Ke5+ 49.Ke2 Tc6 50.Sd2 Ke6 51.Sxe4 Lc4+ 52.Kd2 Td7+ 53.Kc2 Kf7 54.Te5 Kg7 55.Sd2 Lb5 56.Sf3 La4+ 57.Kb2 Td1 58.T5e4 Tf1 59.Te1 Txe1 60.Txe1 Tf6 61.Te4 g5 62.Sxg5 Tf2+ 63.Ka3 Lc6 64.Txh4 Lxg2 65.Se4 Te2 66.Sc5 Lf1 67.Tf4 Te1 68.h4 1-0"
+
+# Partie 20 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 20, 30.5.1966 · ECO E59"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Ld3 c5 6.Sf3 d5 7.0-0 Sc6 8.a3 Lxc3 9.bxc3 dxc4 10.Lxc4 Dc7 11.Ld3 e5 12.Dc2 Lg4 13.Sxe5 Sxe5 14.dxe5 Dxe5 15.f3 Ld7 16.a4 Tfe8 17.e4 c4 18.Le2 Le6 19.Le3 Dc7 20.Tab1 Sd7 21.Tb5 b6 22.Tfb1 Dc6 23.Ld4 f6 24.Da2 Kh8 25.Lf1 h6 26.h3 Tab8 27.a5 Tb7 28.axb6 axb6 29.Df2 Ta8 30.Db2 Tba7 31.Lxb6 Ta2 32.Db4 Tc2 33.Lf2 Dc7 34.De7 Lxh3 35.gxh3 Txf2 36.Kxf2 Dh2+ 37.Lg2 Se5 38.Tb8+ Txb8 39.Txb8+ Kh7 40.Td8 Sg6 41.De6 1-0"
+
+# Partie 21 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 21 · ECO C11"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.Lg5 dxe4 5.Sxe4 Le7 6.Lxf6 Lxf6 7.c3 Sd7 8.Sf3 0-0 9.Ld3 e5 10.Dc2 exd4 11.cxd4 g6 12.h4 Lg7 13.h5 Sf6 14.hxg6 hxg6 15.0-0-0 Sxe4 16.Lxe4 Lg4 17.Db3 Dd6 18.Th4 Df4+ 19.De3 Dxe3+ 20.fxe3 Lxf3 21.gxf3 c6 22.Kd2 Tfe8 23.b4 Lf6 24.Tg4 Te7 25.Ld3 Tae8 26.Te1 a6 27.Lc4 Kg7 28.Tgg1 Th8 29.Th1 Txh1 30.Txh1 Td7 31.Lb3 Ld8 32.f4 f5 33.Kd3 a5 34.bxa5 Lxa5 35.Tc1 Kf6 36.Tc4 Td8 37.Ke2 Lc7 38.Ta4 g5 39.fxg5+ Kxg5 ½-½"
+
+# Partie 22 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 22, 3.6.1966 · ECO A40"
+loesung = "1.d4 b5 2.e4 Lb7 3.f3 a6 4.Le3 e6 5.Sd2 Sf6 6.c3 Le7 7.Ld3 d6 8.a4 c6 9.Se2 Sbd7 10.0-0 0-0 11.Sg3 Te8 12.axb5 axb5 13.Txa8 Dxa8 14.Dc2 Lf8 15.b4 Db8 16.Sb3 g6 17.Ta1 e5 18.Df2 d5 19.dxe5 Sxe5 20.Lc2 Lg7 21.La7 Dc7 22.Lb6 Db8 23.La7 Dc7 24.Lb6 Db8 25.La7 Dc8 26.Ld4 h5 27.h3 h4 28.Sf1 dxe4 29.fxe4 Sed7 30.Sfd2 c5 31.Sxc5 Sxc5 32.bxc5 Lxe4 33.Lb3 Lf5 34.Ta7 Sd7 35.Sf3 Db8 1-0"
+
+# Partie 23 – Züge aus PGN Mentor, gegen die de-Wikipedia geprüft; Datum und ECO von dort
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Boris Spassky – Tigran Petrosian"
+turnier = "WM-Kampf Moskau 1966, Partie 23, 6.6.1966 · ECO C11"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.Lg5 dxe4 5.Sxe4 Le7 6.Lxf6 Lxf6 7.Sf3 Ld7 8.Dd2 Lc6 9.Sxf6+ Dxf6 10.Se5 0-0 11.0-0-0 Sd7 12.Sxc6 bxc6 13.h4 Tab8 14.Th3 c5 15.Dg5 cxd4 16.Dxf6 Sxf6 17.Txd4 Tb7 18.Tb3 Txb3 19.axb3 Ta8 20.Tc4 Se8 21.Ta4 Sd6 22.g3 Kf8 23.Lg2 Tc8 24.Txa7 Ke7 25.Kd2 h6 26.c4 g5 27.hxg5 hxg5 28.Kc3 Kd7 29.b4 Th8 30.b5 Th2 31.Lc6+ Kd8 1-0"
+
+# Partie 24 – Züge, ECO: PGN Mentor; Ergebnis und Farben gegen die Tabellen der en- und de-Wikipedia geprüft
+[[aufgabe]]
+nr = 24
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Tigran Petrosian – Boris Spassky"
+turnier = "WM-Kampf Moskau 1966, Partie 24 · ECO E61"
+loesung = "1.d4 Sf6 2.c4 g6 3.g3 Lg7 4.Lg2 0-0 5.Sc3 d6 6.e3 Sbd7 7.Sge2 a6 8.b3 Tb8 9.a4 a5 10.La3 c6 11.0-0 Dc7 12.Dd2 Te8 13.Tac1 Ta8 14.Tfd1 Sb8 15.h3 Sa6 16.Kh2 h5 17.f4 Sb4 18.Tf1 e5 19.fxe5 dxe5 20.d5 Td8 21.e4 Sd7 22.Tb1 Sc5 23.Sa2 Sba6 24.De3 Db6 25.Sec1 Da7 26.Sd3 Sxd3 27.Dxd3 Te8 28.Tb2 Sc5 29.De3 Sd7 30.Dc1 Db6 31.Tbf2 f6 32.Tf3 Dd8 33.Sc3 Sf8 34.Dc2 Sh7 35.Td3 Dc7 36.De2 Lh6 37.h4 Lf8 38.d6 Df7 39.Lh3 Lxh3 40.Kxh3 Ted8 41.c5 De6+ 42.Kg2 Lh6 43.Sd1 Sf8 44.Sb2 Sd7 45.Tdf3 Dg4 46.Dc4+ Kg7 47.Sd3 Te8 48.Tb1 De6 49.Dxe6 Txe6 50.b4 axb4 51.Txb4 Ta7 52.Tb2 Te8 53.Tf1 Kf7 54.a5 Ke6 55.Lb4 Le3 56.Te2 Ld4 57.Kh3 Tf8 58.Tc1 Taa8 59.Kg2 Tg8 60.Se1 g5 61.Sf3 gxh4 62.Sxh4 Tg4 63.Sf5 Tag8 64.Kh3 T8g5 65.Tb1 Txe4 66.Txe4 Txf5 67.Te2 Tf3 68.Kg2 Td3 69.Td2 Te3 70.Ta2 f5 71.Le1 Sxc5 72.Lf2 Tb3 73.Txb3 Sxb3 74.Ta3 Sc5 75.Lxd4 exd4 76.Tf3 d3 77.Kf2 ½-½"
