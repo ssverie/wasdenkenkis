@@ -1,0 +1,242 @@
+# Weltmeisterschaftskampf 1937: Max Euwe – Alexander Alekhine, Niederlande (wechselnde Städte), 5.10.–4.12.1937. Revanche für die WM 1935.
+# Sieger, wer zuerst 15½ Punkte und 6 Gewinnpartien hat. Alekhine gewinnt nach 25 Partien 15½ : 9½ (10 Siege, 4 Niederlagen, 11 Remis)
+# und ist wieder Weltmeister. Euwe gewann die Partien 1, 5, 13, 17, Alekhine 2, 6, 7, 8, 10, 14, 21, 22, 24, 25. Nach Alekhines Tod 1946
+# folgte das WM-Turnier 1948.
+# Angezeigt auf /schach/partien/wm/1937-euwe-alekhine/ (Sven, 2026-12-17: „ja, 37“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1937.pgn, ohne Daten). Ergebnisse und Farben aller 25 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1937“) und der de-Wikipedia („Schachweltmeisterschaft 1937“)
+# geprüft: gleich. Zugzeilen: en-Wikipedia keine, de-Wikipedia 14 (1, 2, 5, 6, 7, 8, 10, 13, 14, 17, 21, 22, 24, 25) – alle gleich
+# (dort zwei Tippfehler in den Zugnummern, 7: „16, Kh1“, 10: „19. c4“ statt 10., die Züge selbst stimmen).
+# Ort, Datum und ECO bei den 14 de-Partien nach der de-Wikipedia (abweichend 14 E00/E02, 21 E16/E18, 24 D40/D41), sonst PGN Mentor.
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-17\schach\wm-1937\).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1937.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1937.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Euwe – Alekhine, Niederlande 1937"
+slug = "1937-euwe-alekhine"
+
+# Partie 1 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 1, Den Haag, 5.10.1937 · ECO D17"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.Se5 Sbd7 7.Sxc4 Dc7 8.g3 e5 9.dxe5 Sxe5 10.Lf4 Sfd7 11.Lg2 f6 12.0-0 Td8 13.Dc1 Le6 14.Se4 Lb4 15.a5 0-0 16.a6 bxa6 17.Sxe5 Sxe5 18.Sc5 Lxc5 19.Dxc5 g5 20.Le3 Ld5 21.Txa6 Lxg2 22.Kxg2 Tf7 23.Tfa1 Dd6 24.Dxd6 Txd6 25.Txa7 Txa7 26.Txa7 Sc4 27.Lc5 Te6 28.Ld4 Txe2 29.Lxf6 g4 30.Kf1 Tc2 31.Tg7+ Kf8 32.Txg4 Sxb2 33.Lxb2 Txb2 34.Tc4 Tb6 35.Ke2 Kf7 36.Th4 Kg6 37.Tf4 Tb3 38.Tc4 Tb6 39.Ke3 Kf5 40.g4+ Ke6 41.f4 Kd5 42.Td4+ Ke6 43.f5+ Ke7 44.Te4+ Kf7 45.h4 Tb1 46.Kf4 Tc1 47.Ta4 h6 48.Ta7+ Kg8 49.g5 Tc4+ 50.Ke5 1-0"
+
+# Partie 2 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 2, Rotterdam, 7.10.1937 · ECO D17"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.Se5 e6 7.Lg5 Lb4 8.Sxc4 Dd5 9.Lxf6 Dxc4 10.Dd2 gxf6 11.e4 Db3 12.exf5 Sd7 13.fxe6 fxe6 14.Le2 0-0-0 15.0-0 e5 16.dxe5 Sxe5 17.Dc1 Lxc3 18.bxc3 Thg8 19.De3 Kb8 20.g3 Td7 21.Tab1 Dc2 22.Tfe1 Dd2 23.Dxd2 Txd2 24.f4 Sg6 25.Lc4 Tgd8 26.Te6 T8d6 27.Tbe1 Kc7 28.Txd6 Txd6 29.h4 Kd7 30.Kf2 Se7 31.Kf3 Sd5 32.Ld3 h6 33.Lf5+ Kd8 34.Kg4 Se7 35.Lb1 Ke8 36.Kh5 Kf7 37.La2+ Kf8 38.Kxh6 Td2 39.Le6 Td3 40.g4 Txc3 41.g5 1-0"
+
+# Partie 3 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 3 · ECO D46"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.e3 Sbd7 6.Ld3 Lb4 7.0-0 0-0 8.a3 Lxc3 9.bxc3 Dc7 10.Sd2 e5 11.Lb2 e4 12.Le2 b5 13.cxb5 cxb5 14.a4 bxa4 15.c4 dxc4 16.Sxc4 Sb6 17.Sxb6 axb6 18.Txa4 Lb7 19.Txa8 Txa8 20.Db1 Te8 21.Tc1 Dd6 22.Dc2 h6 23.Dc7 Dxc7 24.Txc7 Tc8 25.Txc8+ Lxc8 26.f3 Lb7 27.Kf2 Se8 28.La3 Ld5 29.Le7 f5 30.fxe4 fxe4 31.Ld8 Sd6 32.Lxb6 Sc4 33.Lc7 Kf7 34.h4 g5 35.Lh5+ Ke7 36.Lg4 Lb7 37.Le5 Sxe5 38.dxe5 gxh4 39.Kg1 La6 40.Kh2 Kf7 41.Kh3 Lf1 42.Lf5 Ke7 43.Kh2 Le2 44.Kh3 Lf1 45.Lxe4 Ke6 46.Kxh4 Kxe5 47.Lf3 Kf6 48.Kh5 Kg7 49.e4 Ld3 50.e5 Lg6+ 51.Kg4 Kf7 52.Ld5+ Ke7 53.Kf4 Lh7 54.g3 Kf8 55.Le4 Lg8 56.Lf3 Ke7 57.Kg4 Ke6 58.Kf4 Ke7 59.Lg4 Lb3 60.Lc8 Kf7 ½-½"
+
+# Partie 4 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 4 · ECO D17"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.Se5 e6 7.f3 Lb4 8.Lg5 c5 9.dxc5 Dd5 10.Dxd5 exd5 11.e4 dxe4 12.Sxc4 0-0 13.Lxf6 gxf6 14.0-0-0 exf3 15.Sd5 Sc6 16.gxf3 Lxc5 17.Sxf6+ Kh8 18.Td5 Sd4 19.Se4 Lxe4 20.fxe4 Tad8 21.Se5 Txd5 22.exd5 Te8 23.Sxf7+ Kg7 24.Sg5 h6 25.Se6+ Sxe6 26.dxe6 Txe6 27.Lc4 ½-½"
+
+# Partie 5 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 5, Den Haag, 14.10.1937 · ECO D28"
+loesung = "1.d4 d5 2.c4 dxc4 3.Sf3 a6 4.e3 Sf6 5.Lxc4 e6 6.0-0 c5 7.De2 Sc6 8.Sc3 b5 9.Lb3 Le7 10.dxc5 Lxc5 11.e4 b4 12.e5 bxc3 13.exf6 gxf6 14.Dc4 Db6 15.Dxc3 Sd4 16.Sxd4 Lxd4 17.La4+ Ke7 18.Le3 Lxc3 19.Lxb6 Le5 20.Tad1 Kf8 21.f4 Lxb2 22.Tf3 Lb7 23.Tg3 La3 24.Txa3 Tg8 25.Tg3 Txg3 26.hxg3 Ld5 27.Lb3 Lxb3 28.axb3 Ke8 29.b4 Tb8 30.Lc5 Tc8 31.Ta1 Tc6 32.Kf2 f5 33.Ke3 f6 34.Kd4 Kf7 35.Kc4 Kg6 36.Td1 Kh5 37.Td6 Txd6 38.Lxd6 Kg4 39.Le7 Kxg3 40.Lxf6 Kxf4 41.Kc5 1-0"
+
+# Partie 6 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 6, Haarlem, 16.10.1937 · ECO D10"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 dxc4 4.e4 e5 5.Lxc4 exd4 6.Sf3 b5 7.Sxb5 La6 8.Db3 De7 9.0-0 Lxb5 10.Lxb5 Sf6 11.Lc4 Sbd7 12.Sxd4 Tb8 13.Dc2 Dc5 14.Sf5 Se5 15.Lf4 Sh5 16.Lxf7+ Kxf7 17.Dxc5 Lxc5 18.Lxe5 Tb5 19.Ld6 Lb6 20.b4 Td8 21.Tad1 c5 22.bxc5 Lxc5 23.Td5 1-0"
+
+# Partie 7 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 7, Rotterdam, 19.10.1937 · ECO D18"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.e3 e6 7.Lxc4 Sbd7 8.0-0 Ld6 9.De2 Se4 10.Sxe4 Lxe4 11.Sd2 Lg6 12.e4 Lc7 13.Lb3 0-0 14.f4 Sf6 15.Lc2 Dxd4+ 16.Kh1 Db4 17.g4 Tad8 18.f5 exf5 19.exf5 Tfe8 20.Dg2 Dxg4 21.fxg6 hxg6 22.Ld1 Dxg2+ 23.Kxg2 Td4 24.Sf3 Tg4+ 25.Kh3 Td8 26.Lg5 Tb4 27.Ld2 Te4 28.Lb3 Te2 29.Lc3 Td3 30.Kh4 Txf3 31.Txf3 Txh2+ 32.Th3 g5+ 33.Kxg5 Txh3 34.Ld1 Se4+ 0-1"
+
+# Partie 8 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 8, Leiden, 21.10.1937 · ECO E34"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 d5 5.cxd5 Dxd5 6.e3 c5 7.a3 Lxc3+ 8.bxc3 Sbd7 9.f3 cxd4 10.cxd4 Sb6 11.Se2 Ld7 12.Sf4 Dd6 13.Ld2 Tc8 14.Db2 Sfd5 15.Sxd5 exd5 16.Lb4 De6 17.Kf2 Sa4 18.Dd2 b6 19.La6 Tb8 20.e4 b5 21.Df4 Tb6 22.exd5 Dxd5 23.The1+ Le6 24.Tac1 f6 25.Tc7 Kd8 26.Txa7 1-0"
+
+# Partie 9 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 9 · ECO D18"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.e3 e6 7.Lxc4 Lb4 8.0-0 Sbd7 9.De2 Se4 10.Ld3 Lxc3 11.bxc3 Sxc3 12.Dc2 Lxd3 13.Dxd3 Sd5 14.La3 a5 15.Tab1 Sb4 16.Lxb4 axb4 17.Txb4 0-0 18.Dc2 Dc7 19.Tfb1 Tfb8 20.e4 Ta5 21.e5 h6 22.Sd2 c5 23.Sb3 Taa8 24.Tc4 b6 25.f4 Dc6 26.dxc5 bxc5 27.Ta1 Db6 28.Ta3 Da7 29.Df2 Sb6 30.Txc5 Sxa4 31.Tc1 Dxf2+ 32.Kxf2 Tb4 33.g3 Td8 34.Ke2 Sb6 35.Sd2 g5 36.fxg5 hxg5 37.Td3 Sd5 38.Tc4 Txc4 39.Sxc4 Ta8 40.Se3 Sxe3 41.Txe3 ½-½"
+
+# Partie 10 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 10, Den Haag, 26.10.1937 · ECO E34"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 d5 5.cxd5 Dxd5 6.e3 c5 7.a3 Lxc3+ 8.bxc3 Sc6 9.Sf3 0-0 10.c4 Dd6 11.Lb2 cxd4 12.exd4 b6 13.Ld3 Lb7 14.0-0 Tac8 15.De2 Df4 16.Tad1 Tfe8 17.h3 Sa5 18.Se5 Le4 19.Tfe1 Lxd3 20.Dxd3 Ted8 21.Lc1 Dh4 22.De2 Te8 23.g4 Sc6 24.Kg2 Sxe5 25.dxe5 Sh5 26.gxh5 Txc4 27.Df3 Tf8 28.h6 f5 29.Dg3 Dxg3+ 30.fxg3 Tfc8 31.hxg7 Tc2+ 32.Kf3 T2c3+ 33.Le3 Txa3 34.Td7 Tc4 35.Kf2 Tc2+ 36.Te2 Taa2 37.Txc2 Txc2+ 38.Kf3 a5 39.Lh6 Tc8 40.Ta7 1-0"
+
+# Partie 11 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 11 · ECO D17"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.Se5 e6 7.Lg5 Lb4 8.f3 h6 9.Lxf6 gxf6 10.Sxc4 c5 11.dxc5 Dxd1+ 12.Txd1 Lc2 13.Tc1 Lb3 14.Sd2 Lxc3 15.Txc3 Lxa4 16.e4 Ke7 17.Ld3 Td8 18.Ke2 Sc6 19.Ke3 Sb4 20.Lb1 Lb5 21.Sb3 f5 22.Sa5 b6 23.cxb6 axb6 24.Sc4 Ta1 25.Sa3 La6 26.Tb3 Sd3 27.exf5 Sxb2 28.Txb2 Txa3+ 29.Kf2 Td6 30.fxe6 Txe6 ½-½"
+
+# Partie 12 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 12 · ECO E34"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 d5 5.cxd5 Dxd5 6.e3 c5 7.a3 Lxc3+ 8.bxc3 0-0 9.Sf3 cxd4 10.cxd4 b6 11.Lc4 Dc6 12.Ld3 Dxc2 13.Lxc2 La6 14.Se5 Sbd7 15.Sxd7 Sxd7 16.Lb2 Tac8 17.Tc1 Tfd8 18.f3 e5 19.Kf2 exd4 20.Lxd4 Sc5 21.Thd1 Se6 22.Lb3 Txc1 23.Txc1 Sxd4 24.exd4 Tc8 25.Td1 Tc3 26.d5 ½-½"
+
+# Partie 13 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 13, Den Haag, 3.11.1937 · ECO D18"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.e3 e6 7.Lxc4 Sbd7 8.De2 Se4 9.0-0 Lb4 10.Ld3 Lxc3 11.Lxe4 Lb4 12.Lxf5 exf5 13.d5 cxd5 14.Db5 Da5 15.Dxb7 Tb8 16.Dc6 Dc5 17.Sd4 Tb6 18.Dxc5 Sxc5 19.a5 Ta6 20.Sc2 Lxa5 21.b4 Lxb4 22.Lb2 La5 23.Lxg7 Tg8 24.Le5 Sb3 25.Ta4 Tag6 26.Lg3 Lb6 27.Tf4 h5 28.Th4 a5 29.Txh5 Tc6 30.Sa3 d4 31.exd4 Sxd4 32.Te1+ Kd7 33.Kf1 Tc3 34.Sb1 Tc2 35.Td1 Kc6 36.Th6+ Tg6 37.Th8 Kb7 38.Tf8 Tg7 39.Le5 Sf3 40.Tb8+ Ka7 41.Td7+ Lc7 42.Txc7+ Kxb8 43.Txc2+ Sxe5 44.Tc5 f6 45.Txa5 Tc7 46.Sd2 Tc2 47.Td5 Kc7 48.Ke2 Tb2 49.h3 Kc6 50.Td4 Kc5 51.Ke3 Sg6 52.Td8 Se7 53.Kd3 Tb7 54.Ke3 Tb2 55.Td3 Sd5+ 56.Kf3 Sb4 57.Tc3+ Kd4 58.Tb3 Txb3+ 59.Sxb3+ Ke5 60.g3 Sc6 61.h4 Sd8 62.Sc5 Sf7 63.Sd3+ Kd4 64.Se1 Ke5 65.Sd3+ Ke6 66.Kf4 Sd6 67.Sc5+ Kf7 68.Sb3 1-0"
+
+# Partie 14 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 14, Zwolle, 6.11.1937 · ECO E00"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Sf3 dxc4 5.Da4+ Sbd7 6.Dxc4 c5 7.Lg2 Sb6 8.Dd3 cxd4 9.0-0 Le7 10.Sxd4 0-0 11.Sc3 e5 12.Sf5 Lb4 13.Dc2 Lxc3 14.bxc3 Lxf5 15.Dxf5 Dc7 16.Lh6 Sbd7 17.Dg5 Se8 18.Tab1 Sc5 19.Dg4 Td8 20.Lg5 Td6 21.Dc4 b6 22.f4 Tg6 23.Tbd1 e4 24.Lh4 b5 25.Db4 a5 26.Da3 f5 27.Ld8 Da7 28.Kh1 Ta6 29.Td5 Se6 30.Tfd1 Sxd8 31.Txd8 Df7 32.T1d5 Tc6 33.Txb5 Dc4 34.Txf5 Tcf6 35.Txf6 gxf6 36.Td4 Dxe2 37.Db3+ Kh8 38.Txe4 Dd2 39.Db1 Dxc3 40.De1 Dxe1+ 41.Txe1 Sd6 42.Lc6 Tb8 43.Te6 Tb1+ 44.Kg2 Tb2+ 45.Kh3 Sf5 46.Txf6 Se7 47.Le4 Kg7 48.Te6 Kf7 49.Th6 Txa2 50.Txh7+ Kf6 51.Th6+ Kf7 52.Ta6 1-0"
+
+# Partie 15 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 15 · ECO D19"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.e3 e6 7.Lxc4 Lb4 8.0-0 Sbd7 9.De2 Lg6 10.Ld3 Lxd3 11.Dxd3 0-0 12.Td1 De7 13.e4 e5 14.Lg5 h6 15.Lxf6 Dxf6 16.d5 Tfd8 17.dxc6 bxc6 18.Sa2 Le7 19.b4 a5 20.Dc3 axb4 21.Sxb4 Sc5 22.Txd8+ Txd8 23.Dc4 Sxe4 24.Sxc6 Sd2 25.Sxd2 Txd2 26.Sxe7+ Dxe7 27.a5 Df6 28.Tf1 Dd8 29.a6 Td4 30.Da2 Td5 31.Dc4 Ta5 32.Tb1 Da8 33.Dc7 Dxa6 34.Tb8+ Kh7 35.h3 Ta1+ 36.Kh2 Df6 37.Dc2+ g6 38.Tb3 Df4+ 39.g3 Da4 40.Dd3 Ta2 41.Kg2 Da7 42.De3 Dc7 43.Df3 Kg7 44.Dd5 Ta5 45.Tb5 Txb5 46.Dxb5 Dc3 47.De8 Dd4 48.Dc6 Dd3 49.Dc5 De4+ 50.Kg1 g5 51.g4 Dd4 52.Dc2 Df4 53.Kg2 h5 54.gxh5 e4 55.Dd1 Kh6 56.Dd4 Df3+ 57.Kg1 Kxh5 58.Dh8+ Kg6 59.Dg8+ Kf6 60.Dd8+ Kf5 61.Dc8+ Ke5 62.Db8+ ½-½"
+
+# Partie 16 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 16 · ECO E02"
+loesung = "1.d4 Sf6 2.c4 e6 3.g3 d5 4.Lg2 dxc4 5.Da4+ Sbd7 6.Sf3 c5 7.Sc3 a6 8.0-0 Le7 9.dxc5 Lxc5 10.Dxc4 b5 11.Dh4 Lb7 12.Lg5 0-0 13.Tad1 Dc7 14.Tc1 Db6 15.b4 Le7 16.Tfd1 Lc6 17.Le3 Db7 18.Txd7 Lxd7 19.Sg5 Db8 20.Lxa8 Dxa8 21.Sxh7 Tc8 22.Sg5 Tc4 23.Sce4 Txc1+ 24.Lxc1 Dd5 25.Sc3 De5 26.Lb2 Lc6 27.a3 Ld6 28.e3 Df5 29.e4 Dg6 30.f3 Sd7 31.Sh3 f6 32.Sf4 Df7 33.Dg4 Se5 34.Dxe6 Sxf3+ 35.Kf2 Dxe6 36.Sxe6 Sd2 37.Sd4 Sxe4+ 38.Sxe4 Lxe4 39.Ke3 Lb7 40.Sf5 Lc7 41.Ld4 Kf7 42.Lc5 Kg6 43.Ld6 Ld8 44.Sd4 Ld5 45.h3 Lb6 46.Lc5 Lc7 47.Se2 Lc4 48.Sf4+ Kf7 49.h4 g5 50.hxg5 fxg5 51.Sh3 Kf6 52.Sf2 Kf5 53.g4+ Ke6 54.Sh3 Kf6 55.Ld4+ Kg6 56.Ke4 Lf1 57.Sf2 Lg2+ 58.Kd3 Ld5 59.Sd1 Lf3 60.Sf2 Lf4 61.Le3 Lg3 62.Kd4 Lb8 63.Kd3 Le5 64.Ld4 Lf4 65.Le3 ½-½"
+
+# Partie 17 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 17, Den Haag, 14.11.1937 · ECO D19"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.e3 e6 7.Lxc4 Lb4 8.0-0 0-0 9.De2 Se4 10.Ld3 Lxc3 11.bxc3 Sxc3 12.Dc2 Lxd3 13.Dxd3 Sd5 14.La3 Te8 15.Tab1 b6 16.Tfc1 a5 17.Se5 Sb4 18.Lxb4 axb4 19.Sxc6 Sxc6 20.Txc6 e5 21.Txb4 exd4 22.Txd4 Db8 23.Db5 Tc8 24.g3 Txc6 25.Dxc6 h6 26.Tb4 Ta6 27.Db5 Da8 28.Td4 Dc8 29.Te4 Kh7 30.Te7 Ta5 31.Dxb6 Dc1+ 32.Kg2 Tf5 33.Dd4 Dc2 34.e4 Tf6 35.Te5 Tc6 36.a5 De2 37.Dd5 Tc1 38.Dxf7 Df1+ 39.Kf3 Dd1+ 40.Kf4 Dd2+ 41.Kg4 1-0"
+
+# Partie 18 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 18 · ECO D41"
+loesung = "1.Sf3 d5 2.c4 e6 3.d4 Sf6 4.Sc3 c5 5.cxd5 Sxd5 6.e4 Sxc3 7.bxc3 cxd4 8.cxd4 Lb4+ 9.Ld2 Lxd2+ 10.Dxd2 0-0 11.Lc4 Sc6 12.0-0 b6 13.Tfd1 Lb7 14.Df4 Tc8 15.d5 exd5 16.Lxd5 De7 17.Sg5 Se5 18.Lxb7 Sg6 19.Df5 Dxb7 20.Td7 Da6 21.h4 Tc5 22.Td5 Txd5 23.exd5 Dc8 24.De4 Te8 25.Da4 Te7 26.d6 Td7 27.Td1 Sf8 28.Df4 Dc6 29.Se4 Dc2 30.Tc1 Dxa2 31.h5 h6 32.Sg3 Se6 33.De5 Da6 34.Sf5 Dd3 35.Kh2 Kh7 36.Tc3 Dd1 37.f3 Dd2 38.Tc4 Dg5 39.Th4 Df6 40.De4 Sc5 41.Dc2 a5 42.g3 a4 43.Tg4 g6 44.Sh4 Dxd6 45.hxg6+ fxg6 46.Td4 De6 47.Txd7+ Sxd7 48.Dxa4 h5 49.Dc2 Se5 50.Kg2 Sc4 51.Sxg6 ½-½"
+
+# Partie 19 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 19 · ECO E21"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Sf3 Se4 5.Dc2 d5 6.e3 c5 7.Ld3 Sf6 8.cxd5 exd5 9.dxc5 Lxc5 10.0-0 Sc6 11.e4 Le7 12.e5 Sg4 13.Te1 Sb4 14.Lb5+ Kf8 15.De2 Lc5 16.Sd1 Lf5 17.h3 h5 18.Lg5 Db6 19.Sh4 Le4 20.hxg4 Sc2 21.Sc3 Sd4 22.Df1 hxg4 23.Sa4 Dc7 24.Txe4 dxe4 25.Dc4 Tc8 26.Tc1 b6 27.Sxc5 bxc5 28.La6 Dxe5 29.Lxc8 Dxg5 30.Dxc5+ Dxc5 31.Txc5 Txh4 32.Tc4 Se2+ 33.Kf1 Sf4 34.Kg1 g3 35.La6 gxf2+ 36.Kxf2 Th6 37.Txe4 Txa6 38.Txf4 Txa2 39.Tb4 g6 40.Tb7 Kg7 41.Kf3 g5 42.b4 Kg6 43.b5 f5 44.b6 Ta3+ 45.Kf2 a6 46.Tb8 Tb3 47.b7 Kg7 48.Ta8 Txb7 49.Txa6 ½-½"
+
+# Partie 20 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 20 · ECO E34"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Dc2 d5 5.cxd5 Dxd5 6.e3 c5 7.Ld2 Lxc3 8.bxc3 0-0 9.Sf3 Sc6 10.c4 Dd6 11.dxc5 Dxc5 12.Tb1 e5 13.Sg5 h6 14.Se4 Sxe4 15.Dxe4 Td8 16.Tb5 De7 17.Le2 b6 18.Lf3 Lb7 19.Dc2 Tac8 20.0-0 La6 21.Td5 Sb4 22.Lxb4 Dxb4 23.Txd8+ Txd8 24.Tc1 Td2 25.Db3 Da5 26.a3 g6 27.h4 e4 28.Lxe4 Dh5 29.Dc3 De2 30.Df6 Lxc4 31.Lxg6 Td1+ 32.Txd1 Dxd1+ 33.Kh2 fxg6 34.Dxg6+ Kf8 35.Dxh6+ Kg8 36.Dg6+ Kf8 37.Dh6+ Kg8 38.Dg5+ Kf8 39.Df4+ Lf7 40.Db8+ Kg7 41.Dxa7 ½-½"
+
+# Partie 21 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 21, Amsterdam, 25.11.1937 · ECO E16"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 Lb7 5.Lg2 Lb4+ 6.Ld2 Le7 7.Sc3 Se4 8.0-0 0-0 9.d5 Sxd2 10.Dxd2 Lf6 11.Tad1 d6 12.dxe6 fxe6 13.Sd4 Lxg2 14.Kxg2 Dc8 15.De3 Lxd4 16.Txd4 Sc6 17.Te4 Tf6 18.f4 Dd7 19.g4 Taf8 20.g5 Tf5 21.h4 Df7 22.Tf3 Kh8 23.Dd3 d5 24.Txe6 Sb4 25.De3 Sc2 26.Dd2 Dxe6 27.cxd5 Df7 28.Dxc2 Txf4 29.Dd3 Dh5 30.Txf4 Txf4 31.Dh3 Tg4+ 32.Kf2 h6 0-1"
+
+# Partie 22 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 22, Delft, 27.11.1937 · ECO A09"
+loesung = "1.Sf3 d5 2.c4 d4 3.e3 Sc6 4.exd4 Sxd4 5.Sxd4 Dxd4 6.Sc3 Sf6 7.d3 c6 8.Le3 Dd7 9.d4 g6 10.Le2 Lg7 11.h3 0-0 12.0-0 b6 13.Lf3 Lb7 14.a4 Tad8 15.a5 Dc7 16.Db3 Sd7 17.axb6 axb6 18.Ta7 Ta8 19.Tfa1 e6 20.Txa8 Lxa8 21.d5 cxd5 22.cxd5 Sc5 23.Dc4 exd5 24.Lxd5 Lxd5 25.Sxd5 De5 26.Tb1 Sa4 27.b3 Sb2 28.Dc6 b5 29.Lf4 De6 30.Dxb5 De4 31.Tc1 Sd3 32.Dc4 De2 33.Tf1 Sxf4 34.Dxf4 Db5 35.Df3 Tb8 36.Tb1 Da6 37.Td1 Da3 38.Tb1 Da2 39.Dd3 Ld4 40.Tf1 Db2 41.Se7+ Kf8 42.Sc6 Lxf2+ 43.Kh2 Te8 44.Df3 Te2 45.Sd4 Td2 46.Se6+ Ke7 47.Sf4 Dd4 48.Kh1 Ta2 49.Se2 Ta1 50.Db7+ Kf6 51.Sxd4 Txf1+ 52.Kh2 Lg1+ 53.Kg3 Lf2+ 54.Kf3 Lxd4+ 55.Ke4 Td1 56.Dd5 Ke7 57.g4 h5 58.gxh5 f5+ 59.Kf3 Td3+ 60.Ke2 Te3+ 61.Kd2 Te4 62.hxg6 1-0"
+
+# Partie 23 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 23 · ECO E17"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sf3 b6 4.g3 Lb7 5.Lg2 Le7 6.0-0 0-0 7.b3 d5 8.Se5 c5 9.dxc5 bxc5 10.cxd5 exd5 11.Sc3 Sbd7 12.Sd3 Sb6 13.a4 a5 14.La3 Tc8 15.Sb5 Se4 16.De1 Sd7 17.Td1 Sd6 18.Sf4 Sxb5 19.axb5 Sf6 20.Sxd5 Sxd5 21.e4 c4 22.Lxe7 Dxe7 23.exd5 Dxe1 24.Tfxe1 cxb3 25.d6 Lxg2 26.Kxg2 Tb8 27.d7 g6 28.Ta1 Txb5 29.Te8 Td5 30.Txa5 Txd7 31.Txf8+ Kxf8 32.Tb5 Td3 33.Tb7 Kg7 34.Tb6 g5 35.h3 h5 36.h4 g4 37.Tb5 Kg6 38.Tg5+ Kh6 39.Tb5 f6 40.Kf1 Kg6 41.Ke2 Tf3 42.Ke1 f5 43.Tb6+ Kf7 44.Th6 f4 45.Txh5 Tc3 46.Tb5 f3 47.Kd2 Tc2+ 48.Ke3 b2 49.Kf4 Tc4+ 50.Ke3 Tc2 ½-½"
+
+# Partie 24 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 24
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Max Euwe"
+turnier = "WM-Kampf 1937, Partie 24, Rotterdam, 2.12.1937 · ECO D40"
+loesung = "1.Sf3 d5 2.c4 e6 3.d4 Sf6 4.Sc3 c5 5.cxd5 Sxd5 6.g3 cxd4 7.Sxd5 Dxd5 8.Dxd4 Dxd4 9.Sxd4 Lb4+ 10.Ld2 Lxd2+ 11.Kxd2 Ke7 12.Lg2 Td8 13.Ke3 Sa6 14.Tac1 Tb8 15.a3 Ld7 16.f4 f6 17.Le4 Le8 18.b4 Td7 19.f5 Sc7 20.fxe6 Sxe6 21.Sxe6 Kxe6 22.Lxh7 f5 23.Tc5 g6 24.Lg8+ Kf6 25.Thc1 Te7+ 26.Kf2 Lc6 27.Ld5 Tbe8 28.Te1 Lxd5 29.Txd5 g5 30.Td6+ Ke5 31.Ted1 g4 32.T1d5+ Ke4 33.Td4+ Ke5 34.Ke3 Te6 35.T4d5+ Kf6+ 36.Kf4 Kg6 37.Txe6+ Txe6 38.Te5 Ta6 39.Txf5 Txa3 40.Tb5 b6 41.Kxg4 1-0"
+
+# Partie 25 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Ort, Datum und ECO von dort
+[[aufgabe]]
+nr = 25
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Max Euwe – Alexander Alekhine"
+turnier = "WM-Kampf 1937, Partie 25, Den Haag, 4.12.1937 · ECO E46"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.Se2 d5 6.a3 Le7 7.cxd5 exd5 8.Sg3 c5 9.dxc5 Lxc5 10.b4 d4 11.bxc5 dxc3 12.Dc2 Da5 13.Tb1 Ld7 14.Tb3 La4 15.Dxc3 Dd8 16.Lc4 Sa6 17.Lxa6 bxa6 18.0-0 Lxb3 19.Dxb3 Tb8 20.Dc2 Dd5 21.e4 Db3 22.De2 Db5 23.Df3 Dxc5 24.Sf5 Tb1 25.Df4 Sxe4 26.h4 Te8 27.Te1 Dc3 28.Td1 Sd2 29.Txd2 Txc1+ 30.Kh2 Dc7 31.Td6 Tc5 32.g3 Tf8 33.g4 f6 34.Kh3 h5 35.Dd2 hxg4+ 36.Kxg4 Df7 37.h5 Txf5 38.Kxf5 Dxh5+ 39.Kf4 Dh4+ 40.Kf3 Dh3+ 41.Ke4 Te8+ 42.Kd5 Db3+ 43.Kd4 Dxa3 0-1"

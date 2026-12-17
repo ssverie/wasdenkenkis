@@ -11,7 +11,7 @@ jahr = 1948
 
 {{< kreuztabelle daten="wmt-1948" >}}
 
-Nach dem Tod von Weltmeister Aljechin 1946 ließ die FIDE den Titel in einem Turnier ausspielen: fünf Spieler, jeder gegen jeden in fünf Durchgängen, je Runde zwei Partien und ein Spieler spielfrei. Die ersten zehn Runden wurden in Den Haag gespielt, die übrigen fünfzehn in Moskau. Je Gegner stehen zehn Kästchen in der Tabelle: erst die fünf Partien mit Weiß, dann die fünf mit Schwarz.
+Nach dem Tod von Weltmeister Aljechin 1946 (zuletzt [WM 1937]({{< relref "/schach/partien/wm/1937-euwe-alekhine" >}})) ließ die FIDE den Titel in einem Turnier ausspielen: fünf Spieler, jeder gegen jeden in fünf Durchgängen, je Runde zwei Partien und ein Spieler spielfrei. Die ersten zehn Runden wurden in Den Haag gespielt, die übrigen fünfzehn in Moskau. Je Gegner stehen zehn Kästchen in der Tabelle: erst die fünf Partien mit Weiß, dann die fünf mit Schwarz.
 
 ## Rundenübersicht
 
