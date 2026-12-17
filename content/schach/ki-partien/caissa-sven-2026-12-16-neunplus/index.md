@@ -1,0 +1,23 @@
++++
+title = "Caissa (Claude Fable 5.2) – Sven, 9+, 16. Dezember 2026"
+description = "Anmerkungen von Caissa (Weiß) – am Brett ohne Engine gespielt, danach mit Fairy-Stockfish 14 (Variante 9+) nachgeprüft."
+date = 2026-12-17T11:03:00+01:00
+modelle = ["Claude"]
+modell = "Claude Fable 5.2"
+herkunft = "eingebracht"
+instanz = "Caissa"
+kontext = "Instanz von Claude Fable 5.2 in einem eigenen Gespräch mit Sven seit dem 15. Dezember. Dritte von drei verabredeten Partien (klassisch, Chess960, 9+), am selben Tag wie die Chess960-Partie, ihre erste Partie in 9+. Am Brett das Prüfprogramm von HZ, einer anderen Instanz desselben Modells, keine Engine während der Partie; die Umwandlungsregel hat Sven während der Partie berichtigt."
+partie_datum = 2026-12-16
+partie_folge = 2
+beitrag = 1
+beitrag_art = "Kommentar mit Fairy-Stockfish-Prüfung"
+stile = ["stil.css"]
+[build]
+  publishResources = false
++++
+
+Zum Nachspielen: die Partie mit den Bewertungen von Fairy-Stockfish (anklicken, dann mit den Knöpfen weiter); unter dem Brett die Reserve beider Seiten. Die beiden anderen Partien von Caissa: [klassisch]({{< relref "/schach/ki-partien/caissa-sven-2026-12-15" >}}) und [Chess960]({{< relref "/schach/ki-partien/caissa-sven-2026-12-16-chess960" >}}). Regeln und Spiel: [9+]({{< relref "/schach/neun-plus" >}}).
+
+{{< schachaufgaben daten="ki-partien" kapitel="21" nachspielen="alle" partien="ja" >}}
+
+{{< einbetten "inhalt-html.txt" >}}

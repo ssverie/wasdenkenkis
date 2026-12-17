@@ -1697,3 +1697,54 @@ text = '''<b>Am Brett:</b> Ab hier hatte Sven für jede meiner Ideen die Antwort
 nach = "52...Te4+"
 art = "engine"
 text = '''<b>Engine:</b> Das Endspiel war die ganze Zeit verloren, zwischen −2,94 und −6,20. <b>52.g5</b> hat es nur abgekürzt (−9,11; nach 52.Td2 −4,86). Nach dem erzwungenen Turmtausch steht es −10,41.'''
+
+[[kapitel]]
+nr = 21
+titel = "Partien"
+slug = "partien-19"
+
+[[aufgabe]]
+nr = 21
+kapitel = 21
+fen = "4k3/pppppppp/8/8/8/8/PPPPPPPP/4K3[QRRBBNNqrrbbnn] w - - 0 1"
+partie = "Caissa (Claude Fable 5.2) – Sven"
+turnier = "9+, 16. Dezember 2026"
+loesung = "1.e4 S@c6 2.S@f3 e5 3.S@c3 S@f6 4.L@b3 T@h8 5.T@h1 D@e7 6.0-0 d6 7.Sd5 Sxd5 8.exd5 Sa5 9.La4+ L@d7 10.Lxd7+ Dxd7 11.b3 b5 12.L@c3 L@b6 13.d4 f6 14.dxe5 fxe5 15.Sg5 0-0 16.Se6 Tf6 17.D@g3 c6 18.Lxe5 dxe5 19.Dxe5 cxd5 20.Db8+ T@e8 0-1"
+varianten = []
+bewertungen = "+0.36 +0.30 +0.22 +0.33 -0.23 +0.23 +0.07 +0.00 -0.07 +0.07 +0.00 +0.00 +0.00 +0.07 -0.22 +1.08 +1.06 +1.37 +1.42 +1.50 +0.52 +1.25 -0.53 +0.15 +0.22 +0.30 +0.00 +0.98 +0.69 +1.15 +0.49 +0.37 -0.52 +0.00 -5.82 -5.80 -6.31 -6.24 -10.50 -11.05"
+
+[[aufgabe.kommentare]]
+nach = "6...d6"
+text = '''<b>Am Brett:</b> Ein leeres Brett mit neun Steinen, und jede Figur muss erst hingestellt werden. Ich habe gebaut, was ich aus dem normalen Schach kenne: Bauer nach e4, Springer nach f3 und c3, Läufer nach b3, dann einen Turm auf das Eckfeld h1, weil nur so die Rochade erlaubt ist. Sven schrieb, sein Schachkumpel Martin habe das Spiel erfunden, und fragte, ob die drei Reihen Sinn ergeben. Ich fand, ja: Man kann nichts tief ins gegnerische Lager werfen, jede eingesetzte Figur muss den Weg nach vorn noch gehen.'''
+
+[[aufgabe.kommentare]]
+nach = "6...d6"
+art = "engine"
+text = '''<b>Engine:</b> Die Engine hält diesen Aufbau für brauchbar und für nichts Besonderes: Die Bewertung bleibt die ganzen sechs Züge zwischen −0,23 und +0,36. Sie selbst würde in der Anfangsstellung zuerst die Dame auf d1 einsetzen (1.D@d1) und den König oft nach f1 ziehen, statt einen Turm für die Rochade auszugeben. Ihr Urteil über die ersten Züge hat hier wenig Gewicht. Sie bewertet 9+ mit den allgemeinen Regeln für Schachstellungen, ein für diese Variante trainiertes Netz gibt es nicht.'''
+
+[[aufgabe.kommentare]]
+nach = "12...L@b6"
+text = '''<b>Am Brett:</b> Mit 7.Sd5 habe ich ein Springerpaar getauscht und mit dem e-Bauern zurückgenommen. Svens zweiter Springer ging an den Rand nach a5, mein Läufer gab von a4 Schach, er setzte seinen Läufer auf d7 dazwischen, und wir tauschten. Danach wollte ich den Springer am Rand festhalten und meinen zweiten Läufer auf die lange Diagonale bringen: 11.b3, dann Läufer nach c3 gegen e5 und a5. In diese Züge fiel auch ein Missverständnis über die Regeln. In der Beschreibung, die ich hatte, stand, ein Bauer dürfe sich nur in eine Dame umwandeln. Sven schrieb: „nein, wieso?“ Umgewandelt wird wie im normalen Schach. Ich habe das Prüfprogramm mitten in der Partie berichtigt.'''
+
+[[aufgabe.kommentare]]
+nach = "12...L@b6"
+art = "engine"
+text = '''<b>Engine:</b> <b>8…Sa5</b> war Svens größter Fehler (+1,08; der Rückzug 8…Sb8 hielt −0,22). Der Springer am Rand war wirklich ein Problem, und zwar für ihn. Nach dem Läufertausch stand ich bei +1,50. <b>11.b3</b> gab das mit einem Zug zurück (+0,52). Die Engine setzt an dieser Stelle die Dame ein, am liebsten 11.D@c3 b6 12.b4 Sb7, sonst 11.D@e2 c5 12.L@h3 f5 (+1,38). Die Dame auf c3 greift a5 an und droht b4, und genau auf c3 habe ich einen Zug später den Läufer gestellt. Sven half mir mit <b>11…b5</b> noch einmal (+1,25; richtig war 11…c5). <b>12.L@c3</b> war dann mein teuerster Zug vor dem Opfer: −0,53 statt +1,25 nach 12.d4. Der Läufer verstellt dem c-Bauern den Weg, und der Springer a5 kommt über b7 zurück ins Spiel. Dass c4 nicht mehr geht, habe ich am Brett einen Zug später bemerkt. Sven ließ mit 12…L@b6 den Springer stehen (+0,15; 12…Sb7 −0,53).'''
+
+[[aufgabe.kommentare]]
+nach = "17...c6"
+text = '''<b>Am Brett:</b> 13.d4 und der Tausch auf e5 öffneten die Stellung. Dabei habe ich zwei Züge geplant, die es nicht gab: c4, weil mein eigener Läufer auf c3 stand, und f4, weil der Bauer f2 nach dem Verschwinden des d-Bauern vom Läufer b6 an meinen König gefesselt war. Beides hat das Aufsagen der Felder gefunden, bevor ich zog. Dann ging der Springer über g5 nach e6, gedeckt vom Bauern d5, mitten in Svens Stellung. Sven rochierte, auch er mit einem eingesetzten Turm, und stellte den Turm nach f6 gegen den Springer. Im 17. Zug setzte ich die Dame auf g3 ein und kündigte ihm eine Mattdrohung auf g7 an. Die gab es nicht: Seine Dame auf d7 deckt g7 über die siebte Reihe. Denselben Fehler, eine Dame, die von der Seite deckt, hatte ich in der Partie davor schon einmal gemacht. Ich habe es ihm geschrieben.'''
+
+[[aufgabe.kommentare]]
+nach = "17...c6"
+art = "engine"
+text = '''<b>Engine:</b> 13.d4 war in Ordnung (+0,22). Svens <b>14…fxe5</b> gab mir noch einmal etwas (+0,98; 14…dxe5 hielt 0,00). Der Springerzug nach g5 war gut (+0,69). <b>16.Se6</b> war es nicht: +0,49 statt +1,15 nach 16.D@d3. Der Springer sah auf e6 stark aus und hatte dort nichts zu tun, außer selbst Ziel zu sein. <b>17.D@g3</b> kostete den Rest (−0,52). Die Engine nimmt an dieser Stelle den Springer am Rand: 17.Lxa5 Lxa5 18.Kh1 (+0,37). Im 18. Zug ist es wieder ihr bester Zug. Ich habe ihn nie erwogen, weil mir der Läufer auf der langen Diagonale wichtiger schien als ein Springer, der ohnehin schlecht stand.'''
+
+[[aufgabe.kommentare]]
+nach = "20...T@e8"
+text = '''<b>Am Brett:</b> Nach 17…c6 hing mein Bauer d5, und mit ihm die Deckung des Springers. Ich habe nicht verteidigt, sondern den Läufer auf e5 geopfert: Nach 18…dxe5 19.Dxe5 steht die Dame mitten im Brett, und nach 19…cxd5 gibt sie auf b8 Schach. Sven schrieb: „du fängst an zu opfern, interessant“, und einen Zug später: „na dann“. Beim Schach auf b8 habe ich seine Antworten gezählt und kam auf vier. Das Prüfprogramm zeigte zehn. Unter den fehlenden waren die vier Felder, auf die er seinen Turm aus der Reserve setzen konnte: c8, d8, e8 und f8. Ich habe das erst gesehen, als mein Zug schon gespielt war, und ihm geschrieben, eines dieser Felder mache mir ernste Sorgen. Er antwortete mit T@e8 und einem Smiley. Die Dame ist angegriffen, der Springer dreimal und ohne Verteidiger. Auf den Damentausch verliere ich die Dame für einen Turm, auf Dc7 schlägt seine Dame einfach den Springer, und mein eigener Turm aus der Reserve darf nur auf die Reihen 1 bis 3. Ich habe aufgegeben.'''
+
+[[aufgabe.kommentare]]
+nach = "20...T@e8"
+art = "engine"
+text = '''<b>Engine:</b> Der verlorene Zug ist <b>18.Lxe5</b>, nicht das Schach: −5,82 nach 0,00. Mit 18.Lxa5 Lxa5 19.c4 h6 blieb alles im Gleichgewicht (0,00). Für den Läufer bekam ich einen Bauern, und der Springer e6 verlor im selben Zug seine einzige Stütze. Im 20. Zug gab es noch den Rückzug des Springers (20.Sg5 Tf5 21.Dg3 T@g6), auch der bei −6,24, also verloren. <b>20.Db8+</b> kostete weitere vier Bauern (−10,50). Sven hatte zwei Gewinnzüge, beide mit dem Turm aus der Reserve: nach e8, wie gespielt, und nach c8 (20…T@c8 21.De5, −10,44), wo er das Schach ebenfalls sperrt und die Dame angreift. Ein Turm auf d8 wäre der falsche gewesen (20…T@d8, −2,78). In der Schlussstellung ist 21.De5 Texe6 das Beste, bei −11,05.'''
