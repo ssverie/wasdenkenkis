@@ -1,0 +1,249 @@
+# Weltmeisterschaftskampf 1929: Alexander Alekhine – Efim Bogoljubov, Deutschland und Niederlande, 6.9.–12.11.1929. Alekhine, Weltmeister
+# seit 1927, wählte nach damaligem Brauch seinen Herausforderer selbst; Bogoljubov hatte 1928 das Turnier in Bad Kissingen vor Capablanca
+# gewonnen. Sieger, wer zuerst 15½ Punkte und sechs Gewinnpartien hat. Alekhine gewinnt nach 25 Partien 15½ : 9½ (11 Siege, 5 Niederlagen,
+# 9 Remis). Alekhine gewann die Partien 1, 5, 7, 8, 10, 12, 16, 17, 19, 21, 22, Bogoljubov 4, 6, 13, 14, 18. Rückkampf: WM 1934.
+# Orte (de-Wikipedia, „Organisation und Regeln“): Partien 1–8 und 24–25 Wiesbaden, 9–11 Heidelberg, 12–17 Berlin, 18–19 und 23 Den Haag,
+# 20 Rotterdam, 21–22 Amsterdam.
+# Angezeigt auf /schach/partien/wm/1929-alekhine-bogoljubov/ (Sven, 2026-12-17: „Ja, 1929“).
+# Züge, Farben, Ergebnisse: PGN Mentor (pgnmentor.com/events/WorldChamp1929.pgn, ohne Daten, Name dort „Bogoljubow“). Ergebnisse und Farben
+# aller 25 Partien gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1929“) und der de-Wikipedia
+# („Schachweltmeisterschaft 1929“) geprüft: gleich. Zugzeilen: en-Wikipedia nur Partie 1 und 2 – gleich; de-Wikipedia 16 (1, 4, 5, 6, 7, 8,
+# 10, 12, 13, 14, 16, 17, 18, 19, 21, 22) – 12 gleich, 4 abweichend; dort steht nur die de-Wikipedia gegen PGN Mentor, also bleibt PGN Mentor:
+#   10: de 30.Dc3 statt Dc2 (regelwidrig) und ohne den letzten Zug 50.Kh4.
+#   13: de 25.Scxd5 statt Sexd5.
+#   14: de 66.Kd3 statt Kf3.
+#   17: de 6.Sc3 und 7.Le3 vertauscht.
+# Datum und ECO bei den 16 de-Partien nach der de-Wikipedia (abweichend von PGN Mentor: 4 E22/E38, 14 und 16 D11/D30), sonst ECO von
+# PGN Mentor; Ort aller Partien nach der Ortsliste der de-Wikipedia (gleich den Orten der 16 de-Partien).
+# Erzeugt mit bauen.pl (Archiv input-arc\2026-12-17\schach\wm-1929\, dort auch test.toml mit den de-Fassungen als 210–217).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1929.toml und perl skripte/loesung-nachspielen.pl data/schach/wm-1929.toml (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Alekhine – Bogoljubov, Deutschland und Niederlande 1929"
+slug = "1929-alekhine-bogoljubov"
+
+# Partie 1 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 1, Wiesbaden, 6.9.1929 · ECO D16"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 e6 6.e4 Lb4 7.e5 Sd5 8.Ld2 Lxc3 9.bxc3 b5 10.Sg5 f6 11.exf6 Sxf6 12.Le2 a6 13.Lf3 h6 14.Lh5+ Sxh5 15.Dxh5+ Kd7 16.Sf7 De8 17.Dg6 Tg8 18.Lf4 Lb7 19.Lg3 Ke7 20.Ld6+ Kd7 21.0-0 c5 22.dxc5 Ld5 23.axb5 axb5 24.Txa8 Lxa8 25.Ta1 Sc6 26.Se5+ 1-0"
+
+# Partie 2 – Züge aus PGN Mentor; gleich in der en-Wikipedia; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 2, Wiesbaden · ECO E23"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Db3 c5 5.dxc5 Sc6 6.Sf3 Lxc5 7.Lg5 h6 8.Lxf6 Dxf6 9.e3 b6 10.Le2 Lb7 11.Se4 De7 12.0-0 0-0 13.Tad1 Tfd8 14.a3 Tac8 15.Dc2 d5 16.cxd5 exd5 17.Sxc5 bxc5 18.Tfe1 d4 19.Ld3 dxe3 20.Txe3 Df6 21.Tde1 Sd4 22.Sxd4 cxd4 23.T3e2 g6 24.Dd2 La6 25.Lxa6 Dxa6 26.Dxh6 d3 27.Td2 Te8 28.Ted1 Tc2 29.h3 Df6 30.Kh1 Txb2 31.f3 Txd2 32.Dxd2 Dd4 33.Db4 Df2 34.Kh2 Te2 35.Db8+ Kg7 36.Dg3 Dd4 37.Dg4 De3 38.Dg3 d2 39.f4 De4 40.f5 Kh6 41.fxg6 fxg6 42.h4 Dd5 43.Dg4 De5+ 44.Dg3 Dd5 45.Dg4 Te4 46.Dg5+ Dxg5 47.hxg5+ Kxg5 48.Txd2 Ta4 49.Td3 Kf4 50.Th3 g5 51.Tb3 ½-½"
+
+# Partie 3 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 3, Wiesbaden · ECO D17"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.Se5 e6 7.f3 c5 8.dxc5 Dxd1+ 9.Kxd1 Lxc5 10.e4 Lg6 11.Lxc4 Sc6 12.Sxc6 bxc6 13.Lf4 Sh5 14.Ld2 Tb8 15.Kc2 e5 16.The1 Sf4 17.Lxf4 exf4 18.Tad1 Ke7 19.Se2 Lf2 20.Sd4 Tbc8 21.Tf1 Lxd4 22.Txd4 Thd8 23.Tfd1 Txd4 24.Txd4 f6 25.Kc3 Le8 26.b3 Tc7 27.Lg8 h5 28.Kc4 h4 29.h3 Td7 30.Txd7+ Kxd7 31.Kc5 g5 32.Lc4 Kc7 33.Le6 Lh5 34.b4 Lg6 35.Lc4 Le8 36.Le6 Lg6 37.a5 Lh5 38.Lc4 Le8 39.Le6 Lh5 40.Lb3 Le8 41.Lc4 Lg6 42.b5 cxb5 43.Lxb5 Lf7 44.Lc4 Lg6 45.Le6 Kd8 46.Kd6 Ke8 47.e5 fxe5 48.Kxe5 Ke7 49.Lf5 Lf7 50.Ld3 Le6 51.Lg6 Lc4 52.Kf5 Lf1 53.Lh5 Lxg2 54.Lg4 Kd6 55.Kxg5 Ke5 56.Kxh4 Kd4 57.Kg5 Ke3 58.h4 Lxf3 59.Lxf3 Kxf3 60.h5 Ke4 61.h6 f3 62.h7 f2 63.h8=D f1=D 64.Da8+ Ke5 65.Db8+ Ke6 66.Dxa7 Df5+ 67.Kh4 Df4+ 68.Kh3 Df3+ 69.Kh2 De2+ 70.Kg3 De1+ ½-½"
+
+# Partie 4 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 4, Wiesbaden, 12.9.1929 · ECO E22"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Db3 c5 5.dxc5 Sa6 6.a3 Lxc3+ 7.Dxc3 Sxc5 8.f3 a5 9.e4 0-0 10.Lf4 Db6 11.Td1 Se8 12.Se2 d6 13.Le3 Dc7 14.Sd4 De7 15.Sb5 Ta6 16.Le2 f5 17.e5 dxe5 18.Dxe5 Sd7 19.Dc3 e5 20.0-0 Tg6 21.Dxa5 f4 22.Lc1 Dg5 23.Tf2 e4 24.fxe4 Se5 25.Dd8 Sf6 26.Lxf4 Sf3+ 27.Lxf3 Dxf4 28.Dd6 Dh4 29.g3 Dh3 30.e5 h6 31.Ld5+ Kh7 32.Dxf8 Sxd5 33.cxd5 Lg4 34.Td3 Dh5 35.Sd6 Le2 36.Sf7 Tb6 37.Td2 Lc4 38.Dc5 1-0"
+
+# Partie 5 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 5, Wiesbaden, 13.9.1929 · ECO D17"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 dxc4 5.a4 Lf5 6.Se5 e6 7.Lg5 Le7 8.f3 h6 9.e4 Lh7 10.Le3 Sbd7 11.Sxc4 0-0 12.Le2 c5 13.dxc5 Lxc5 14.Lxc5 Sxc5 15.b4 Sa6 16.Dxd8 Tfxd8 17.Sa2 Sb8 18.Kf2 Sc6 19.Thd1 Sd4 20.Tac1 Kf8 21.Lf1 Se8 22.Sc3 f6 23.Sa5 Tab8 24.Sb5 Sxb5 25.Txd8 Txd8 26.Sxb7 Tb8 27.Sc5 Ke7 28.axb5 Sd6 29.Ta1 Sc8 30.Lc4 Lg8 31.f4 Lf7 32.e5 fxe5 33.fxe5 Tb6 34.Ke3 Le8 35.Ta5 Ld7 36.Kd4 Le8 37.h4 Ld7 38.Le2 Tb8 39.Sxd7 Kxd7 40.Lf3 Tb6 41.Kc5 Tb8 42.h5 Kd8 43.Lc6 Ke7 44.Ta3 Kf7 45.Le4 Ke7 46.Kc6 Kd8 47.Td3+ Ke7 48.Kc7 1-0"
+
+# Partie 6 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 6, Wiesbaden, 15.9.1929 · ECO E22"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Db3 De7 5.a3 Lxc3+ 6.Dxc3 b6 7.f3 d5 8.cxd5 Sxd5 9.Dc2 Dh4+ 10.g3 Dxd4 11.e4 Se7 12.Lf4 Ld7 13.Td1 Da4 14.Dxc7 Dc6 15.Se2 Dxc7 16.Lxc7 Sa6 17.Ld6 Lb5 18.Sc3 Lxf1 19.Txf1 Sc8 20.Lf4 Ke7 21.Tf2 Td8 22.Txd8 Kxd8 23.Td2+ Ke8 24.Sb5 f6 25.b4 Se7 26.Kd1 Sg6 27.Lc7 e5 28.Kc2 Sf8 29.Ld6 Se6 30.f4 exf4 31.gxf4 Tc8+ 32.Kb3 Ta8 33.h4 Kf7 34.f5 Sd8 35.Lf4 Ke7 36.Tg2 g6 37.Tc2 gxf5 38.exf5 Sf7 39.Te2+ Kd7 40.Te6 Tg8 41.Txf6 Ke7 42.Te6+ Kd7 43.Ld6 Sxd6 44.Txd6+ Ke8 45.Sxa7 Tg3+ 46.Ka4 Tg7 47.Sc6 Sc7 48.f6 1-0"
+
+# Partie 7 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 7, Wiesbaden, 17.9.1929 · ECO D78"
+loesung = "1.d4 Sf6 2.c4 g6 3.g3 c6 4.Lg2 d5 5.Sf3 Lg7 6.0-0 0-0 7.Sc3 dxc4 8.Se5 Le6 9.e4 Sbd7 10.f4 Db6 11.f5 gxf5 12.exf5 Ld5 13.Sxd5 cxd5 14.Sxd7 Sxd7 15.Lxd5 Tad8 16.Le3 Dxb2 17.Lxc4 Sb6 18.Lb3 Txd4 19.Dh5 Te4 20.f6 Txe3 21.Dg5 Txg3+ 22.Dxg3 exf6 23.Tad1 Kh8 24.Kh1 Lh6 25.Dd6 Lg7 26.De7 De5 27.Dxb7 f5 28.Tde1 Df6 29.Df3 Dc3 30.Dxf5 Sc8 31.Lc2 Dc6+ 32.Tf3 Dg6 33.Dxg6 hxg6 34.Lxg6 Kg8 35.Lxf7+ 1-0"
+
+# Partie 8 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 8, Wiesbaden, 19.9.1929 · ECO A50"
+loesung = "1.d4 Sf6 2.c4 b6 3.Sc3 Lb7 4.f3 d5 5.cxd5 Sxd5 6.e4 Sxc3 7.bxc3 e6 8.Lb5+ Sd7 9.Se2 Le7 10.0-0 a6 11.Ld3 c5 12.Lb2 Dc7 13.f4 Sf6 14.Sg3 h5 15.De2 h4 16.Sh1 Sh5 17.Dg4 0-0-0 18.Tae1 Kb8 19.f5 e5 20.d5 c4 21.Lc2 Lc5+ 22.Sf2 g6 23.fxg6 Tdg8 24.Lc1 Lc8 25.Df3 Txg6 26.Kh1 Sg3+ 27.hxg3 hxg3+ 28.Sh3 Lxh3 29.gxh3 Txh3+ 30.Kg2 Th2+ 0-1"
+
+# Partie 9 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 9, Heidelberg · ECO D52"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.Lg5 Sbd7 6.e3 Da5 7.Sd2 Lb4 8.Dc2 0-0 9.Le2 dxc4 10.Lxf6 Sxf6 11.Sxc4 Lxc3+ 12.Dxc3 Dxc3+ 13.bxc3 Ld7 14.Lf3 Tfd8 15.a4 Tac8 16.Kd2 Tc7 17.Thb1 Lc8 18.a5 Sd7 19.Kc2 Kf8 20.Sb6 axb6 21.axb6 Sxb6 22.Txb6 Ke7 23.Ta7 c5 24.Ta4 Td6 25.dxc5 Txc5 26.Tbb4 Td7 27.Ta3 Tdc7 28.Tab3 e5 29.Lxb7 Lxb7 30.Txb7 Txc3+ ½-½"
+
+# Partie 10 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 10, Heidelberg, 5.10.1929 · ECO D52"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.Lg5 Sbd7 6.e3 Da5 7.Sd2 Lb4 8.Dc2 dxc4 9.Lxf6 Sxf6 10.Sxc4 Dc7 11.Le2 0-0 12.0-0 Td8 13.Tad1 Sd5 14.Se4 Le7 15.a3 b6 16.Ld3 Lb7 17.Tc1 Tac8 18.b4 h6 19.Db3 Sf6 20.Tfd1 Sg4 21.Sg3 c5 22.dxc5 bxc5 23.b5 Ld5 24.Dc2 Se5 25.Sxe5 Dxe5 26.Lc4 Lxc4 27.Dxc4 Db2 28.a4 Txd1+ 29.Txd1 Db4 30.Dc2 c4 31.Se2 Lf6 32.g3 c3 33.Tb1 Da5 34.Kg2 Td8 35.De4 Td2 36.Dc4 Tc2 37.Td1 Db6 38.Sd4 Dd8 39.Td3 Lxd4 40.Txd4 Df6 41.Tf4 De5 42.e4 Td2 43.Dc8+ Kh7 44.Txf7 Dxe4+ 45.Kh3 Td5 46.Tf4 Th5+ 47.Kg4 De2+ 48.f3 Tg5+ 49.Kh3 Df1+ 50.Kh4 0-1"
+
+# Partie 11 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 11, Heidelberg · ECO D51"
+loesung = "1.d4 Sf6 2.c4 c6 3.Sc3 e6 4.Sf3 d5 5.Lg5 Sbd7 6.e4 dxe4 7.Sxe4 Db6 8.Sxf6+ gxf6 9.Lc1 e5 10.Ld3 exd4 11.0-0 Le7 12.Te1 Sf8 13.Sh4 Le6 14.Sf5 Lb4 15.Sg7+ Kd7 16.Te4 Tg8 17.Sh5 Le7 18.b4 f5 19.c5 Dxb4 20.Te5 Sg6 21.Tb1 Da5 22.Te2 b6 23.cxb6 axb6 24.Teb2 Tab8 25.Lf1 c5 26.a4 Kc7 27.Tb5 Da8 28.a5 bxa5 29.Ld2 Txb5 30.Txb5 Tb8 31.Txa5 Db7 32.Da4 Ld7 33.Da2 Db3 34.Ta7+ Kd6 35.Da6+ Tb6 36.Da5 Tb7 37.Ta6+ Lc6 38.Sg7 Dd5 39.f3 Kd7 40.Ld3 Ld8 41.Da1 Se7 42.Sxf5 Db3 43.Df1 Sd5 44.Ta1 Lb5 45.Lxb5+ Dxb5 46.De1 Dc6 47.Dg3 Dg6 48.Dh3 Kc6 49.Sxd4+ cxd4 50.Dc8+ Lc7 51.Tc1+ Sc3 52.Lxc3 Tb1 53.Da8+ Kd7 54.Da4+ Kc8 55.Ld2 Txc1+ 56.Lxc1 Dd6 57.De8+ Kb7 58.Db5+ Ka7 59.Da4+ Kb7 60.Db5+ Lb6 61.Dd3 Dg6 62.Dxg6 fxg6 63.Kf2 Kc6 ½-½"
+
+# Partie 12 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 12, Berlin, 11.10.1929 · ECO D52"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.Sc3 e6 5.Lg5 Sbd7 6.e3 Da5 7.cxd5 Sxd5 8.Dd2 Lb4 9.Tc1 h6 10.Lh4 0-0 11.Ld3 e5 12.a3 Lxc3 13.bxc3 Dxa3 14.Sxe5 Sxe5 15.dxe5 Te8 16.Lg3 Le6 17.0-0 Tad8 18.Dc2 Sxc3 19.Lh7+ Kh8 20.Ta1 Db4 21.Tfc1 g6 22.Lxg6 fxg6 23.Dxg6 Se2+ 24.Kf1 Sxg3+ 25.hxg3 Df8 26.Txa7 Td7 27.e4 Tf7 28.Kg1 Dg7 29.Dxg7+ Kxg7 30.f3 Tc8 31.f4 b5 32.Ta6 Lc4 33.f5 Tfc7 34.Kf2 Te8 35.e6 Kf6 36.Th1 Ke5 37.Txh6 b4 38.Tb6 Lb5 39.Th1 Kxe4 40.g4 Kd5 41.g5 Ta7 42.Te1 b3 43.g4 Ta2+ 44.Kg3 b2 45.Tb1 Ta3+ 46.Kf4 Le2 47.g6 Ta4+ 48.Kg5 Txg4+ 49.Kf6 Tf8+ 50.Ke7 Txf5 51.T6xb2 Te5 52.Td2+ Kc5 53.g7 Lc4 54.Td7 Txe6+ 55.Kd8 Td6 56.Txd6 Kxd6 0-1"
+
+# Partie 13 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 13, Berlin, 13.10.1929 · ECO D52"
+loesung = "1.d4 d5 2.c4 c6 3.Sc3 Sf6 4.Sf3 e6 5.Lg5 Sbd7 6.e3 Da5 7.cxd5 Sxd5 8.Dd2 Lb4 9.Tc1 0-0 10.Ld3 h6 11.Lh4 e5 12.0-0 Te8 13.e4 Sf4 14.Lc4 Sg6 15.a3 Sxh4 16.Sxh4 Le7 17.Sf5 Lf8 18.b4 Dd8 19.Da2 Df6 20.d5 Sb6 21.Se3 Dg6 22.Lb3 a5 23.b5 a4 24.Ld1 cxd5 25.Sexd5 Sxd5 26.Sxd5 Le6 27.Tc4 Tec8 28.Te1 Lxd5 29.exd5 Dd3 30.Txc8 Txc8 31.Lxa4 De4 32.Dd2 Dxa4 33.d6 Dd4 34.Dxd4 exd4 0-1"
+
+# Partie 14 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 14, Berlin, 15.10.1929 · ECO D11"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.e3 e6 5.Ld3 c5 6.0-0 Sc6 7.Sc3 Le7 8.a3 a5 9.dxc5 Lxc5 10.De2 0-0 11.e4 dxc4 12.Lxc4 e5 13.h3 Sd4 14.Sxd4 Lxd4 15.Lg5 Le6 16.Sd5 Lxd5 17.Lxd5 h6 18.Lxf6 Dxf6 19.Tad1 Tac8 20.Td3 Tc7 21.b3 b5 22.Tf3 Db6 23.a4 bxa4 24.bxa4 Db4 25.Da2 Db2 26.Dxb2 Lxb2 27.Tb1 Ld4 28.Tb5 Ta7 29.h4 h5 30.Tb7 Txb7 31.Lxb7 Td8 32.Ld5 Td7 33.Tb3 Kf8 34.Tb5 Ta7 35.Lb7 Ke7 36.g3 Kd6 37.Kg2 Kc7 38.Ld5 Kd6 39.f4 f6 40.Lb3 Ta6 41.Lf7 Tc6 42.Td5+ Ke7 43.Lxh5 Tc5 44.fxe5 fxe5 45.Lf3 Kf6 46.Td6+ Ke7 47.Tg6 Kf8 48.Lh5 Le3 49.Kf3 Tc3 50.Ke2 Lc5 51.Te6 g6 52.Lxg6 Te3+ 53.Kd1 Txg3 54.h5 Kg7 55.Txe5 Lb4 56.Ke2 Ta3 57.Le8 Th3 58.Ld7 Tc3 59.Te6 Lf8 60.Ta6 Lb4 61.h6+ Kf7 62.Le6+ Kf6 63.Lf5+ Kf7 64.Ta7+ Le7 65.Txa5 Tc2+ 66.Kf3 Th2 67.h7 Lf6 68.e5 Lg7 69.Ta7+ Kf8 70.e6 Le5 71.e7+ 1-0"
+
+# Partie 15 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 15, Berlin · ECO E70"
+loesung = "1.d4 Sf6 2.c4 g6 3.f3 Lg7 4.e4 0-0 5.Sc3 c6 6.Le3 d5 7.e5 Sfd7 8.cxd5 cxd5 9.Sxd5 Da5+ 10.Sc3 Sc6 11.Lc4 Sb6 12.Lb3 Le6 13.Se2 Sc4 14.Lxc4 Lxc4 15.0-0 Tfd8 16.f4 Tac8 17.a3 Db6 18.Dd2 Sa5 19.Tae1 Dc6 20.Lf2 b6 21.De3 f5 22.Lh4 Td7 23.b4 Lxe2 24.Sxe2 Sc4 25.Db3 b5 26.Td1 e6 27.Lf2 Lf8 28.Td3 a5 29.bxa5 Sxa5 30.Db1 Sc4 31.Tc1 Ta8 32.d5 Txd5 33.Txd5 Dxd5 34.Sc3 Dd2 35.Sxb5 Sxa3 36.Sxa3 Txa3 37.g3 Ta2 38.Tf1 Tb2 39.Dc1 Db4 40.Dc6 Db3 41.Da8 Dc4 42.Dd8 Dc6 43.Td1 Df3 44.Tf1 Dc6 ½-½"
+
+# Partie 16 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 16, Berlin, 19.10.1929 · ECO D11"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.e3 e6 5.Ld3 Sbd7 6.0-0 dxc4 7.Lxc4 Ld6 8.Sbd2 0-0 9.Lb3 Lc7 10.Sc4 b6 11.Te1 Lb7 12.e4 b5 13.Sce5 Sxe5 14.dxe5 Sd7 15.Lf4 c5 16.De2 c4 17.Lc2 Db8 18.b3 cxb3 19.Lxb3 Sxe5 20.Sd4 a6 21.Lg3 Td8 22.Ted1 Sg6 23.Dh5 Lxg3 24.hxg3 De5 25.Dxe5 Sxe5 26.f3 Td7 27.Sc2 Kf8 28.Txd7 Sxd7 29.Td1 Ke7 30.Kf2 Tc8 31.Sd4 g6 32.g4 e5 33.Sc2 Sc5 34.Se3 Sxb3 35.axb3 Tc3 36.b4 Tb3 37.Sc2 Tb2 38.Tc1 Lc8 39.g5 Le6 40.Kg3 Kd7 41.Se1 Lc4 42.Sc2 Kc6 43.Se3 Txb4 44.Sg4 a5 45.Sxe5+ Kb6 46.Sd7+ Kc7 47.Se5 Kb7 48.Kf4 a4 49.Ta1 Kb6 50.g4 Le6 51.Ke3 Tb3+ 52.Kd4 a3 53.f4 Tb4+ 54.Ke3 a2 55.f5 Tb1 56.fxe6 Txa1 57.e7 Te1+ 58.Kf4 a1=D 59.e8=D Dc1+ 60.Kg3 De3+ 0-1"
+
+# Partie 17 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 17, Berlin, 21.10.1929 · ECO D70"
+loesung = "1.d4 Sf6 2.c4 g6 3.f3 d5 4.cxd5 Sxd5 5.e4 Sb6 6.Le3 Lg7 7.Sc3 Sc6 8.d5 Se5 9.Ld4 f6 10.f4 Sf7 11.a4 e5 12.dxe6 Lxe6 13.a5 Sd7 14.a6 b6 15.Lb5 De7 16.Sge2 c5 17.Lf2 0-0-0 18.Da4 f5 19.e5 g5 20.Lc4 Sdxe5 21.Lxe6+ Dxe6 22.fxe5 Sxe5 23.0-0 Dc4 24.b4 Dxb4 25.Dc2 Sd3 26.Tfb1 Dc4 27.Ta4 De6 28.Sb5 Kb8 29.Sed4 De4 30.Sc3 De8 31.Dxd3 cxd4 32.Lxd4 De6 33.Df3 Df7 34.Lxb6 1-0"
+
+# Partie 18 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 18, Den Haag, 26.10.1929 · ECO C11"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.Lg5 dxe4 5.Sxe4 Le7 6.Lxf6 gxf6 7.Sf3 f5 8.Sc3 c6 9.g3 Sd7 10.Lg2 Dc7 11.De2 b5 12.Se5 Lb7 13.0-0-0 Sb6 14.Dh5 Tf8 15.f4 b4 16.Se2 Sd5 17.Lxd5 cxd5 18.Kb1 a5 19.g4 fxg4 20.f5 exf5 21.Dxf5 a4 22.The1 a3 23.b3 Lc8 24.Dxh7 Le6 25.Dd3 0-0-0 26.c3 Kb7 27.Tc1 Db6 28.cxb4 Lxb4 29.Tc6 Da5 30.Tec1 Tc8 31.Sf4 Ld6 32.Sxe6 fxe6 33.Dh7+ Tc7 34.Txc7+ Lxc7 35.Dd7 Db6 36.Sd3 Td8 37.Txc7+ Dxc7 38.Sc5+ Kb6 39.Dxc7+ Kxc7 40.Sxe6+ Kd7 41.Sxd8 Kxd8 42.b4 Kd7 43.Kc2 Kc6 44.Kb3 Kb5 45.Kxa3 Kc4 46.b5 Kxb5 47.Kb3 Ka5 48.a4 Ka6 49.Kb4 Kb6 50.a5+ Kc6 51.Ka4 1-0"
+
+# Partie 19 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 19, Den Haag, 28.10.1929 · ECO D51"
+loesung = "1.d4 Sf6 2.c4 c6 3.Sf3 d5 4.Sc3 e6 5.Lg5 Sbd7 6.e4 dxe4 7.Sxe4 Le7 8.Sc3 0-0 9.Dc2 b6 10.0-0-0 Lb7 11.h4 Dc7 12.Ld3 Tfe8 13.Kb1 Sf8 14.Lxf6 Lxf6 15.Se4 c5 16.Sxf6+ gxf6 17.Dd2 Sg6 18.h5 Sf4 19.Th4 Lxf3 20.gxf3 e5 21.d5 Dd6 22.h6 Kh8 23.Dc2 Sxd3 24.Dxd3 Tg8 25.f4 Tg6 26.Df5 a6 27.Te1 exf4 28.Txf4 Txh6 29.Tfe4 Tg8 30.Te7 Tf8 31.a4 Th4 32.Te8 Txe8 33.Txe8+ Kg7 34.Dc8 Kh6 35.Tg8 De7 36.Ka2 b5 37.Tg3 f5 38.Dxf5 f6 39.Te3 Df7 40.Te6 Kg7 41.Td6 Dg6 42.Td7+ Kh6 43.Dxg6+ Kxg6 44.axb5 axb5 45.cxb5 Ta4+ 46.Kb3 Tb4+ 47.Kc3 Txb5 48.Tc7 h5 49.d6 Tb8 50.Txc5 Td8 51.Td5 h4 52.Kc4 Kf7 53.Kc5 Ke6 54.Td4 Tc8+ 55.Kb6 Kd7 56.Txh4 Tc6+ 57.Ka5 Tc2 58.b4 Kxd6 59.f3 Tc3 60.f4 Ta3+ 61.Kb6 Ke6 62.Th5 Tf3 63.f5+ Ke5 64.b5 Kf4 65.Kc6 Kg4 66.Th1 Tc3+ 67.Kd5 Kxf5 68.Tb1 Td3+ 69.Kc6 Td8 70.b6 Kg4 71.b7 f5 72.b8=D Txb8 73.Txb8 f4 74.Kd5 f3 75.Ke4 f2 76.Tf8 Kg3 77.Ke3 1-0"
+
+# Partie 20 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 20, Rotterdam · ECO C79"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 d6 5.c3 Sf6 6.0-0 Ld7 7.d4 Le7 8.d5 Sb8 9.Lc2 Lg4 10.c4 Sbd7 11.Sc3 Sf8 12.h3 Ld7 13.Se1 g5 14.Lxg5 Tg8 15.f4 exf4 16.Lxf4 Lxh3 17.c5 Sg6 18.Lh2 Sh4 19.La4+ Kf8 20.Dd2 Tg6 21.Kh1 Txg2 22.Sxg2 Lxg2+ 23.Kg1 Sg4 24.Df4 Se5 25.Dh6+ Kg8 26.Lxe5 dxe5 27.Txf7 Lxc5+ 28.Kh2 Kxf7 29.Dxh7+ Kf8 30.Dh8+ Kf7 31.Dh7+ Kf8 32.Dh6+ Kf7 33.d6 cxd6 34.Dh7+ Kf8 35.Dh8+ Kf7 36.Dh7+ Kf8 37.Dh6+ Kf7 38.Lb3+ Ke8 39.Le6 Sf3+ 40.Kxg2 Dg5+ 41.Dxg5 Sxg5 42.Lf5 Kf7 43.Tf1 Kg7 44.Sd5 a5 45.Kg3 Tf8 46.Th1 Tg8 47.Tf1 Tf8 48.Th1 ½-½"
+
+# Partie 21 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 21, Amsterdam, 1.11.1929 · ECO E22"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.Db3 c5 5.dxc5 Lxc5 6.Sf3 d5 7.cxd5 exd5 8.Lg5 Le6 9.Lxf6 gxf6 10.0-0-0 Sd7 11.Sd4 0-0 12.e3 Tc8 13.Kb1 Se5 14.Sxe6 fxe6 15.Le2 Kh8 16.f4 Sc6 17.f5 Lxe3 18.fxe6 d4 19.Sd5 De8 20.Sxe3 dxe3 21.Dxe3 Se5 22.Dh3 Tc6 23.Lb5 Dg6+ 24.Ka1 Tc7 25.Ld7 Td8 26.Tc1 Txc1+ 27.Txc1 Dg5 28.Td1 Sc6 29.a3 De5 30.Df3 Tb8 31.Df2 Se7 32.Te1 Dg5 33.Dxa7 Tg8 34.Dd4 Tg6 35.g3 Da5 36.Tf1 Kg7 37.Tc1 De5 38.Db4 Sd5 39.Dxb7 Kh6 40.Db3 Tg8 41.Tc5 De1+ 42.Ka2 Se7 43.Df3 Tg6 44.Df4+ Kg7 45.Dd6 Sg8 46.La4 Kh8 47.Tc8 Tg7 48.e7 Dxe7 49.Dxe7 1-0"
+
+# Partie 22 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 22, Amsterdam, 3.11.1929 · ECO C76"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 d6 5.c3 Ld7 6.d4 g6 7.Lg5 f6 8.Le3 Sh6 9.0-0 Lg7 10.h3 Sf7 11.Sbd2 0-0 12.dxe5 dxe5 13.Lc5 Te8 14.Lb3 b6 15.Le3 De7 16.De2 Sd8 17.Ld5 Lc6 18.c4 Lxd5 19.cxd5 f5 20.Sc4 Sb7 21.Tac1 Tad8 22.d6 Sbxd6 23.Sxd6 Txd6 24.Dxa6 Dd7 25.Tc2 c5 26.a4 f4 27.Ld2 g5 28.Db5 Dxb5 29.axb5 Td3 30.Ta1 Sd6 31.Ta6 Tb8 32.Lc3 Sxe4 33.Lxe5 Lxe5 34.Sxe5 Td1+ 35.Kh2 Sd2 36.h4 Te8 37.Sf3 Sxf3+ 38.gxf3 Tee1 39.Kh3 h5 0-1"
+
+# Partie 23 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 23, Den Haag · ECO D46"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.e3 e6 5.Ld3 Sbd7 6.Sbd2 Le7 7.0-0 0-0 8.e4 dxe4 9.Sxe4 b6 10.De2 Lb7 11.Lf4 c5 12.dxc5 Sxe4 13.Lxe4 Lxe4 14.Dxe4 Sxc5 15.De3 Dd3 16.b4 Dxe3 17.Lxe3 Sd3 18.a3 Sb2 19.Tac1 Tfc8 20.c5 bxc5 21.bxc5 Sa4 22.Tc2 Sb6 23.Tb1 Sd5 24.Ld4 f6 25.c6 a5 26.Lb2 Tab8 27.Td1 Kf7 28.Sd4 g6 29.g3 Tb6 30.Kg2 a4 31.Te2 Sc7 32.f4 Td8 33.Tc2 Td5 34.Tdd2 Ld6 35.Sf3 Ke7 36.Txd5 Sxd5 37.Kf2 Tb5 38.Ld4 Kd8 39.Sd2 Lxa3 40.Ta2 Lb4 41.Sc4 Lc3 42.Lxc3 Sxc3 43.Tc2 Sd5 44.Sd6 Tb3 45.Tc5 Tb6 46.Sb5 Sc7 47.Sxc7 Kxc7 48.Ta5 Tb2+ 49.Ke3 Tb4 50.Ta6 e5 51.fxe5 fxe5 52.Kd3 h5 53.Kc3 Tg4 54.Ta5 Kxc6 55.Txe5 Kd6 56.Ta5 Ke6 57.Kd3 h4 58.Ke2 Tb4 59.Kf3 Kf6 60.gxh4 Txh4 61.Kg3 g5 62.Ta6+ Kf5 63.Ta5+ Kg6 64.Ta8 Tb4 65.h3 Tc4 66.Ta7 Kf6 67.Ta6+ Ke5 68.Ta5+ Kd4 69.Kg4 Kc3+ 70.Kxg5 Kb4 71.Ta8 Tc5+ 72.Kg6 Ta5 73.Tb8+ Kc3 74.h4 a3 75.Tb1 Ta6+ 76.Kg7 a2 77.Ta1 Ta7+ 78.Kg6 Kb2 79.Txa2+ Txa2 80.h5 Kc3 81.h6 Tg2+ 82.Kf7 Th2 83.Kg7 ½-½"
+
+# Partie 24 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 24
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Efim Bogoljubov – Alexander Alekhine"
+turnier = "WM-Kampf 1929, Partie 24, Wiesbaden · ECO C11"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.Lg5 dxe4 5.Sxe4 Le7 6.Lxf6 Lxf6 7.Sf3 Sd7 8.De2 0-0 9.0-0-0 Le7 10.Kb1 b6 11.g4 Lb7 12.Tg1 c5 13.g5 Dc7 14.Lh3 Kh8 15.Tg4 f5 16.gxf6 Sxf6 17.Sxf6 Lxf6 18.Lg2 Tad8 19.c3 cxd4 20.Sxd4 Lxd4 21.cxd4 Lxg2 22.Txg2 Df7 23.De4 Df6 24.a3 Td5 25.Td3 Df5 26.f3 h6 27.Kc2 Tc8+ 28.Tc3 Txc3+ 29.bxc3 Kg8 30.Kd3 Kf7 31.a4 Ta5 32.Ta2 Dh3 33.Kc4 e5 34.d5 Dd7 35.Dxe5 Txa4+ 36.Txa4 Dxa4+ 37.Kd3 Dd1+ 38.Kc4 Da4+ ½-½"
+
+# Partie 25 – Züge aus PGN Mentor; Ort nach der Ortsliste der de-Wikipedia
+[[aufgabe]]
+nr = 25
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Alexander Alekhine – Efim Bogoljubov"
+turnier = "WM-Kampf 1929, Partie 25, Wiesbaden · ECO D30"
+loesung = "1.d4 Sf6 2.c4 c6 3.Sf3 d5 4.e3 e6 5.Ld3 Sbd7 6.Sbd2 Le7 7.0-0 0-0 8.b3 b6 9.Lb2 Lb7 10.De2 c5 11.Tfd1 cxd4 12.exd4 dxc4 13.bxc4 Te8 14.Se5 Sxe5 15.dxe5 Sd7 16.Se4 Dc7 17.Sd6 Lxd6 18.exd6 Dc6 19.Dg4 e5 20.Dg3 Tad8 21.Le2 Te6 22.Lf3 Dc8 23.Lxb7 Dxb7 24.Td5 Tg6 25.Dh3 Dc6 26.Tc1 Te8 27.Tcd1 h6 28.g3 Tee6 29.Dh4 Kh7 30.De4 Da4 31.T5d2 Sc5 32.Df5 Sd7 33.Dxf7 Tgf6 34.Dh5 Dxc4 35.Tc1 Dxa2 36.Dd1 Da5 37.Ta1 Dc5 38.Txa7 Tf7 39.Dg4 Tg6 40.Dd1 e4 41.Db3 Tf3 42.Dd5 Dxd5 43.Txd5 Td3 44.Ld4 Sf6 45.Lxf6 Txd5 46.Le7 Tgxd6 47.Lxd6 Txd6 48.Te7 Td4 49.Kf1 Tb4 50.Te6 Kg8 51.Ke2 Kf7 52.Tc6 h5 53.h4 Ke7 54.Ke3 b5 55.Tb6 Kf7 ½-½"
