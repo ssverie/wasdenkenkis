@@ -1,0 +1,172 @@
+# Weltmeisterschaftskampf 1896/97 (Revanche): Emanuel Lasker – Wilhelm Steinitz, Moskau, 7.11.1896–14.1.1897. Sieger, wer zuerst
+# zehn Partien gewinnt. Lasker 12½ : 4½ (10 Siege, 2 Niederlagen – Partien 12 und 13 –, 5 Remis), Lasker bleibt Weltmeister.
+# Angezeigt auf /schach/partien/wm/1896-lasker-steinitz/ (Sven, 2026-12-18: „Ja, 1896“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1896.pgn, ohne Daten). Ergebnisse und Farben aller
+# 17 Partien gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1896–1897“, Tabelle „… Match 1897“) und der
+# de-Wikipedia („Schachweltmeisterschaft 1896“) geprüft: gleich. Zugzeilen: en-Wikipedia keine; de-Wikipedia 12 (1–4, 6, 10–14, 16, 17),
+# 10 gleich. Abweichungen nur de, also eine Quelle gegen PGN Mentor, PGN bleibt:
+#   Partie 1: 31.Lb4 statt 31.Lg5 (regelgerecht).
+#   Partie 2: 7.exd4 statt 7.cxd4 (unmöglich, offensichtlich Tippfehler); dazu bei de fünf Züge mehr, 37.Lf4+ … 41.Td1+ – PGN endet
+#   nach 36…Kd6 mit 1-0. Mit cxd4 ist die de-Fassung regelgerecht.
+# Ort Moskau (de: „Gespielt wurde in Moskau.“); Datum und ECO der de-Partien nach der de-Wikipedia (abweichend: 11 und 13 de D50,
+# PGN D53), sonst ECO von PGN Mentor.
+# Erzeugt mit bauen.pl s (Archiv input-arc\2026-12-18\schach\wm-1896\, dort auch s/test.toml mit den de-Fassungen; 202 mit 7.cxd4).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1896.toml und perl skripte/loesung-nachspielen.pl … (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Lasker – Steinitz, Moskau 1896/97"
+slug = "1896-lasker-steinitz"
+
+# Partie 1 – Züge aus PGN Mentor (de-Wikipedia 31.Lb4 statt 31.Lg5, regelgerecht; nur eine Quelle, PGN bleibt); Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 1, Moskau, 7.11.1896 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.c3 Sf6 5.d4 exd4 6.cxd4 Lb4+ 7.Sc3 Sxe4 8.0-0 Lxc3 9.bxc3 d5 10.La3 dxc4 11.Te1 f5 12.Sd2 Kf7 13.Sxe4 fxe4 14.Txe4 Df6 15.De2 Lf5 16.Dxc4+ Kg6 17.Te3 Tae8 18.Tae1 Txe3 19.Txe3 h5 20.h3 h4 21.d5 Se5 22.Dxc7 Sd3 23.Dxb7 Lc8 24.Dc6 Dxc6 25.dxc6 Sf4 26.Te7 a6 27.c4 Kf6 28.Ta7 Sd3 29.Le7+ Ke6 30.Tc7 Se5 31.Lg5 Tg8 32.Le7 g5 33.c5 Sf7 34.f3 Te8 35.Kf2 Txe7 36.Txc8 Kd5 37.Ta8 Se5 38.Ke3 Sxc6+ 39.Kd2 a5 40.Tf8 Te5 41.f4 gxf4 42.Txf4 Th5 43.Ke3 Se5 44.Ta4 Sc4+ 45.Kf4 Kxc5 0-1"
+
+# Partie 2 – Züge aus PGN Mentor, endet nach 36…Kd6 (de-Wikipedia: 7.exd4 statt 7.cxd4 – unmöglich, Tippfehler – und fünf Züge mehr bis 41.Td1+; mit cxd4 regelgerecht; nur eine Quelle, PGN bleibt); Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 2, Moskau, 11.11.1896 · ECO C64"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Lc5 4.c3 Sge7 5.0-0 Sg6 6.d4 exd4 7.cxd4 Lb6 8.Sc3 0-0 9.a4 a6 10.Lc4 h6 11.h3 d6 12.Le3 Sce7 13.Te1 c6 14.Db3 Lc7 15.Sd2 Tb8 16.Tac1 b5 17.axb5 axb5 18.Ld3 Kh8 19.Se2 f5 20.exf5 Lxf5 21.Lxf5 Txf5 22.Sg3 Tf8 23.De6 Dc8 24.Dxc8 Tfxc8 25.Sb3 Kg8 26.Se4 Kf7 27.g3 Ke8 28.Te2 Kd7 29.Tce1 Lb6 30.Lf4 Lc7 31.h4 h5 32.Lg5 Ld8 33.g4 hxg4 34.h5 Sf8 35.Sec5+ dxc5 36.Sxc5+ Kd6 1-0"
+
+# Partie 3 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 3, Moskau, 17.11.1896 · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.c3 Sf6 5.d4 exd4 6.cxd4 Lb4+ 7.Sc3 Sxe4 8.0-0 Lxc3 9.bxc3 d5 10.La3 dxc4 11.Te1 Le6 12.Txe4 Dd5 13.De2 0-0-0 14.Se5 The8 15.Sxc6 Dxc6 16.Te1 Tg8 17.Te5 b6 18.Lc1 g5 19.Txg5 Txg5 20.Lxg5 Tg8 21.f4 Ld5 22.g3 Kb7 23.h3 Db5 24.Kh2 Tg6 25.Dc2 f6 26.Lh4 Lc6 27.g4 Dd5 28.Df2 h5 29.g5 fxg5 30.Lxg5 h4 31.Tf1 Tg8 32.Dd2 a5 33.a4 Te8 34.f5 Tg8 35.Te1 Dxf5 36.Te5 Df3 37.d5 Dg3+ 38.Kh1 Dxe5 39.dxc6+ Kxc6 0-1"
+
+# Partie 4 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 4, Moskau, 20.11.1896 · ECO C64"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Lc5 4.c3 Sge7 5.d4 exd4 6.cxd4 Lb4+ 7.Ld2 Lxd2+ 8.Dxd2 d5 9.exd5 Sxd5 10.Lxc6+ bxc6 11.0-0 0-0 12.Sc3 f6 13.Tfe1 Tb8 14.h3 Lf5 15.Tac1 Dd6 16.Sh4 Ld7 17.Se4 Df4 18.Dxf4 Sxf4 19.Sc5 Lc8 20.b3 Kf7 21.Sf3 Te8 22.Txe8 Kxe8 23.Te1+ Kf7 24.Sd2 Se6 25.Sxe6 Lxe6 26.Se4 Ld5 27.Sc5 Tb4 28.Td1 Ke7 29.f3 Kd6 30.Kf2 Tb8 31.Te1 Lf7 32.Se4+ Kd7 33.Ke3 Ld5 34.Sc5+ Kd6 35.Kd3 h5 36.h4 Th8 37.Kc3 Tb8 38.f4 Tg8 39.g3 g5 40.fxg5 fxg5 41.Te5 gxh4 42.gxh4 Tg3+ 43.Kb4 Tg4 44.Sb7+ Kd7 45.Txh5 Txd4+ 46.Ka5 Lf7 47.Th6 Td2 48.Sc5+ Ke7 49.a4 Td6 50.Th8 Td5 51.b4 Le8 52.Th6 Tf5 53.Te6+ Kd8 54.Te4 Lf7 55.Ka6 Ld5 56.Td4 Kc8 57.Kxa7 Th5 58.Tf4 Th8 59.h5 La2 60.h6 Ld5 61.h7 La2 62.Te4 Lf7 63.Th4 La2 64.Se4 Lb3 65.a5 Lc2 66.Tg4 1-0"
+
+# Partie 5 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 5, Moskau · ECO D53"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.e3 0-0 6.Db3 dxc4 7.Lxc4 c5 8.dxc5 Da5 9.Sf3 Dxc5 10.0-0 Sc6 11.Ld3 Sb4 12.Lxf6 gxf6 13.Lb1 Td8 14.a3 Sd5 15.Dc2 f5 16.Sd4 Lf6 17.g4 Sxc3 18.bxc3 fxg4 19.Dxh7+ Kf8 20.Le4 Ke7 21.Lg6 Tf8 22.Tab1 Dg5 23.Lc2 Th8 24.De4 Le5 25.Tfd1 Lxh2+ 26.Kf1 f5 27.Txb7+ Lxb7 28.Dxb7+ Kf6 29.Sxe6 Dg8 30.Sd4 Td8 31.Lxf5 Le5 32.Le4 Dc4+ 33.Ld3 Dxc3 34.De4 Lxd4 35.exd4 Dxd4 36.Dg6+ Ke7 37.Te1+ Kf8 38.Df5+ Kg8 39.De6+ Kf8 ½-½"
+
+# Partie 6 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 6, Moskau, 24.11.1896 · ECO C50"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.Sc3 Sf6 5.d3 d6 6.Le3 Lxe3 7.fxe3 Sa5 8.Lb3 Sxb3 9.axb3 Sg4 10.De2 f6 11.d4 c6 12.0-0-0 De7 13.h3 Sh6 14.g4 Ld7 15.Sh4 g6 16.Sf3 Sf7 17.Tdg1 0-0-0 18.b4 Kb8 19.Df2 Tdf8 20.Dg3 h6 21.Tf1 Sd8 22.Thg1 Se6 23.Tf2 Sc7 24.Tgf1 Tfg8 25.Sh4 Se8 26.b5 Ka8 27.bxc6 bxc6 28.Sf3 g5 29.Tg2 h5 30.b3 Th6 31.Kb2 Tgh8 32.Df2 Sc7 33.Ta1 Tb8 34.De2 Tb7 35.Tgg1 Th8 36.Tad1 hxg4 37.hxg4 Tc8 38.Dd3 Le6 39.Sd2 Sb5 40.Sdb1 Tbc7 41.Sa4 Tb7 42.Kc1 Tcb8 43.Tg2 Td7 44.Sbc3 Sc7 45.d5 cxd5 46.exd5 Lg8 47.Dc4 Tc8 48.Kb2 Tb8 49.e4 Tdd8 50.Tf2 Tf8 51.Tdf1 Lh7 52.Txf6 Txf6 53.Txf6 Dxf6 54.Dxc7 Dh8 55.Dc6+ Tb7 56.Sb5 Kb8 57.Dxd6+ Kc8 58.Dc6+ 1-0"
+
+# Partie 7 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 7, Moskau · ECO D53"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.e3 0-0 6.Db3 dxc4 7.Lxc4 c5 8.dxc5 Da5 9.Sf3 Dxc5 10.0-0 Sc6 11.Le2 Db4 12.Dc2 Ld7 13.Tfd1 Tfd8 14.a3 Da5 15.b4 Dc7 16.Tac1 Le8 17.Lf4 e5 18.Lg3 a6 19.Sa4 Txd1+ 20.Txd1 Tc8 21.Sc5 Lxc5 22.bxc5 Sd7 23.Sg5 Sf8 24.Se4 Tb8 25.Sd6 Ld7 26.Dc3 Le6 27.f4 g6 28.fxe5 Da5 29.Dxa5 Sxa5 30.Lf3 Kg7 31.Le1 Sc6 32.Tb1 Sd7 33.Txb7 Txb7 34.Sxb7 Sdxe5 35.Lc3 Kf8 36.Sd6 Sxf3+ 37.gxf3 Ke7 38.Kf2 Lb3 39.Se4 Lc2 40.Sf6 h5 41.e4 Ld1 42.Ke3 Ke6 43.Se8 Kd7 44.Sd6 Ke6 45.h4 Sa7 46.Sc4 Sc6 47.Sd2 Se7 48.Kf4 Le2 49.Sb3 Sc6 50.Sc1 Lc4 51.Kg5 Se5 52.Lxe5 Kxe5 53.c6 Kd6 54.f4 Kxc6 55.f5 Kd6 56.fxg6 fxg6 57.Kxg6 Ke5 58.Kxh5 Lf7+ 59.Kg5 Kxe4 60.Se2 Ke5 61.Sf4 Le8 62.Sg6+ Ke6 63.h5 Kf7 64.Se5+ Kg7 65.h6+ Kh7 66.Sg4 Kh8 67.Sf6 La4 68.Kf4 Lb3 69.Ke3 a5 70.Kd2 a4 71.Kc3 Ld1 72.Kb4 Lc2 73.Sd5 Kh7 74.Sb6 Kxh6 75.Sxa4 Kg7 ½-½"
+
+# Partie 8 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 8, Moskau · ECO C62"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 d6 4.d4 Ld7 5.Sc3 Sge7 6.Lg5 f6 7.Le3 Sc8 8.Se2 Le7 9.c3 0-0 10.Ld3 Sb6 11.Sg3 Kh8 12.0-0 De8 13.Tc1 Sd8 14.Te1 c5 15.Sd2 Sa4 16.Tc2 b5 17.f4 Se6 18.f5 Sd8 19.d5 Sb7 20.Sf3 c4 21.Le2 Ld8 22.Sh4 g6 23.Lg4 g5 24.Sf3 Sbc5 25.h4 gxh4 26.Sxh4 Sd3 27.Tf1 Saxb2 28.Df3 Lb6 29.Kh2 Tg8 30.Lh6 De7 31.Sh5 Le8 32.Dh3 Sa4 33.Lf3 Sac5 34.Te2 Sd7 35.g3 a5 36.Sg2 b4 37.Se3 Tc8 38.Sd1 bxc3 39.Sxc3 Ld4 40.Ld2 S7c5 41.Dh4 Lxh5 42.Lxh5 Tb8 43.Sd1 Sa4 44.Lxa5 Ta8 45.Ld2 c3 46.Lxc3 Sxc3 47.Sxc3 Lxc3 48.Tf3 Sc1 49.Tc2 Sxa2 50.Tfxc3 Sxc3 51.Txc3 Tgc8 52.Tb3 Ta2+ 53.Kh3 Tac2 54.Tb6 T2c3 55.Lg6 Td8 56.Tb7 ½-½"
+
+# Partie 9 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 9, Moskau · ECO D53"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.e3 0-0 6.Db3 dxc4 7.Lxc4 c5 8.dxc5 Da5 9.Sf3 Dxc5 10.0-0 Sc6 11.Le2 Sd7 12.Se4 Db6 13.Lxe7 Dxb3 14.axb3 Sxe7 15.Tfd1 Sd5 16.Lc4 Sb4 17.Td6 b6 18.Sc3 Sc2 19.Tc1 Sb4 20.Ta1 Sc2 21.Ta2 Sb4 22.Ta4 a5 23.Sd4 Sc5 24.Ta1 Tb8 25.Sa4 Sxa4 26.bxa4 La6 27.Lxa6 Sxa6 28.Sc6 Tb7 29.Sxa5 bxa5 30.Txa6 Txb2 31.Txa5 Td8 32.Tb5 Tc2 33.h3 g5 34.Tbb1 Tdd2 ½-½"
+
+# Partie 10 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 10, Moskau, 11.12.1896 · ECO C68"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.Lxc6 dxc6 5.Sc3 Lg4 6.h3 Lxf3 7.Dxf3 Se7 8.d3 c5 9.Dg3 Sg6 10.Le3 Ld6 11.0-0-0 0-0 12.h4 Sf4 13.Kb1 Se6 14.Dg4 De8 15.Se2 Sd4 16.Sxd4 exd4 17.Lh6 Le5 18.Lc1 De6 19.De2 f5 20.f4 Ld6 21.e5 Le7 22.h5 Tad8 23.g4 b5 24.Tdg1 c4 25.Tg2 cxd3 26.cxd3 fxg4 27.Txg4 Tf5 28.Thg1 Lf8 29.Tg5 Txg5 30.Txg5 Td5 31.Df3 Td7 32.De4 Td5 33.Tg2 c6 34.Te2 Dg4 35.e6 Le7 36.Tc2 Dxh5 37.Txc6 Td8 38.Txa6 De8 39.Ta7 h5 40.f5 h4 41.Dg4 1-0"
+
+# Partie 11 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 11, Moskau, 17.12.1896 · ECO D50"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.e3 0-0 6.Db3 dxc4 7.Lxc4 c5 8.dxc5 Sbd7 9.c6 bxc6 10.Sf3 Sd5 11.Lxe7 Dxe7 12.0-0 Tb8 13.Dc2 Db4 14.Sd1 Lb7 15.Se1 Tfd8 16.Sd3 Dd6 17.f3 S7b6 18.Lxd5 cxd5 19.b3 e5 20.S1f2 Tbc8 21.Db2 f6 22.Tfc1 Sd7 23.Txc8 Txc8 24.Tc1 Db6 25.Txc8+ Lxc8 26.Dd2 Lb7 27.Kf1 Sf8 28.Db4 Dxb4 29.Sxb4 Kf7 30.Sfd3 Se6 31.Ke2 Ke7 32.Kd2 Kd6 33.Kc3 g5 34.Sc2 La6 35.b4 Lb5 36.Sa3 Le8 37.Sc2 Lh5 38.a4 f5 39.b5 f4 40.e4 dxe4 41.fxe4 Lg6 42.Sa3 Lxe4 43.Sc4+ Ke7 44.g3 Lxd3 45.Kxd3 Sc5+ 46.Ke2 fxg3 47.hxg3 Sxa4 48.Sxe5 Sc3+ 49.Kf3 Sxb5 50.Kg4 Ke6 51.Sc6 Kf6 52.Kh5 a6 53.g4 Sd6 54.Sb8 a5 55.Sd7+ Ke7 56.Sc5 Sf7 57.Sa4 Ke6 58.Sc5+ Kd5 59.Sa4 Ke5 60.Sc3 Sd6 61.Sa4 Ke4 62.Sb6 Kf4 63.Sd5+ Kg3 64.Sb6 Kf3 0-1"
+
+# Partie 12 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 12, Moskau, 23.12.1896 · ECO C71"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 d6 5.d4 Ld7 6.Lb3 Le7 7.dxe5 dxe5 8.Dd5 Le6 9.Dxd8+ Txd8 10.Lxe6 fxe6 11.c3 Sf6 12.Sbd2 Lc5 13.b4 La7 14.a4 b5 15.Ke2 Lb6 16.axb5 axb5 17.Se1 Tf8 18.f3 Tf7 19.Sb3 Sxe4 20.Lb2 Sd6 21.Tf1 Sc4 22.Lc1 Se7 23.Lg5 Sd5 24.Lxd8 Sf4+ 25.Kd1 Td7+ 26.Kc2 Se3+ 27.Kb2 Sxf1 28.Lg5 Se3 29.Lxf4 exf4 30.Tc1 e5 0-1"
+
+# Partie 13 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 13, Moskau, 27.12.1896 · ECO D50"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.e3 0-0 6.Db3 dxc4 7.Lxc4 c5 8.dxc5 Sbd7 9.Sf3 Sxc5 10.Dc2 a6 11.Td1 Da5 12.Sd2 b5 13.Le2 Lb7 14.0-0 Tac8 15.Db1 b4 16.Sc4 Dc7 17.Lf4 e5 18.Lxe5 Dc6 19.Lf3 De6 20.Lxf6 Lxf3 21.gxf3 bxc3 22.Lxe7 Dxe7 23.Td5 Tc6 24.Tfd1 Tg6+ 25.Kf1 Th6 26.Sd6 Txh2 27.Txc5 Dh4 28.Se4 f5 29.Sg3 Txf2+ 30.Kxf2 Dh2+ 31.Kf1 Dxg3 32.Txc3 Dxf3+ 33.Ke1 f4 34.Dd3 Dg3+ 35.Kd2 f3 36.Kc1 f2 37.Dc4+ Kh8 38.Df4 1-0"
+
+# Partie 14 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 14, Moskau, 29.12.1896 · ECO C68"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.Lxc6 dxc6 5.Sc3 f6 6.d4 exd4 7.Dxd4 Ld6 8.Le3 Se7 9.Sd2 c5 10.Dd3 b5 11.De2 c4 12.Dh5+ g6 13.Dh6 Kf7 14.f4 Df8 15.Dh4 Sc6 16.Sd5 f5 17.Df6+ Kg8 18.Dxf8+ Lxf8 19.Sxc7 Tb8 20.0-0-0 Kf7 21.Sf3 h6 22.e5 Le7 23.Sd5 Ld8 24.h4 Tg8 25.The1 Le6 26.Lc5 b4 27.Se3 Tb5 28.Ld6 c3 29.b3 a5 30.Td3 a4 31.Sd4 Sxd4 32.Txd4 Lxh4 33.Te2 axb3 34.cxb3 Le7 35.Sc2 g5 36.Lxe7 Kxe7 37.Sxb4 gxf4 38.Sc6+ Kf7 39.Txf4 Tg4 40.Td4 h5 41.Sd8+ Ke7 42.Sxe6 Kxe6 43.Td6+ Ke7 44.Th6 Te4 45.Tf2 Tbxe5 46.Txh5 Ke6 47.Th6+ Kd5 48.Tf6 Kd4 49.Td6+ Kc5 50.Td8 Te2 51.Tf3 Txa2 52.Txc3+ Kb4 53.Tc2 Txc2+ 54.Kxc2 Te2+ 55.Td2 Te4 56.Tf2 Tg4 57.Kb2 Te4 58.g3 Te5 59.Tf4+ Kb5 60.Ka3 Td5 61.Tf3 Ka5 62.b4+ Kb5 63.Kb3 Kb6 64.Kc4 Kc6 65.Tb3 Te5 66.b5+ Kb6 67.Kd4 Te4+ 68.Kd5 Te8 69.Kd6 Te1 70.Tf3 Kxb5 71.Txf5+ Kc4 72.g4 Kd4 73.g5 Tg1 74.Ke6 Ke4 75.Kf6 Ta1 76.g6 Ta7 77.Te5+ Kf4 78.Te7 1-0"
+
+# Partie 15 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 15, Moskau · ECO D53"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.e3 0-0 6.Db3 dxc4 7.Lxc4 c5 8.dxc5 Sfd7 9.Lxe7 Dxe7 10.Sf3 Sxc5 11.Dc2 Sc6 12.a3 b6 13.0-0 Lb7 14.Tfd1 Tac8 15.De2 Tfd8 16.Txd8+ Txd8 17.Td1 h6 18.Dc2 Sd7 19.Le2 Sde5 20.Sxe5 Sxe5 21.Da4 Txd1+ 22.Dxd1 Dg5 23.g3 De7 24.Dd4 Sd7 25.Sb5 La6 26.Sc3 e5 27.Dd2 Lxe2 28.Dxe2 Dd6 29.Dc4 Sc5 30.b4 Se6 31.Sd5 Sg5 32.Kg2 Kh8 33.Dc8+ Kh7 34.Df5+ Kh8 35.Dc8+ ½-½"
+
+# Partie 16 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 16, Moskau, 2.1.1897 · ECO C71"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 d6 5.d4 Ld7 6.Lb3 exd4 7.Sxd4 Sf6 8.Sc3 Le7 9.Sde2 Sa5 10.0-0 0-0 11.f3 Te8 12.Le3 Lf8 13.Dd2 Sxb3 14.axb3 Le6 15.Sf4 Sd7 16.Tad1 c6 17.Df2 Da5 18.Dg3 Se5 19.Sfe2 Ld7 20.Sd4 b5 21.h3 b4 22.Sb1 c5 23.Se2 Da2 24.f4 Sc6 25.Lxc5 Txe4 26.Sbc3 bxc3 27.Sxc3 Dxb2 28.Sxe4 Dxc2 29.Sf6+ Kh8 30.Sxd7 dxc5 31.Df3 Tc8 32.Se5 Sxe5 33.fxe5 c4 34.bxc4 Dxc4 35.Kh1 a5 36.Td7 a4 37.Txf7 Lb4 38.Tf4 Dc5 39.Dg4 La3 40.Txa4 Te8 41.Df3 Lb2 42.Ta8 1-0"
+
+# Partie 17 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Steinitz 1896/97, Partie 17, Moskau, 14.1.1897 · ECO D60"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.e3 0-0 6.Db3 Sbd7 7.Sf3 c6 8.Ld3 dxc4 9.Lxc4 b5 10.Le2 a6 11.a4 b4 12.Sb1 c5 13.Sbd2 Lb7 14.a5 cxd4 15.exd4 Sd5 16.Le3 Ld6 17.Sc4 Lc7 18.Lg5 f6 19.Ld2 De7 20.Se3 Tab8 21.Lc4 Tfd8 22.0-0 Sf8 23.Tfe1 Df7 24.Sf1 Kh8 25.Sg3 Lxg3 26.hxg3 Sg6 27.Dd3 Td6 28.Te2 Lc8 29.Se1 Dd7 30.Sc2 e5 31.Tae1 Lb7 32.Db3 Lc6 33.Sxb4 Sxb4 34.Lxb4 Txd4 35.Dc3 Lxg2 36.Kxg2 Dc6+ 37.Te4 Txe4 38.Txe4 Dxe4+ 39.Kg1 Db7 40.Lc5 Td8 41.Le2 e4 42.b4 Se5 43.Le3 Sd3 44.Lb6 Tc8 45.Dd4 h6 46.Kh2 Se5 47.Dd1 Tc3 48.Dd6 Sf3+ 49.Kg2 Df7 50.g4 Da2 51.Lf1 Sh4+ 52.Kg1 Tc1 53.Le3 Sf3+ 54.Kg2 Txf1 55.Dxa6 Tg1+ 56.Kh3 Dd5 57.Dc8+ Kh7 58.a6 Th1+ 59.Kg2 Sh4+ 0-1"
