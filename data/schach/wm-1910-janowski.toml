@@ -1,0 +1,122 @@
+# Weltmeisterschaftskampf 1910 (zweiter in diesem Jahr): Emanuel Lasker – David Janowski, Berlin, 8.11.–8.12.1910. Sieger, wer zuerst
+# acht Partien gewinnt; die ersten zehn sollten in Berlin, weitere in Paris gespielt werden – es blieb bei Berlin. Lasker gewinnt 8 : 0 bei
+# 3 Remis (9½ : 1½), nach en der einseitigste WM-Kampf überhaupt. Die beiden Schaukämpfe von 1909 (2 : 2 und 7 : 1 bei 2 Remis) zählen
+# nach Edward Winter nicht als WM (en-Wikipedia).
+# Angezeigt auf /schach/partien/wm/1910-lasker-janowski/ (Sven, 2026-12-18: „1910“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1910b.pgn, ohne Daten; dort „Janowsky“). Ergebnisse und Farben
+# aller 11 Partien gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1910 (Lasker–Janowski)“, Remis als „=“) und der
+# de-Wikipedia („Schachweltmeisterschaft 1910 (Lasker–Janowski)“) geprüft: gleich. Zugzeilen: en-Wikipedia keine; de-Wikipedia die acht
+# Gewinnpartien (1, 4, 5, 7, 8, 9, 10, 11) – 1, 7, 11 gleich, fünf abweichend, jeweils nur de gegen PGN Mentor, also bleibt PGN Mentor:
+#   4: de endet mit 31.Dxe5+, PGN hat noch 31…De7.
+#   5: de 26…Kc7 (regelwidrig, König stünde im Schach), PGN 26…Kd7.
+#   8: de endet mit 87…Sd6, PGN hat noch 88.Ke7 Sf5.
+#   9: de 5…b5 6.Lb3 d6 7.Te1, PGN 5…d6 6.Te1 b5 7.Lb3 – Zugumstellung, dieselbe Stellung.
+#   10: de 28…Tac7 (regelwidrig, kein Turm kann von der a-Linie nach c7), PGN 28…T8c7.
+# Ort aller Partien Berlin; Datum und ECO bei den acht de-Partien nach der de-Wikipedia (abweichend 1: de D40, PGN D32; 4: D04/D27;
+# 8: D04/D40; 9: C78/C79), sonst ECO von PGN Mentor.
+# Erzeugt mit bauen.pl j (Archiv input-arc\2026-12-18\schach\wm-1910\, dort auch j/test.toml mit den de-Fassungen als 204, 205, 208, 209, 210).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1910-janowski.toml und perl skripte/loesung-nachspielen.pl … (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Lasker – Janowski, Berlin 1910"
+slug = "1910-lasker-janowski"
+
+# Partie 1 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – David Janowski"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 1, Berlin, 8.11.1910 · ECO D40"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 c5 4.Sf3 Sf6 5.cxd5 exd5 6.Lg5 Le6 7.e3 Sc6 8.Le2 Le7 9.dxc5 Lxc5 10.0-0 0-0 11.Tc1 Le7 12.Sd4 Tc8 13.Dd2 Se4 14.Sxe4 dxe4 15.Lxe7 Dxe7 16.Sxc6 bxc6 17.Da5 Tfd8 18.Tfd1 Ld5 19.b4 Td6 20.Txd5 Txd5 21.Dxd5 Dxb4 22.Txc6 1-0"
+
+# Partie 2 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Janowski – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 2, Berlin · ECO D05"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.e3 e6 4.Ld3 c5 5.0-0 Sc6 6.b3 Ld6 7.Lb2 0-0 8.Sbd2 De7 9.Se5 Td8 10.a3 Ld7 11.f4 Le8 12.Df3 Sd7 13.Dh3 Sf8 14.Sdf3 f6 15.Sg4 Lg6 16.Lxg6 Sxg6 17.dxc5 Lxc5 18.Sd4 f5 19.Sxc6 bxc6 20.Se5 Sxe5 21.Lxe5 Lxa3 22.Tf3 Ld6 23.Lb2 Tf8 24.Ta6 Tac8 25.Tg3 Tf7 26.Dh6 e5 27.fxe5 Lxe5 28.Lxe5 Dxe5 29.Txc6 Tfc7 30.Df6 Dxf6 31.Txf6 Txc2 32.Txf5 Td2 33.h4 Te8 34.h5 Td3 35.Kf2 Tf8 36.Tgf3 Txf5 37.Txf5 d4 38.exd4 Txd4 39.Tb5 Td2+ 40.Kf3 Kf7 41.Ke4 g6 42.g4 gxh5 43.Txh5 Kg6 44.Tb5 Td6 45.Ta5 Tb6 ½-½"
+
+# Partie 3 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – David Janowski"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 3, Berlin · ECO D55"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.e3 0-0 6.Ld3 Sbd7 7.Sf3 b6 8.cxd5 exd5 9.0-0 Lb7 10.De2 c5 11.Tad1 Se4 12.Lxe7 Dxe7 13.La6 Lc6 14.Lb5 Sxc3 15.bxc3 Lb7 16.La6 Sf6 17.Lxb7 Dxb7 18.dxc5 bxc5 19.c4 Da6 20.Dc2 dxc4 21.Tc1 c3 22.Dxc3 Se4 23.Dc2 Tfe8 24.Tfd1 Df6 25.Se1 Tac8 26.Sd3 c4 27.Sf4 c3 28.Sd5 De5 29.f3 Sf6 30.e4 Sxd5 31.Txd5 Df6 32.Td3 Db6+ 33.Kh1 Da5 34.h3 h6 35.Txc3 Txc3 36.Dxc3 Dxa2 37.Ta1 De2 38.Da5 Ta8 39.Dd5 Tf8 40.Txa7 De1+ 41.Kh2 De3 42.Td7 Df4+ 43.Kg1 De3+ 44.Kf1 Dc1+ 45.Kf2 Db2+ 46.Kg3 Df6 47.Dd6 Dg5+ 48.Kh2 Te8 49.Dc7 Df6 50.Td6 Te6 51.Txe6 Dxe6 52.Db8+ Kh7 53.Df4 g6 54.h4 Kg7 55.e5 De7 56.Dd4 Kg8 57.Kg3 Dc7 58.Dd6 Da5 59.Kh2 Da4 60.Dd8+ Kh7 61.Df6 Dc4 62.Kg3 Dc7 63.Kg4 Dc4+ 64.Kg3 Dc7 65.Df4 Dd7 66.Dc4 Kg7 67.Dc3 Kg8 68.Kf2 Da7+ 69.De3 Da2+ 70.Kg3 De6 71.Dxh6 Dxe5+ 72.Df4 De1+ 73.Kh2 De7 74.Dg5 Dd6+ 75.f4 Kh7 76.h5 gxh5 77.Dxh5+ Kg8 78.De5 Dd3 79.f5 Kh7 80.Df4 Da6 81.Dh4+ Kg7 82.Dd4+ Kh7 83.Kg3 Da3+ 84.Kf4 Dc1+ 85.Ke5 Dg5 86.Dd5 Kg7 87.Df3 De7+ 88.Kf4 Dd6+ 89.Kg4 De5 90.Dg3 De4+ 91.Kg5 Dd4 92.Kh5+ Kf8 93.Da3+ Ke8 94.Df3 Ke7 95.Kg5 Dg7+ 96.Kf4 Dh6+ 97.Kg3 Dg5+ 98.Kf2 Kf6 99.g4 Dd2+ 100.Kg3 Kg5 101.f6 ½-½"
+
+# Partie 4 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Janowski – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 4, Berlin, 17.11.1910 · ECO D04"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.e3 c5 4.c4 e6 5.Ld3 Sc6 6.0-0 dxc4 7.Lxc4 a6 8.a4 Le7 9.Sc3 0-0 10.b3 cxd4 11.exd4 Sb4 12.Lb2 b6 13.De2 Lb7 14.Tad1 Sfd5 15.Se5 Sf4 16.Dg4 Sbd5 17.Sxd5 Sxd5 18.Tfe1 Lb4 19.Te2 Tc8 20.f4 Tc7 21.f5 h5 22.Dxh5 Sf4 23.Dg4 Sxe2+ 24.Dxe2 exf5 25.Dh5 Ld5 26.Td3 f6 27.Th3 fxe5 28.Dh7+ Kf7 29.Dxf5+ Ke8 30.Dh5+ Lf7 31.Dxe5+ De7 0-1"
+
+# Partie 5 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – David Janowski"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 5, Berlin, 19.11.1910 · ECO D32"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 c5 4.cxd5 exd5 5.Sf3 Le6 6.e4 dxe4 7.Sxe4 Sc6 8.Le3 cxd4 9.Sxd4 Da5+ 10.Sc3 0-0-0 11.a3 Sh6 12.b4 De5 13.Scb5 Sf5 14.Tc1 Sxe3 15.fxe3 Dxe3+ 16.Le2 Le7 17.Tc3 Lh4+ 18.g3 De4 19.0-0 Lf6 20.Txf6 gxf6 21.Lf3 De5 22.Sxa7+ Kc7 23.Saxc6 bxc6 24.Txc6+ Kb8 25.Tb6+ Kc8 26.Dc1+ Kd7 27.Sxe6 fxe6 28.Tb7+ Ke8 29.Lc6+ 1-0"
+
+# Partie 6 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Janowski – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 6, Berlin · ECO D40"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.c4 e6 4.e3 c5 5.Ld3 Sc6 6.0-0 dxc4 7.Lxc4 a6 8.Sc3 b5 9.Ld3 Lb7 10.a4 b4 11.Se4 Sxe4 12.Lxe4 Sa5 13.Lxb7 Sxb7 14.b3 Le7 15.Lb2 0-0 16.Tc1 Dd5 17.Dc2 Sa5 18.dxc5 Dxb3 19.De2 Dxa4 20.Sd4 Sb3 21.Dd1 Sxc5 22.Dg4 g6 23.Tfd1 Tac8 24.h4 Lf6 25.h5 De8 26.hxg6 fxg6 27.Tc4 Sa4 28.Txb4 Sxb2 29.Txb2 Df7 30.Tdb1 Lxd4 31.Dxd4 Tc6 32.f3 Tfc8 33.Tb7 T6c7 34.De4 Df5 35.Txc7 Txc7 36.Tb8+ Kg7 37.Dd4+ e5 38.Dd2 Df6 39.Db2 Te7 40.Db4 Tf7 41.Tb6 Dg5 42.De4 Tf6 43.Tb7+ Tf7 44.Tb6 Tf6 45.Tb1 Td6 46.Tb2 Dg3 47.Db1 e4 48.Tf2 Td3 49.Db7+ Kh6 50.Dxe4 Td1+ 51.Tf1 Td7 52.Df4+ Dxf4 53.exf4 Kg7 54.Ta1 Td6 55.Ta5 Kf6 56.Kf2 h5 57.Ke3 Tb6 58.g3 Tb3+ 59.Kf2 Tb6 60.Kg2 Tc6 61.Kh3 Tb6 62.Kh4 Tc6 63.Td5 Tb6 64.Kh3 Tb3 65.Td6+ Kf5 66.Txa6 Txf3 67.Ta8 ½-½"
+
+# Partie 7 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – David Janowski"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 7, Berlin, 24.11.1910 · ECO D32"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 c5 4.cxd5 exd5 5.Sf3 Sc6 6.Lg5 Le7 7.Lxe7 Sgxe7 8.e3 Lg4 9.dxc5 Da5 10.Da4 Dxa4 11.Sxa4 Lxf3 12.gxf3 0-0-0 13.0-0-0 The8 14.Tg1 g6 15.Lb5 Kc7 16.Sc3 Tf8 17.Se2 Se5 18.Sd4 S7c6 19.Lxc6 bxc6 20.f4 Sd7 21.Kb1 Tb8 22.Tc1 a5 23.Tc2 Tb7 24.a3 Tfb8 25.Ka2 a4 26.Tgc1 Sf6 27.Sf3 Sd7 28.Sg5 Tf8 29.Sxh7 Th8 30.Sg5 Tf8 31.e4 Sf6 32.f3 Kd7 33.Td1 Tb5 34.Td4 Ta5 35.Tcc4 Ke7 36.Txa4 Txc5 37.Ta7+ Sd7 38.b4 Tc4 39.Td2 f6 40.exd5 fxg5 41.dxc6 Txc6 42.Taxd7+ Ke6 43.fxg5 Txf3 44.Tg7 Tcc3 45.Txg6+ Ke5 46.Ta6 1-0"
+
+# Partie 8 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Janowski – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 8, Berlin, 27.11.1910 · ECO D04"
+loesung = "1.d4 d5 2.Sf3 Sf6 3.e3 c5 4.c4 e6 5.Ld3 Sc6 6.0-0 a6 7.Sc3 dxc4 8.Lxc4 b5 9.Ld3 Lb7 10.a4 b4 11.Se4 Sxe4 12.Lxe4 Sa5 13.Lxb7 Sxb7 14.De2 Ld6 15.Td1 0-0 16.b3 De7 17.Lb2 a5 18.Sd2 Tfd8 19.Sc4 Lc7 20.Tac1 cxd4 21.exd4 Td5 22.Se3 Td7 23.Dg4 Tad8 24.d5 f5 25.Df3 Sc5 26.dxe6 Txd1+ 27.Txd1 Txd1+ 28.Dxd1 Dxe6 29.Dd4 De7 30.Dd5+ Kf8 31.Dxf5+ Ke8 32.Dxh7 Df7 33.g3 Sxb3 34.Sf5 g6 35.Sg7+ Kd7 36.Dh3+ Kc6 37.Dc8 Dd5 38.Da6+ Lb6 39.Dc8+ Kd6 40.Se8+ Ke7 41.Sf6 Lxf2+ 42.Kf1 Dh1+ 43.Kxf2 Dxh2+ 44.Kf3 Dxb2 45.De8+ Kd6 46.Dd7+ Kc5 47.Se4+ Kb6 48.De6+ Kc7 49.Dd6+ Kb7 50.De7+ Kc6 51.Dd6+ Kb7 52.De7+ Kb6 53.Dd8+ Kb7 54.Dd7+ Kb6 55.De6+ Kc7 56.Df7+ Kb8 57.Df4+ Kb7 58.Df7+ Kb8 59.Df8+ Kc7 60.Df4+ Kc6 61.Dd6+ Kb7 62.Dd5+ Kb6 63.Dd8+ Kb7 64.Sd6+ Kc6 65.Sb5 De5 66.Da8+ Kd7 67.Kg2 De2+ 68.Kh3 De6+ 69.Kh2 Ke7 70.Db7+ Kf6 71.Df3+ Kg7 72.Df2 De5 73.Da7+ Kh6 74.Df7 Sd2 75.Df8+ Kh5 76.Df2 De3 77.Dxe3 Sf1+ 78.Kh3 Sxe3 79.Sd4 Kg5 80.Sb3 Sc4 81.g4 Kf4 82.Kh4 Ke3 83.Kg5 Kd3 84.Kxg6 Kc3 85.Kf6 Kxb3 86.g5 Kc3 87.g6 Sd6 88.Ke7 Sf5+ 0-1"
+
+# Partie 9 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – David Janowski"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 9, Berlin, 1.12.1910 · ECO C78"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 d6 6.Te1 b5 7.Lb3 Sa5 8.d4 Sxb3 9.axb3 Sd7 10.b4 Le7 11.b3 0-0 12.Lb2 Lf6 13.c4 Tb8 14.Dd2 Te8 15.Sa3 bxc4 16.bxc4 exd4 17.Sxd4 Lb7 18.f3 Se5 19.Sf5 Lc8 20.Se3 Lg5 21.Lxe5 Txe5 22.Sac2 Lf4 23.Df2 Th5 24.g3 Le5 25.Ta3 c6 26.f4 Lf6 27.Td1 Le7 28.c5 Dc7 29.cxd6 Lxd6 30.e5 Lf8 31.Tad3 Lh3 32.g4 Th6 33.Sf5 Th5 34.Sxg7 Lxg4 35.Sxh5 Lxh5 36.T1d2 h6 37.Td7 Db6 38.Dxb6 Txb6 39.Td8 c5 40.f5 cxb4 41.Tg2+ Kh7 42.Txf8 b3 43.Tgg8 1-0"
+
+# Partie 10 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "David Janowski – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 10, Berlin, 6.12.1910 · ECO B07"
+loesung = "1.d4 d6 2.e4 e5 3.dxe5 dxe5 4.Dxd8+ Kxd8 5.Sf3 Ld6 6.Sc3 Le6 7.Le3 Sf6 8.0-0-0 Sg4 9.Lg5+ f6 10.Lh4 Sd7 11.h3 Sh6 12.Sb5 Sf7 13.Sxd6 cxd6 14.Sd2 Tc8 15.b3 Ke7 16.Kb2 Tc7 17.c4 Thc8 18.Ld3 Sc5 19.Le2 b5 20.f3 bxc4 21.Lxc4 a5 22.Lf2 a4 23.Lxc5 Txc5 24.Tc1 axb3 25.axb3 Sd8 26.Ta1 Sc6 27.Thc1 Sd4 28.Ta7+ T8c7 29.Tca1 Kd7 30.Txc7+ Txc7 31.Ta6 Ke7 32.Tb6 f5 33.Kb1 Lxc4 34.Sxc4 fxe4 35.fxe4 Sxb3 36.Sxd6 Sd2+ 37.Ka2 g6 38.h4 Td7 39.Sb5 Sxe4 40.Kb3 Sf6 41.Tc6 Td3+ 42.Tc3 Txc3+ 43.Sxc3 Ke6 44.Kc2 Kf5 45.Kd3 Kg4 46.Ke3 Kg3 47.h5 gxh5 48.Sb5 h4 49.Sd6 Kxg2 50.Sf5 h3 51.Sh4+ Kg3 52.Sf5+ Kg4 0-1"
+
+# Partie 11 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – David Janowski"
+turnier = "WM-Kampf Lasker – Janowski 1910, Partie 11, Berlin, 8.12.1910 · ECO C30"
+loesung = "1.e4 e5 2.f4 Lc5 3.Sf3 d6 4.c3 Lg4 5.d4 Lxf3 6.gxf3 Dh4+ 7.Ke2 Lb6 8.Sa3 f5 9.Sc4 fxe4 10.fxe5 dxe5 11.Sxe5 Sc6 12.Sxc6 bxc6 13.Lg2 Dh5 14.Le3 Db5+ 15.Kf2 Se7 16.fxe4 Dxb2+ 17.Dd2 0-0+ 18.Ke2 Db5+ 19.Dd3 Dh5+ 20.Kd2 c5 21.Dc4+ Kh8 22.dxc5 La5 23.Taf1 Dg4 24.Thg1 Sf5 25.Txf5 Txf5 26.Kc2 Tb8 27.Lf1 Dh4 28.exf5 Dxh2+ 29.Tg2 De5 30.Ld4 1-0"

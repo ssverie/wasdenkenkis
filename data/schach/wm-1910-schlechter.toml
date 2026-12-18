@@ -1,0 +1,109 @@
+# Weltmeisterschaftskampf 1910 (erster von zwei in diesem Jahr): Emanuel Lasker – Carl Schlechter, 7.1.–10.2.1910, Partien 1–5 in Wien,
+# 6–10 in Berlin, auf zehn Partien angesetzt. 5 : 5 (je ein Sieg, acht Remis), Lasker bleibt Weltmeister. Schlechter gewann die 5., Lasker
+# die 10. Partie. Ob Schlechter zwei Punkte Vorsprung gebraucht hätte, ist umstritten (de und en nennen beide Lesarten).
+# Angezeigt auf /schach/partien/wm/1910-lasker-schlechter/ (Sven, 2026-12-18: „1910“).
+# Züge, Farben, Ergebnisse, ECO: PGN Mentor (pgnmentor.com/events/WorldChamp1910a.pgn, ohne Daten). Ergebnisse und Farben aller 10 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1910 (Lasker–Schlechter)“) und der de-Wikipedia
+# („Schachweltmeisterschaft 1910 (Lasker–Schlechter)“) geprüft: gleich. Zugzeilen: en-Wikipedia keine; de-Wikipedia Partie 5 (gleich) und
+# Partie 10 mit zwei abweichenden, regelgerechten Zügen: 48…Dc1+ statt PGN 48…Df2+ und 66…Kb6 statt PGN 66…Kb7. Der eigene de-Artikel
+# „Lasker – Schlechter, Berlin 1910, 10. Wettkampfpartie“ hat dieselbe Fassung wie der WM-Artikel – also eine Quelle gegen PGN Mentor,
+# PGN Mentor bleibt.
+# Ort nach de („Die ersten fünf davon wurden in Wien gespielt, die folgenden in Berlin.“); Datum und ECO bei 5 und 10 nach der
+# de-Wikipedia (abweichend nur 10: de D11, PGN D94), sonst ECO von PGN Mentor.
+# Erzeugt mit bauen.pl s (Archiv input-arc\2026-12-18\schach\wm-1910\, dort auch s/test.toml mit der de-Fassung als 210).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1910-schlechter.toml und perl skripte/loesung-nachspielen.pl … (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Lasker – Schlechter, Wien und Berlin 1910"
+slug = "1910-lasker-schlechter"
+
+# Partie 1 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Carl Schlechter – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Schlechter 1910, Partie 1, Wien · ECO C66"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 d6 5.d4 Ld7 6.Te1 exd4 7.Sxd4 Le7 8.Sc3 0-0 9.Lxc6 bxc6 10.Lg5 Te8 11.Df3 h6 12.Lh4 Sh7 13.Lxe7 Dxe7 14.Tad1 Sf8 15.h3 Sg6 16.Dg3 Dg5 17.Dxg5 hxg5 18.f3 f6 19.Kf2 Kf7 20.Sde2 a5 21.b3 Teb8 22.Sc1 Le6 23.Sd3 c5 24.Sb2 Se5 25.Sd5 Tb7 26.Te3 Sc6 27.Tc3 g6 28.a4 f5 29.Se3 Te8 30.Sec4 Ta7 31.Te1 Lxc4 32.Sxc4 Kf6 33.Se3 Se5 34.exf5 gxf5 35.g3 Th8 36.f4 gxf4 37.Sd5+ Kf7 38.Sxf4 Tb7 39.Kg2 c4 40.bxc4 Tb4 41.c5 Txa4 42.cxd6 cxd6 43.Tc7+ Kf6 44.Sd5+ Kg5 45.h4+ Kh6 46.Se7 Tf8 47.Td1 Tf7 48.Txd6+ Kh7 49.Te6 Sg6 50.Txg6 Txe7 51.Tgc6 Txc7 52.Txc7+ Kg6 53.Tc6+ Kf7 54.Kf3 Te4 55.Tc5 Kf6 56.Txa5 Tc4 57.Ta6+ Ke5 58.Ta5+ Kf6 59.Ta6+ Ke5 60.Ta5+ Kf6 61.Ta2 Ke5 62.Tb2 Tc3+ 63.Kg2 Kf6 64.Kh3 Tc6 65.Tb8 Txc2 66.Tb6+ Kg7 67.h5 Tc4 68.Tg6+ Kh7 69.Tf6 Ta4 ½-½"
+
+# Partie 2 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Carl Schlechter"
+turnier = "WM-Kampf Lasker – Schlechter 1910, Partie 2, Wien · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.a4 Sxd4 9.Sxd4 exd4 10.Dxd4 Le6 11.c3 c5 12.De5 Db8 13.Dxb8+ Txb8 14.axb5 axb5 15.Sa3 Le7 16.Lf4 Tb7 17.f3 Sf6 18.Sxb5 0-0 19.La4 c4 20.Ta2 Lc5+ 21.Kh1 Ld7 22.Ld6 Lxd6 23.Sxd6 Tb6 24.Lxd7 Sxd7 25.Sf5 Te8 26.Ta7 Sf6 27.Ta2 g6 28.Sd4 Teb8 29.Tf2 Sd7 30.h3 Sc5 31.Td2 Sd3 32.b4 cxb3 33.Sxb3 Txb3 34.Txd3 Tc8 35.Txd5 Tbxc3 ½-½"
+
+# Partie 3 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Carl Schlechter – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Schlechter 1910, Partie 3, Wien · ECO C66"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 d6 5.Te1 Le7 6.d4 exd4 7.Sxd4 Ld7 8.Sc3 0-0 9.Lxc6 bxc6 10.Lg5 Te8 11.Dd3 Sg4 12.Lxe7 Dxe7 13.Sf3 Tab8 14.b3 Se5 15.Sxe5 Dxe5 16.De3 Da5 17.Dd3 Te7 18.Te3 Tbe8 19.Tae1 f6 20.h3 Le6 21.Sa4 Lf7 22.c4 h6 23.Sc3 Kh8 24.Dd2 Lg6 25.T1e2 Lf7 26.Dd4 Db6 27.Dd2 Da5 28.Dd4 Db6 29.Dd2 Da5 30.Dd4 Db6 31.Dd2 Da5 ½-½"
+
+# Partie 4 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Carl Schlechter"
+turnier = "WM-Kampf Lasker – Schlechter 1910, Partie 4, Wien · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.a4 Tb8 9.axb5 axb5 10.dxe5 Le6 11.c3 Le7 12.Sbd2 0-0 13.Sd4 Sxd4 14.cxd4 Sxd2 15.Lxd2 c5 16.Lc2 cxd4 17.f4 f5 18.exf6 Txf6 19.f5 Lf7 20.Lf4 Tc8 21.Ld3 Dd7 22.Le5 Th6 23.Dg4 Lf6 24.Lxf6 Txf6 25.Dxd4 h6 26.Tfc1 Tfc6 27.Tf1 Dd8 28.Ta7 b4 29.Te1 Tc1 30.Txc1 Txc1+ 31.Kf2 Tc7 32.Txc7 Dxc7 33.Dxb4 De5 34.g3 h5 35.Db6 h4 36.b4 hxg3+ 37.hxg3 Db2+ 38.Kf3 Dc3 39.Dd8+ Kh7 40.Dh4+ Kg8 41.Dd8+ Kh7 42.Dh4+ Kg8 43.Ke2 Db2+ 44.Ke3 Dc1+ 45.Ke2 Db2+ 46.Ke3 Dc1+ 47.Kf2 Db2+ 48.Kg1 Dc3 49.Lf1 d4 50.Dd8+ Kh7 51.Dd6 De3+ 52.Kh2 Dd2+ 53.Kh3 De1 54.La6 Dh1+ 55.Kg4 Dd1+ 56.Kg5 Dc1+ ½-½"
+
+# Partie 5 – Züge aus PGN Mentor; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Carl Schlechter – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Schlechter 1910, Partie 5, Wien, 22.1.1910 · ECO C66"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 d6 5.d4 Ld7 6.Sc3 Le7 7.Lg5 0-0 8.dxe5 Sxe5 9.Lxd7 Sfxd7 10.Lxe7 Sxf3+ 11.Dxf3 Dxe7 12.Sd5 Dd8 13.Tad1 Te8 14.Tfe1 Sb6 15.Dc3 Sxd5 16.Txd5 Te6 17.Td3 De7 18.Tg3 Tg6 19.Tee3 Te8 20.h3 Kf8 21.Txg6 hxg6 22.Db4 c6 23.Da3 a6 24.Db3 Td8 25.c4 Td7 26.Dd1 De5 27.Dg4 Ke8 28.De2 Kd8 29.Dd2 Kc7 30.a3 Te7 31.b4 b5 32.cxb5 axb5 33.g3 g5 34.Kg2 Te8 35.Dd1 f6 36.Db3 De6 37.Dd1 Th8 38.g4 Dc4 39.a4 Dxb4 40.axb5 Dxb5 41.Tb3 Da6 42.Dd4 Te8 43.Tb1 Te5 44.Db4 Db5 45.De1 Dd3 46.Tb4 c5 47.Ta4 c4 48.Da1 Dxe4+ 49.Kh2 Tb5 50.Da2 De5+ 51.Kg1 De1+ 52.Kh2 d5 53.Ta8 Db4 54.Kg2 Dc5 55.Da6 Tb8 56.Ta7+ Kd8 57.Txg7 Db6 58.Da3 Kc8 1-0"
+
+# Partie 6 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Carl Schlechter"
+turnier = "WM-Kampf Lasker – Schlechter 1910, Partie 6, Berlin · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.a4 Tb8 9.axb5 axb5 10.dxe5 Le6 11.c3 Lc5 12.Sbd2 0-0 13.Lc2 Sxd2 14.Dxd2 Dd7 15.b4 Le7 16.Te1 f6 17.Dd3 g6 18.Lh6 Tfe8 19.exf6 Lxf6 20.Lb3 Lf7 21.Tad1 Se5 22.Sxe5 Lxe5 23.h3 Dd6 24.Lxd5 Lxd5 25.Dxd5+ Dxd5 26.Txd5 Lxc3 27.Txe8+ Txe8 28.Txb5 Te4 29.Tb8+ Kf7 30.b5 Te1+ 31.Kh2 Le5+ 32.f4 Ld4 33.Kg3 Te3+ 34.Kg4 Tb3 35.f5 Tb4 36.fxg6+ Kxg6 37.Lf4 Le5 38.g3 c6 39.Tb6 h5+ 40.Kf3 Lxf4 41.gxf4 Kf5 42.Txc6 Tb3+ 43.Kg2 Kxf4 44.Tc4+ Kg5 45.Tc5+ Kh4 46.Te5 Tg3+ 47.Kf2 Txh3 ½-½"
+
+# Partie 7 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Carl Schlechter – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Schlechter 1910, Partie 7, Berlin · ECO B57"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 g6 6.Lc4 d6 7.Sxc6 bxc6 8.e5 Sg4 9.e6 f5 10.0-0 Lg7 11.Lf4 Db6 12.Lb3 La6 13.Sa4 Dd4 14.Dxd4 Lxd4 15.c4 0-0 16.Tad1 Lf6 17.Tfe1 g5 18.Lxd6 exd6 19.Txd6 Le5 20.c5 Tfe8 21.g3 Lf6 22.Txc6 Lb7 23.Tc7 Le4 24.Sc3 Lxc3 25.bxc3 Se5 26.Td1 Sf3+ 27.Kf1 Sxh2+ 28.Ke1 Sf3+ 29.Ke2 Se5 30.Tdd7 f4 31.Tg7+ Kh8 32.Txg5 Ld3+ 33.Kd1 fxg3 34.fxg3 Sg6 35.Td5 Le4 36.Td6 Lf5 37.Ld5 Tab8 38.c6 Sf8 39.Tb7 Tbc8 40.e7 Sg6 41.Lf7 Txe7 42.Lxg6 Lg4+ 43.Kc1 Te1+ 44.Kb2 hxg6 45.Txg6 Lf5 46.Tf6 Le4 47.Txa7 Tb1+ 48.Ka3 Lxc6 ½-½"
+
+# Partie 8 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Carl Schlechter"
+turnier = "WM-Kampf Lasker – Schlechter 1910, Partie 8, Berlin · ECO C80"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Sxe4 6.d4 b5 7.Lb3 d5 8.a4 Sxd4 9.Sxd4 exd4 10.axb5 Lc5 11.c3 0-0 12.cxd4 Lb6 13.Sc3 Lb7 14.bxa6 Txa6 15.Txa6 Lxa6 16.Te1 Lb7 17.Sa4 Df6 18.Le3 La7 19.f3 Sg5 20.Sc5 Lxc5 21.dxc5 Se6 22.Dd3 Td8 23.Lc2 g6 24.b4 d4 25.Lc1 h5 26.Lb3 Ld5 27.Lxd5 Txd5 28.h3 Te5 29.Txe5 Dxe5 30.Kf2 Dd5 31.h4 Da2+ 32.De2 Db1 33.Db2 Dd3 34.De2 Db3 35.Ld2 Kh7 36.Ke1 Db1+ 37.Dd1 Df5 38.De2 Dc2 39.Dd1 Df5 40.De2 Db1+ 41.Dd1 Df5 42.De2 Db1+ 43.Dd1 Df5 ½-½"
+
+# Partie 9 – Züge aus PGN Mentor
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Carl Schlechter – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Schlechter 1910, Partie 9, Berlin · ECO B33"
+loesung = "1.e4 c5 2.Sf3 Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 e5 6.Sb3 Lb4 7.Ld3 d5 8.exd5 Sxd5 9.Ld2 Sxc3 10.bxc3 Ld6 11.Dh5 Dc7 12.0-0 Le6 13.Lg5 h6 14.f4 exf4 15.Tae1 Kd7 16.Lf5 Taf8 17.Lxf4 Lxf4 18.Sc5+ Kc8 19.Lxe6+ fxe6 20.Sxe6 Lxh2+ 21.Dxh2 Txf1+ 22.Txf1 Dd7 23.Sc5 De7 24.Dh3+ Kb8 25.Se6 Ka8 26.Sd4 Dc7 27.Df5 Tc8 28.Dc5 Sb8 29.Dxc7 Txc7 30.Tf3 a6 31.Kf2 Sc6 32.Se6 Te7 33.Te3 Kb8 34.Sd4 Tf7+ 35.Tf3 Tc7 36.Se6 Te7 37.Te3 Kc8 38.Ke2 Sd8 39.Sd4 Tf7 40.Tf3 Kd7 41.Td3 Ke7 42.Te3+ Kd6 43.Td3 Se6 44.Sf3+ Kc5 45.g3 Sc7 46.Sd2 Kc6 47.Sf3 Kb5 48.Td4 Kc5 49.Sd2 Sb5 50.Sb3+ Kb6 51.Td3 Tc7 52.Kd2 Tc4 53.Td7 Tg4 54.c4 Kc6 55.Td3 Sd6 56.Sd4+ Kc7 57.Se6+ Kc6 58.Sd8+ Kc7 59.Se6+ Kd7 60.Sxg7 Ke7 61.Sh5 Txc4 62.Te3+ Kf7 63.Tf3+ Kg6 64.Tf6+ Kxh5 65.Txd6 ½-½"
+
+# Partie 10 – Züge aus PGN Mentor; Abweichung zur de-Wikipedia, siehe Kopf, Datum und ECO von dort
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Carl Schlechter"
+turnier = "WM-Kampf Lasker – Schlechter 1910, Partie 10, Berlin, 8.2.1910 · ECO D11"
+loesung = "1.d4 d5 2.c4 c6 3.Sf3 Sf6 4.e3 g6 5.Sc3 Lg7 6.Ld3 0-0 7.Dc2 Sa6 8.a3 dxc4 9.Lxc4 b5 10.Ld3 b4 11.Sa4 bxa3 12.bxa3 Lb7 13.Tb1 Dc7 14.Se5 Sh5 15.g4 Lxe5 16.gxh5 Lg7 17.hxg6 hxg6 18.Dc4 Lc8 19.Tg1 Da5+ 20.Ld2 Dd5 21.Tc1 Lb7 22.Dc2 Dh5 23.Lxg6 Dxh2 24.Tf1 fxg6 25.Db3+ Tf7 26.Dxb7 Taf8 27.Db3 Kh8 28.f4 g5 29.Dd3 gxf4 30.exf4 Dh4+ 31.Ke2 Dh2+ 32.Tf2 Dh5+ 33.Tf3 Sc7 34.Txc6 Sb5 35.Tc4 Txf4 36.Lxf4 Txf4 37.Tc8+ Lf8 38.Kf2 Dh2+ 39.Ke1 Dh1+ 40.Tf1 Dh4+ 41.Kd2 Txf1 42.Dxf1 Dxd4+ 43.Dd3 Df2+ 44.Kd1 Sd6 45.Tc5 Lh6 46.Td5 Kg8 47.Sc5 Dg1+ 48.Kc2 Df2+ 49.Kb3 Lg7 50.Se6 Db2+ 51.Ka4 Kf7 52.Sxg7 Dxg7 53.Db3 Ke8 54.Db8+ Kf7 55.Dxa7 Dg4+ 56.Dd4 Dd7+ 57.Kb3 Db7+ 58.Ka2 Dc6 59.Dd3 Ke6 60.Tg5 Kd7 61.Te5 Dg2+ 62.Te2 Dg4 63.Td2 Da4 64.Df5+ Kc7 65.Dc2+ Dxc2+ 66.Txc2+ Kb7 67.Te2 Sc8 68.Kb3 Kc6 69.Tc2+ Kb7 70.Kb4 Sa7 71.Kc5 1-0"
