@@ -1,0 +1,164 @@
+# Weltmeisterschaftskampf 1908: Emanuel Lasker – Siegbert Tarrasch, 17.8.–30.9.1908, Partien 1–4 in Düsseldorf (Kunstpalast), 5–16 in
+# München. Sieger, wer zuerst acht Partien gewinnt. Lasker 10½ : 5½ (8 Siege, 3 Niederlagen, 5 Remis), Lasker bleibt Weltmeister.
+# Angezeigt auf /schach/partien/wm/1908-lasker-tarrasch/ (Sven, 2026-12-18: „Ja, 1908“).
+# Züge, Farben, Ergebnisse: PGN Mentor (pgnmentor.com/events/WorldChamp1908.pgn, ohne Daten). Ergebnisse und Farben aller 16 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1908“) und der de-Wikipedia („Schachweltmeisterschaft 1908“)
+# geprüft: gleich. Zugzeilen: en-Wikipedia alle 16, de-Wikipedia 11 (1–5, 7, 10–13, 16). Gleich in 12 bzw. 10 Partien; Abweichungen:
+#   Partie 13: Schlusszug 44.Df8 in en und de, PGN Mentor 44.Df6 – nach Mehrheit Df8 (regelgerecht geprüft; en schreibt 30…Txf3 mit +).
+#   Partie 9 (nur en): Zugumstellung 7…Sbd7 8.Lxf6 Sxf6 9.Lf3 Dxd1+ statt PGN 7…Dxd1+ 8.Txd1 Sbd7 …, dazu bei PGN 72.Kf3 – PGN bleibt.
+#   Partie 14 (nur en): Ende 118…Kh4 119.Kf5 Tb3 statt PGN 118…Tb3 119.Kf4 Kh4 – PGN bleibt.
+#   Partie 15 (nur en): ein Zug mehr, 52.Kb6 – PGN bleibt.
+# Ort nach de („Die ersten vier Partien wurden im Kunstpalast von Düsseldorf gespielt, die übrigen in München.“); Datum und ECO der
+# de-Partien nach der de-Wikipedia (abweichend von PGN Mentor: 3 C99/C98, 7 C12/C15, 13 D32/D40 – en wie de). Partie 9 ohne de: ECO C12
+# nach en (MacCutcheon-Variante; PGN C15). Sonst ECO von PGN Mentor (gleich mit en).
+# Erzeugt mit bauen.pl t (Archiv input-arc\2026-12-18\schach\wm-1908\, dort auch t/test.toml mit den abweichenden Wikipedia-Fassungen).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1908.toml und perl skripte/loesung-nachspielen.pl … (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Lasker – Tarrasch, Düsseldorf und München 1908"
+slug = "1908-lasker-tarrasch"
+
+# Partie 1 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Siegbert Tarrasch"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 1, Düsseldorf, 17.8.1908 · ECO C68"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.Lxc6 dxc6 5.d4 exd4 6.Dxd4 Dxd4 7.Sxd4 c5 8.Se2 Ld7 9.b3 Lc6 10.f3 Le7 11.Lb2 Lf6 12.Lxf6 Sxf6 13.Sd2 0-0-0 14.0-0-0 Td7 15.Sf4 Te8 16.Sc4 b6 17.a4 a5 18.Txd7 Sxd7 19.Td1 Se5 20.Sxe5 Txe5 21.c4 Te8 22.Sh5 Tg8 23.Td3 f6 24.Kd2 Le8 25.Sg3 Ld7 26.Ke3 Te8 27.Sh5 Te7 28.g4 c6 29.h4 Kc7 30.g5 f5 31.Sg3 fxe4 32.Sxe4 Lf5 33.h5 Td7 34.Tc3 Td1 35.Kf4 Ld7 36.Te3 Th1 37.Sg3 Th4+ 38.Ke5 Th3 39.f4 Kd8 40.f5 Th4 41.f6 gxf6+ 42.Kxf6 Le8 43.Sf5 Tf4 44.g6 hxg6 45.hxg6 Tg4 46.Txe8+ Kxe8 47.g7 Kd7 48.Sh4 Txg7 49.Kxg7 Ke6 50.Sf3 Kf5 51.Kf7 Ke4 52.Ke6 Kd3 53.Kd6 Kc3 54.Kxc6 Kxb3 55.Kb5 1-0"
+
+# Partie 2 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Siegbert Tarrasch – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 2, Düsseldorf, 19.8.1908 · ECO C66"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 d6 5.d4 Ld7 6.Sc3 Le7 7.Te1 exd4 8.Sxd4 0-0 9.Sxc6 Lxc6 10.Lxc6 bxc6 11.Se2 Dd7 12.Sg3 Tfe8 13.b3 Tad8 14.Lb2 Sg4 15.Lxg7 Sxf2 16.Kxf2 Kxg7 17.Sf5+ Kh8 18.Dd4+ f6 19.Dxa7 Lf8 20.Dd4 Te5 21.Tad1 Tde8 22.Dc3 Df7 23.Sg3 Lh6 24.Df3 d5 25.exd5 Le3+ 26.Kf1 cxd5 27.Td3 De6 28.Te2 f5 29.Td1 f4 30.Sh1 d4 31.Sf2 Da6 32.Sd3 Tg5 33.Ta1 Dh6 34.Ke1 Dxh2 35.Kd1 Dg1+ 36.Se1 Tge5 37.Dc6 T5e6 38.Dxc7 T8e7 39.Dd8+ Kg7 40.a4 f3 41.gxf3 Lg5 0-1"
+
+# Partie 3 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Siegbert Tarrasch"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 3, Düsseldorf, 22.8.1908 · ECO C99"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 Sa5 9.Lc2 c5 10.d4 Dc7 11.Sbd2 Sc6 12.h3 0-0 13.Sf1 cxd4 14.cxd4 Sxd4 15.Sxd4 exd4 16.Sg3 Sd7 17.Lb3 Db6 18.Sf5 Lf6 19.Lf4 Se5 20.Ld5 Ta7 21.Db3 Tc7 22.g4 g6 23.Sh6+ Kg7 24.g5 Ld8 25.Dg3 f6 26.Sf5+ Kh8 27.Sh4 fxg5 28.Lxg5 Lxg5 29.Dxg5 d3 30.Kh1 Tc2 31.Te3 Tfxf2 32.Sg2 d2 33.Tg1 Tc1 34.De7 Txg1+ 35.Kxg1 d1=D+ 36.Kxf2 Df3+ 37.Ke1 Da5+ 38.Tc3 Lxh3 39.Dxd6 Daxc3+ 40.bxc3 Dxc3+ 41.Ke2 Dc2+ 42.Ke3 Dd3+ 43.Kf4 g5+ 44.Kxg5 Sf7+ 0-1"
+
+# Partie 4 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Siegbert Tarrasch – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 4, Düsseldorf, 24.8.1908 · ECO C66"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 d6 5.d4 Ld7 6.Sc3 Le7 7.Te1 exd4 8.Sxd4 Sxd4 9.Dxd4 Lxb5 10.Sxb5 0-0 11.Lg5 h6 12.Lh4 Te8 13.Tad1 Sd7 14.Lxe7 Txe7 15.Dc3 Te5 16.Sd4 Tc5 17.Db3 Sb6 18.f4 Df6 19.Df3 Te8 20.c3 a5 21.b3 a4 22.b4 Tc4 23.g3 Td8 24.Te3 c5 25.Sb5 cxb4 26.Txd6 Txd6 27.e5 Txf4 28.gxf4 Dg6+ 29.Kh1 Db1+ 30.Kg2 Td2+ 31.Te2 Dxa2 32.Txd2 Dxd2+ 33.Kg3 a3 34.e6 De1+ 35.Kg4 Dxe6+ 36.f5 Dc4+ 37.Sd4 a2 38.Dd1 Sd5 39.Da4 Sxc3 40.De8+ Kh7 41.Kh5 a1=D 0-1"
+
+# Partie 5 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Siegbert Tarrasch"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 5, München, 1.9.1908 · ECO C98"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 Sa5 9.Lc2 c5 10.d4 Dc7 11.Sbd2 Sc6 12.h3 0-0 13.Sf1 cxd4 14.cxd4 Sxd4 15.Sxd4 exd4 16.Lg5 h6 17.Lh4 Db6 18.Dd3 g5 19.Lg3 Le6 20.Tad1 Tfc8 21.Lb1 Sd7 22.e5 Sf8 23.Df3 d5 24.Dh5 Kg7 25.f4 f5 26.exf6+ Lxf6 27.fxg5 hxg5 28.Le5 d3+ 29.Kh1 Sg6 30.Dxg5 Lf7 31.Sg3 Lxe5 32.Txe5 Th8 33.Lxd3 Ta7 34.Tde1 Kf8 35.Lxg6 Dxg6 36.De3 Tc7 37.Sf5 Dc6 38.Dg5 1-0"
+
+# Partie 6 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Siegbert Tarrasch – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 6, München · ECO C10"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Sf6 5.Sxf6+ Dxf6 6.Sf3 Ld7 7.Lg5 Dg6 8.Ld3 f5 9.h4 Sc6 10.De2 h6 11.Lf4 0-0-0 12.0-0-0 Ld6 13.Le5 The8 14.h5 Df7 15.c3 Sxe5 16.Sxe5 Lxe5 17.Dxe5 Df6 18.f4 Dxe5 19.fxe5 Te7 20.Le2 Lc6 21.Lf3 Le8 22.Tdg1 c6 23.Th2 Kc7 24.Kc2 Kb6 25.b4 Kc7 26.g4 fxg4 27.Txg4 a5 28.a3 axb4 29.axb4 Ta8 30.Kd3 Td8 31.Le4 b5 32.Ke3 Kb6 33.Tg3 Ta8 34.Thg2 Ta3 35.Kd3 Lxh5 36.Txg7 Txg7 37.Txg7 Ta2 38.Td7 Le2+ 39.Ke3 Lc4 40.Td6 Ta3 41.Txc6+ Ka7 42.Kf4 Txc3 43.d5 exd5 44.Lxd5 Tc1 45.Lxc4 bxc4 46.e6 c3 47.Ke3 Kb7 48.b5 Te1+ 49.Kd3 h5 50.Kxc3 h4 51.Tc4 Txe6 52.Txh4 Kb6 53.Kb4 Tg6 ½-½"
+
+# Partie 7 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Siegbert Tarrasch"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 7, München, 5.9.1908 · ECO C12"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.Lg5 Lb4 5.Ld3 dxe4 6.Lxe4 c5 7.dxc5 Lxc3+ 8.bxc3 Da5 9.Lxf6 gxf6 10.Dd4 e5 11.De3 Dc7 12.Se2 Sd7 13.Df3 Ke7 14.c6 Sc5 15.cxb7 Lxb7 16.Lxb7 Dxb7 17.De3 Tac8 18.0-0 De4 19.Tab1 Thd8 20.Sg3 Dxe3 21.fxe3 Td2 22.Tf2 Tcd8 23.Tb5 Td1+ 24.Tf1 Sa4 25.Se4 Sb6 26.Ta5 Sc8 27.Tc5 Sb6 28.Tc7+ Kf8 29.Sxf6 Txf1+ 30.Kxf1 Kg7 31.Sg4 Td5 32.Txa7 h5 33.e4 Tc5 34.Se3 Txc3 35.Ke2 Sc4 36.Sf5+ Kh8 37.Txf7 Txc2+ 38.Kd3 Tc1 39.Se3 Sxe3 40.Kxe3 Tc3+ 41.Kf2 Tc2+ 42.Kg3 h4+ 43.Kh3 Te2 44.Tf5 Txe4 45.Tg5 Kh7 46.Tg4 Te3+ 47.Kxh4 Ta3 48.Kg5 Txa2 49.Kf5 Te2 50.h3 Kh6 51.g3 Te3 52.h4 Kh7 53.Tg5 Te1 54.g4 Kh6 55.Kf6 Kh7 56.Txe5 Tf1+ 57.Kg5 Tf7 58.h5 Ta7 59.Tb5 Tg7+ 60.Kf4 Ta7 61.g5 Kg7 62.Kf5 Tf7+ 63.Kg4 Ta7 64.h6+ Kg6 65.Tb6+ Kh7 66.Kh5 Ta5 67.Tb7+ Kg8 68.Te7 Tb5 69.Kg6 Tb6+ 70.Kf5 Tb5+ 71.Kf6 Tb8 72.g6 Ta8 73.Te5 Kh8 74.Kg5 Tg8 75.Tb5 Te8 76.h7 1-0"
+
+# Partie 8 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Siegbert Tarrasch – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 8, München · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Le7 6.De2 Sd6 7.Lxc6 bxc6 8.dxe5 Sb7 9.Te1 0-0 10.Sc3 Sc5 11.Sd4 Se6 12.Le3 Sxd4 13.Lxd4 c5 14.Le3 d5 15.exd6 Lxd6 16.Dh5 Lb7 17.Tad1 Te8 18.Sb5 Df6 19.Sxd6 cxd6 20.Lc1 Te6 21.c3 Tae8 22.Te3 Te5 23.Tde1 h6 24.Dg4 T8e6 25.Txe5 dxe5 26.f3 De7 27.Le3 Ld5 28.b3 c4 29.bxc4 Lc6 30.Tb1 Dc7 31.c5 Dd8 32.Df5 e4 33.f4 Dd3 34.Te1 Dxc3 35.Kf2 Dc4 36.Dg4 Dxa2+ 37.Te2 Dc4 38.Td2 Lb5 39.Dd1 Ta6 40.Tc2 De6 41.h3 Ld3 42.Td2 f5 43.Kg3 Ta3 44.Kh2 a5 45.Dc1 Ta4 46.Dc3 Tb4 47.c6 Tc4 48.Dxa5 Txc6 ½-½"
+
+# Partie 9 – Züge aus PGN Mentor (en-Wikipedia mit Zugumstellung in den Zügen 7–10 und ohne den Schlusszug 72.Kf3); ECO C12 wie en (MacCutcheon-Variante; PGN Mentor C15)
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Siegbert Tarrasch"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 9, München · ECO C12"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.Lg5 Lb4 5.Ld3 dxe4 6.Lxe4 c5 7.dxc5 Dxd1+ 8.Txd1 Sbd7 9.Lxf6 Sxf6 10.Lf3 Lxc5 11.Sge2 Ke7 12.0-0 Ld7 13.Sc1 Tab8 14.Sd3 Ld6 15.Td2 Thd8 16.Te1 Le8 17.Ted1 b5 18.g3 b4 19.Se2 Tbc8 20.Sd4 a5 21.Sb3 Lc7 22.Lb7 Tb8 23.Lg2 Lb6 24.Se5 Txd2 25.Txd2 Tc8 26.Kf1 Lb5+ 27.Ke1 a4 28.Sc1 Sd7 29.Sxd7 Lxd7 30.Lf1 La5 31.b3 Lc6 32.Lc4 e5 33.Sd3 f6 34.Ke2 Le8 35.f3 Td8 36.Sc5 Txd2+ 37.Kxd2 axb3 38.Sxb3 Lb6 39.c3 bxc3+ 40.Kxc3 Lg1 41.h3 Lf2 42.g4 Le1+ 43.Kd3 Lc6 44.Ke3 Kd6 45.Lg8 h6 46.Lh7 Le8 47.Ld3 Lf7 48.Lb5 Lb4 49.Ld3 La3 50.Lb5 Kd5 51.Ld3 h5 52.Ke2 h4 53.Ke3 Lg8 54.Ke2 Kd6 55.Ke3 Ld5 56.Lg6 Ke7 57.Le4 Lc4 58.Ld3 Lf7 59.Ke2 Kf8 60.Le4 g6 61.Sa1 Kg7 62.Sc2 Lc5 63.a4 Kh6 64.a5 Kg5 65.Se1 f5 66.gxf5 gxf5 67.Lb7 Lc4+ 68.Sd3 Lb4 69.a6 e4 70.fxe4 fxe4 71.Lxe4 Lxa6 72.Kf3 ½-½"
+
+# Partie 10 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Siegbert Tarrasch – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 10, München, 14.9.1908 · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Le7 6.De2 Sd6 7.Lxc6 bxc6 8.dxe5 Sb7 9.Sc3 0-0 10.Te1 Sc5 11.Sd4 Se6 12.Le3 Sxd4 13.Lxd4 c5 14.Le3 d5 15.exd6 Lxd6 16.Se4 Lb7 17.Sxd6 cxd6 18.c4 Df6 19.Tad1 Tfe8 20.Dg4 Lc6 21.Te2 Te4 22.Dg3 De6 23.h3 Td8 24.Ted2 Te5 25.Lh6 Dg6 26.Lf4 Te6 27.Lxd6 Dh5 28.Dg4 Dxg4 29.hxg4 Te4 30.Lxc5 Txd2 31.Txd2 h5 32.Td6 1-0"
+
+# Partie 11 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Siegbert Tarrasch"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 11, München, 15.9.1908 · ECO C12"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 Sf6 4.Lg5 Lb4 5.exd5 Dxd5 6.Sf3 c5 7.Lxf6 gxf6 8.Dd2 Lxc3 9.Dxc3 Sd7 10.Td1 Tg8 11.dxc5 Dxc5 12.Dd2 Db6 13.c3 a6 14.Dc2 f5 15.g3 Sc5 16.Lg2 Dc7 17.De2 b5 18.0-0 Lb7 19.c4 b4 20.Dd2 Tb8 21.Dh6 Lxf3 22.Lxf3 De5 23.Tfe1 Dxb2 24.Df4 Tc8 25.Dd6 f6 26.Lh5+ Tg6 27.Lxg6+ hxg6 28.Txe6+ 1-0"
+
+# Partie 12 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Siegbert Tarrasch – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 12, München, 16.9.1908 · ECO C49"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.Sc3 Lb4 5.0-0 d6 6.Sd5 Lc5 7.d4 exd4 8.Sxd4 Lxd4 9.Dxd4 0-0 10.Sxf6+ Dxf6 11.Dxf6 gxf6 12.Lh6 Te8 13.Tfe1 a6 14.Lf1 Kh8 15.Ld2 Se7 16.Lc3 Sg8 17.f4 Kg7 18.Te3 Kf8 19.Ld3 Ld7 20.Tae1 Lb5 21.e5 Lxd3 22.Txd3 fxe5 23.fxe5 dxe5 24.Txe5 b6 25.Th5 h6 26.Ld2 Te6 27.Td7 Tc8 28.Tf5 Te7 29.Txe7 Kxe7 30.Te5+ Kf6 31.Lc3 Kg6 32.Te3 Td8 33.Tg3+ Kf5 34.Tg7 Ke6 35.Th7 c5 36.Kf2 b5 37.Ke2 b4 38.Ld2 Td4 39.g3 Tg4 40.Lxh6 Sf6 41.Th8 Tc4 42.Kd1 Sg4 43.Lf4 Kf5 44.b3 Tc3 45.Ld2 Tf3 46.Th5+ Ke4 47.Th4 Kf5 48.h3 Sf6 49.Tf4+ Txf4 50.Lxf4 Ke4 51.Ke2 c4 52.Lg5 Sd5 53.bxc4 Sc3+ 54.Kd2 Kf5 55.Lf4 Sxa2 56.c5 Ke6 57.c6 Sc3 58.Kd3 Sd5 59.Kc4 Se7 60.Kc5 a5 61.c7 Kd7 62.Kb6 Sf5 63.Kxa5 Sd4 64.Kxb4 Sxc2+ 65.Kc4 1-0"
+
+# Partie 13 – Züge aus PGN Mentor bis 43…Kh7; Schlusszug 44.Df8 nach Mehrheit (en- und de-Wikipedia, PGN Mentor 44.Df6); Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Siegbert Tarrasch"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 13, München, 23.9.1908 · ECO D32"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 c5 4.Sf3 Sc6 5.e3 Sf6 6.a3 Ld6 7.dxc5 Lxc5 8.b4 Ld6 9.Lb2 0-0 10.Tc1 a5 11.b5 Se5 12.cxd5 exd5 13.Le2 Le6 14.0-0 De7 15.a4 Tac8 16.Sd4 Sc4 17.La1 Lb8 18.Te1 Dd6 19.g3 Tfd8 20.Sb1 Sb6 21.Lc3 Te8 22.Db3 Sc4 23.Sxe6 Dxe6 24.Lxf6 gxf6 25.Ted1 La7 26.Lf3 Sxe3 27.Txc8 Dxc8 28.b6 Lxb6 29.fxe3 Txe3 30.Dxb6 Txf3 31.Dxa5 Dc4 32.Dd2 f5 33.Tc1 Dg4 34.Dxd5 f4 35.Sd2 Te3 36.Tf1 Te6 37.Txf4 Dd1+ 38.Kg2 b6 39.Dd7 De2+ 40.Tf2 Dh5 41.Sf3 h6 42.Sd4 Te5 43.Dd8+ Kh7 44.Df8 1-0"
+
+# Partie 14 – Züge aus PGN Mentor (en-Wikipedia ab 118…Kh4 anders: 119.Kf5 Tb3 statt 118…Tb3 119.Kf4 Kh4; nur eine Quelle, PGN bleibt)
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Siegbert Tarrasch – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 14, München · ECO C67"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.0-0 Sxe4 5.d4 Le7 6.De2 Sd6 7.Lxc6 bxc6 8.dxe5 Sb7 9.Te1 0-0 10.Sc3 Sc5 11.Sd4 Se6 12.Le3 Sxd4 13.Lxd4 c5 14.Le3 d5 15.exd6 Lxd6 16.Tad1 Dh4 17.h3 Db4 18.Lc1 Le6 19.a3 Db7 20.De4 Dxe4 21.Sxe4 Tfd8 22.Le3 Lf5 23.Sxc5 Lxc2 24.Td2 Lf5 25.Sb7 Td7 26.Ted1 Le6 27.Sxd6 cxd6 28.Txd6 Txd6 29.Txd6 a5 30.b4 axb4 31.axb4 Kf8 32.b5 Ke7 33.Td1 Td8 34.Tb1 Ld5 35.Lg5+ f6 36.Lf4 Lb7 37.Te1+ Kd7 38.Tc1 Ke6 39.b6 Td7 40.Te1+ Kd5 41.Te8 Kc6 42.Le3 La6 43.Ta8 Ld3 44.Tb8 La6 45.Kh2 Ld3 46.Lf4 Lg6 47.Le3 Ld3 48.g4 Lg6 49.Kg3 h5 50.f4 hxg4 51.hxg4 Te7 52.Tc8+ Kb7 53.Tc3 Le4 54.Ta3 Kc6 55.Tc3+ Kb7 56.Ta3 Kc6 57.Tc3+ Kb7 58.f5 g6 59.g5 Tf7 60.gxf6 Txf6 61.Tc7+ Ka6 62.Ta7+ Kb5 63.b7 Lxb7 64.Txb7+ Kc4 65.Kf4 gxf5 66.Ke5 Tf8 67.Tc7+ Kd3 68.Lc5 Td8 69.Lb4 f4 70.Tc3+ Ke2 71.Ke4 Te8+ 72.Kxf4 Te6 73.Lc5 Kd2 74.Ld4 Th6 75.Ke4 Te6+ 76.Kd5 Te7 77.Ta3 Te8 78.Le5 Tg8 79.Ke4 Tg4+ 80.Kd5 Tg8 81.Ld4 Te8 82.Tf3 Ke2 83.Tg3 Kd2 84.Le5 Td8+ 85.Ke4 Kc2 86.Tc3+ Kd2 87.Tb3 Tc8 88.Th3 Te8 89.Th2+ Kc1 90.Kd4 Td8+ 91.Kc3 Kd1 92.Ld4 Ke1 93.Kd3 Tf8 94.Tg2 Tf7 95.Le3 Td7+ 96.Ld4 Tf7 97.Tg5 Tf8 98.Tb5 Kf1 99.Tb1+ Kg2 100.Tg1+ Kh3 101.Le3 Kh4 102.Ke4 Tf7 103.Ld4 Tf8 104.Lg7 Ta8 105.Lf6+ Kh3 106.Le5 Ta4+ 107.Kf5 Ta3 108.Lf4 Ta5+ 109.Ke4 Kh4 110.Lg3+ Kh5 111.Le5 Kh4 112.Kf5 Ta3 113.Tg2 Tb3 114.Ta2 Tf3+ 115.Lf4 Tb3 116.Tg2 Tb5+ 117.Ke4 Kh5 118.Le5 Tb3 119.Kf4 Kh4 ½-½"
+
+# Partie 15 – Züge aus PGN Mentor (en-Wikipedia mit einem Zug mehr, 52.Kb6; nur eine Quelle, PGN bleibt)
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Siegbert Tarrasch"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 15, München · ECO D02"
+loesung = "1.d4 d5 2.Sf3 c5 3.dxc5 e6 4.e4 Lxc5 5.exd5 exd5 6.Lb5+ Sc6 7.0-0 Sf6 8.Sc3 0-0 9.Lg5 Le7 10.Lxf6 Lxf6 11.Dxd5 Lxc3 12.Dxd8 Txd8 13.bxc3 Sa5 14.Tfe1 Ld7 15.Ld3 Te8 16.Sd4 Kf8 17.Sb3 b6 18.Sxa5 bxa5 19.Kf1 Tac8 20.c4 Le6 21.Te5 Lxc4 22.Txa5 Lxd3+ 23.cxd3 Tc3 24.Txa7 Txd3 25.Te1 Td2 26.Txe8+ Kxe8 27.Ke1 Tb2 28.a4 g6 29.a5 Ta2 30.a6 Kf8 31.Ta8+ Kg7 32.g4 Kf6 33.h4 h5 34.gxh5 gxh5 35.a7 Kg7 36.Kd1 Kh7 37.Kc1 Kg7 38.Kb1 Ta5 39.Kc2 Ta2+ 40.Kc3 Ta3+ 41.Kc4 Ta4+ 42.Kb5 Ta1 43.f4 Tb1+ 44.Kc5 Ta1 45.Kd6 Kf6 46.Kd7 Kf5 47.Kc6 Kxf4 48.Kb6 Tb1+ 49.Kc5 Tc1+ 50.Kb5 Tb1+ 51.Kc6 Tc1+ ½-½"
+
+# Partie 16 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Siegbert Tarrasch – Emanuel Lasker"
+turnier = "WM-Kampf Lasker – Tarrasch 1908, Partie 16, München, 30.9.1908 · ECO C49"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.Sc3 Lb4 5.0-0 0-0 6.d3 d6 7.Lg5 Le6 8.d4 exd4 9.Sxd4 h6 10.Lh4 Se5 11.f4 Lc5 12.Lxf6 Dxf6 13.fxe5 Dxe5 14.Se2 Lg4 15.Tf3 Lxf3 16.gxf3 f5 17.Dd3 c6 18.Lc4+ Kh8 19.Kh1 b5 20.Lb3 fxe4 21.Dxe4 Dxe4 22.fxe4 Tae8 23.Sxc6 Txe4 24.Sg3 Tee8 25.Td1 Tf2 26.Sd4 Lxd4 0-1"
