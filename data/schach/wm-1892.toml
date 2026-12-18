@@ -1,0 +1,227 @@
+# Weltmeisterschaftskampf 1892: Wilhelm Steinitz – Mikhail Chigorin, Havanna, 1.1.–28.2.1892. Angesetzt auf 20 Partien (10½ Punkte
+# gewinnen); bei 10 : 10 weiter, bis einer zehn Siege hat. Nach 20 Partien 10 : 10 (je acht Siege), 21 remis, Steinitz gewinnt 22 und 23.
+# Steinitz 12½ : 10½ (10 Siege, 8 Niederlagen, 5 Remis), bleibt Weltmeister.
+# Angezeigt auf /schach/partien/wm/1892-steinitz-chigorin/ (Sven, 2026-12-18: „Ja, 1892“).
+# Züge, Farben, Ergebnisse: PGN Mentor (pgnmentor.com/events/WorldChamp1892.pgn, ohne Daten). Ergebnisse und Farben aller 23 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1892“) und der de-Wikipedia („Schachweltmeisterschaft 1892“)
+# geprüft: gleich. Zugzeilen: en-Wikipedia alle 23, de-Wikipedia 18 (alle außer 2, 3, 5, 9, 21); wo beide eine Partie haben, sind sie gleich.
+# In drei Partien weichen beide von PGN Mentor ab, dort gilt die Mehrheit (alle Fassungen regelgerecht nachgespielt):
+#   Partie 15: 19…f6 statt PGN 19…h6.
+#   Partie 17: 14…Sd4 statt PGN 14…Sb4.
+#   Partie 18: 16…c6 statt PGN 16…c5 (PGN schlägt dann 17.dxc6 en passant).
+# Ort: alle Partien in Havanna (de „Schachklub von Havanna“, en „held in the same city, Havana“, de-Partieköpfe ebenso). Datum und ECO
+# der de-Partien nach der de-Wikipedia (abweichend von PGN Mentor: 18 A04/A85, 20 D05/D37), sonst ECO von PGN Mentor (en: 21 C28, PGN C25).
+# Erzeugt mit bauen.pl s und mehrheit.pl (Archiv input-arc\2026-12-18\schach\wm-1892\, dort auch s/test.toml mit den Wikipedia-Fassungen).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1892.toml und perl skripte/loesung-nachspielen.pl … (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Steinitz – Chigorin, Havanna 1892"
+slug = "1892-steinitz-chigorin"
+
+# Partie 1 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 1, Havanna, 1.1.1892 · ECO C52"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.b4 Lxb4 5.c3 La5 6.0-0 d6 7.d4 Lg4 8.Lb5 exd4 9.cxd4 Ld7 10.Lb2 Sce7 11.Lxd7+ Dxd7 12.Sa3 Sh6 13.Sc4 Lb6 14.a4 c6 15.e5 d5 16.Sd6+ Kf8 17.La3 Kg8 18.Tb1 Shf5 19.Sxf7 Kxf7 20.e6+ Kxe6 21.Se5 Dc8 22.Te1 Kf6 23.Dh5 g6 24.Lxe7+ Kxe7 25.Sxg6+ Kf6 26.Sxh8 Lxd4 27.Tb3 Dd7 28.Tf3 Txh8 29.g4 Tg8 30.Dh6+ Tg6 31.Txf5+ 1-0"
+
+# Partie 2 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 2, Havanna · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 d6 5.c3 g6 6.Sbd2 Lg7 7.Sf1 0-0 8.Se3 d5 9.Dc2 a6 10.La4 dxe4 11.dxe4 Sd7 12.0-0 Sc5 13.Lxc6 bxc6 14.Td1 De7 15.b3 Se6 16.Sc4 Sf4 17.Lxf4 exf4 18.Sd4 c5 19.Se2 g5 20.Te1 Lb7 21.f3 Tae8 22.Tad1 g4 23.Sxf4 Dg5 24.Sd5 gxf3 25.Te3 f5 26.e5 f4 27.Txf3 Lxe5 28.Tf2 f3 29.Sxe5 Txe5 30.c4 Lxd5 31.cxd5 Tfe8 32.Txf3 ½-½"
+
+# Partie 3 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 3, Havanna · ECO C52"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.b4 Lxb4 5.c3 La5 6.0-0 d6 7.d4 Lg4 8.Lb5 exd4 9.cxd4 Ld7 10.Lb2 Sf6 11.Sa3 0-0 12.d5 Se7 13.Lxf6 gxf6 14.Lxd7 Dxd7 15.Sc4 Lb6 16.Sh4 Kh8 17.Df3 f5 18.Sxb6 axb6 19.exf5 Ta4 20.g3 c6 21.dxc6 bxc6 22.Tfe1 Sd5 23.Dh5 Tg8 24.Kh1 Sf6 25.Df3 d5 26.Te2 d4 27.Tae1 Dd5 28.Te7 Kg7 29.Kg1 Dxf3 30.Sxf3 Sd5 31.Td7 d3 32.Td1 Te8 ½-½"
+
+# Partie 4 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 4, Havanna, 7.1.1892 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 d6 5.c3 g6 6.Sbd2 Lg7 7.Sf1 0-0 8.La4 Sd7 9.Se3 Sc5 10.Lc2 Se6 11.h4 Se7 12.h5 d5 13.hxg6 fxg6 14.exd5 Sxd5 15.Sxd5 Dxd5 16.Lb3 Dc6 17.De2 Ld7 18.Le3 Kh8 19.0-0-0 Tae8 20.Df1 a5 21.d4 exd4 22.Sxd4 Lxd4 23.Txd4 Sxd4 24.Txh7+ Kxh7 25.Dh1+ Kg7 26.Lh6+ Kf6 27.Dh4+ Ke5 28.Dxd4+ 1-0"
+
+# Partie 5 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 5, Havanna · ECO C52"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.b4 Lxb4 5.c3 La5 6.0-0 d6 7.d4 Lg4 8.Lb5 exd4 9.cxd4 Ld7 10.Lb2 Sf6 11.Sa3 0-0 12.d5 Sb8 13.Tc1 Lxb5 14.Sxb5 Sbd7 15.Dc2 a6 16.Sbd4 g6 17.Se2 Te8 18.Sg3 Tc8 19.Dd3 De7 20.Da3 Lb6 21.Dc3 c6 22.Sd4 Lxd4 23.Dxd4 cxd5 24.exd5 De5 25.Db4 Dxd5 26.Tcd1 Dxa2 27.Txd6 Te6 28.Lxf6 Sxf6 29.Dxb7 Tce8 30.Tdd1 h5 31.Ta1 Dc4 32.Tfc1 Df4 33.h3 h4 34.Sf1 Te2 35.Df3 Dxf3 36.gxf3 Sd5 37.Tc4 Tb2 38.Td1 Sb6 39.Tc6 a5 40.Se3 a4 41.Td3 Ta8 42.Ta3 Td8 43.f4 Tb5 44.Kg2 Td4 45.Kf3 Tbb4 46.f5 gxf5 47.Tf6 Tf4+ 48.Kg2 Tb2 49.Sd1 Td2 50.Txb6 Txd1 51.Ta6 Td2 52.Tf3 Txf3 53.Kxf3 Td3+ 54.Kf4 a3 55.Kxf5 ½-½"
+
+# Partie 6 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 6, Havanna, 12.1.1892 · ECO C59"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.Sg5 d5 5.exd5 Sa5 6.Lb5+ c6 7.dxc6 bxc6 8.Le2 h6 9.Sh3 Lc5 10.0-0 0-0 11.d3 Sd5 12.c4 Se7 13.Kh1 Lxh3 14.gxh3 Sf5 15.f4 exf4 16.Lxf4 Se3 17.Lxe3 Lxe3 18.Sc3 Tb8 19.Tb1 Dd7 20.b4 Sb7 21.b5 Sd8 22.Lg4 Dd4 23.Tb3 cxb5 24.Sxb5 Dc5 25.Tf5 De7 26.Sc3 Txb3 27.axb3 Ld4 28.Sd5 Dd6 29.b4 g6 30.Tf1 Sc6 31.Dd2 Kg7 32.Lf3 Td8 33.Lg2 Le5 34.De3 Td7 35.Te1 f6 36.b5 Sd4 37.Df2 Db8 38.Le4 Se6 39.Tf1 Tf7 40.Lxg6 Kxg6 41.Df5+ Kg7 42.Dxe6 Db7 43.d4 Lb8 44.Tg1+ Kf8 45.Df5 Ld6 46.c5 Le7 47.c6 1-0"
+
+# Partie 7 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 7, Havanna, 14.1.1892 · ECO C52"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.b4 Lxb4 5.c3 La5 6.0-0 d6 7.d4 Ld7 8.Db3 Df6 9.dxe5 dxe5 10.Td1 h6 11.La3 Td8 12.Sbd2 Lb6 13.Ld5 Sa5 14.Db4 c5 15.Db2 Se7 16.Sb3 Sxb3 17.Dxb3 0-0 18.Lxb7 Sg6 19.c4 Sf4 20.De3 Lg4 21.Ld5 Tfe8 22.Lb2 Td6 23.Td2 Sxg2 24.Kxg2 Lxf3+ 25.Dxf3 Dg5+ 26.Kh1 Dxd2 27.Dxf7+ Kh7 28.Tg1 1-0"
+
+# Partie 8 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 8, Havanna, 16.1.1892 · ECO C58"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.Sg5 d5 5.exd5 Sa5 6.Lb5+ c6 7.dxc6 bxc6 8.Lf1 h6 9.Sh3 Lc5 10.d3 Db6 11.De2 Lg4 12.f3 Lxh3 13.gxh3 0-0-0 14.Sd2 Sd5 15.Sb3 Lb4+ 16.Ld2 Se3 17.Lxb4 Dxb4+ 18.c3 Dh4+ 19.Kd2 Sac4+ 20.Kc1 Txd3 21.Lg2 Thd8 22.a4 Td1+ 23.Txd1 Txd1+ 24.Dxd1 Sxd1 0-1"
+
+# Partie 9 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 9, Havanna · ECO C52"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.b4 Lxb4 5.c3 La5 6.0-0 d6 7.d4 Ld7 8.Db3 Df6 9.dxe5 dxe5 10.Td1 h6 11.Lxf7+ Dxf7 12.Dxf7+ Kxf7 13.Txd7+ Sge7 14.Kf1 Ke6 15.Td3 Tad8 16.Se1 Sc8 17.Ke2 Sd6 18.f3 b5 19.a3 Lb6 20.Sd2 Sa5 21.Tb1 a6 22.Sc2 Sdb7 23.Txd8 Txd8 24.Sb4 Sc5 25.Sd5 Sa4 26.Kd1 c6 27.Sxb6 Sxb6 28.Kc2 Sbc4 29.Sf1 Td7 30.Ta1 Sb6 31.Le3 Sa4 32.Te1 Sc4 33.Lc1 c5 34.h4 ½-½"
+
+# Partie 10 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 10, Havanna, 21.1.1892 · ECO C58"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.Sg5 d5 5.exd5 Sa5 6.Lb5+ c6 7.dxc6 bxc6 8.Lf1 h6 9.Sh3 Lc5 10.De2 0-0 11.c3 Lb6 12.d3 Sd5 13.Sa3 Te8 14.Ld2 Lf5 15.0-0-0 Tb8 16.g4 Lg6 17.Lg2 Lc5 18.Sc2 Db6 19.b4 Db5 20.Le4 Da4 21.Kb2 Te7 22.Lxg6 fxg6 23.Tb1 Ld6 24.Thc1 Tb6 25.Ka1 Teb7 26.Tb2 c5 27.De4 Sf6 28.Dxg6 cxb4 29.cxb4 Sc6 30.g5 Se7 0-1"
+
+# Partie 11 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 11, Havanna, 24.1.1892 · ECO C62"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 d6 4.Sc3 Ld7 5.d4 Sge7 6.Lg5 f6 7.Le3 Sg6 8.Dd2 a6 9.La4 b5 10.Lb3 Sa5 11.0-0 c6 12.dxe5 fxe5 13.Lg5 Le7 14.Tfd1 Sb7 15.Lxe7 Dxe7 16.Sg5 Tf8 17.Sxh7 Th8 18.Dg5 Sf4 19.Dxe7+ Kxe7 20.Sg5 Th5 21.h4 Txh4 22.g3 Tg4 23.Sf3 Tf8 24.Td2 Sc5 25.Sh2 Tg6 26.Te1 Sh3+ 27.Kg2 Sg5 28.Tde2 Th6 29.Te3 Tfh8 30.Sf1 Lh3+ 31.Kg1 Lg4 32.Kg2 b4 33.f4 Lh3+ 34.Kf2 Tf6 35.Se2 Sgxe4+ 36.Kg1 Lxf1 37.fxe5 dxe5 38.Txf1 Tfh6 39.Tf7+ Kd6 40.Txg7 Th1+ 41.Kg2 Sd2 42.Tg6+ Kc7 43.g4 T8h2+ 44.Kg3 Sf1+ 45.Kf3 Th3+ 0-1"
+
+# Partie 12 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 12, Havanna, 26.1.1892 · ECO C59"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Sf6 4.Sg5 d5 5.exd5 Sa5 6.Lb5+ c6 7.dxc6 bxc6 8.Le2 h6 9.Sh3 Lc5 10.0-0 0-0 11.c3 Sb7 12.Da4 Lxh3 13.gxh3 Dd6 14.d3 Sd5 15.Lf3 Lb6 16.Dh4 Lc7 17.Td1 f5 18.Lxd5+ cxd5 19.Sd2 Tf6 20.Kf1 e4 21.d4 Tg6 22.Dh5 Tg5 23.Dh4 Da6+ 24.c4 dxc4 25.f4 c3+ 26.Kf2 e3+ 0-1"
+
+# Partie 13 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 13, Havanna, 31.1.1892 · ECO C52"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.b4 Lxb4 5.c3 La5 6.0-0 d6 7.d4 Lg4 8.Lb5 exd4 9.cxd4 Ld7 10.Lb2 Sf6 11.Sa3 Sxe4 12.d5 Se7 13.Da4 Lc3 14.Tab1 Lxb2 15.Txb2 Sc5 16.Dd4 0-0 17.Lc4 Sf5 18.Dd2 Df6 19.Le2 Tfe8 20.Sb1 Te7 21.Sc3 Tae8 22.Ld1 Sh4 23.Tb4 Sg6 24.Lc2 a5 25.Td4 Lf5 26.La4 Sxa4 27.Txa4 b6 28.Sd4 Se5 29.f4 Sg4 30.Sc6 Te3 31.Td4 Dh4 32.h3 Sf6 33.Se5 Tg3 34.Sf3 Dxh3 35.Tf2 Txg2+ 36.Txg2 Dxf3 37.Tf2 Dg3+ 38.Tg2 Te1+ 0-1"
+
+# Partie 14 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 14, Havanna, 2.2.1892 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 d6 5.c3 g6 6.Sbd2 Lg7 7.Sf1 0-0 8.La4 d5 9.De2 Dd6 10.Lc2 b6 11.Sg3 La6 12.0-0 dxe4 13.Sxe4 Sxe4 14.Dxe4 Lb7 15.Dh4 Se7 16.Sg5 h6 17.Se4 Dd7 18.Lxh6 Sf5 19.Dh3 Lxe4 20.dxe4 Lxh6 21.Tad1 Dc8 22.exf5 Kg7 23.f6+ Kh7 24.Td7 De8 25.Dg4 Kh8 26.Le4 Td8 27.Te7 Db5 28.Lxg6 e4 29.Lf5 Dxb2 30.Dh5 Dd2 31.Txf7 Txf7 32.Dxf7 Dxf2+ 33.Kxf2 1-0"
+
+# Partie 15 – 19…f6 statt PGN 19…h6 nach Mehrheit (en- und de-Wikipedia); Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 15, Havanna, 4.2.1892 · ECO C52"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.b4 Lxb4 5.c3 La5 6.0-0 d6 7.d4 Lg4 8.Da4 exd4 9.cxd4 a6 10.Ld5 Lb6 11.Lxc6+ bxc6 12.Dxc6+ Ld7 13.Dc3 Se7 14.Sa3 0-0 15.Sc4 d5 16.exd5 Sxd5 17.Dc2 Df6 18.Lg5 Dg6 19.Dd2 f6 20.Lh4 Lg4 21.Lg3 Tad8 22.Tfe1 Dh5 23.Dd3 Lxf3 24.gxf3 Kh8 25.a3 La7 26.Tab1 f5 27.Tb7 Lxd4 28.Dxd4 f4 29.Se5 fxg3 30.hxg3 Sf4 31.Dc3 Sd5 32.Dc5 Df5 33.f4 Dc8 34.Tb3 Sb6 35.Tc1 Sa8 36.Dc4 Df5 37.g4 Df6 38.Kg2 Sb6 39.De4 Sd5 40.f5 Dg5 41.Th1 Kg8 42.Sc6 Td6 43.Kg3 Sf6 44.Dc4+ Kh8 45.Se5 Sd5 46.Th5 De7 47.Dxd5 1-0"
+
+# Partie 16 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 16, Havanna, 7.2.1892 · ECO C77"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.d3 Lc5 6.c3 b5 7.Lc2 d5 8.De2 0-0 9.Lg5 dxe4 10.dxe4 h6 11.Lh4 Dd6 12.0-0 Sh5 13.Lg3 Lg4 14.b4 Lb6 15.a4 bxa4 16.Sbd2 Df6 17.Lxa4 Se7 18.Dc4 Le6 19.Lxe5 Lxc4 20.Lxf6 Sxf6 21.Sxc4 Sxe4 22.Sxb6 cxb6 23.Tfe1 f5 24.Se5 Tfc8 25.c4 Ta7 26.f3 Sf6 27.Lb3 Kf8 28.b5 a5 29.Ted1 Te8 30.c5 bxc5 31.Td6 Tb8 32.Tad1 Taa8 33.b6 a4 34.Lxa4 Kg8 35.Sc6 Sxc6 36.Lxc6 Se8 37.b7 Ta7 38.Td8 1-0"
+
+# Partie 17 – 14…Sd4 statt PGN 14…Sb4 nach Mehrheit (en- und de-Wikipedia); Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 17, Havanna, 9.2.1892 · ECO C52"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.b4 Lxb4 5.c3 La5 6.0-0 d6 7.d4 Lg4 8.Da4 Lxf3 9.gxf3 exd4 10.cxd4 a6 11.Ld5 Se7 12.Lxc6+ Sxc6 13.d5 b5 14.Da3 Sd4 15.Dxa5 Df6 16.Da3 Sc2 17.Dd3 Sxa1 18.De2 0-0 19.Lb2 Dh6 20.Lxa1 Tae8 21.Kh1 f5 22.Tg1 Tf7 23.Sd2 Dh5 24.Dd3 b4 25.Tg3 a5 26.Kg2 Dh4 27.exf5 a4 28.Se4 Tb8 29.Sg5 Tbf8 30.De3 Txf5 31.De6+ Kh8 32.Lxg7+ Kxg7 33.De7+ Kg6 34.Se6+ Dxg3+ 35.hxg3 T8f7 36.De8 b3 37.axb3 axb3 38.g4 Te5 39.Dg8+ 1-0"
+
+# Partie 18 – 16…c6 statt PGN 16…c5 nach Mehrheit (en- und de-Wikipedia; PGN mit 17.dxc6 e. p.); Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 18, Havanna, 14.2.1892 · ECO A04"
+loesung = "1.Sf3 f5 2.d4 e6 3.c4 Sf6 4.Sc3 Le7 5.d5 exd5 6.cxd5 0-0 7.g3 d6 8.Lg2 Sbd7 9.0-0 Se5 10.Sd4 Sg6 11.Dc2 Se8 12.f4 Lf6 13.Le3 Ld7 14.Lf2 Se7 15.Tae1 Lxd4 16.Lxd4 c6 17.dxc6 Lxc6 18.e4 Dd7 19.Sd5 Sxd5 20.exd5 Lb5 21.Tf3 Sc7 22.Tc3 Sa6 23.Tce3 Tfe8 24.Te6 Sc7 25.Dxf5 Sxe6 26.dxe6 De7 27.Dxb5 Tac8 28.Dxb7 Tc7 29.De4 Tec8 30.Lc3 Tc4 31.Dd3 a5 32.Td1 Da7+ 33.Kh1 T4c7 34.Dxd6 h5 35.Le4 Te8 36.De5 Tc5 37.Td5 Txd5 38.Lxd5 Te7 39.Dxg7+ 1-0"
+
+# Partie 19 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 19, Havanna, 16.2.1892 · ECO C45"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.d4 exd4 4.Sxd4 Dh4 5.Sb5 Dxe4+ 6.Le3 Kd8 7.S1c3 De5 8.Sd5 Sf6 9.Sbxc7 Ld6 10.f4 De4 11.Ld3 Dxg2 12.Tg1 Dxh2 13.Df3 Sxd5 14.Sxd5 Dh6 15.0-0-0 f5 16.Lxf5 g6 17.Sf6 Df8 18.Lxd7 Dxf6 19.Lxc6 Kc7 20.Le4 Tf8 21.Tgf1 Ld7 22.Td3 Lc6 23.Lxc6 bxc6 24.Ld2 Lc5 25.Lc3 Df7 26.Le5+ Kb7 27.Tfd1 Dc4 28.Tc3 Db5 29.Tb3 Lb4 30.Td7+ Kb6 31.Lc7+ Ka6 32.Txb4 1-0"
+
+# Partie 20 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 20
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 20, Havanna, 18.2.1892 · ECO D05"
+loesung = "1.Sf3 d5 2.d4 Sf6 3.e3 e6 4.c4 Le7 5.Sc3 Sbd7 6.c5 c6 7.b4 0-0 8.Lb2 Dc7 9.Le2 Se8 10.0-0 f5 11.Dc2 Sef6 12.a4 Se4 13.b5 Tf6 14.a5 Sxc3 15.Lxc3 a6 16.bxa6 bxa6 17.Tfb1 Tf8 18.Tb2 Lb7 19.Tab1 Tfb8 20.Se1 Lc8 21.Sd3 Txb2 22.Txb2 Lf6 23.Da4 Kf7 24.Da3 Ld8 25.Ld1 Tb8 26.Tb6 Sxb6 27.cxb6 Db7 28.Se5+ Kg8 29.La4 De7 30.Lb4 Df6 31.Dc3 h6 32.Ld6 Txb6 33.axb6 Lxb6 34.Dxc6 Dd8 35.Lc5 Lc7 36.Sg6 Kh7 37.Le7 Ld7 38.Lxd8 Lxc6 39.Lxc6 Lxd8 40.Sf8+ Kg8 41.Sxe6 1-0"
+
+# Partie 21 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 21
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 21, Havanna · ECO C25"
+loesung = "1.e4 e5 2.Sc3 Sc6 3.f4 exf4 4.d4 Dh4+ 5.Ke2 Sf6 6.Sf3 Dg4 7.d5 Se5 8.h3 Dh5 9.Lxf4 Sxf3 10.gxf3 d6 11.Kd2 Dh4 12.Le3 Le7 13.Sb5 Ld8 14.Sxa7 Ld7 15.Sb5 0-0 16.Sc3 Sh5 17.De1 Sg3 18.Tg1 Sxf1+ 19.Dxf1 f5 20.Dg2 Tf7 21.Th1 Lf6 22.Sd1 Te8 23.f4 Txe4 24.c3 Tfe7 25.Te1 Txf4 26.Lf2 Dh5 27.Le3 Dh4 28.Lf2 Dg5 29.Dxg5 Lxg5 30.Le3 Tfe4 31.Lxg5 Txe1 32.Lxe7 Txe7 33.Sf2 Kf7 34.c4 g5 35.a4 f4 36.a5 Lc8 37.b4 f3 38.Te1 Txe1 39.Kxe1 h5 40.Kd2 g4 41.h4 Lf5 42.Sh1 Ke7 43.Sg3 Lg6 44.Ke3 Kd7 45.b5 Kc8 46.Kd4 Kb8 47.Ke3 ½-½"
+
+# Partie 22 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 22
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Mikhail Chigorin"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 22, Havanna, 25.2.1892 · ECO D55"
+loesung = "1.Sf3 d5 2.d4 e6 3.c4 Sf6 4.Sc3 Le7 5.Lg5 0-0 6.e3 b6 7.Tc1 Lb7 8.Le2 Sbd7 9.cxd5 Sxd5 10.Sxd5 Lxd5 11.Lxe7 Dxe7 12.Txc7 Dd6 13.Tc3 Lxa2 14.e4 Db4 15.Da1 Lb3 16.Sd2 Lc2 17.Tc4 Dd6 18.Txc2 Dxd4 19.0-0 Sc5 20.Lf3 e5 21.Td1 Db4 22.Da3 Db5 23.Sc4 Se6 24.Td5 Dc6 25.Tc3 Sf4 26.Td6 De8 27.g3 Sh3+ 28.Kg2 Sg5 29.h4 Se6 30.Sxe5 Sc5 31.Td5 f6 32.b4 Sa4 33.Tc7 fxe5 34.Tdd7 Dg6 35.Txg7+ Dxg7 36.Txg7+ Kxg7 37.Dxa4 Tf7 38.Lg4 Td8 39.Db5 Te7 40.Dc6 Tf8 41.Lf5 Tf6 42.Dd5 h5 43.Dd8 Tef7 44.De8 Txf5 45.exf5 Txf5 46.De7+ Tf7 47.Dxe5+ Kg6 48.Dg5+ Kh7 49.Dxh5+ 1-0"
+
+# Partie 23 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 23
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Mikhail Chigorin – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Chigorin 1892, Partie 23, Havanna, 28.2.1892 · ECO C34"
+loesung = "1.e4 e5 2.f4 exf4 3.Sf3 Sf6 4.e5 Sh5 5.Le2 g6 6.d4 Lg7 7.0-0 d6 8.Sc3 0-0 9.Se1 dxe5 10.Lxh5 gxh5 11.dxe5 Dxd1 12.Sxd1 Sc6 13.Lxf4 Lf5 14.Se3 Le4 15.Sf3 Tfe8 16.Sg5 Lg6 17.Sd5 Lxe5 18.Sxc7 Lxc7 19.Lxc7 Tac8 20.Lg3 Sd4 21.c3 Se2+ 22.Kf2 h4 23.Ld6 Sd4 24.cxd4 Tc2+ 25.Kg1 Tee2 26.Tae1 Txg2+ 27.Kh1 Kg7 28.Te8 f5 29.Se6+ Kf6 30.Te7 Tge2 31.d5 Tcd2 32.Lb4 Txh2+ 0-1"
