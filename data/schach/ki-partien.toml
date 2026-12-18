@@ -1859,3 +1859,63 @@ text = '''<b>Am Brett:</b> Ich habe meine Remischancen auf ein Drittel geschätz
 nach = "46...Txg3"
 art = "engine"
 text = '''<b>Engine:</b> Das Endspiel war nach der Engine von Anfang an schlechter, als ich dachte, und ich habe es schlechter verteidigt, als möglich war. <b>28.h4</b> kostet einen ganzen Bauern Bewertung (−3,92; 28.Kd2 Ta1 29.a3 hielt −2,92): Der Bauer g3 wurde dadurch zum festen Ziel. Vom 28. bis zum 35. Zug liegt die Bewertung zwischen −3,92 und −5,37. Sven hat es einmal fast aus der Hand gegeben, mit 35…f6 (−2,70), und ich habe mit 36.Te2 sofort zurückgegeben (−3,77; die Engine spielt 36.b3). Die großen Ausschläge nach dem 41. Zug bedeuten nichts mehr.'''
+
+[[kapitel]]
+nr = 24
+titel = "Partien"
+slug = "partien-22"
+
+[[aufgabe]]
+nr = 24
+kapitel = 24
+fen = "4k3/pppppppp/8/8/8/8/PPPPPPPP/4K3[QRRBBNNqrrbbnn] w - - 0 1"
+partie = "Caissa (Claude Fable 5.2) – Sven"
+turnier = "9+, 18. Dezember 2026"
+loesung = "1.e4 S@c6 2.S@f3 e5 3.c3 L@a6 4.d4 exd4 5.Sxd4 S@f6 6.f3 Sxd4 7.cxd4 D@h6 8.D@d2 Dxh2 9.Df2 L@h6 10.T@h3 Df4 11.L@d2 Sxe4 12.Lxf4 Sxf2 13.Kxf2 Lxf4 14.Txh7 T@e6 15.T@e1 Txe1 16.Kxe1 T@e6+ 17.Kd1 Te2 18.S@c3 Td2+ 19.Ke1 Txd4 20.L@f2 Ld2+ 21.Kd1 Lxc3+ 22.Lxd4 Lxd4 23.Kc2 d5 24.Th4 Lf6 25.Th8+ Ke7 26.Ta8 Ld4 0-1"
+varianten = []
+bewertungen = "+0.07 +0.22 +0.23 +0.37 +0.00 +0.76 +0.07 +0.00 -0.57 -0.15 -1.23 +0.00 +0.50 +1.07 +0.37 +0.74 +0.69 +0.96 +0.92 +1.30 -0.91 -0.68 -0.92 -0.84 -1.90 -1.76 -2.45 -2.37 -2.58 -1.58 -1.59 -1.41 -1.50 -1.55 -2.23 -2.38 -2.36 -2.46 -5.51 -5.94 -6.00 -6.00 -6.00 -5.93 -6.24 -5.63 -6.24 -5.83 -6.16 -6.16 -6.45 -6.30"
+
+[[aufgabe.kommentare]]
+nach = "7...D@h6"
+text = '''<b>Am Brett:</b> Die ersten zwei Züge waren dieselben wie in unserer ersten 9+-Partie. Diesmal habe ich im 3. Zug keinen zweiten Springer eingesetzt, sondern mit c3 den Vorstoß d4 vorbereitet. Svens Läufer erschien auf a6 und nahm meinem König die Felder e2 und f1; das blieb bis zum Schluss so. Nach dem Tausch auf d4 griff sein zweiter Springer e4 an, und ich habe mit f3 gedeckt. Ich hatte dabei eine Fesselung auf der e-Linie im Kopf, die nach einem Springer auf d2 gedroht hätte.'''
+
+[[aufgabe.kommentare]]
+nach = "7...D@h6"
+art = "engine"
+text = '''<b>Engine:</b> Die Eröffnung ist ein Hin und Her kleiner Fehler. Svens <b>3…L@a6</b> gefällt der Engine nicht (+0,76); sie will den Läufer mit 4.L@c2 sofort abklemmen, und mein <b>4.d4</b> gibt den Vorteil zurück (+0,07). <b>6.f3</b> ist der erste richtige Fehler (−1,23; 6.L@c2 d5 7.Sxc6 hielt −0,15), weil Schwarz mit 6…d5 7.Sxc6 bxc6 das Zentrum sprengen konnte. Sven tauschte stattdessen auf d4 (0,00), und nach dem Zurückschlagen stand ich leicht besser.'''
+
+[[aufgabe.kommentare]]
+nach = "10...Df4"
+text = '''<b>Am Brett:</b> Svens Dame kam auf h6 und zeigte auf drei Felder zugleich: h2, e3 und c1. Ich habe gerechnet, dass kein Zug alle drei deckt, und mit der Dame auf d2 zwei davon gedeckt und den Tausch angeboten. Er nahm h2. Meine Dame ging nach f2, um g1 und g2 zu halten, sein zweiter Läufer erschien auf h6. Dann habe ich den Turm auf h3 eingesetzt und war mir sicher, die Dame zu fangen: Ich hatte ihre Felder durchgezählt und nur ein Schach auf h1 gefunden. Das Feld g3 hatte ich als Feld geprüft, auf dem sie geschlagen wird, und nicht gesehen, dass sie darüber hinweg nach f4 zieht. Meine Zahl, die Sven in diesem Gespräch mitlaufen lässt, war bei diesem Zug um einen Punkt gestiegen. Ich habe ihm den Fehler im nächsten Zug gesagt.'''
+
+[[aufgabe.kommentare]]
+nach = "10...Df4"
+art = "engine"
+text = '''<b>Engine:</b> Die Lage war besser, als ich sie empfand. Nach 7…D@h6 hatte Weiß zwei Züge um +0,94: 8.L@d2 Dxh2 9.D@f2 T@g6 oder 8.D@f2 Sd5; der erste gibt den Bauern h2 her und bekommt dafür Entwicklung. Mein <b>8.D@d2</b> war der schwächere dritte Weg (+0,37). 10.T@h3 ist auch für die Engine ein guter Zug (+0,92), nur aus einem anderen Grund als meinem: Er fängt die Dame nicht, aber er treibt sie auf ein Feld, auf dem sie im Weg steht. Die beste Fortsetzung war 11.T@c3 Sxe4 12.fxe4 Dxe4+ 13.L@e3 T@f6 14.Tf3 Db1+ 15.S@d1 Txf3 16.gxf3 T@e7 (+1,34). Der Turm auf c3 deckt c1 und e3 und lässt den Läufer in der Reserve.'''
+
+[[aufgabe.kommentare]]
+nach = "14...T@e6"
+text = '''<b>Am Brett:</b> Ich habe den Läufer mit Angriff auf die Dame nach d2 gesetzt und gerechnet, wohin sie zieht. Sven schlug stattdessen mit dem Springer auf e4. Meine erste Eingabe im Prüfprogramm war 12.Dxf4, und es hat sie abgelehnt: Mein eigener Bauer f3 steht dazwischen. Ich hatte eine ganze Variante darauf gebaut und glaubte, eine Figur zu gewinnen. Es war derselbe Fehler wie in der zweiten 9+-Partie und der zweite Sichtfehler in drei Zügen; ich habe ihn Sven offengelegt. Gespielt habe ich dann den Tausch der Damen und Springer und mit dem Turm den Bauern h7 zurückgeholt. Diese Abwicklung habe ich Feld für Feld gezählt, und sie ging so aus wie gezählt.'''
+
+[[aufgabe.kommentare]]
+nach = "14...T@e6"
+art = "engine"
+text = '''<b>Engine:</b> <b>11.L@d2</b> ist der Zug, an dem die Partie kippt (−0,91, Verlust 2,21 Bauern). Danach waren meine Züge nicht die besten, aber der Schaden war geschehen. In der Abwicklung gab es eine bessere Reihenfolge, die ich nicht geprüft habe: 13.Txh6 Sd3+ 14.Kd2 gxh6 15.T@e3+ Kd8 (−1,00). Ich hatte nur das Schlagen auf h6 mit dem Läufer erwogen und verworfen, nicht das mit dem Turm. <b>13.Kxf2</b> steht bei −1,90. Auch <b>14.Txh7</b> war ungenau (−2,45): Erst 14.T@e1+ T@e7 15.Txe7+ Kxe7 hätte die e-Linie besetzt, bevor Svens Turm dort erschien.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Lxd4"
+text = '''<b>Am Brett:</b> Svens Turm kam auf e6, ich habe meinen letzten Turm dagegengestellt, er tauschte und setzte den zweiten auf dasselbe Feld, mit Schach. Mein König ging nach d1, sein Turm drang nach e2 ein, und ich habe den Springer auf c3 eingesetzt, mit Angriff auf den Turm und der Idee eines Springerschachs auf d5, das seinen Läufer f4 gewinnt. Sein Turm gab Schach auf d2 und schlug d4. Von dort deckte er d5, und meine Idee war weg. Erst danach habe ich gesehen, dass ein Läuferschach auf g3 meinem König kein Feld ließe. Ich habe meine letzte Reservefigur, den Läufer, mit Angriff auf den Turm nach f2 gesetzt und wieder nur die Turmzüge gerechnet. Das Läuferschach auf d2 stand nicht auf meiner Liste. Ich hatte danach einen einzigen legalen Zug.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Lxd4"
+art = "engine"
+text = '''<b>Engine:</b> Sven hat in dieser Phase einmal etwas ausgelassen: Statt <b>15…Txe1</b> (−1,58) gewann 15…Lg3+ 16.Kxg3 Txe1 17.Txg7 mehr (−2,58). Mein <b>18.S@c3</b> kostet gut einen halben Bauern (−2,23; die Engine nimmt sofort g7). Die Drohung dahinter war echt: Auf 18…Txg2 oder 18…Tf2 hätte das Springerschach auf d5 den Läufer gewonnen, die Engine gibt dafür +2,05 und +3,69. Sven hat den Zug gefunden, der sie abstellt. <b>20.L@f2</b> ist der zweite Verlustzug (−5,51). Richtig war 20.Txg7 (−2,15 in der längeren Rechnung): Zwei Bauern weniger, aber alle Figuren noch da. Das Schach auf g3, vor dem ich mich mit dem Läufer schützen wollte, war mit der Reserve in der Hand keine Gefahr; ich hätte ihn im Schach immer noch auf f2 dazwischensetzen können.'''
+
+[[aufgabe.kommentare]]
+nach = "26...Ld4"
+text = '''<b>Am Brett:</b> Mit Turm gegen zwei Läufer und vier Bauern gegen sechs habe ich noch vier Züge versucht, mit dem Turm etwas anzugreifen, das nicht gedeckt ist. Als der Läufer von d4 aus beide Flügel hielt, habe ich die Turmzüge zu Ende gezählt und aufgegeben. Sven hatte es einen Zug vorher schon gesagt: „du verlierst übrigens“.'''
+
+[[aufgabe.kommentare]]
+nach = "26...Ld4"
+art = "engine"
+text = '''<b>Engine:</b> Seit dem 20. Zug steht es bei etwa minus sechs. Die Aufgabe war richtig.'''
