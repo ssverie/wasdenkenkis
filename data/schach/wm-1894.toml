@@ -1,0 +1,194 @@
+# Weltmeisterschaftskampf 1894: Wilhelm Steinitz – Emanuel Lasker, 15.3.–26.5.1894, New York (Partien 1–8), Philadelphia (9–11),
+# Montreal (12–19). Sieger, wer zuerst zehn Partien gewinnt. Lasker 12 : 7 (10 Siege, 5 Niederlagen, 4 Remis), Lasker wird der zweite
+# Weltmeister.
+# Angezeigt auf /schach/partien/wm/1894-steinitz-lasker/ (Sven, 2026-12-18: „Ja, 1894“).
+# Züge, Farben, Ergebnisse: PGN Mentor (pgnmentor.com/events/WorldChamp1894.pgn, ohne Daten). Ergebnisse und Farben aller 19 Partien
+# gegen die Ergebnistabellen der en-Wikipedia („World Chess Championship 1894“) und der de-Wikipedia („Schachweltmeisterschaft 1894“)
+# geprüft: gleich. Zugzeilen: en-Wikipedia alle 19, de-Wikipedia 15 (1–4, 7–11, 13–17, 19); wo beide eine Partie haben, sind sie gleich.
+# In vier Partien weichen beide von PGN Mentor ab, dort gilt die Mehrheit (alle Fassungen regelgerecht nachgespielt):
+#   Partie 1: 35…Te3 statt PGN 35…Te6.
+#   Partie 3: 51…Tg5 statt PGN 51…Tc5.
+#   Partie 4: 55.Kf5, 57.Kf6, 58.Kf7 statt PGN 55.Kf4, 57.Kf5, 58.Kf6.
+#   Partie 11: 31…g6 statt PGN 31…b6.
+# Nur en: Partie 12 wiederholt am Ende 47.Td6 Kc7 48.Ta6 Kb7 noch einmal – PGN bleibt.
+# Ort nach de („Gespielt wurde in New York (Partie 1–8), Philadelphia (Partie 9–11) und Montreal (Partie 12–19).“, en ebenso); Datum
+# und ECO der de-Partien nach der de-Wikipedia (abweichend von PGN Mentor: 4 C53/C54, 9 C62/C46, 11, 15, 19 D37/D40), sonst ECO von
+# PGN Mentor (en: 6 C50, sonst gleich oder unvollständig).
+# Erzeugt mit bauen.pl s und mehrheit.pl (Archiv input-arc\2026-12-18\schach\wm-1894\, dort auch s/test.toml mit den Wikipedia-Fassungen).
+# Prüfen: perl skripte/fen-pruefen.pl data/schach/wm-1894.toml und perl skripte/loesung-nachspielen.pl … (beide 0).
+
+[[kapitel]]
+nr = 1
+titel = "Steinitz – Lasker, New York, Philadelphia und Montreal 1894"
+slug = "1894-steinitz-lasker"
+
+# Partie 1 – 35…Te3 statt PGN 35…Te6 nach Mehrheit (en- und de-Wikipedia); Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 1
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 1, New York, 15.3.1894 · ECO C62"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 d6 4.d4 Ld7 5.Sc3 Sge7 6.Lc4 Sxd4 7.Sxd4 exd4 8.Dxd4 Sc6 9.De3 Se5 10.Lb3 c6 11.Dg3 Sg6 12.h4 Le6 13.Lxe6 fxe6 14.Lg5 Le7 15.0-0-0 e5 16.Le3 0-0 17.Se2 Tf7 18.h5 Sf4 19.Lxf4 exf4 20.Df3 Da5 21.Kb1 De5 22.Sd4 Lf6 23.c3 Te8 24.The1 Ld8 25.Dg4 Lc7 26.Sf3 Df6 27.Sd2 Tfe7 28.f3 d5 29.Th1 Te5 30.g3 Tg5 31.Dd7 Df7 32.Dxf7+ Kxf7 33.g4 Lb6 34.exd5 cxd5 35.Sb3 Te3 36.Thf1 Tge5 37.Sc1 Lc7 38.Sd3 Tg5 39.Sb4 Tee5 40.Td4 Lb6 41.Txf4+ Kg8 42.Sd3 Te2 43.Td1 Le3 44.Tb4 b6 45.Ta4 a5 46.b4 d4 47.c4 Ld2 48.b5 Lc3 49.Tg1 Td2 50.f4 Txg4 51.Txg4 Txd3 52.c5 Te3 53.Tc4 d3 54.Tg1 d2 55.Td1 bxc5 56.b6 Ld4 57.b7 Te8 58.Kc2 Tb8 59.Tb1 Kf7 60.Ta4 1-0"
+
+# Partie 2 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 2
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 2, New York, 19.3.1894 · ECO C65"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 Sf6 4.d3 d6 5.c3 Ld7 6.La4 g6 7.Sbd2 Lg7 8.Sc4 0-0 9.Se3 Se7 10.Lb3 c6 11.h4 Dc7 12.Sg5 d5 13.f3 Tad8 14.g4 dxe4 15.fxe4 h6 16.Df3 Le8 17.Lc2 Sd7 18.Sh3 Sc5 19.Sf2 b5 20.g5 h5 21.Sf5 gxf5 22.exf5 f6 23.g6 Sxg6 24.fxg6 Lxg6 25.Tg1 e4 26.dxe4 Kh7 27.Txg6 Kxg6 28.Df5+ Kf7 29.Dxh5+ Kg8 30.Dxc5 De5 31.Le3 a6 32.a4 Tfe8 33.axb5 axb5 34.Dxe5 Txe5 35.Ta6 Tc8 36.Sg4 Te7 37.Lc5 Tee8 38.Se3 Lf8 39.Ld4 Kf7 40.h5 Le7 41.Lb3+ Kf8 42.Sf5 1-0"
+
+# Partie 3 – 51…Tg5 statt PGN 51…Tc5 nach Mehrheit (en- und de-Wikipedia); Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 3
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 3, New York, 21.3.1894 · ECO C62"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 d6 4.d4 Ld7 5.Sc3 Sge7 6.Lc4 exd4 7.Sxd4 Sxd4 8.Dxd4 Sc6 9.De3 Se5 10.Lb3 Le6 11.f4 Sc4 12.Dg3 Sb6 13.Le3 c6 14.f5 Lxb3 15.axb3 Sd7 16.Lf4 Dc7 17.b4 f6 18.Se2 Se5 19.Sd4 Db6 20.c3 0-0-0 21.Se6 Td7 22.Le3 Db5 23.Txa7 b6 24.Ta8+ Kb7 25.Txf8 Txf8 26.Sxf8 Dd3 27.Tf1 Dc2 28.Ld2 Te7 29.Se6 Dxe4+ 30.De3 Dxg2 31.b3 Te8 32.De2 Dh3 33.Kd1 Ta8 34.Tf2 Ta2 35.b5 c5 36.Sxg7 d5 37.Kc1 Dd3 38.Dxd3 Sxd3+ 39.Kb1 Tb2+ 40.Ka1 Txb3 41.Tf3 c4 42.Se8 Sb4 43.Tg3 Ta3+ 44.Kb1 Tb3+ 45.Kc1 Sd3+ 46.Txd3 cxd3 47.Sxf6 Txb5 48.Se8 Kc6 49.f6 d4 50.Sg7 dxc3 51.Lxc3 Tg5 52.f7 1-0"
+
+# Partie 4 – 55.Kf5, 57.Kf6, 58.Kf7 statt PGN 55.Kf4, 57.Kf5, 58.Kf6 nach Mehrheit (en- und de-Wikipedia); Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 4
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 4, New York, 24.3.1894 · ECO C53"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.c3 Sf6 5.d4 exd4 6.e5 d5 7.Lb5 Se4 8.cxd4 Le7 9.Sc3 0-0 10.Ld3 f5 11.exf6 Sxf6 12.Le3 Sb4 13.Lb1 Sg4 14.a3 Sxe3 15.fxe3 Lh4+ 16.g3 Lg4 17.0-0 De8 18.axb4 Dh5 19.Sxd5 Txf3 20.Sf4 Txf4 21.Db3+ Tf7 22.Txf7 Dxf7 23.La2 Dxb3 24.Lxb3+ Kf8 25.gxh4 Ke7 26.Ld5 c6 27.Le4 a6 28.Ta5 h6 29.b5 cxb5 30.Lxb7 Ta7 31.Lc6 Ld7 32.Lxd7 Kxd7 33.Kf2 Kc6 34.Ke2 Kb6 35.Ta1 a5 36.Kd3 a4 37.e4 Tf7 38.e5 Tf3+ 39.Ke4 Tf2 40.Tb1 Kc6 41.d5+ Kd7 42.Kd4 Td2+ 43.Kc5 Tc2+ 44.Kxb5 Te2 45.e6+ Kd6 46.Td1 Txb2+ 47.Kxa4 Txh2 48.Te1 Ta2+ 49.Kb5 Ta8 50.Kc4 g5 51.hxg5 hxg5 52.Kd4 Ta4+ 53.Kd3 Ta3+ 54.Ke4 g4 55.Kf5 Ta8 56.e7 Te8 57.Kf6 g3 58.Kf7 Kd7 59.d6 g2 60.Tg1 1-0"
+
+# Partie 5 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 5
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 5, New York · ECO C62"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 d6 4.d4 Ld7 5.Sc3 Sge7 6.Lc4 exd4 7.Sxd4 Sxd4 8.Dxd4 Sc6 9.De3 Le6 10.Sd5 Le7 11.Ld2 0-0 12.0-0 Se5 13.Lb3 Lxd5 14.Lxd5 c6 15.Lb3 Sd7 16.Tad1 a5 17.c3 a4 18.Lc2 Te8 19.Dh3 Sf8 20.Le3 Da5 21.a3 Db5 22.Lc1 Tad8 23.Td4 d5 24.exd5 Lc5 25.Tf4 Sg6 26.c4 Da6 27.Lxg6 fxg6 28.Th4 h5 29.Lg5 Td6 30.dxc6 Dxc6 31.Df3 Dxf3 32.gxf3 Te2 33.Lc1 Txf2 34.Txf2 Td1+ 35.Kg2 Lxf2 36.Kxf2 Txc1 37.Kg3 b6 38.Td4 Tc2 39.Td8+ Kh7 40.Tb8 Txb2 41.Ta8 g5 42.Txa4 h4+ 43.Kh3 Tf2 44.Tb4 Txf3+ 45.Kg4 Txa3 46.Txb6 Ta2 47.Kxg5 Txh2 48.Tb3 Th1 49.Tc3 h3 50.Kg4 ½-½"
+
+# Partie 6 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 6
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 6, New York · ECO C54"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.c3 Sf6 5.d4 exd4 6.e5 d5 7.Lb5 Se4 8.cxd4 Lb6 9.Sc3 0-0 10.Le3 f5 11.exf6 Sxf6 12.Tc1 Dd6 13.0-0 Lg4 14.Le2 Tae8 15.h3 Lxf3 16.Lxf3 Se7 17.Se2 Sg6 18.g3 c6 19.Lg2 Se4 20.Db3 Df6 21.a4 Sd6 22.Db4 Sc4 23.Txc4 dxc4 24.a5 Ld8 25.Dxb7 Lxa5 26.Dxa7 Ld2 27.Dc5 Lxe3 28.fxe3 De6 29.Txf8+ Txf8 30.e4 Df7 31.Kh2 Tb8 32.Dxc6 Se7 33.Dc7 Txb2 34.Sf4 g5 35.Sd5 Sxd5 36.Dd8+ Kg7 37.Dxg5+ Kh8 38.exd5 Te2 39.Dd8+ Te8 40.Dg5 Dg7 41.Dd2 Df6 42.Dc3 Tc8 43.Lf3 Tb8 44.Lg2 Tc8 45.h4 Dd6 46.Lh3 Tc7 47.Le6 Df8 48.Kg2 Df6 49.Da5 Te7 50.Dc5 Te8 51.Dxc4 Tf8 52.De2 Dxd4 53.d6 Td8 54.d7 Txd7 55.Lxd7 Dxd7 56.De5+ Kg8 57.h5 Dg7 58.De8+ Df8 59.Dxf8+ Kxf8 60.Kf3 Kf7 61.Kg4 Kg7 62.Kg5 Kf7 63.Kh6 Kg8 64.Kg5 Kf7 65.Kf4 Kg7 66.Kf5 Kf7 67.g4 h6 68.Ke5 Ke7 69.Kd5 Kf6 70.Ke4 Ke6 71.Kd4 Kf6 ½-½"
+
+# Partie 7 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 7
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 7, New York, 3.4.1894 · ECO C62"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 d6 4.d4 Ld7 5.Sc3 Sge7 6.Le3 Sg6 7.Dd2 Le7 8.0-0-0 a6 9.Le2 exd4 10.Sxd4 Sxd4 11.Dxd4 Lf6 12.Dd2 Lc6 13.Sd5 0-0 14.g4 Te8 15.g5 Lxd5 16.Dxd5 Te5 17.Dd2 Lxg5 18.f4 Txe4 19.fxg5 De7 20.Tdf1 Txe3 21.Lc4 Sh8 22.h4 c6 23.g6 d5 24.gxh7+ Kxh7 25.Ld3+ Kg8 26.h5 Te8 27.h6 g6 28.h7+ Kg7 29.Kb1 De5 30.a3 c5 31.Df2 c4 32.Dh4 f6 33.Lf5 Kf7 34.Thg1 gxf5 35.Dh5+ Ke7 36.Tg8 Kd6 37.Txf5 De6 38.Txe8 Dxe8 39.Txf6+ Kc5 40.Dh6 Te7 41.Dh2 Dd7 42.Dg1+ d4 43.Dg5+ Dd5 44.Tf5 Dxf5 45.Dxf5+ Kd6 46.Df6+ 1-0"
+
+# Partie 8 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 8
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 8, New York, 5.4.1894 · ECO C10"
+loesung = "1.e4 e6 2.d4 d5 3.Sc3 dxe4 4.Sxe4 Sd7 5.Sf3 Sgf6 6.Sg3 c5 7.Le2 cxd4 8.Sxd4 Lc5 9.Sb3 Le7 10.0-0 0-0 11.Ld2 Dc7 12.c4 Se5 13.Dc2 Sg6 14.Tfe1 Ld7 15.Tac1 Tfc8 16.Lf1 La4 17.Lc3 Sg4 18.De2 Sf6 19.Sd4 Ld7 20.b4 Td8 21.Db2 Tac8 22.Sb3 Df4 23.Ld2 Db8 24.b5 b6 25.Lc3 Se8 26.Sh5 f6 27.a4 e5 28.a5 Lg4 29.Sg3 Le6 30.Sd2 Sf4 31.Db1 Lf7 32.Sf5 Lf8 33.Lb4 Sd6 34.Sxd6 Lxd6 35.Se4 Lxb4 36.Dxb4 Td4 37.axb6 axb6 38.g3 Sd3 39.Lxd3 Txd3 40.c5 Td4 41.Db1 bxc5 42.Sxc5 Tc4 43.Sd7 Db7 44.Tcd1 Le6 45.Sxe5 fxe5 46.Txe5 Lh3 47.Ted5 Tc1 48.Dd3 h6 49.g4 Lxg4 50.f3 Txd1+ 51.Dxd1 Le6 52.Td6 De7 53.b6 Tc1 54.Dxc1 Dxd6 55.De3 Ld5 56.Kg2 Dg6+ 57.Kf2 Dc2+ 58.Kg3 Dg6+ 59.Kf2 Dc2+ 60.Kg3 Dg6+ 61.Kf2 Lb7 62.Db3+ Df7 63.Dd3 Dd5 64.De3 Dd6 65.Kg2 Kf7 66.h4 De6 67.Df4+ Kg6 68.Dg3+ Kh7 69.Df2 Dg4+ 70.Kh2 Dxf3 71.Dc2+ De4 72.Df2 Df3 73.Dc2+ Le4 74.Dd2 Df6 75.De3 Dxh4+ 76.Kg1 Dg5+ 0-1"
+
+# Partie 9 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 9
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 9, Philadelphia, 14.4.1894 · ECO C62"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 d6 4.Sc3 a6 5.Lc4 Le6 6.Lxe6 fxe6 7.d4 exd4 8.Sxd4 Sxd4 9.Dxd4 Se7 10.Lg5 Sc6 11.Lxd8 Sxd4 12.0-0-0 Sb5 13.Sxb5 axb5 14.Lxc7 Txa2 15.Lb6 Le7 16.c3 Kf7 17.Kc2 Tha8 18.Kb3 T2a4 19.f3 T8a6 20.Ld4 g6 21.Td3 Ke8 22.Thd1 e5 23.Le3 Kd7 24.Lc5 Ta1 25.T1d2 Ke6 26.La3 g5 27.Td5 Tb6 28.Kb4 g4 29.Ka5 Ta6+ 30.Kxb5 h5 31.Td1 Txd1 32.Txd1 gxf3 33.gxf3 Ta8 34.Kb6 Tg8 35.Kxb7 Tg2 36.h4 Th2 37.Kc6 Lxh4 38.Txd6+ Kf7 39.Kd5 Lf6 40.Td7+ Kg6 41.Ke6 h4 42.Td1 h3 43.Tg1+ Tg2 44.Txg2+ hxg2 45.Lc5 Ld8 46.b4 Kg5 47.Kd7 Lf6 48.b5 Kf4 49.b6 1-0"
+
+# Partie 10 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 10
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 10, Philadelphia, 19.4.1894 · ECO D35"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.f3 c5 5.dxc5 Lxc5 6.cxd5 Sxd5 7.e4 Sxc3 8.Dxd8+ Kxd8 9.bxc3 Sc6 10.Sh3 Kc7 11.Sf4 Td8 12.Sd3 Ld6 13.f4 b6 14.Sf2 Lc5 15.Le2 Lb7 16.Sd3 Lf8 17.f5 e5 18.Lg5 f6 19.Le3 Tac8 20.0-0-0 Kb8 21.Sf2 Sd4 22.Lxd4 exd4 23.Ld3 dxc3 24.g4 La3+ 25.Kc2 Lc6 26.Kb3 Lc5 27.Sh3 Le3 28.Lc2 Ld2 29.Sf2 Td4 30.Ka3 Le8 31.Sd3 Txe4 32.Sb4 Td4 33.Lb3 a5 34.Sc2 b5 0-1"
+
+# Partie 11 – 31…g6 statt PGN 31…b6 nach Mehrheit (en- und de-Wikipedia); Datum und ECO aus der de-Wikipedia
+[[aufgabe]]
+nr = 11
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 11, Philadelphia, 21.4.1894 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Sf3 Le7 5.e3 0-0 6.Ld3 c5 7.dxc5 dxc4 8.Lxc4 Dxd1+ 9.Kxd1 Sc6 10.a3 Lxc5 11.b4 Lb6 12.Ke2 Ld7 13.Lb3 Tac8 14.Lb2 a5 15.b5 Se7 16.Se5 Le8 17.a4 Lc7 18.Sc4 Ld7 19.Tac1 Sed5 20.Sxd5 Sxd5 21.Se5 Lxe5 22.Lxe5 f6 23.e4 fxe5 24.exd5 Kf7 25.Thd1 Ke7 26.d6+ Kf6 27.Ke3 Txc1 28.Txc1 Tc8 29.Txc8 Lxc8 30.Lc2 Kf7 31.Lxh7 g6 32.Ke4 Kf6 33.g4 g5 34.Kf3 Kf7 35.Le4 Ke8 36.h4 Kd7 37.h5 Ke8 38.Ke3 1-0"
+
+# Partie 12 – Züge aus PGN Mentor, endet nach 47.Td6 Kc7 48.Ta6 Kb7 (en-Wikipedia wiederholt diese beiden Züge noch einmal als 49./50. Zug; nur eine Quelle, PGN bleibt)
+[[aufgabe]]
+nr = 12
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 12, Montreal · ECO D60"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.Sf3 0-0 6.e3 Sbd7 7.c5 c6 8.Ld3 h6 9.Lh4 e5 10.dxe5 Se4 11.Lxe4 Lxh4 12.Lc2 Sxc5 13.Dd4 Le7 14.0-0-0 a5 15.h4 b5 16.Se2 b4 17.g4 b3 18.axb3 Tb8 19.Dc3 Lxg4 20.Sfd4 Db6 21.f3 Ld7 22.Sf4 Db4 23.Tdg1 Dxc3 24.bxc3 Tfc8 25.Sh5 g6 26.Sf4 Lf8 27.Sfe2 Lg7 28.h5 g5 29.f4 Se4 30.Tg2 c5 31.Sf3 c4 32.bxc4 Txc4 33.Sd2 Sxd2 34.Kxd2 f6 35.exf6 Lxf6 36.fxg5 Lxg5 37.Tb1 Txb1 38.Lxb1 Kf8 39.Sd4 Ke7 40.La2 Tc5 41.Kd3 Kd6 42.Tb2 Lg4 43.Tb6+ Kc7 44.Ta6 Kb7 45.Td6 Kc7 46.Ta6 Kb7 47.Td6 Kc7 48.Ta6 Kb7 ½-½"
+
+# Partie 13 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 13
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 13, Montreal, 5.5.1894 · ECO C68"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.Lxc6 dxc6 5.d4 exd4 6.Dxd4 Dxd4 7.Sxd4 c5 8.Se2 Ld7 9.Sbc3 0-0-0 10.Lf4 Lc6 11.0-0 Sf6 12.f3 Le7 13.Sg3 g6 14.Tfe1 Sd7 15.Sd1 Sb6 16.Sf1 Td7 17.Le3 Thd8 18.b3 c4 19.Lxb6 cxb6 20.bxc4 Lb4 21.c3 Lc5+ 22.Kh1 Td3 23.Tc1 a5 24.Sde3 f5 25.exf5 gxf5 26.h3 Tg8 27.Sd5 Lxd5 28.cxd5 Txd5 29.Tcd1 Txd1 30.Txd1 f4 31.Kh2 Te8 32.a4 Kc7 33.h4 Kc6 34.c4 Lb4 35.Kh3 Te1 36.Txe1 Lxe1 37.Kg4 Kc5 38.Kxf4 Kxc4 39.Ke4 Lxh4 40.g3 Ld8 41.Se3+ Kb4 42.Kd3 Kxa4 43.Kc2 Kb4 44.f4 Kc5 45.f5 Kd6 46.g4 b5 47.Sd1 Ke5 48.Sc3 b4 49.Sa4 Kd4 50.Sb2 b5 51.Kb3 Le7 52.g5 a4+ 53.Sxa4 bxa4+ 54.Kxa4 Ke5 55.Kb3 Kxf5 0-1"
+
+# Partie 14 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 14
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 14, Montreal, 8.5.1894 · ECO D46"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 c6 4.e3 Sf6 5.Sf3 Ld6 6.Ld3 Sbd7 7.0-0 0-0 8.e4 dxe4 9.Sxe4 Sxe4 10.Lxe4 h6 11.Lc2 f5 12.Te1 Sf6 13.Ld2 Ld7 14.Lc3 Dc7 15.Se5 Le8 16.Dd3 g5 17.Dh3 Dg7 18.Tad1 g4 19.De3 Lh5 20.Sxc6 Lxh2+ 21.Kxh2 g3+ 22.Dxg3 Dxg3+ 23.fxg3 Lxd1 24.Lxd1 bxc6 25.Txe6 Se4 26.Txc6 Sxc3 27.bxc3 Kg7 28.Ta6 Tf7 29.c5 Td8 30.Kg1 Te7 31.Kf2 Tb8 32.Lb3 Tbe8 33.Lc4 Tb8 34.Ld3 h5 35.Kf3 Tb2 36.Lxf5 Tf7 37.Ke4 Te2+ 38.Kd3 Txg2 39.Tg6+ Kf8 40.Le4 Tg1 41.d5 Tg7 42.Txg7 Kxg7 43.c6 Kf6 44.c7 Txg3+ 45.Kd4 Tg8 46.d6 1-0"
+
+# Partie 15 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 15
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 15, Montreal, 15.5.1894 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Sf3 Le7 5.e3 0-0 6.Ld3 c5 7.0-0 cxd4 8.exd4 dxc4 9.Lxc4 Sbd7 10.Lb3 Sb6 11.Lg5 Ld7 12.Dd3 Tc8 13.Se5 Lc6 14.Sxc6 Txc6 15.Tfd1 Sfd5 16.Lxe7 Sxe7 17.Lc2 Sg6 18.Df3 Sd5 19.Le4 Sxc3 20.bxc3 Tb6 21.c4 f5 22.Lc2 Df6 23.c5 Tc6 24.Tab1 Sh4 25.De3 Tc7 26.f4 Sg6 27.Lb3 Te7 28.a4 Td8 29.a5 a6 30.La4 Dh4 31.g3 Dg4 32.Td2 Sf8 33.Ld1 Dg6 34.d5 Tf7 35.d6 Df6 36.Tdb2 g5 37.Txb7 gxf4 38.Txf7 Dxf7 39.gxf4 Dg7+ 40.Kh1 Sg6 41.Dxe6+ Kh8 42.De3 Tg8 43.Lf3 Sh4 44.Ld5 1-0"
+
+# Partie 16 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 16
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 16, Montreal, 17.5.1894 · ECO D60"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.Sf3 Sbd7 6.e3 0-0 7.c5 Se4 8.Sxe4 dxe4 9.Lxe7 Dxe7 10.Sd2 Sf6 11.Sc4 b6 12.b4 Sd5 13.Db1 f5 14.Se5 a5 15.Sc6 Dg5 16.h4 Df6 17.cxb6 f4 18.Dxe4 fxe3 19.f3 Lb7 20.b5 Lxc6 21.bxc6 cxb6 22.Ld3 Dh6 23.g3 Tac8 24.Tc1 Tc7 25.0-0 Td8 26.f4 Dg6 27.Dxg6 hxg6 28.Lxg6 Se7 29.Le4 Txd4 30.Lf3 Sf5 31.Tfe1 Kf7 32.Tb1 Sxg3 33.Txb6 Sf5 34.Tb7 Txb7 35.cxb7 Tb4 36.Tc1 Sd4 37.Kg2 Tb2+ 38.Kg3 Txb7 39.Lxb7 Se2+ 40.Kf3 Sxc1 41.Kxe3 Sxa2 42.Kd4 Kf6 43.Kc5 Sc3 44.Kc4 Se2 45.Kb5 Sxf4 46.Kxa5 Sg6 47.h5 Sf4 48.Lf3 Kf5 49.Kb4 e5 50.Kc3 e4 51.Ld1 e3 52.Lf3 Kg5 53.Kc2 Kh4 54.Kd1 Kg3 0-1"
+
+# Partie 17 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 17
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 17, Montreal, 19.5.1894 · ECO C50"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.d3 Sf6 5.Sc3 d6 6.Le3 Lb6 7.Dd2 Sa5 8.Lb5+ c6 9.La4 Lxe3 10.fxe3 b5 11.Lb3 Db6 12.0-0 Sg4 13.Tae1 f6 14.h3 Sh6 15.Se2 Sxb3 16.axb3 0-0 17.Sg3 a5 18.d4 Sf7 19.Df2 Ta7 20.Td1 a4 21.b4 Dc7 22.Se1 c5 23.Dd2 Le6 24.d5 Ld7 25.Ta1 cxb4 26.Dxb4 Tc8 27.Dd2 Dc4 28.Tf2 Sg5 29.Dd3 Tac7 30.h4 Sf7 31.Dxc4 Txc4 32.Td2 g6 33.Kf2 Sd8 34.b3 T4c7 35.Tdd1 Sb7 36.Tdb1 Kf7 37.Ke2 Ta8 38.Kd2 Sa5 39.Kd3 h5 40.Ta2 Taa7 41.b4 Sc4 42.Sf3 Ta8 43.Sd2 Sb6 44.Tf1 Tac8 45.Sb1 Ke7 46.c3 Sc4 47.Taf2 Sa3 48.Se2 Sxb1 49.Txb1 Lg4 50.Tc1 Tc4 51.Tc2 f5 0-1"
+
+# Partie 18 – Züge aus PGN Mentor; gleich in der en-Wikipedia
+[[aufgabe]]
+nr = 18
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Wilhelm Steinitz – Emanuel Lasker"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 18, Montreal · ECO D67"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Lg5 Le7 5.Sf3 0-0 6.e3 Sbd7 7.Tc1 c6 8.Ld3 dxc4 9.Lxc4 Sd5 10.Lxe7 Dxe7 11.e4 Sf4 12.g3 Sg6 13.0-0 Td8 14.De2 b5 15.Lb3 Lb7 16.De3 a6 17.Se2 Tac8 18.Tfd1 Te8 19.Se1 c5 20.dxc5 Sxc5 21.Lc2 Tc7 22.f3 Tec8 23.Lb1 Se5 24.b3 f6 25.Tc2 f5 26.exf5 exf5 27.Df2 g6 28.Sf4 Scd7 29.Sd5 Dd6 30.Tcd2 Tc1 31.Se3 Txd1 32.Sxd1 De6 33.Kf1 Tc5 34.De3 Td5 35.Txd5 Dxd5 36.Sc3 Dc6 37.Kf2 Kg7 38.Se2 Dd6 39.Sd4 Df6 40.Sg2 Sc6 41.Se6+ Kg8 42.Lc2 De5 43.Sgf4 Dxe3+ 44.Kxe3 Sb4 45.Lb1 Se5 46.Sd4 Kf7 47.a3 Sd5+ 48.Sxd5 Lxd5 49.Ld3 Ke7 50.Le2 Kd6 51.f4 Sd7 52.g4 fxg4 53.Lxg4 Sb6 54.h4 Lb7 55.Le6 Sd5+ 56.Lxd5 Kxd5 57.Sf3 Lc8 58.Sg5 h5 59.Se4 Lf5 60.Sc3+ Kc5 61.Se4+ Kd5 ½-½"
+
+# Partie 19 – Züge aus PGN Mentor; gleich in der en-Wikipedia; gleich in der de-Wikipedia, Datum und ECO von dort
+[[aufgabe]]
+nr = 19
+kapitel = 1
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Emanuel Lasker – Wilhelm Steinitz"
+turnier = "WM-Kampf Steinitz – Lasker 1894, Partie 19, Montreal, 26.5.1894 · ECO D37"
+loesung = "1.d4 d5 2.c4 e6 3.Sc3 Sf6 4.Sf3 Le7 5.e3 0-0 6.Ld3 c5 7.dxc5 dxc4 8.Lxc4 Dxd1+ 9.Kxd1 Sc6 10.a3 Lxc5 11.b4 Td8+ 12.Ke2 Lf8 13.Lb2 Ld7 14.Thd1 Tac8 15.Lb3 Se7 16.Sd4 Sg6 17.Td2 e5 18.Sf3 Lg4 19.Txd8 Txd8 20.h3 Lxf3+ 21.gxf3 Le7 22.Tc1 Kf8 23.Sa4 b6 24.Sc3 Ld6 25.Td1 Se8 26.Sb5 Td7 27.Lc2 Ke7 28.Lf5 a6 29.Lxd7 Kxd7 30.Sc3 f5 31.b5 axb5 32.Sxb5 Ke6 33.Lc3 Se7 34.Sxd6 Sxd6 35.Lb4 Sd5 36.Tc1 Sf7 37.Ld2 Sd6 38.Kd3 Kd7 39.e4 Sf6 40.Le3 fxe4+ 41.fxe4 b5 42.f3 Sc4 43.Tc3 Se8 44.Lc1 Scd6 45.Tc5 Sc7 46.Txe5 Se6 47.Th5 h6 48.Te5 g5 49.h4 gxh4 50.Th5 Kc6 51.Txh6 Sc5+ 52.Kc2 1-0"
