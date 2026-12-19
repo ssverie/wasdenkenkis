@@ -91,6 +91,10 @@
 # 764 „68.Kxh1“ statt 8.Kxh1; 777 Fortsetzung falsch nummeriert („2.Qxg7 … 2...Nxb3#“ statt 3.Dxg7 Sxb3#). Beides in
 # den Daten korrigiert und im Hinweis vermerkt. 792 (Reshevsky – Boleslavsky): Hauptlinie bis 5.Tfd7 Lf8, Nebenzweige
 # als Varianten. Alle 36 Lösungen und 31 Varianten nachgespielt.
+# Teil 4: 799–834 (Buchseiten 102 untere Hälfte bis 105 obere Hälfte), Lösungen Buchseite 139 (= PDF 121) linke Spalte
+# unten (799–802) und rechte Spalte (803–826) sowie Buchseite 140 (= PDF 122) linke Spalte (826–834). 826 zählt das
+# Buch wie in der Partie (36...Sh4 37.Tf2 …), in den Daten ab 1... Partiename 809 wie im Buch („Xhu Chen“, bei 801
+# „Zhu Chen“). Alle 36 Lösungen und 22 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -6814,3 +6818,323 @@ seite = 102
 fen = "r1b2rk1/pp4pp/2p1pq2/2bpPp2/2P1n3/1P3PP1/PBQ1P1BP/RN3R1K b - - 0 1"
 loesung = "1...Sxg3+ 2.hxg3 Dh6+ 3.Lh3 Dxh3#"
 hinweis = "Matt in drei Zügen."
+
+[[aufgabe]]
+nr = 799
+kapitel = 15
+seite = 102
+fen = "8/5p1k/5P2/R6p/3PbP1P/3n3P/3Q3K/1r6 b - - 0 1"
+loesung = "1...Th1+ 2.Kg3 Tg1+ 3.Kh2 Th1+"
+hinweis = "Das könnte ich ewig so machen: Dauerschach, remis."
+
+[[aufgabe]]
+nr = 800
+kapitel = 15
+seite = 102
+fen = "2r3k1/1b3ppp/p3p3/Bp1n4/4q3/P2QP1P1/1P2BP1P/5RK1 b - - 0 1"
+loesung = "1...Dg2+ 2.Kxg2 Sf4+ 3.Kg1 Sh3#"
+hinweis = "Opfer und Matt."
+
+[[aufgabe]]
+nr = 801
+kapitel = 15
+seite = 102
+fen = "8/5pk1/1p2p1q1/3rn3/PP5R/8/1Q3PP1/5BK1 b - - 0 1"
+partie = "Zhu Chen – Kortchnoi"
+turnier = "2000"
+loesung = "1...Df6! 2.Th3 Sf3+ 3.Txf3 Dxb2"
+hinweis = "Die Fesselung mit einer Drohung lösen: 1...Df6 hebt die Fesselung des Springers auf und droht Turm und Dame. Weiß gab nach 1...Df6 auf (0-1); Schwarz gewinnt."
+
+[[aufgabe]]
+nr = 802
+kapitel = 15
+seite = 102
+fen = "r1b2rk1/pp2qppp/4nn2/1Bp1N3/4P3/2P4P/P1P2PP1/R1BQR1K1 b - - 0 1"
+loesung = "1...Sc7!"
+hinweis = "Gier ist gut: Läufer und Springer sind beide angegriffen."
+
+[[aufgabe]]
+nr = 803
+kapitel = 15
+seite = 102
+fen = "r6k/b5pp/q7/8/1p2Q3/3R4/2B5/1K6 b - - 0 1"
+loesung = "1...Da1+ 2.Kxa1 Ld4+ 3.Kb1 Ta1#"
+hinweis = "Matt in drei Zügen."
+
+[[aufgabe]]
+nr = 804
+kapitel = 15
+seite = 102
+fen = "rnbqkb1r/pppp1ppp/8/4P3/6n1/7P/PPPNPPP1/R1BQKBNR b - - 0 1"
+loesung = "1...Se3 2.fxe3 Dh4+ 3.g3 Dxg3#"
+hinweis = "Der Springer wechselt das Feld."
+
+[[aufgabe]]
+nr = 805
+kapitel = 15
+seite = 103
+fen = "5r1k/ppp3pp/2b1p3/8/P1PPP3/2BQ4/5qPP/4R2K b - - 0 1"
+loesung = "1...Lxe4! 2.Dxe4 Df1+ 3.Txf1 Txf1#"
+varianten = ["2.Txe4 Df1+ 3.Dxf1 Txf1#", "2.Dd1 Lxg2#"]
+hinweis = "Spiegeln und ablenken."
+
+[[aufgabe]]
+nr = 806
+kapitel = 15
+seite = 103
+fen = "5rk1/1pp3p1/p2p2r1/4p3/1P2PP2/2P1QP1q/1P1N3R/5R1K b - - 0 1"
+partie = "Neiksans – Stefansson"
+turnier = "2004"
+loesung = "1...Dxh2+! 2.Kxh2 Kf7!"
+hinweis = "Der Königsflügel bricht zusammen: 3...Th8 ist nicht zu verhindern, Matt folgt. Weiß gab nach 2...Kf7 auf (0-1)."
+
+[[aufgabe]]
+nr = 807
+kapitel = 15
+seite = 103
+fen = "r7/1kp3p1/3p1b2/pP1P3Q/8/6P1/1PP2P1p/2K5 b - - 0 1"
+partie = "Mackroth – Flear"
+loesung = "1...Th8!! 2.Dxh8 Lg5+ 3.f4 Lh6"
+hinweis = "Eine Augenweide: Der Bauer h2 wandelt um. Schwarz kann die beiden ersten Züge auch vertauschen. Weiß gab nach 1...Th8 auf (0-1); ein Jahr nennt das Buch nicht."
+
+[[aufgabe]]
+nr = 808
+kapitel = 15
+seite = 103
+fen = "2kr1b1r/p2b1ppp/2B1p3/2p5/Q3P3/2q5/P3KPPP/1RB4R b - - 0 1"
+loesung = "1...Dd3+!! 2.Kxd3 Lxc6+ 3.Ke2 Lxa4"
+hinweis = "Hinlenkung und Abzug: Schwarz hat eine Figur mehr."
+
+[[aufgabe]]
+nr = 809
+kapitel = 15
+seite = 103
+fen = "3r1rk1/p4pp1/1p2q2p/4P2Q/2p1RB2/Pn5P/1P3PP1/3R2K1 b - - 0 1"
+partie = "Xhu Chen – Spassky"
+turnier = "1999"
+loesung = "1...Dg6! 2.Dxg6 Txd1+ 3.Kh2 fxg6"
+hinweis = "Überlastung: Die weiße Dame muss e4, d1 und sich selbst decken; 2...Txd1+ ist ein Zwischenschach. Weiß gab nach 1...Dg6 auf (0-1). Partiename wie im Buch – bei 801 schreibt es „Zhu Chen“."
+
+[[aufgabe]]
+nr = 810
+kapitel = 15
+seite = 103
+fen = "r1b2r1k/pp4pp/3p4/3B4/8/1QN3Pn/PP3q1P/R3R2K b - - 0 1"
+loesung = "1...Dg1+!! 2.Txg1 Sf2+ 3.Kg2 Lh3#"
+hinweis = "Ein hübsches Matt in drei Zügen."
+
+[[aufgabe]]
+nr = 811
+kapitel = 15
+seite = 103
+fen = "5rkn/pp2bq2/4p1p1/3bPn2/3p1BK1/P2B2PQ/1P3P1R/R7 b - - 0 1"
+loesung = "1...Se3+! 2.fxe3 Df5+! 3.Lxf5 exf5#"
+varianten = ["2.Lxe3 Lf3#"]
+hinweis = "Ein Bauer setzt matt."
+
+[[aufgabe]]
+nr = 812
+kapitel = 15
+seite = 103
+fen = "1kr5/1p6/1p4R1/3pN3/3P4/nPp1P3/Pr6/K1R5 b - - 0 1"
+loesung = "1...Tb1+ 2.Txb1 Sc2#"
+hinweis = "Ein Klassiker."
+
+[[aufgabe]]
+nr = 813
+kapitel = 15
+seite = 103
+fen = "r5k1/pbb2ppp/1p2r3/6q1/3Nn3/P2BP2P/1B2RPP1/4QR1K b - - 0 1"
+loesung = "1...Dxg2+!! 2.Kxg2 Tg6+ 3.Kf3 Sd2#"
+varianten = ["3.Kh1 Sxf2#"]
+hinweis = "Verheerendes Doppelschach."
+
+[[aufgabe]]
+nr = 814
+kapitel = 15
+seite = 103
+fen = "1kr5/1p1r1pR1/p1bbp2p/2q5/3pN2P/5B2/PPP3P1/2KRQ3 b - - 0 1"
+loesung = "1...Dxc2+ 2.Kxc2 Lxe4+ 3.Kd2 Tc2#"
+varianten = ["3.Kb3 Lc2#"]
+hinweis = "Noch drei Züge."
+
+[[aufgabe]]
+nr = 815
+kapitel = 15
+seite = 103
+fen = "8/7R/2r5/8/P3n3/8/3nk1PP/R5K1 b - - 0 1"
+partie = "Kortchnoi – Karpov"
+turnier = "1978"
+loesung = "1...Sf3+! 2.gxf3 Tg6+ 3.Kh1 Sf2#"
+varianten = ["2.Kh1 Sf2#"]
+hinweis = "Taktik aus der Weltmeisterschaft: Weiß gab nach 1...Sf3+ auf (0-1)."
+
+[[aufgabe]]
+nr = 816
+kapitel = 15
+seite = 103
+fen = "6k1/2R1bppp/p7/1p3P2/3Br1P1/7P/PP6/6K1 b - - 0 1"
+partie = "Szabo – Karsa"
+turnier = "1978"
+loesung = "1...Ld8! 2.Td7 Txd4! 3.Txd4 Lb6"
+hinweis = "Zauberhafte Umstellung: Schwarz gewinnt."
+
+[[aufgabe]]
+nr = 817
+kapitel = 15
+seite = 104
+fen = "8/7k/b2N1r2/p3Rpp1/7p/2P4K/1P1R2PP/5r2 b - - 0 1"
+loesung = "1...Txd6!! 2.Txd6 Tf3+! 3.gxf3 Lf1#"
+varianten = ["1...Tf3+ 2.gxf3 Lf1+ 3.Tg2"]
+hinweis = "Matt nach Ablenkung; das sofortige 1...Tf3+? scheitert an 3.Tg2."
+
+[[aufgabe]]
+nr = 818
+kapitel = 15
+seite = 104
+fen = "8/8/pQ2pppk/2p5/5P2/KPn5/2P2P2/1r6 b - - 0 1"
+loesung = "1...Sa4!! 2.Ka2 Sxb6 3.Kxb1"
+varianten = ["2.Kxa4 Ta1#", "2.Dxa6 Ta1#", "2.bxa4 Txb6"]
+hinweis = "Besser gewinnen als remis spielen! Weiß hat wohl erwartet, dass Schwarz mit dem Springer (b5–c3) Dauerschach gibt, aber 1...Sa4 kontrolliert b2, greift die Dame an und gewinnt sofort. Schwarz gewinnt."
+
+[[aufgabe]]
+nr = 819
+kapitel = 15
+seite = 104
+fen = "3b3k/3p2pp/8/pP6/P7/R2r4/2K2R1P/6r1 b - - 0 1"
+partie = "Levy – Garcia"
+turnier = "1971"
+loesung = "1...Tg2!! 2.Txg2 Txa3"
+varianten = ["1...h6 2.Txd3", "2.Txd3 Txf2+"]
+hinweis = "Weiß droht den Turm zu schlagen und matt zu setzen: Ablenkung und Fesselung. 1...h6? scheitert an 2.Txd3. Weiß gab nach 1...Tg2 auf (0-1); Schwarz gewinnt."
+
+[[aufgabe]]
+nr = 820
+kapitel = 15
+seite = 104
+fen = "5r1k/p5pp/1pQ1R3/4P3/8/4B3/q4rPP/4R1K1 b - - 0 1"
+loesung = "1...De2!! 2.Txe2 Tf1#"
+varianten = ["2.Lxf2 Dxf2+ 3.Kh1 Dxe1#", "2.Dc1 Txg2+ 3.Kh1 Txh2+ 4.Kg1 Dg2#"]
+hinweis = "Ein brutaler Zug."
+
+[[aufgabe]]
+nr = 821
+kapitel = 15
+seite = 104
+fen = "4r1k1/p2n2b1/1np3p1/8/1B1P4/5P2/qPP1N3/2KRQ2R b - - 0 1"
+loesung = "1...Sc4!"
+hinweis = "Erledigt zwei Dinge auf einmal: 1...Sc4 versperrt die Flucht über d2, Matt auf a1 oder b2 folgt."
+
+[[aufgabe]]
+nr = 822
+kapitel = 15
+seite = 104
+fen = "8/3k3P/3P4/2p5/1p2p3/8/2P2r2/qQKR4 b - - 0 1"
+loesung = "1...Txc2+ 2.Kxc2 Dc3#"
+hinweis = "Eine Art Epaulettenmatt."
+
+[[aufgabe]]
+nr = 823
+kapitel = 15
+seite = 104
+fen = "rnr3k1/p3b1pp/qp1pp3/5p2/3P1Pn1/4P1Q1/PP1N2PP/R1BKN1R1 b - - 0 1"
+loesung = "1...Lh4 2.Dxh4 Sxe3#"
+varianten = ["2.Df3 Sf2+"]
+hinweis = "Ablenkung."
+
+[[aufgabe]]
+nr = 824
+kapitel = 15
+seite = 104
+fen = "4r1k1/pp1q1ppp/2pb4/3p4/3P1P2/3Q1P2/PP1Br2P/4RR1K b - - 0 1"
+loesung = "1...Dh3! 2.Txe2 Dxf1#"
+hinweis = "Eigentlich ganz einfach."
+
+[[aufgabe]]
+nr = 825
+kapitel = 15
+seite = 104
+fen = "5rk1/p1b3q1/1p3p2/3p1Q2/5B1p/1P2P2P/P4nPK/2R3N1 b - - 0 1"
+loesung = "1...Dg3+!! 2.Lxg3 hxg3#"
+varianten = ["2...Lxg3#"]
+hinweis = "Ein König ohne Zukunft: Statt 2...hxg3# setzt auch 2...Lxg3# matt."
+
+[[aufgabe]]
+nr = 826
+kapitel = 15
+seite = 104
+fen = "6rk/ppR4p/3p4/3P1n2/PPN1Pp2/7P/3R3K/6r1 b - - 0 1"
+partie = "Vera – Nataf"
+turnier = "2003"
+loesung = "1...Sh4! 2.Tf2 T8g2+ 3.Txg2 Sf3#"
+hinweis = "Das Feld f3 …: Matt ist unterwegs (0-1). Das Buch zählt die Fortsetzung wie in der Partie (36...Sh4 37.Tf2 T8g2+ 38.Txg2 Sf3#)."
+
+[[aufgabe]]
+nr = 827
+kapitel = 15
+seite = 104
+fen = "2k1r2r/ppp3p1/5p2/5n2/7p/1QP3Pq/PP3PBP/3R2RK b - - 0 1"
+loesung = "1...Dxh2+ 2.Kxh2 hxg3#"
+hinweis = "Brutal wirksam."
+
+[[aufgabe]]
+nr = 828
+kapitel = 15
+seite = 104
+fen = "6k1/p5p1/1p3q2/2ppr2p/8/1PQ4P/P1P2PP1/4R1K1 b - - 0 1"
+partie = "Bagirov – Kholmov"
+turnier = "1961"
+loesung = "1...Te2!! 2.Txe2 Dxc3"
+varianten = ["2.Dxf6 Txe1+"]
+hinweis = "Zwischenschach! 1...Te2 greift c3 und f2 an; nach 2.Dxf6 schlägt Schwarz erst mit Schach auf e1 und dann auf f6. Weiß gab nach 1...Te2 auf (0-1); Schwarz gewinnt."
+
+[[aufgabe]]
+nr = 829
+kapitel = 15
+seite = 105
+fen = "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1"
+loesung = "1...Dc4+! 2.Sxc4 bxc4#"
+hinweis = "Ein eingesperrter König."
+
+[[aufgabe]]
+nr = 830
+kapitel = 15
+seite = 105
+fen = "6N1/2p5/p1Pk1p2/2r1n1p1/5nPP/1P2RR2/P4P2/6K1 b - - 0 1"
+loesung = "1...Tc1+ 2.Kh2 Sxg4+ 3.Kg3 Tg1#"
+hinweis = "Ein elegantes Matt."
+
+[[aufgabe]]
+nr = 831
+kapitel = 15
+seite = 105
+fen = "r3r1k1/pppq1ppp/8/8/1Q4n1/7P/PPP2PP1/RNB1R1K1 b - - 0 1"
+loesung = "1...Dd6! 2.hxg4 Dxb4"
+varianten = ["2.Dxd6 Txe1#", "2.Txe8+ Txe8 3.Ld2 Dh2+ 4.Kf1 Dh1#"]
+hinweis = "Angriff und Verteidigung: 1...Dd6 lenkt die Dame von der Deckung des Feldes e1 ab. Schwarz gewinnt."
+
+[[aufgabe]]
+nr = 832
+kapitel = 15
+seite = 105
+fen = "3B2k1/7p/6p1/pq3p2/1p2bPr1/1P2Q3/P2R2PP/7K b - - 0 1"
+loesung = "1...Txg2 2.Txg2 Df1+ 3.Dg1 Lxg2#"
+varianten = ["1...Df1+ 2.Dg1 Txg2 3.Dxf1"]
+hinweis = "Das Schach aufschieben: Das sofortige 1...Df1+? scheitert an 2.Dg1."
+
+[[aufgabe]]
+nr = 833
+kapitel = 15
+seite = 105
+fen = "8/pQRq2pk/4p2p/3r1p2/3P4/P3P3/1P3PPP/6K1 b - - 0 1"
+loesung = "1...Tc5!! 2.Txc5 Dxb7"
+varianten = ["2.dxc5 Dd1#", "2.Txd7 Tc1#"]
+hinweis = "Grundreihe und Fesselung: Schwarz gewinnt."
+
+[[aufgabe]]
+nr = 834
+kapitel = 15
+seite = 105
+fen = "r3k2r/1p3ppp/pb1p4/4PQ2/2B2Pn1/N3q3/PP4PP/R4R1K b - - 0 1"
+loesung = "1...Dg1+ 2.Txg1 Sf2#"
+hinweis = "Ein Klassiker, noch einmal angesehen: ersticktes Matt."
