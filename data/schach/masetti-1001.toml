@@ -95,6 +95,10 @@
 # unten (799–802) und rechte Spalte (803–826) sowie Buchseite 140 (= PDF 122) linke Spalte (826–834). 826 zählt das
 # Buch wie in der Partie (36...Sh4 37.Tf2 …), in den Daten ab 1... Partiename 809 wie im Buch („Xhu Chen“, bei 801
 # „Zhu Chen“). Alle 36 Lösungen und 22 Varianten nachgespielt.
+# Teil 5: 835–864 (Buchseiten 105 untere Hälfte bis 107), Lösungen Buchseite 140 (= PDF 122) linke Spalte ab 835 und
+# rechte Spalte bis 864. Damit ist Kapitel 15 vollständig. 835 zählt das Buch in den Abwegen wie in der Partie (35...),
+# bei 36.Sf4 fehlt das Schachzeichen (ergänzt). 861 druckt „1...Lf5! e 2...Th8“ ohne weißen Zug – Daten nur 1...Lf5,
+# im Hinweis vermerkt. Alle 30 Lösungen und 13 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -7138,3 +7142,276 @@ seite = 105
 fen = "r3k2r/1p3ppp/pb1p4/4PQ2/2B2Pn1/N3q3/PP4PP/R4R1K b - - 0 1"
 loesung = "1...Dg1+ 2.Txg1 Sf2#"
 hinweis = "Ein Klassiker, noch einmal angesehen: ersticktes Matt."
+
+[[aufgabe]]
+nr = 835
+kapitel = 15
+seite = 105
+fen = "1Q6/5p1k/6Bp/1p1p4/pP1P2n1/P1P3Pq/4bPNP/6K1 b - - 0 1"
+partie = "Macieja – Fontaine"
+turnier = "2003"
+loesung = "1...Kg7!"
+varianten = ["1...Kxg6 2.Sf4+", "1...fxg6 2.Dc7+"]
+hinweis = "Kaltblütig: Nach 1...Kg7 ist das Matt nicht mehr aufzuhalten; Weiß gab auf (0-1). 1...Kxg6?? verliert nach 2.Sf4+, 1...fxg6 lässt nach 2.Dc7+ Dauerschach zu. Das Buch zählt die beiden Abwege wie in der Partie (35...Kxg6?? 36.Sf4, 35...fxg6 36.Dc7+) und lässt bei 36.Sf4 das Schachzeichen weg."
+
+[[aufgabe]]
+nr = 836
+kapitel = 15
+seite = 105
+fen = "3b2k1/5pp1/p2Bb3/1p1p3p/1Pq5/P1N1P1P1/1Q3PKP/8 b - - 0 1"
+loesung = "1...Lh3+ 2.Kxh3 Df1#"
+varianten = ["2.Kf3 Dg4#", "2.Kg1 Df1#"]
+hinweis = "Weiße Felder …"
+
+[[aufgabe]]
+nr = 837
+kapitel = 15
+seite = 105
+fen = "4r1k1/8/3R1Qpp/2p5/2P1p1q1/P3P3/1P2PK2/8 b - - 0 1"
+partie = "Makogonov – Chekhover"
+turnier = "1937"
+loesung = "1...Tf8 2.Td8 Dh4+"
+hinweis = "Fesselung und Gegenfesselung: Nach 2...Dh4+ schlägt Schwarz die gefesselte Dame auf f6 (0-1)."
+
+[[aufgabe]]
+nr = 838
+kapitel = 15
+seite = 105
+fen = "6rk/2R4p/2N1pq2/1Pnp1p2/4nP2/4P3/7P/Q4R1K b - - 0 1"
+loesung = "1...Sf2+ 2.Txf2 Dxa1+ 3.Tf1 Dxf1#"
+hinweis = "Matt auf der Linie."
+
+[[aufgabe]]
+nr = 839
+kapitel = 15
+seite = 105
+fen = "8/pQp2ppk/3q3p/5b2/8/P3P3/1P3PPP/n1KN1B1R b - - 0 1"
+loesung = "1...Dc6+! 2.Dxc6 Sb3#"
+varianten = ["2.Sc3 Dxb7"]
+hinweis = "Aus dem Chaos heraus."
+
+[[aufgabe]]
+nr = 840
+kapitel = 15
+seite = 105
+fen = "7k/7p/3p3P/qB1Pp3/p1PbPp1Q/Pn1r4/1BK3R1/8 b - - 0 1"
+loesung = "1...Dd2+! 2.Kb1 Dxb2+ 3.Txb2 Td1+ 4.Kc2 Td2+ 5.Kb1 Txb2#"
+varianten = ["2.Txd2 Txd2+ 3.Kb1 Txb2#"]
+hinweis = "Auf b2 kommt es an."
+
+[[aufgabe]]
+nr = 841
+kapitel = 15
+seite = 106
+fen = "r4rk1/1p3ppp/1ppp4/4p3/3PPn2/1BN2Pnq/PPPQ1R1N/3R2K1 b - - 0 1"
+loesung = "1...Dg2+ 2.Txg2 Sh3#"
+hinweis = "Die Springer setzen matt."
+
+[[aufgabe]]
+nr = 842
+kapitel = 15
+seite = 106
+fen = "4r1k1/bQp1qpp1/p2p3p/8/5Bn1/2P4P/PP3PP1/R2RrBK1 b - - 0 1"
+partie = "Shkuran – Ivanchuk"
+turnier = "2004"
+loesung = "1...De2! 2.Txe1 Dxf2+ 3.Kh1 Dg1#"
+varianten = ["1...Lxf2+ 2.Kh1"]
+hinweis = "Ein überraschendes Matt: Das sofortige 1...Lxf2+? ist nach 2.Kh1 weniger wirksam. Weiß gab nach 1...De2 auf (0-1)."
+
+[[aufgabe]]
+nr = 843
+kapitel = 15
+seite = 106
+fen = "3rkb2/ppp1q2p/6N1/7Q/4n3/8/PPn2PPP/RNBB1K1R b - - 0 1"
+loesung = "1...Sg3+ 2.fxg3 De1#"
+hinweis = "Matt in zwei Zügen."
+
+[[aufgabe]]
+nr = 844
+kapitel = 15
+seite = 106
+fen = "5q2/2NQR1bk/7p/2p3p1/P7/4B1PP/1P5K/5r2 b - - 0 1"
+loesung = "1...Tf2+ 2.Lxf2 Dxf2+ 3.Kh1 Df1+"
+varianten = ["2.Kg1 Tf1+ 3.Kg2 Df3+ 4.Kh2 Th1#"]
+hinweis = "Den Spieß umdrehen: Nach 2.Lxf2 hält Schwarz mit Dauerschach remis. Nach 2.Kg1 Tf1+ wäre 3.Kg2?? ein Fehler wegen 3...Df3+ und Matt."
+
+[[aufgabe]]
+nr = 845
+kapitel = 15
+seite = 106
+fen = "7k/7p/8/p1p1P3/2P5/1P2pq2/P5RQ/7K b - - 0 1"
+partie = "Topalov – Motylev"
+turnier = "2003"
+loesung = "1...Dd1+! 2.Dg1 Dh5+ 3.Th2 Df3+ 4.Dg2 Dd1+"
+varianten = ["1...Df1+ 2.Dg1"]
+hinweis = "Das lohnt eine Wiederholung: Dauerschach. 1...Df1+?? verliert nach 2.Dg1."
+
+[[aufgabe]]
+nr = 846
+kapitel = 15
+seite = 106
+fen = "1Q6/5kpp/p1p2pq1/8/1P6/P3P2P/8/3KR3 b - - 0 1"
+loesung = "1...Dd3+! 2.Kc1 Dc3+ 3.Kd1 Dd3+"
+varianten = ["1...Db1+ 2.Ke2 Dc2+ 3.Kf1 Df5+ 4.Kg1 Dg6+ 5.Kf2 Df5+ 6.Df4"]
+hinweis = "Das richtige Schach: Remis durch Dauerschach. Nach 1...Db1+?? entkommt der weiße König, 6.Df4 deckt ab."
+
+[[aufgabe]]
+nr = 847
+kapitel = 15
+seite = 106
+fen = "2rr2k1/1p5p/5p2/8/1b3Pb1/1PN3PP/pP6/N1K2R1R b - - 0 1"
+loesung = "1...Txc3+ 2.bxc3 La3+ 3.Kc2 Lf5#"
+hinweis = "Glänzende Läufer."
+
+[[aufgabe]]
+nr = 848
+kapitel = 15
+seite = 106
+fen = "8/2p2pk1/4rbp1/8/2N3QP/2P1P1P1/1P2RK2/3q4 b - - 0 1"
+loesung = "1...Lxc3! 2.bxc3 Tf6+ 3.Kg2 Df1+ 4.Kh2 Tf2+ 5.Txf2 Dxf2+ 6.Kh3 Df1+"
+hinweis = "Ein Feld räumen bringt das Remis: Dauerschach."
+
+[[aufgabe]]
+nr = 849
+kapitel = 15
+seite = 106
+fen = "4r3/p3rk2/1pRQ1b1p/5R1p/8/5PP1/Pq3BK1/8 b - - 0 1"
+loesung = "1...Dxf2+!! 2.Kxf2 Te2+ 3.Kg1 Te1+ 4.Kh2 T8e2+ 5.Kh3 Th1#"
+varianten = ["2.Kh3 Df1+ 3.Kh2 Te2#"]
+hinweis = "Ein unerwarteter Mattangriff."
+
+[[aufgabe]]
+nr = 850
+kapitel = 15
+seite = 106
+fen = "8/P2Q1p2/6p1/7k/5np1/5r2/1PP5/6K1 b - - 0 1"
+loesung = "1...Sh3+ 2.Kg2 Tf2+ 3.Kg3 Tf3+ 4.Kg2 Tf2+ 5.Kh1 Tf1+"
+hinweis = "Das Dauerschach rettet den Tag: remis."
+
+[[aufgabe]]
+nr = 851
+kapitel = 15
+seite = 106
+fen = "4r3/1R6/2p3R1/2P4p/7k/8/P3r1P1/6K1 b - - 0 1"
+partie = "Kuzubov – Graf"
+turnier = "2005"
+loesung = "1...Te1+ 2.Kh2 Th1+! 3.Kxh1 Te1+ 4.Kh2 Th1+! 5.Kxh1"
+hinweis = "Ein doppeltes Opfer bringt das Remis: Nach 5.Kxh1 ist Schwarz patt."
+
+[[aufgabe]]
+nr = 852
+kapitel = 15
+seite = 106
+fen = "8/p1p1kpbp/6p1/2Kp4/3P4/P3P3/1r3PPP/RN6 b - - 0 1"
+loesung = "1...Ke6! 2.Sc3 Lf8+ 3.Kc6 Tb6+ 4.Kxc7 Ld6+ 5.Kc8 Tb8#"
+hinweis = "Der weiße König ist zu aktiv: Mit 1...Ke6 entsteht ein Mattnetz – der König deckt d5 und bereitet Lf8 vor."
+
+[[aufgabe]]
+nr = 853
+kapitel = 15
+seite = 107
+fen = "8/5ppk/2Q1p3/4Pn2/2p2q1p/2P5/P5PP/6BK b - - 0 1"
+partie = "Shaoteng – Wenjin"
+turnier = "2003"
+loesung = "1...Sg3+ 2.hxg3 hxg3 3.Ld4 Dh6+ 4.Kg1 Dc1#"
+hinweis = "Ein plötzlicher Angriff: Seltsamerweise kann Weiß nach 2...hxg3 nichts gegen die Schachs auf h6, h4 oder c1 tun, sobald der Läufer zieht. Weiß gab nach 1...Sg3+ auf (0-1)."
+
+[[aufgabe]]
+nr = 854
+kapitel = 15
+seite = 107
+fen = "8/p5rk/2Q2n1b/4p1q1/4Pp2/5B1R/PR3BPK/3r4 b - - 0 1"
+partie = "Donaldson – Wang"
+turnier = "2002"
+loesung = "1...Dxg2+ 2.Lxg2 Sg4#"
+hinweis = "Erhaben einfach."
+
+[[aufgabe]]
+nr = 855
+kapitel = 15
+seite = 107
+fen = "6kr/p1q2pr1/B1Q5/8/3P4/4p1P1/P1R4P/7K b - - 0 1"
+loesung = "1...Txh2+! 2.Kxh2 Dxg3+ 3.Kh1 Dg1#"
+varianten = ["2.Txh2 Dxc6+"]
+hinweis = "Krise am Königsflügel."
+
+[[aufgabe]]
+nr = 856
+kapitel = 15
+seite = 107
+fen = "3Q4/5p1k/1p4pp/pB5q/Pr6/6P1/6KP/3R4 b - - 0 1"
+loesung = "1...Tb2+ 2.Td2 Dd1!! 3.Txb2 Dxd8"
+varianten = ["2.Kf1 Df3+ 3.Kg1 Dg2#"]
+hinweis = "Eine tödliche Kreuzfesselung: Schwarz gewinnt."
+
+[[aufgabe]]
+nr = 857
+kapitel = 15
+seite = 107
+fen = "1r3nk1/5pb1/p2p1Pp1/3P2P1/2p1q1B1/2Pn3Q/6RR/6BK b - - 0 1"
+partie = "Cerda – Fiorito"
+turnier = "2003"
+loesung = "1...Sf2+!! 2.Lxf2 Tb1+ 3.Lg1 Txg1+! 4.Kxg1 De1#"
+hinweis = "Ein siegreicher Gegenangriff: Weiß gab nach 3...Txg1+ auf (0-1)."
+
+[[aufgabe]]
+nr = 858
+kapitel = 15
+seite = 107
+fen = "8/5pk1/3p4/P2P2pp/2Q5/2P2qPK/7P/8 b - - 0 1"
+partie = "Lujan – Morovic"
+turnier = "2003"
+loesung = "1...Kh6! 2.Dd4 Df1#"
+hinweis = "Ein kleiner Schritt: 1...Kh6 deckt h5 und droht g4+ und Df6#. Weiß gab nach 1...Kh6 auf (0-1)."
+
+[[aufgabe]]
+nr = 859
+kapitel = 15
+seite = 107
+fen = "8/6k1/q5p1/2pK3p/3bB3/5P2/P1Q5/8 b - - 0 1"
+loesung = "1...Kf6! 2.Lf5 gxf5"
+hinweis = "Majestätischer Marsch: Nach 1...Kf6 ist De6# nicht mehr zu verhindern."
+
+[[aufgabe]]
+nr = 860
+kapitel = 15
+seite = 107
+fen = "7r/6k1/p5r1/R6R/5P2/6PK/8/8 b - - 0 1"
+loesung = "1...Txh5+! 2.Txh5 Th6! 3.Txh6 Kxh6"
+hinweis = "Außerhalb des Quadrats: Der weiße König steht so weit weg, dass der a-Bauer umwandelt."
+
+[[aufgabe]]
+nr = 861
+kapitel = 15
+seite = 107
+fen = "5kr1/8/5pbK/1N2p3/8/2P4R/8/8 b - - 0 1"
+loesung = "1...Lf5!"
+hinweis = "Der König ist zu weit vorgerückt: Nach 1...Lf5 ist 2...Th8# nicht zu verhindern. Das Buch druckt „1...Lf5! e 2...Th8“ – das „e“ ist wohl ein Rest (italienisch „und“), ein weißer zweiter Zug steht dort nicht."
+
+[[aufgabe]]
+nr = 862
+kapitel = 15
+seite = 107
+fen = "3r2k1/4R2p/6p1/2Q5/2P1P3/1R3q2/P2r3P/5BK1 b - - 0 1"
+partie = "Diu – Akopian"
+turnier = "2002"
+loesung = "1...Tg2+ 2.Lxg2 Td1+ 3.Lf1 Txf1#"
+hinweis = "Matt mit gemischten Motiven: Weiß gab nach 1...Tg2+ auf (0-1)."
+
+[[aufgabe]]
+nr = 863
+kapitel = 15
+seite = 107
+fen = "4r3/1p4pk/2b2pq1/7p/3B1P2/7P/4RQP1/7K b - - 0 1"
+loesung = "1...Dxg2+! 2.Dxg2 Txe2"
+hinweis = "Einfach, wenn man weiß, wie: Die weiße Dame ist gefesselt, Schwarz bleibt eine Qualität vorn."
+
+[[aufgabe]]
+nr = 864
+kapitel = 15
+seite = 107
+fen = "5q2/6pk/2p3r1/2Pp2r1/4p2p/2Q1P2P/3R1PPK/6R1 b - - 0 1"
+partie = "Schneider – Roiz"
+turnier = "2005"
+loesung = "1...Df3!! 2.gxf3 Txg1"
+hinweis = "Feuerkraft am Königsflügel: Matt auf g2 folgt (0-1)."
