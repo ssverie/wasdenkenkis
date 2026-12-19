@@ -48,6 +48,10 @@
 # Kapitel 11 „Decoy sacrifice“ beginnt auf Buchseite 61) am 2026-12-19 genauso eingebaut (Sven: „weiter mit 10“).
 # Lösungen Buchseite 131 (= PDF 113, linke Spalte). Druckfehler: bei 399 steht „4.Kh2“ statt 3.Kh2. Alle 24 Lösungen
 # und 13 Varianten nachgespielt.
+# Kapitel 11 „Decoy sacrifice“ (409–432, Buchseiten 62–63 = PDF 52–53; Einleitung Buchseite 61, Kapitel 12 „Promotion“
+# beginnt auf Buchseite 65) am 2026-12-19 genauso eingebaut (Sven: „11 „Decoy sacrifice““). Lösungen Buchseiten 131–132
+# (= PDF 113–114). Druckfehler: bei 415 nennt das Buch „1.Qxh7+“ (h7 ist leer, gemeint 1.Dh7+), bei 427 „4...Bxe6“ statt
+# 1...Lxe6. Alle 24 Lösungen und 14 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -3429,3 +3433,215 @@ partie = "Botvinnik – Keres"
 turnier = "1966"
 loesung = "1.Tb8! Dxb8 2.Dxh4"
 hinweis = "Das Matt ist nicht mehr aufzuhalten."
+
+[[aufgabe]]
+nr = 409
+kapitel = 11
+seite = 62
+fen = "r7/3q1k1p/p4p2/1p2p1p1/8/1P6/P5PP/1QR4K w - - 0 1"
+loesung = "1.Tc7! Dxc7 2.Dxh7+ Ke6 3.Dxc7"
+hinweis = "Weiß gewinnt die Dame."
+
+[[aufgabe]]
+nr = 410
+kapitel = 11
+seite = 62
+fen = "2q3k1/6p1/r3pn2/3p4/3b1NP1/1p1Q4/1P1B1P2/1K5R w - - 0 1"
+loesung = "1.Th8+ Kxh8 2.Sg6+ Kg8 3.Se7+"
+varianten = ["2...Kh7 3.Se7+"]
+hinweis = "Die Gabel gewinnt die Dame; nach 2...Kh7 ist 3.Se7+ Abzugsschach."
+
+[[aufgabe]]
+nr = 411
+kapitel = 11
+seite = 62
+fen = "6k1/1p3p2/p6p/5Np1/5q2/Q6P/PPr5/3R3K w - - 0 1"
+partie = "Vidmar – Euwe"
+turnier = "1929"
+loesung = "1.Df8+ Kxf8 2.Td8#"
+
+[[aufgabe]]
+nr = 412
+kapitel = 11
+seite = 62
+fen = "8/p2q1r1k/2b2B1p/5P2/8/P7/R2Q4/6K1 w - - 0 1"
+loesung = "1.Dxh6+ Kxh6 2.Th2#"
+varianten = ["1...Kg8 2.Dh8#"]
+
+[[aufgabe]]
+nr = 413
+kapitel = 11
+seite = 62
+fen = "6r1/2q5/1p1k2p1/2pp3p/8/1P4PP/PB4P1/2Q3K1 w - - 0 1"
+loesung = "1.Le5+! Kxe5 2.Df4+ Ke6 3.Dxc7"
+hinweis = "Lenkung und Spieß: Weiß gewinnt die Dame."
+
+[[aufgabe]]
+nr = 414
+kapitel = 11
+seite = 62
+fen = "r1b2rk1/pp4p1/2p4n/2Qp1pq1/3P1N1n/3BP1N1/PP3PP1/1K1R3R w - - 0 1"
+loesung = "1.Txh4 Dxh4 2.Dxf8+ Kxf8 3.Sg6+ Kf7 4.Sxh4"
+hinweis = "Weiß gewinnt."
+
+[[aufgabe]]
+nr = 415
+kapitel = 11
+seite = 62
+fen = "3r2k1/pR3p2/2n3pQ/2Bp4/P2P3K/5R1P/4r1q1/8 w - - 0 1"
+partie = "J. Polgar – Hansen"
+turnier = "1989"
+loesung = "1.Dg7+! Kxg7 2.Tfxf7+ Kg8 3.Tg7+ Kh8 4.Th7+ Kg8 5.Tbg7#"
+varianten = ["1.Dh7+ Kxh7 2.Tfxf7+ Kg8 3.Tg7+ Kh8 4.Th7+ Kg8 5.Tbg7#"]
+hinweis = "Matt in 5. Das Buch nennt als gleichwertigen Anfang „1.Qxh7+“; auf h7 steht kein Bauer, gemeint ist 1.Dh7+ mit derselben Folge (Druckfehler)."
+
+[[aufgabe]]
+nr = 416
+kapitel = 11
+seite = 62
+fen = "r1b1kb1r/ppp2ppp/2n2n2/6B1/Q3q3/8/PPP2PPP/2KR1BNR w - - 0 1"
+loesung = "1.Td8+!! Kxd8 2.Dxe4"
+hinweis = "Jetzt ist der Springer f6 an den König gefesselt, und die Dame e4 fällt."
+
+[[aufgabe]]
+nr = 417
+kapitel = 11
+seite = 62
+fen = "8/qp4kp/2p3p1/3n4/1B5P/5PPK/r7/2Q1R3 w - - 0 1"
+loesung = "1.Dh6+! Kxh6 2.Lf8+ Kh5 3.g4#"
+varianten = ["1...Kf7 2.Df8#"]
+
+[[aufgabe]]
+nr = 418
+kapitel = 11
+seite = 62
+fen = "2r4k/7p/1Qq2pnP/p4p2/r2pP3/6R1/5PP1/3R2K1 w - - 0 1"
+loesung = "1.Tc3!! dxc3 2.Dxc6 Txc6 3.Td8+"
+varianten = ["1...Dxb6 2.Txc8+", "1...Se7 2.Txc6 Sxc6 3.Db7"]
+hinweis = "Matt folgt. Nach 1...Dxb6 2.Txc8+ ist Schwarz in zwei Zügen matt, nach 1...Se7 gewinnt 3.Db7."
+
+[[aufgabe]]
+nr = 419
+kapitel = 11
+seite = 62
+fen = "r6r/2qkb3/1n2p1Q1/3pP1Pp/1p1P4/1p2B3/1P3RBP/5NK1 w - - 0 1"
+loesung = "1.Dxe6+ Kxe6 2.Lh3#"
+varianten = ["1...Ke8 2.g6"]
+
+[[aufgabe]]
+nr = 420
+kapitel = 11
+seite = 62
+fen = "r1b1k2r/b1qpn2p/p5p1/4p3/1p1NPB2/1BPQ4/PP4PP/2KR1R2 w - - 0 1"
+partie = "Ni Hua – Wang Zili"
+turnier = "2003"
+loesung = "1.Lf7+! Kxf7 2.Lxe5+ Ke8 3.Lxc7"
+varianten = ["1...Kd8 2.Se6#"]
+hinweis = "In der Partie gab Schwarz nach 1.Lf7+ auf (1–0)."
+
+[[aufgabe]]
+nr = 421
+kapitel = 11
+seite = 63
+fen = "2r1r1k1/1b3pp1/1n4p1/p1p1p3/1pB1P3/1P3NP1/P4PK1/R6R w - - 0 1"
+loesung = "1.Th8+!! Kxh8 2.Lxf7"
+hinweis = "Gegen Th1 und Matt gibt es keine Verteidigung."
+
+[[aufgabe]]
+nr = 422
+kapitel = 11
+seite = 63
+fen = "r2r4/1p1R3p/5p1k/b1B1Pp2/p4P2/P7/1P5P/1K4R1 w - - 0 1"
+partie = "Polugaevsky – Szilazy"
+turnier = "1960"
+loesung = "1.Lf8+!! Txf8 2.Td3!"
+hinweis = "Der Turm wird von der d-Linie weggelenkt; Matt auf h3 folgt."
+
+[[aufgabe]]
+nr = 423
+kapitel = 11
+seite = 63
+fen = "1brqr1k1/pp3pp1/4n2p/3Np3/QP2P3/P6P/3N1PP1/2R2RK1 w - - 0 1"
+loesung = "1.Dxe8+ Dxe8 2.Txc8 Dxc8 3.Se7+"
+hinweis = "Die Springergabel gewinnt."
+
+[[aufgabe]]
+nr = 424
+kapitel = 11
+seite = 63
+fen = "2r1q1k1/p4ppp/2n5/1p1N4/6Q1/1P4P1/Pb4BP/2R4K w - - 0 1"
+loesung = "1.Dxc8!! Dxc8 2.Txc6 De8 3.Tc8 Dxc8 4.Se7+ Kf8 5.Sxc8"
+varianten = ["2...Dxc6 3.Se7+"]
+
+[[aufgabe]]
+nr = 425
+kapitel = 11
+seite = 63
+fen = "8/2Q4p/3nkp2/1p6/3Pq3/8/4N1PP/6K1 w - - 0 1"
+loesung = "1.d5+! Ke5 2.De7+"
+varianten = ["1...Kxd5 2.Sc3+", "1...Kf5 2.Sg3+"]
+hinweis = "Es folgt eine Springergabel."
+
+[[aufgabe]]
+nr = 426
+kapitel = 11
+seite = 63
+fen = "r3rnk1/ppq2ppp/5n2/2bp1N2/8/2N2Q2/PPP2PPP/R1B2RK1 w - - 0 1"
+loesung = "1.Sxg7!! Kxg7 2.Dxf6+ Kxf6 3.Sxd5+ Kg6 4.Sxc7"
+hinweis = "Weiß gewinnt."
+
+[[aufgabe]]
+nr = 427
+kapitel = 11
+seite = 63
+fen = "1n6/2qb1kp1/1p2pp1p/1P1p4/1Q1P1N2/4P1PB/5P1P/6K1 w - - 0 1"
+partie = "Seirawan – Kogan"
+turnier = "1986"
+loesung = "1.Lxe6+! Lxe6 2.Df8+ Kxf8 3.Sxe6+ Ke7 4.Sxc7 Kd6 5.Se8+"
+hinweis = "In der Partie gab Schwarz nach 5.Se8+ auf (1–0). Im Buch steht „4...Bxe6“ statt 1...Lxe6 (Druckfehler)."
+
+[[aufgabe]]
+nr = 428
+kapitel = 11
+seite = 63
+fen = "r4r2/6kp/2pqppp1/pbR5/3P4/4QN2/PP3PPP/2R3K1 w - - 0 1"
+loesung = "1.a4! Lxa4 2.Da3 Lb5 3.Txb5 Dxa3 4.Tb7+ Kg8 5.bxa3"
+hinweis = "Nach 3.Txb5 hängt die schwarze Dame; 4.Tb7+ ist ein Zwischenschach, Weiß hat eine Figur mehr."
+
+[[aufgabe]]
+nr = 429
+kapitel = 11
+seite = 63
+fen = "r1bqr1k1/pppnbppp/2np4/8/2BNP3/2N4P/PPP2PP1/R1BQR1K1 w - - 0 1"
+loesung = "1.Lxf7+! Kxf7 2.Se6! Kxe6 3.Dd5+ Kf6 4.Df5#"
+hinweis = "2.Se6 greift die Dame an."
+
+[[aufgabe]]
+nr = 430
+kapitel = 11
+seite = 63
+fen = "rn3rk1/pbppq1pp/1p2pb2/4N2Q/3PN3/3B4/PPP2PPP/R3K2R w KQ - 0 1"
+partie = "Ed. Lasker – Thomas"
+turnier = "1912"
+loesung = "1.Dxh7+!! Kxh7 2.Sxf6+ Kh6 3.Seg4+ Kg5 4.h4+ Kf4 5.g3+ Kf3 6.Le2+ Kg2 7.Th2+ Kg1 8.0-0-0#"
+varianten = ["2...Kh8?? 3.Sg6#", "6.0-0 Dxf6 7.Le2+"]
+hinweis = "Das berühmteste Lenkungsopfer, so das Buch: Der König wird bis g1 gejagt."
+
+[[aufgabe]]
+nr = 431
+kapitel = 11
+seite = 63
+fen = "4rnk1/2qn2p1/p3b2p/1pp1N3/2P5/4P1Q1/PB4PP/1B3RK1 w - - 0 1"
+partie = "Keres – Spassky"
+turnier = "1955"
+loesung = "1.Dxg7+ Kxg7 2.Sxd7+ Kg8 3.Sf6+ Kf7 4.Sd5+"
+hinweis = "In der Partie gab Schwarz nach 2.Sxd7+ auf (1–0)."
+
+[[aufgabe]]
+nr = 432
+kapitel = 11
+seite = 63
+fen = "r1b1k2r/pp1n3p/2pb3q/3pN1p1/3PpP2/2N1P3/PP4PP/R2QBRK1 w - - 0 1"
+loesung = "1.Sf7! Kxf7 2.fxg5+"
+varianten = ["1...Df6 2.fxg5"]
+hinweis = "Schwarz verliert die Dame."
