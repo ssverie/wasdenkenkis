@@ -56,6 +56,10 @@
 # tactics“ beginnt auf Buchseite 71) am 2026-12-19 genauso eingebaut (Sven: „12“). Lösungen Buchseiten 132–133 (= PDF
 # 114–115). Verrutschte Zählung im Buch bei 440, 450, 465 (beginnt mit „4.h3“) und 466 – hier ab 1 durchgezählt, im
 # Hinweis vermerkt. 456 mit Rochaderecht (4...0-0). Alle 36 Lösungen und 29 Varianten nachgespielt.
+# Kapitel 13 „Drawing tactics“ (469–492, Buchseiten 72–73 = PDF 60–61, hier vier Reihen zu je drei Diagrammen, zeilenweise
+# nummeriert; Einleitung Buchseite 71 = PDF 59, „Mixed motifs: White“ beginnt auf Buchseite 75) am 2026-12-19 genauso
+# eingebaut (Sven: „13“). Lösungen Buchseite 133 (= PDF 115, linke Spalte). Keine Druckfehler gefunden. Alle 24 Lösungen
+# und 7 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -3957,3 +3961,206 @@ turnier = "1895"
 loesung = "1.c8T!! Ta4 2.Kb3"
 varianten = ["1.c8D? Tc4+ 2.Dxc4"]
 hinweis = "Der Schluss der berühmten Studie. 1.c8T droht Matt auf a8 (nach 1.c8D? Tc4+ 2.Dxc4 ist Schwarz patt); 1...Ta4 ist erzwungen, 2.Kb3 greift den Turm an und droht Matt auf c1."
+
+[[aufgabe]]
+nr = 469
+kapitel = 13
+seite = 72
+fen = "8/8/2k5/K7/7R/8/8/2q5 w - - 0 1"
+loesung = "1.Tc4+! Dxc4"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 470
+kapitel = 13
+seite = 72
+fen = "8/8/8/8/8/1k4q1/8/2KR4 w - - 0 1"
+loesung = "1.Td3+! Dxd3"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 471
+kapitel = 13
+seite = 72
+fen = "8/8/8/8/8/5qk1/7R/6K1 w - - 0 1"
+loesung = "1.Th3+!! Kxh3"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 472
+kapitel = 13
+seite = 72
+fen = "8/8/8/8/p1k5/P1q5/K7/1R6 w - - 0 1"
+loesung = "1.Tc1! Dxc1"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 473
+kapitel = 13
+seite = 72
+fen = "1R6/8/8/5k2/5p2/7r/1p2K3/8 w - - 0 1"
+partie = "Bernstein – Smyslov"
+turnier = "1946"
+loesung = "1.Txb2! Th2+ 2.Kf3 Txb2"
+varianten = ["2...Th3+"]
+hinweis = "Patt; nach 2...Th3+ ist es ebenfalls remis."
+
+[[aufgabe]]
+nr = 474
+kapitel = 13
+seite = 72
+fen = "K7/3n4/k4p2/5P1p/7P/8/4b3/1B6 w - - 0 1"
+loesung = "1.Ld3+! Lxd3"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 475
+kapitel = 13
+seite = 72
+fen = "8/8/pp6/kq5R/p4p1K/P1p2P1P/2P5/8 w - - 0 1"
+loesung = "1.Tf5!! Dxf5"
+varianten = ["1.Txb5+? axb5 2.Kg5 b4", "1...Dc5? 2.Txc5+ bxc5 3.Kg5"]
+hinweis = "Patt. Nach 1.Txb5+? axb5 2.Kg5 b4 gewinnt Schwarz; nach 1...Dc5? 2.Txc5+ bxc5 3.Kg5 gewinnt Weiß."
+
+[[aufgabe]]
+nr = 476
+kapitel = 13
+seite = 72
+fen = "k7/1p6/8/8/8/8/1q4rP/4Q2K w - - 0 1"
+loesung = "1.Da5+ Kb8 2.Dd8+ Ka7 3.Da5+"
+hinweis = "Remis durch Dauerschach."
+
+[[aufgabe]]
+nr = 477
+kapitel = 13
+seite = 72
+fen = "5r1k/5npp/5p2/8/7N/7R/PP1q1r1P/1K6 w - - 0 1"
+loesung = "1.Sg6+ Kg8 2.Se7+ Kh8 3.Sg6+"
+hinweis = "Remis durch Dauerschach."
+
+[[aufgabe]]
+nr = 478
+kapitel = 13
+seite = 72
+fen = "6Q1/8/8/3p4/8/5K2/7r/2q4k w - - 0 1"
+partie = "Studie von Kubbel"
+loesung = "1.Dg2+!! Txg2"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 479
+kapitel = 13
+seite = 72
+fen = "2k5/1R6/K7/7p/7P/8/2p5/8 w - - 0 1"
+loesung = "1.Tb5!! c1D 2.Tc5+ Dxc5"
+hinweis = "Remis (Patt)."
+
+[[aufgabe]]
+nr = 480
+kapitel = 13
+seite = 72
+fen = "8/7p/p4Qpk/8/1q4PK/2p4P/8/8 w - - 0 1"
+loesung = "1.Df4+!! Dxf4"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 481
+kapitel = 13
+seite = 73
+fen = "7k/6p1/7p/8/1p6/pQqp4/P7/3K4 w - - 0 1"
+loesung = "1.Dg8+!! Kxg8"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 482
+kapitel = 13
+seite = 73
+fen = "6b1/8/5k2/2p5/1pP5/pP6/P2q4/6QK w - - 0 1"
+loesung = "1.Df2+ Dxf2"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 483
+kapitel = 13
+seite = 73
+fen = "8/8/5r2/6n1/5Q2/7k/5Kp1/8 w - - 0 1"
+loesung = "1.Kg1!! Sf3+ 2.Dxf3+ Txf3"
+varianten = ["1.Dxf6?? Se4+", "1...Txf4"]
+hinweis = "Patt; auch 1...Txf4 ist patt."
+
+[[aufgabe]]
+nr = 484
+kapitel = 13
+seite = 73
+fen = "8/7P/4b1p1/2pp4/1p1k4/1P2p3/4K3/6q1 w - - 0 1"
+loesung = "1.h8D+ Ke4 2.Dh1+!! Dxh1"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 485
+kapitel = 13
+seite = 73
+fen = "8/3p4/2p1pk2/4n3/5p2/5P1K/2r5/6Q1 w - - 0 1"
+loesung = "1.Dg5+!! Kxg5"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 486
+kapitel = 13
+seite = 73
+fen = "8/8/8/8/3k4/6B1/p7/K2b2q1 w - - 0 1"
+partie = "Studie von Stromberg"
+loesung = "1.Lf2+!! Dxf2"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 487
+kapitel = 13
+seite = 73
+fen = "6Q1/8/8/2n4p/7k/8/4K3/2q5 w - - 0 1"
+partie = "Studie von Mikhalap"
+loesung = "1.Dg3+!! Kxg3"
+hinweis = "Patt."
+
+[[aufgabe]]
+nr = 488
+kapitel = 13
+seite = 73
+fen = "5bkr/1BR3p1/q6p/8/8/7r/PPP5/1K5R w - - 0 1"
+loesung = "1.Ld5+ Kh7 2.Le4+ Kg8 3.Ld5+"
+hinweis = "Dauerschach."
+
+[[aufgabe]]
+nr = 489
+kapitel = 13
+seite = 73
+fen = "qk6/p7/P5p1/6p1/6Pp/7P/6BP/6K1 w - - 0 1"
+partie = "Studie von Dawson"
+loesung = "1.Lf3!! Dxf3"
+varianten = ["1.Lxa8 Kxa8 2.Kf2 Kb8 3.Ke3 Kc7"]
+hinweis = "Patt. Nach 1.Lxa8 Kxa8 2.Kf2 Kb8 3.Ke3 Kc7 hat Schwarz ein gewonnenes Bauernendspiel."
+
+[[aufgabe]]
+nr = 490
+kapitel = 13
+seite = 73
+fen = "8/8/7p/8/6P1/4b1k1/8/7K w - - 0 1"
+loesung = "1.g5 hxg5"
+varianten = ["1...Lxg5"]
+hinweis = "Kaum falsch zu machen – es ist der einzige legale Zug. Patt; nach 1...Lxg5 ist es theoretisch remis."
+
+[[aufgabe]]
+nr = 491
+kapitel = 13
+seite = 73
+fen = "8/r7/5kPK/7P/8/8/8/8 w - - 0 1"
+loesung = "1.g7 Txg7"
+hinweis = "Der einzige legale Zug; patt."
+
+[[aufgabe]]
+nr = 492
+kapitel = 13
+seite = 73
+fen = "5k2/8/8/3pp1p1/4b1Pp/3nP2P/4Q2K/r7 w - - 0 1"
+loesung = "1.Df1+! Txf1"
+hinweis = "Patt."
