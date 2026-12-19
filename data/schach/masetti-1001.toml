@@ -99,6 +99,10 @@
 # rechte Spalte bis 864. Damit ist Kapitel 15 vollständig. 835 zählt das Buch in den Abwegen wie in der Partie (35...),
 # bei 36.Sf4 fehlt das Schachzeichen (ergänzt). 861 druckt „1...Lf5! e 2...Th8“ ohne weißen Zug – Daten nur 1...Lf5,
 # im Hinweis vermerkt. Alle 30 Lösungen und 13 Varianten nachgespielt.
+# 2026-12-19: Kapitel 16 „Mate in three“, Teil 1: 865–900 (Buchseiten 109–112 = PDF 94–97, Weiß am Zug; neues Layout mit
+# zwölf kleineren Diagrammen je Seite, auf der ersten Seite neun unter dem Einleitungstext). Lösungen Buchseite 140 rechte
+# Spalte unten und 141. 898 bricht im Buch nach 2.Txa2+ ab – das erzwungene 2...Da4 3.Txa4# ist ergänzt und im Hinweis
+# vermerkt. Alle 36 Lösungen und 15 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -7415,3 +7419,306 @@ partie = "Schneider – Roiz"
 turnier = "2005"
 loesung = "1...Df3!! 2.gxf3 Txg1"
 hinweis = "Feuerkraft am Königsflügel: Matt auf g2 folgt (0-1)."
+
+[[aufgabe]]
+nr = 865
+kapitel = 16
+seite = 109
+fen = "k7/p7/3b4/q2b4/8/5B2/2Q3PP/7K w - - 0 1"
+loesung = "1.Dc8+ Lb8 2.Dc6+!! Lxc6 3.Lxc6#"
+hinweis = "Glatt wie Seide."
+
+[[aufgabe]]
+nr = 866
+kapitel = 16
+seite = 109
+fen = "r1q2r1k/p4b2/1p2pP2/3p3p/1P1B1P2/2PB4/P3Q2P/6RK w - - 0 1"
+loesung = "1.Dxh5+!! Lxh5 2.f7+ e5 3.Lxe5#"
+hinweis = "Geradlinige Logik: 2.f7+ ist Abzugsschach."
+
+[[aufgabe]]
+nr = 867
+kapitel = 16
+seite = 109
+fen = "1R6/p7/kpp1p3/6n1/PPPP1Brp/8/2K5/8 w - - 0 1"
+loesung = "1.Ld2! Txd4 2.b5+ cxb5 3.axb5#"
+varianten = ["1...b5 2.axb5+ cxb5 3.cxb5#"]
+hinweis = "Ein solider Zug: 1.Ld2 beherrscht a5."
+
+[[aufgabe]]
+nr = 868
+kapitel = 16
+seite = 109
+fen = "4R3/1p1r1ppk/2q3b1/8/7P/2B1Q3/1P3P2/6K1 w - - 0 1"
+loesung = "1.Th8+! Kxh8 2.Dh6+ Kg8 3.Dxg7#"
+hinweis = "Fesselung auf g7: Nach 2.Dh6+ sieht man die Idee."
+
+[[aufgabe]]
+nr = 869
+kapitel = 16
+seite = 109
+fen = "Q7/2rk1pp1/3b4/5q2/8/8/4BP2/4RK2 w - - 0 1"
+loesung = "1.De8+! Kxe8 2.Lb5+ Kd8 3.Te8#"
+varianten = ["2...Kf8 3.Te8#"]
+hinweis = "Die Kraft des Doppelschachs."
+
+[[aufgabe]]
+nr = 870
+kapitel = 16
+seite = 109
+fen = "q4r2/p4ppk/2R1n3/5N2/8/2Q3P1/1P3P2/5K2 w - - 0 1"
+loesung = "1.Dxg7+!! Sxg7 2.Th6+ Kg8 3.Se7#"
+hinweis = "Wie ein Uhrwerk."
+
+[[aufgabe]]
+nr = 871
+kapitel = 16
+seite = 109
+fen = "5N2/r3Bpkp/6p1/3q4/5Q1K/8/8/8 w - - 0 1"
+loesung = "1.Se6+!! Dxe6 2.Dh6+! Kxh6 3.Lf8#"
+varianten = ["1...fxe6 2.Df8#", "1...Kg8 2.Db8+ Dd8 3.Dxd8#", "2...Kg8 3.Df8#"]
+hinweis = "Eine Aufgabe aus dem 18. Jahrhundert!"
+
+[[aufgabe]]
+nr = 872
+kapitel = 16
+seite = 109
+fen = "5nk1/R4N1p/5P1Q/8/2p1q3/8/KP6/6r1 w - - 0 1"
+loesung = "1.Dg7+!! Txg7 2.Sh6+ Kh8 3.fxg7#"
+hinweis = "Der Bauer setzt matt."
+
+[[aufgabe]]
+nr = 873
+kapitel = 16
+seite = 109
+fen = "2qk3r/2p1nQp1/3p4/3BP3/8/1P5P/6K1/5R2 w - - 0 1"
+loesung = "1.Df8+! Txf8 2.Txf8+ Kd7 3.e6#"
+hinweis = "Noch ein Bauer triumphiert."
+
+[[aufgabe]]
+nr = 874
+kapitel = 16
+seite = 110
+fen = "k7/2p1r3/K1P2n2/3Nb3/3R4/5B2/8/8 w - - 0 1"
+loesung = "1.Sb6+! cxb6 2.c7+ Sd5 3.Lxd5#"
+varianten = ["1...Kb8 2.Td8#"]
+hinweis = "Abzug: 2.c7+ öffnet die Diagonale des Läufers f3."
+
+[[aufgabe]]
+nr = 875
+kapitel = 16
+seite = 110
+fen = "r3r1k1/1p1b1p2/p1n1p1qQ/8/8/2N3R1/8/7K w - - 0 1"
+loesung = "1.Se4! f5 2.Txg6+ Kf7 3.Dg7#"
+varianten = ["1...Dxg3 2.Sf6#"]
+hinweis = "Nicht, was man sich vorstellt: Nach 1.Se4 ist die Drohung Sf6 tödlich."
+
+[[aufgabe]]
+nr = 876
+kapitel = 16
+seite = 110
+fen = "2kr3r/pp2bp1p/n1p1b2n/3N2p1/1qQ5/1N4B1/PPP2PPP/1K1R1B1R w - - 0 1"
+loesung = "1.Dxc6+! bxc6 2.Lxa6+ Db7 3.Sxe7#"
+hinweis = "Ein Boden-Matt zeichnet sich ab."
+
+[[aufgabe]]
+nr = 877
+kapitel = 16
+seite = 110
+fen = "r1b1k1nr/p2p1ppp/n2B4/1p1NPN1P/6P1/3P1Q2/P1P1K3/q5b1 w - - 0 1"
+partie = "Anderssen – Kieseritsky"
+turnier = "London 1851"
+loesung = "1.Sxg7+ Kd8 2.Df6+! Sxf6 3.Le7#"
+hinweis = "Die Unsterbliche Partie."
+
+[[aufgabe]]
+nr = 878
+kapitel = 16
+seite = 110
+fen = "k7/1pp5/3b4/p7/1nQNB3/3P1P2/2Pr3q/1R3K2 w - - 0 1"
+loesung = "1.Da6+! Sxa6 2.Lxb7+ Kb8 3.Sc6#"
+varianten = ["1...Kb8 2.Dxb7#"]
+hinweis = "Noch eine Aufgabe aus dem 18. Jahrhundert, von Stamma."
+
+[[aufgabe]]
+nr = 879
+kapitel = 16
+seite = 110
+fen = "3N4/7p/6p1/4Bn1k/6R1/7K/6P1/2r1q3 w - - 0 1"
+loesung = "1.Tg5+! Kxg5 2.Sf7+ Kh5 3.g4#"
+varianten = ["1...Kh6 2.Sf7#"]
+hinweis = "Auch von Stamma."
+
+[[aufgabe]]
+nr = 880
+kapitel = 16
+seite = 110
+fen = "6K1/3r3r/5kn1/5p2/5P2/6N1/8/4R1R1 w - - 0 1"
+loesung = "1.Sh5+!! Txh5 2.Txg6+! Kxg6 3.Te6#"
+hinweis = "Arabische Studie aus dem 9. Jahrhundert: laut Buch von Abu Naim, um das Jahr 800!"
+
+[[aufgabe]]
+nr = 881
+kapitel = 16
+seite = 110
+fen = "8/5K1n/r2p4/4k1r1/4p3/6P1/5N2/3R1R2 w - - 0 1"
+loesung = "1.Sg4+!! Txg4 2.Tf5+ Kxf5 3.Td5#"
+hinweis = "Plagiat? Ein Problem von Stamma aus dem 18. Jahrhundert, vielleicht zu ähnlich der Studie von Abu Naim (Aufgabe 880)."
+
+[[aufgabe]]
+nr = 882
+kapitel = 16
+seite = 110
+fen = "r6k/p4p1p/5P2/5N2/8/8/8/5KR1 w - - 0 1"
+loesung = "1.Sh6! Tf8 2.Tg8+ Txg8 3.Sxf7#"
+hinweis = "Eine enge Klemme."
+
+[[aufgabe]]
+nr = 883
+kapitel = 16
+seite = 110
+fen = "2b2r2/1pn3pk/r7/p3N3/2Q2p1N/7R/Pq4PP/5R1K w - - 0 1"
+loesung = "1.De6!! Lxe6 2.Sf5+ Kg8 3.Se7#"
+varianten = ["1...Txe6 2.Shg6+ Kg8 3.Th8#"]
+hinweis = "Das knifflige Novotny-Thema: Der Turm a6 deckt h6, der Läufer c8 deckt h3. Wie Schwarz auch auf e6 schlägt, die schlagende Figur verstellt der anderen den Weg."
+
+[[aufgabe]]
+nr = 884
+kapitel = 16
+seite = 110
+fen = "rn4nr/pppq2bk/7p/5b1P/4NBQ1/3B4/PPP3P1/R4K1R w - - 0 1"
+loesung = "1.Dg6+!! Lxg6 2.Sg5+! hxg5 3.hxg6#"
+hinweis = "Eine Linie öffnen: 3.hxg6 ist Abzugs- und Doppelschach."
+
+[[aufgabe]]
+nr = 885
+kapitel = 16
+seite = 110
+fen = "rnq2rk1/pp3pbp/5Bp1/2pN4/3p4/8/3Q2b1/6K1 w - - 0 1"
+loesung = "1.Dh6! Lxf6 2.Sxf6+ Kh8 3.Dxh7#"
+varianten = ["1...Lxh6 2.Se7#"]
+hinweis = "Spektakulär."
+
+[[aufgabe]]
+nr = 886
+kapitel = 16
+seite = 111
+fen = "6R1/r7/4KN1k/2p5/8/8/8/8 w - - 0 1"
+loesung = "1.Kf5 Tg7 2.Th8+ Th7 3.Txh7#"
+hinweis = "Der Bauer verurteilt Schwarz: 1.Kf5 droht Matt auf g6. Ohne den Bauern wäre die Stellung theoretisch remis."
+
+[[aufgabe]]
+nr = 887
+kapitel = 16
+seite = 111
+fen = "4r3/5r1p/R1p2p2/1p1bk3/2p2NPP/2P1K3/2P2P2/3R4 w - - 0 1"
+loesung = "1.Txd5+ cxd5 2.Sg6+ hxg6 3.f4#"
+hinweis = "Ein leichtsinniger König."
+
+[[aufgabe]]
+nr = 888
+kapitel = 16
+seite = 111
+fen = "8/1b3pkp/6p1/8/p4N2/Pq2Q1P1/2r4P/3R2K1 w - - 0 1"
+loesung = "1.Sh5+ gxh5 2.Dg5+ Kf8 3.Td8#"
+hinweis = "Eine Linie öffnen."
+
+[[aufgabe]]
+nr = 889
+kapitel = 16
+seite = 111
+fen = "r1b2nrk/pp3ppp/1q2p3/2bpn1N1/5N2/2PQ4/PPB2PPP/R1B2RK1 w - - 0 1"
+loesung = "1.Dxh7+! Sxh7 2.Sxf7+! Sxf7 3.Sg6#"
+varianten = ["1.Sxf7+ Sxf7 2.Dxh7+! Sxh7 3.Sg6#"]
+hinweis = "Weißt du noch, wie es geht? Mit 1.Sxf7+ folgt dasselbe Matt."
+
+[[aufgabe]]
+nr = 890
+kapitel = 16
+seite = 111
+fen = "8/8/7p/5Kpk/5p1b/8/6P1/4N3 w - - 0 1"
+loesung = "1.g4+! fxg3 2.Sg2! g4 3.Sf4#"
+hinweis = "Eine Studie aus den 30er-Jahren: 1...fxg3 schlägt en passant."
+
+[[aufgabe]]
+nr = 891
+kapitel = 16
+seite = 111
+fen = "8/kpP5/p7/Bb1q4/8/K7/1P6/2R5 w - - 0 1"
+loesung = "1.Lb6+!! Kxb6 2.c8S+ Ka5 3.b4#"
+hinweis = "Ein Problem von Lolli (18. Jahrhundert)."
+
+[[aufgabe]]
+nr = 892
+kapitel = 16
+seite = 111
+fen = "r2rb3/pNR3pp/k4p2/8/P4B2/2p5/6PP/1R4K1 w - - 0 1"
+loesung = "1.Tc6+!! Lxc6 2.Sc5+ Ka5 3.Lc7#"
+hinweis = "Leichte Beute."
+
+[[aufgabe]]
+nr = 893
+kapitel = 16
+seite = 111
+fen = "3B2k1/pb3p1p/1p4p1/8/8/P1Q2PqP/1P3rP1/3R2K1 w - - 0 1"
+loesung = "1.Dh8+!! Kxh8 2.Lf6+ Kg8 3.Td8#"
+hinweis = "Hinlenkung, elegant und stark."
+
+[[aufgabe]]
+nr = 894
+kapitel = 16
+seite = 111
+fen = "r4r2/pp1R3p/5pk1/2p2p2/2P2P2/1P6/P7/3R3K w - - 0 1"
+loesung = "1.Tg1+ Kh6 2.Td2 Tad8 3.Th2#"
+varianten = ["2.Td3"]
+hinweis = "Ein häufiges Motiv: Statt 2.Td2 geht auch 2.Td3."
+
+[[aufgabe]]
+nr = 895
+kapitel = 16
+seite = 111
+fen = "1k6/1Pb5/K1P4p/B5p1/6P1/5p1P/4p3/8 w - - 0 1"
+loesung = "1.Lb6!! Lf4 2.c7+ Lxc7 3.La7#"
+varianten = ["1...Lxb6 2.Kxb6 e1D 3.c7#"]
+hinweis = "Ein überraschender Sieg."
+
+[[aufgabe]]
+nr = 896
+kapitel = 16
+seite = 111
+fen = "1k1rr3/1ppq1ppp/1b6/8/8/2P3P1/4QPBP/RR4K1 w - - 0 1"
+loesung = "1.Ta8+! Kxa8 2.Da6+ Kb8 3.Dxb7#"
+hinweis = "Die Dame naht schnell."
+
+[[aufgabe]]
+nr = 897
+kapitel = 16
+seite = 111
+fen = "r3q1kr/ppp5/3p2pQ/8/3PP1b1/5R2/PPP3P1/5RK1 w - - 0 1"
+loesung = "1.Tf8+! Dxf8 2.Txf8+ Txf8 3.Dxg6#"
+hinweis = "Epaulettenmatt."
+
+[[aufgabe]]
+nr = 898
+kapitel = 16
+seite = 112
+fen = "k4r2/1R4pb/1pQp1n1p/3P4/5p1P/3P2P1/r1q1R2K/8 w - - 0 1"
+loesung = "1.Txb6+! Dxc6 2.Txa2+ Da4 3.Txa4#"
+hinweis = "Nur ein wenig Rechnen: 1.Txb6+ ist Abzugsschach. Das Buch bricht nach 2.Txa2+ ab; das erzwungene 2...Da4 3.Txa4# ist ergänzt."
+
+[[aufgabe]]
+nr = 899
+kapitel = 16
+seite = 112
+fen = "8/1pn1rp1k/p3r2p/3b1R2/3PN1R1/qP1BP3/P2K2PP/8 w - - 0 1"
+loesung = "1.Txf7+! Txf7 2.Sf6+ Kh8 3.Tg8#"
+hinweis = "Schritt 1: eine Angriffslinie öffnen. 2.Sf6+ ist Doppelschach."
+
+[[aufgabe]]
+nr = 900
+kapitel = 16
+seite = 112
+fen = "R6n/1p2r1pk/p1p4p/3qBP2/6P1/4Q2P/PP5K/8 w - - 0 1"
+loesung = "1.Dxh6+!! Kxh6 2.Txh8+ Kg5 3.Th5#"
+varianten = ["1...gxh6 2.Txh8#"]
+hinweis = "Hinlenkungsopfer."
