@@ -103,6 +103,10 @@
 # zwölf kleineren Diagrammen je Seite, auf der ersten Seite neun unter dem Einleitungstext). Lösungen Buchseite 140 rechte
 # Spalte unten und 141. 898 bricht im Buch nach 2.Txa2+ ab – das erzwungene 2...Da4 3.Txa4# ist ergänzt und im Hinweis
 # vermerkt. Alle 36 Lösungen und 15 Varianten nachgespielt.
+# 2026-12-19: Kapitel 16 „Mate in three“, Teil 2: 901–945 (Buchseiten 112–115 = PDF 97–100, Kapitel vollständig).
+# Lösungen Buchseite 141 rechte Spalte und 142 oben. 943 nennt den Fehlversuch 1.Dxh7+? Kxh7 2.Th1+ Kg6! – als Variante
+# mit „?“ übernommen und im Hinweis erklärt. 942 hat zwei schwarze Damen (a5, c1), so im Diagramm. Alle 45 Lösungen und
+# 12 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -7722,3 +7726,374 @@ fen = "R6n/1p2r1pk/p1p4p/3qBP2/6P1/4Q2P/PP5K/8 w - - 0 1"
 loesung = "1.Dxh6+!! Kxh6 2.Txh8+ Kg5 3.Th5#"
 varianten = ["1...gxh6 2.Txh8#"]
 hinweis = "Hinlenkungsopfer."
+
+[[aufgabe]]
+nr = 901
+kapitel = 16
+seite = 112
+fen = "r3r1k1/1pp1q1n1/3p2p1/3P1pP1/p2Q1P1R/8/PPP5/2K4R w - - 0 1"
+loesung = "1.Th8+ Kf7 2.Dxg7+! Kxg7 3.T1h7#"
+hinweis = "Der schwarze Springer steht schlecht."
+
+[[aufgabe]]
+nr = 902
+kapitel = 16
+seite = 112
+fen = "k7/pb6/1p1Q4/N4q2/5pr1/2p5/6PP/3R3K w - - 0 1"
+loesung = "1.Dc6!! Lxc6 2.Td8+ Dc8 3.Txc8#"
+varianten = ["1...bxa5 2.Td8+ Dc8 3.Txc8#", "1...Tg7 2.Td8+ Dc8 3.Txc8#"]
+hinweis = "Ein brillanter Zug: 1.Dc6!! droht Matt und fesselt den Läufer."
+
+[[aufgabe]]
+nr = 903
+kapitel = 16
+seite = 112
+fen = "3rk3/p4brp/4P2b/3p1P2/q4n1Q/2B5/2R4P/2R4K w - - 0 1"
+loesung = "1.Dxd8+! Kxd8 2.Lf6+ Ke8 3.Tc8#"
+hinweis = "Opfer, Schach und Matt."
+
+[[aufgabe]]
+nr = 904
+kapitel = 16
+seite = 112
+fen = "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/R3R1K1 w - - 0 1"
+loesung = "1.Dxh8+! Kxh8 2.Lf6+ Kg8 3.Te8#"
+hinweis = "Angriff auf der Grundreihe."
+
+[[aufgabe]]
+nr = 905
+kapitel = 16
+seite = 112
+fen = "4r2k/3R3p/2n4B/4bp2/pP6/P6P/2N2qB1/4R2K w - - 0 1"
+loesung = "1.Lg7+! Kg8 2.Ld5+ Te6 3.Lxe6#"
+varianten = ["1...Lxg7 2.Txe8+ Lf8 3.Txf8#"]
+hinweis = "Königsjagd."
+
+[[aufgabe]]
+nr = 906
+kapitel = 16
+seite = 112
+fen = "6k1/5p2/p5np/4B3/3P4/1PP1q3/P3r1QP/6RK w - - 0 1"
+loesung = "1.Da8+ Kh7 2.Dh8+! Sxh8 3.Tg7#"
+hinweis = "Drei lange Züge."
+
+[[aufgabe]]
+nr = 907
+kapitel = 16
+seite = 112
+fen = "1r3r2/1b2p3/p2p2R1/k1pQ4/1p1n4/1P2N1Pq/2P2P2/6K1 w - - 0 1"
+loesung = "1.Dxc5+! dxc5 2.Sc4+ Kb5 3.Tb6#"
+varianten = ["1...Sb5 2.Sc4#"]
+hinweis = "Eine Reihe öffnen – ein Problem von Stamma."
+
+[[aufgabe]]
+nr = 908
+kapitel = 16
+seite = 112
+fen = "r1q4k/2p1r3/p2p1NQB/4b3/2Ppp3/1P6/P4PP1/5RK1 w - - 0 1"
+loesung = "1.Lg7+! Txg7 2.Dh6+ Th7 3.Dxh7#"
+hinweis = "Schach, Schach, Matt."
+
+[[aufgabe]]
+nr = 909
+kapitel = 16
+seite = 112
+fen = "4r3/5R2/6pp/6k1/8/1B4K1/2P1r2P/8 w - - 0 1"
+loesung = "1.h4+ Kh5 2.Tf5+! gxf5 3.Lf7#"
+hinweis = "Der Läufer setzt matt."
+
+[[aufgabe]]
+nr = 910
+kapitel = 16
+seite = 113
+fen = "8/7r/R7/4pkp1/7p/4PP2/3K2P1/8 w - - 0 1"
+loesung = "1.g4+! hxg3 2.e4+ Kf4 3.Tf6#"
+hinweis = "Matt im Endspiel: 1...hxg3 schlägt en passant."
+
+[[aufgabe]]
+nr = 911
+kapitel = 16
+seite = 113
+fen = "8/1rp1R3/p6p/1p6/6k1/6P1/5K1P/8 w - - 0 1"
+loesung = "1.Te5! b4 2.Kg2 b3 3.h3#"
+varianten = ["1...Kh3 2.Te4 Kxh2 3.Th4#"]
+hinweis = "Ein erzwungenes Matt."
+
+[[aufgabe]]
+nr = 912
+kapitel = 16
+seite = 113
+fen = "4Qnk1/1p3Rp1/2p2pBp/p1b5/2P2P2/P6P/1q6/5K2 w - - 0 1"
+loesung = "1.Txf8+! Lxf8 2.Df7+ Kh8 3.Dxf8#"
+hinweis = "Nahkampf."
+
+[[aufgabe]]
+nr = 913
+kapitel = 16
+seite = 113
+fen = "3r3r/p3bpk1/1pp3p1/2Pqp1P1/4N3/3P1Q1R/P4PK1/7R w - - 0 1"
+loesung = "1.Df6+! Lxf6 2.gxf6+ Kf8 3.Txh8#"
+hinweis = "Das Problem ist der Turm auf h8."
+
+[[aufgabe]]
+nr = 914
+kapitel = 16
+seite = 113
+fen = "r1b2rk1/pp1p1p1p/2n3pQ/5qB1/8/2P5/P4PPP/4RRK1 w - - 0 1"
+loesung = "1.Dxf8+ Kxf8 2.Lh6+ Kg8 3.Te8#"
+hinweis = "Hinlenkungsopfer und Matt."
+
+[[aufgabe]]
+nr = 915
+kapitel = 16
+seite = 113
+fen = "r6r/ppp3R1/3n1R1p/8/7k/7P/PPP3P1/2K5 w - - 0 1"
+loesung = "1.Tf4+ Kh5 2.g3! Thf8 3.Th4#"
+hinweis = "Die Mehrfigur nützt nichts."
+
+[[aufgabe]]
+nr = 916
+kapitel = 16
+seite = 113
+fen = "r3nr1k/1bp1b1pp/4Pp2/p1pq1N1Q/N2p1B2/6R1/PPP2PPP/R5K1 w - - 0 1"
+loesung = "1.Dxh7+! Kxh7 2.Th3+ Kg8 3.Sxe7#"
+hinweis = "Behalte e7 im Auge."
+
+[[aufgabe]]
+nr = 917
+kapitel = 16
+seite = 113
+fen = "2r1n1k1/3RR2p/p5pB/1p2N3/8/6PP/P1q2PK1/8 w - - 0 1"
+loesung = "1.Txe8+! Txe8 2.Tg7+ Kf8 3.Sd7#"
+varianten = ["2...Kh8 3.Sf7#"]
+hinweis = "Den Verteidiger beseitigen."
+
+[[aufgabe]]
+nr = 918
+kapitel = 16
+seite = 113
+fen = "2r2r1k/p4pp1/1p2p2p/2qbN2n/5Q1P/3B2R1/PPP2P2/2K3R1 w - - 0 1"
+loesung = "1.Dxh6+! gxh6 2.Tg8+ Txg8 3.Sxf7#"
+hinweis = "f7 ist das kritische Feld."
+
+[[aufgabe]]
+nr = 919
+kapitel = 16
+seite = 113
+fen = "q1r1rkn1/pb2b2p/1p1p2p1/2nP1N2/2P5/1P1BQ3/PB3PPP/2R1R1K1 w - - 0 1"
+loesung = "1.Lg7+! Kf7 2.De6+! Sxe6 3.dxe6#"
+hinweis = "Schach, Opfer und Matt."
+
+[[aufgabe]]
+nr = 920
+kapitel = 16
+seite = 113
+fen = "5kr1/pppr2p1/1q1p1p1R/2b2P1B/4P3/1Q6/PPP5/1K5R w - - 0 1"
+loesung = "1.Dxg8+!! Kxg8 2.Th8+! Kxh8 3.Lf7#"
+varianten = ["1...Ke7 2.De8#"]
+hinweis = "Die h-Linie: 3.Lf7 ist Abzugsschach."
+
+[[aufgabe]]
+nr = 921
+kapitel = 16
+seite = 113
+fen = "5rk1/1q3ppp/pn3b2/1p3Q2/8/1P3P2/PBP4P/2KR4 w - - 0 1"
+loesung = "1.Dxf6! gxf6 2.Tg1+ Kh8 3.Lxf6#"
+hinweis = "Jetzt die g-Linie."
+
+[[aufgabe]]
+nr = 922
+kapitel = 16
+seite = 114
+fen = "5rk1/5ppp/p1B5/2Q1Pb2/1r6/q7/1PP3PP/1K1R3R w - - 0 1"
+loesung = "1.Dxf8+! Kxf8 2.Td8+ Ke7 3.Te8#"
+hinweis = "Zwei Schachs, dann Matt."
+
+[[aufgabe]]
+nr = 923
+kapitel = 16
+seite = 114
+fen = "8/6p1/4b1Rp/4q2k/7b/1B6/2PB2Q1/2K5 w - - 0 1"
+loesung = "1.Dg4+!! Lxg4 2.Txh6+ gxh6 3.Lf7#"
+hinweis = "Eine schwierige Aufgabe."
+
+[[aufgabe]]
+nr = 924
+kapitel = 16
+seite = 114
+fen = "5Q2/2q4r/kp1p4/pRbBp1pP/P3P3/8/1PP5/1K6 w - - 0 1"
+loesung = "1.Da8+ Da7 2.Txb6+!! Lxb6 3.Lc4#"
+varianten = ["2...Kxb6 3.Dc6#"]
+hinweis = "Schwache weiße Felder."
+
+[[aufgabe]]
+nr = 925
+kapitel = 16
+seite = 114
+fen = "5rk1/nq1n1p1p/4p1p1/1p2Q3/3N4/P1BP4/5PPP/5RK1 w - - 0 1"
+loesung = "1.Dg7+!! Kxg7 2.Sf5+ Kg8 3.Sh6#"
+hinweis = "Opfer, Doppelschach und Matt."
+
+[[aufgabe]]
+nr = 926
+kapitel = 16
+seite = 114
+fen = "r1bk2Br/ppp1b2p/2np4/6B1/4P3/3P1Q2/PqP3PP/RN3RK1 w - - 0 1"
+loesung = "1.Df8+ Kd7 2.Le6+! Kxe6 3.Df5#"
+hinweis = "Die Dame setzt matt."
+
+[[aufgabe]]
+nr = 927
+kapitel = 16
+seite = 114
+fen = "r3kb1r/pbqn1pp1/1p5p/2p1p3/4n2B/1QP5/PP1NBPPP/R3K1NR w - - 0 1"
+loesung = "1.De6+!! fxe6 2.Lh5+ g6 3.Lxg6#"
+hinweis = "In der Mitte festgehalten."
+
+[[aufgabe]]
+nr = 928
+kapitel = 16
+seite = 114
+fen = "2bnrrk1/pp4pp/2q1pn2/3p2N1/3P1N2/8/PPQ2PPP/1B1RR1K1 w - - 0 1"
+loesung = "1.Dxh7+!! Sxh7 2.Lxh7+ Kh8 3.Sg6#"
+hinweis = "Kühne Springer."
+
+[[aufgabe]]
+nr = 929
+kapitel = 16
+seite = 114
+fen = "r6k/pp2BpRp/8/8/4N3/8/qPP5/2KR4 w - - 0 1"
+loesung = "1.Tg8+!! Kxg8 2.Tg1+ Kh8 3.Lf6#"
+varianten = ["1...Txg8 2.Lf6+ Tg7 3.Td8#"]
+hinweis = "In die Ecke gedrängt."
+
+[[aufgabe]]
+nr = 930
+kapitel = 16
+seite = 114
+fen = "kN1R1r2/pnQ5/8/8/q7/8/1p4PP/7K w - - 0 1"
+loesung = "1.Sa6+!! Txd8 2.Db8+! Txb8 3.Sc7#"
+hinweis = "Ersticktes Matt: 1.Sa6+ ist Abzugsschach."
+
+[[aufgabe]]
+nr = 931
+kapitel = 16
+seite = 114
+fen = "1k2r2r/1p4p1/1P5p/2N1p3/RR4n1/8/5PPP/6K1 w - - 0 1"
+loesung = "1.Ta8+! Kxa8 2.Sd7!! Te7 3.Ta4#"
+hinweis = "Opfer und Wartezug."
+
+[[aufgabe]]
+nr = 932
+kapitel = 16
+seite = 114
+fen = "1q3r1k/p3N1pp/6b1/8/R1Q5/7P/5PP1/7K w - - 0 1"
+loesung = "1.Dg8+!! Txg8 2.Sxg6+ hxg6 3.Th4#"
+hinweis = "Reihe und Linie."
+
+[[aufgabe]]
+nr = 933
+kapitel = 16
+seite = 114
+fen = "r1b1k2r/pp2bppp/8/3N2q1/2p5/8/PPP2PPP/R2QR1K1 w - - 0 1"
+loesung = "1.Sc7+ Kf8 2.Dd8+! Lxd8 3.Te8#"
+hinweis = "Grundreihenmatt."
+
+[[aufgabe]]
+nr = 934
+kapitel = 16
+seite = 115
+fen = "r1bqr3/pp1kn1pp/2pp4/6B1/1P6/PBp5/2P2PPP/R2QR1K1 w - - 0 1"
+loesung = "1.Dxd6+!! Kxd6 2.Lf4+ Kd7 3.Le6#"
+hinweis = "Zwei Läufer mit langer Reichweite."
+
+[[aufgabe]]
+nr = 935
+kapitel = 16
+seite = 115
+fen = "6kr/1q2r1p1/1p2N1Q1/5p2/1P1p4/6R1/7P/2R3K1 w - - 0 1"
+loesung = "1.Tc8+!! Dxc8 2.Dxg7+ Txg7 3.Txg7#"
+hinweis = "Ablenkung führt zur Niederlage."
+
+[[aufgabe]]
+nr = 936
+kapitel = 16
+seite = 115
+fen = "6rr/p2b1pk1/1pn1p1p1/2qpPP2/3N2P1/2P1Q3/P2B2K1/2R4R w - - 0 1"
+loesung = "1.Dh6+!! Txh6 2.Lxh6+ Kh7 3.Lf8#"
+hinweis = "Tödliche schwarze Felder: 3.Lf8 ist Abzugsschach."
+
+[[aufgabe]]
+nr = 937
+kapitel = 16
+seite = 115
+fen = "r2nkb1r/1p1b1p1p/pB2p1P1/P2pP3/1P4PQ/3q4/3N3P/5RK1 w - - 0 1"
+loesung = "1.Dxd8+!! Txd8 2.gxf7+ Ke7 3.Lc5#"
+hinweis = "Der eingesperrte König."
+
+[[aufgabe]]
+nr = 938
+kapitel = 16
+seite = 115
+fen = "rb3r2/1p2qB1p/p5pk/6Nb/1P3pPQ/P3P3/1B5P/R5K1 w - - 0 1"
+loesung = "1.Se6!! Txf7 2.g5+ Dxg5+ 3.Dxg5#"
+varianten = ["1...Dxh4 2.Lg7#"]
+hinweis = "Ein Feld räumen."
+
+[[aufgabe]]
+nr = 939
+kapitel = 16
+seite = 115
+fen = "2r4k/5rp1/pb3p1p/npqP1P2/2p1B1RQ/7R/PB4PP/7K w - - 0 1"
+loesung = "1.Dxh6+ gxh6 2.Txh6+ Th7 3.Lxf6#"
+hinweis = "Eine Diagonale öffnen."
+
+[[aufgabe]]
+nr = 940
+kapitel = 16
+seite = 115
+fen = "3r1r1k/1q2Bppp/p1bpp3/1p3P2/3Q1R2/2n4R/PPP1B1PP/7K w - - 0 1"
+loesung = "1.Dxg7+! Kxg7 2.Tg4+ Kh8 3.Lf6#"
+hinweis = "Hier öffnen sich zwei Linien."
+
+[[aufgabe]]
+nr = 941
+kapitel = 16
+seite = 115
+fen = "3r3k/1b2rpp1/p2qpN1p/1p6/4pP1Q/P5R1/1PP3PP/5R1K w - - 0 1"
+loesung = "1.Dg5!! Tg8 2.Dxh6+ gxh6 3.Txg8#"
+hinweis = "Raffiniert."
+
+[[aufgabe]]
+nr = 942
+kapitel = 16
+seite = 115
+fen = "r1b1kb1r/3pnppp/p1p4n/qp4N1/4P3/PQ6/B4PPP/2qR2K1 w - - 0 1"
+loesung = "1.Dxf7+ Sxf7 2.Lxf7+ Kd8 3.Se6#"
+hinweis = "Schach, Schach, Matt."
+
+[[aufgabe]]
+nr = 943
+kapitel = 16
+seite = 115
+fen = "3r1rk1/pp3ppp/3pn3/1qpN4/5PP1/P5PQ/1PP5/1K1R4 w - - 0 1"
+loesung = "1.Se7+! Kh8 2.Dxh7+! Kxh7 3.Th1#"
+varianten = ["1.Dxh7+? Kxh7 2.Th1+ Kg6!"]
+hinweis = "Die h-Linie: Erst 1.Se7+ nimmt dem König g6. Sofort 1.Dxh7+? scheitert, weil der König nach 2.Th1+ auf g6 entkommt."
+
+[[aufgabe]]
+nr = 944
+kapitel = 16
+seite = 115
+fen = "2r3k1/pp4p1/7p/1b2P1NQ/4N3/3P3P/2q2PPK/8 w - - 0 1"
+loesung = "1.Sf6+! gxf6 2.Df7+ Kh8 3.Dh7#"
+varianten = ["1...Kh8 2.Sf7#"]
+hinweis = "Springerangriff."
+
+[[aufgabe]]
+nr = 945
+kapitel = 16
+seite = 115
+fen = "r4r1k/pb2b1p1/1pp1p1Qp/3nN3/4NP1q/3B4/PPP3PP/1K1R3R w - - 0 1"
+loesung = "1.Dh7+! Kxh7 2.Sf6+ Kh8 3.Sg6#"
+hinweis = "Abzüge sind gefährlich: 2.Sf6+ ist Doppelschach."
