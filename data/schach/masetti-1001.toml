@@ -71,6 +71,9 @@
 # Alle 36 Lösungen und 24 Varianten nachgespielt. Teil 4: 601–636 (Buchseiten 84 untere Hälfte bis 87 obere Hälfte), Lösungen
 # Buchseite 135 (= PDF 117, rechte Spalte) und 136 (= PDF 118). Bei 620 setzt das Buch hinter beide Drohungen „#“
 # („2.Rxe8# or 2.Qxf6#“); übernommen als Drohungen ohne Mattzeichen. Alle 36 Lösungen und 9 Varianten nachgespielt.
+# Teil 5: 637–672 (Buchseiten 87 untere Hälfte bis 90 obere Hälfte), Lösungen Buchseite 136 (= PDF 118). 655 ist eine
+# Partiestellung mit Zugzahl 5 (Lösung „5.Bf5+ …“), 639 braucht das Rochaderecht. Keine Druckfehler gefunden.
+# Alle 36 Lösungen und 16 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -5371,3 +5374,303 @@ seite = 87
 fen = "2k5/pp2b1pp/2p5/8/4n3/1P5P/P4PP1/5RK1 w - - 0 1"
 loesung = "1.Te1!"
 hinweis = "Springer oder Läufer geht verloren."
+
+[[aufgabe]]
+nr = 637
+kapitel = 14
+seite = 87
+fen = "3k4/1pp2pp1/1b4r1/pP2p3/P3P3/5qNb/2Q2P1P/4B1KR w - - 0 1"
+loesung = "1.Dd1+!! Dxd1"
+hinweis = "Weiß hat keinen Zug mehr: patt."
+
+[[aufgabe]]
+nr = 638
+kapitel = 14
+seite = 87
+fen = "2k4r/pppr2pp/8/3q4/N4n2/Q1R4P/PP3PP1/5RK1 w - - 0 1"
+loesung = "1.Sb6+ Kb8 2.Sxd5"
+varianten = ["1...axb6 2.Da8#"]
+hinweis = "Fesselungen können tödlich sein: Der Bauer c7 ist gefesselt, der Springer gewinnt mit Schach die Dame."
+
+[[aufgabe]]
+nr = 639
+kapitel = 14
+seite = 87
+fen = "8/1p3kpp/p4p2/3N4/8/1P5P/Pr1n1PP1/R3K3 w Q - 0 1"
+loesung = "1.0-0-0!!"
+hinweis = "Ein sehr ungewöhnlicher Zug: König und Turm greifen Turm und Springer an, Weiß gewinnt eine Figur."
+
+[[aufgabe]]
+nr = 640
+kapitel = 14
+seite = 87
+fen = "2k5/pp6/8/3b4/8/8/4B3/1K6 w - - 0 1"
+loesung = "1.La6!! bxa6"
+varianten = ["1...Kc7 2.Lxb7"]
+hinweis = "Hält den Bauern auf. Randbauer und Läufer der falschen Farbe: Der weiße König pendelt in der Umwandlungsecke, und kommt der Bauer nach a2, ist es patt. Nach 1...Kc7 2.Lxb7 ist es theoretisch remis."
+
+[[aufgabe]]
+nr = 641
+kapitel = 14
+seite = 87
+fen = "6k1/pp4bp/2p3n1/8/3P3P/2P5/PPK5/6R1 w - - 0 1"
+loesung = "1.h5 Sh4 2.h6"
+hinweis = "Ein lästiger Bauer: Der Läufer g7 ist gefesselt, Weiß gewinnt ihn."
+
+[[aufgabe]]
+nr = 642
+kapitel = 14
+seite = 87
+fen = "r2q2k1/1ppb1Rp1/6Bp/8/8/5Q2/P5PP/6K1 w - - 0 1"
+loesung = "1.Txg7+! Kxg7 2.Df7+ Kh8 3.Dh7#"
+hinweis = "Räumung: Der Turm macht f7 für die Dame frei."
+
+[[aufgabe]]
+nr = 643
+kapitel = 14
+seite = 88
+fen = "1r1r2k1/R4p1p/2p1p1q1/8/4R3/1P6/1KP2QPP/8 w - - 0 1"
+loesung = "1.Tg4! Dxg4 2.Dxf7+ Kh8 3.Dxh7#"
+hinweis = "Fesselung oder Ablenkung? Alle anderen Züge verlieren die Dame."
+
+[[aufgabe]]
+nr = 644
+kapitel = 14
+seite = 88
+fen = "r4rk1/1pq1n1p1/p2pbP2/5p1Q/8/2P4R/P1PB2PP/R6K w - - 0 1"
+loesung = "1.f7+ Lxf7 2.Dh7#"
+hinweis = "Ein Fluchtfeld weniger."
+
+[[aufgabe]]
+nr = 645
+kapitel = 14
+seite = 88
+fen = "8/5ppp/8/5PPP/1k6/8/1K6/8 w - - 0 1"
+loesung = "1.g6!! hxg6 2.f6! gxf6 3.h6"
+varianten = ["1...fxg6 2.h6 gxh6 3.f6"]
+hinweis = "Wichtiges Endspielwissen: Der Raumvorteil erzwingt die Umwandlung."
+
+[[aufgabe]]
+nr = 646
+kapitel = 14
+seite = 88
+fen = "3rn2k/ppb2rpp/2ppqp2/5N2/2P1P3/1P5Q/PB3PPP/3RR1K1 w - - 0 1"
+loesung = "1.Sh6! Dxh3 2.Sxf7+ Kg8 3.gxh3"
+varianten = ["1...gxh6 2.Dxe6", "1...Te7 2.Dxe6 Txe6 3.Sf7+ Kg8 4.Sxd8"]
+hinweis = "Gewinnt die Qualität: 2.Sxf7+ ist ein Zwischenschach, danach hat Weiß entscheidenden Vorteil."
+
+[[aufgabe]]
+nr = 647
+kapitel = 14
+seite = 88
+fen = "8/p2nk3/1p4r1/8/8/5N2/6PP/3R3K w - - 0 1"
+loesung = "1.Txd7+! Kxd7 2.Se5+ Ke6 3.Sxg6"
+hinweis = "Halte es einfach: Hinlenkungsopfer, dann Springergabel."
+
+[[aufgabe]]
+nr = 648
+kapitel = 14
+seite = 88
+fen = "r1b1rnk1/1p4pp/p1p2p2/3pN2n/3P1PPq/2NBPR1P/PPQ5/2R3K1 w - - 0 1"
+loesung = "1.Lxh7+! Sxh7 2.Sg6"
+hinweis = "Damenjagd: Die schwarze Dame ist gefangen."
+
+[[aufgabe]]
+nr = 649
+kapitel = 14
+seite = 88
+fen = "2br1rk1/1p2bpp1/p1p2n1p/q3Np2/PnBPP3/2N3B1/1P2Q1PP/R4RK1 w - - 0 1"
+loesung = "1.Lxf7+! Txf7 2.Sc4"
+hinweis = "Noch eine gefangene Dame: Der Läufer räumt c4 mit Schach, der Springer fängt die Dame."
+
+[[aufgabe]]
+nr = 650
+kapitel = 14
+seite = 88
+fen = "4r1k1/p4p1p/b4Qp1/2BN4/2qP4/6P1/5PP1/6K1 w - - 0 1"
+loesung = "1.Lf8!! Txf8 2.Se7#"
+varianten = ["1...Dxd5 2.Dg7#", "1...Dc1+ 2.Kh2"]
+hinweis = "Das ist originell: Das Schach auf c1 ändert nichts."
+
+[[aufgabe]]
+nr = 651
+kapitel = 14
+seite = 88
+fen = "rnbq1r2/ppp1p1kp/3p2p1/3B1pN1/2Pb4/6P1/PP2PP1P/RNQ2RK1 w - - 0 1"
+loesung = "1.Lxb7!! Lxb7 2.Se6+"
+hinweis = "Einfach, aber vernichtend: Der Läufer c8 deckte e6, jetzt gabelt der Springer König und Dame."
+
+[[aufgabe]]
+nr = 652
+kapitel = 14
+seite = 88
+fen = "2krr3/1p1n2pn/p2R1bp1/2P2p2/NP3BP1/P6P/4B1K1/5R2 w - - 0 1"
+loesung = "1.Tc6+!! bxc6 2.Lxa6#"
+hinweis = "Ein Boden-Matt im Entstehen."
+
+[[aufgabe]]
+nr = 653
+kapitel = 14
+seite = 88
+fen = "r2qkb1r/ppp2ppp/2np4/8/3Pn3/2P2N2/PP2BPPP/RNBQK2R w KQkq - 0 1"
+loesung = "1.d5! Se5 2.Da4+"
+hinweis = "Diagonale und Reihe: Weiß gewinnt den Springer e4."
+
+[[aufgabe]]
+nr = 654
+kapitel = 14
+seite = 88
+fen = "7b/2rNqp1k/p6p/1p6/4nN1P/P2QP3/1P4R1/1K6 w - - 0 1"
+loesung = "1.Se6! Txd7 2.Dxe4+ f5 3.Dxf5#"
+varianten = ["1...Dxe6 2.Sf8#"]
+hinweis = "Eine Linie wird geschlossen: Droht Matt auf f8 und den Springer e4 zu schlagen."
+
+[[aufgabe]]
+nr = 655
+kapitel = 14
+seite = 89
+fen = "5K2/3B3k/8/8/6N1/8/8/7r w - - 0 5"
+loesung = "5.Lf5+ Kh8 6.Se5 Th7 7.Sg6#"
+hinweis = "Der Turm ist nur Zuschauer: 6.Se5 droht Matt auf f7."
+
+[[aufgabe]]
+nr = 656
+kapitel = 14
+seite = 89
+fen = "6k1/5p1p/8/8/8/8/q1r4P/2Q4K w - - 0 1"
+loesung = "1.Dg5+ Kf8 2.Dd8+ Kg7 3.Dg5+"
+hinweis = "Ewige Bewegung: Dauerschach."
+
+[[aufgabe]]
+nr = 657
+kapitel = 14
+seite = 89
+fen = "1k1r1bnr/pp1b1q1p/2pP1p2/2P5/5B2/R7/PPP1Q1PP/4R2K w - - 0 1"
+loesung = "1.De7!! Lxe7 2.dxe7+ Kc8 3.Txa7"
+hinweis = "Wo angreifen?"
+
+[[aufgabe]]
+nr = 658
+kapitel = 14
+seite = 89
+fen = "4Qbk1/5p2/5Pp1/ppqn1rPp/7P/P1P5/1P2R3/1K1R4 w - - 0 1"
+loesung = "1.Te7!! Sxe7 2.Dxf8+ Kxf8 3.Td8#"
+varianten = ["1...Dxe7 2.fxe7 Sxe7 3.Td8"]
+hinweis = "f7 ist schwach; nach 1...Dxe7 gewinnt 3.Td8."
+
+[[aufgabe]]
+nr = 659
+kapitel = 14
+seite = 89
+fen = "6k1/R4pbp/b5p1/q2P4/4Q3/6N1/1P3PPP/2r1B1K1 w - - 0 1"
+loesung = "1.De8+ Lf8 2.Dxf7+ Kh8 3.Dxh7#"
+varianten = ["3.Dxf8#"]
+hinweis = "Verwundbare Grundreihe."
+
+[[aufgabe]]
+nr = 660
+kapitel = 14
+seite = 89
+fen = "r1br1nk1/1p2bpp1/p1pp1n1p/q3p3/P2PP3/2N1BN1P/BPPQ1PP1/R3R1K1 w - - 0 1"
+loesung = "1.Sd5! Dxd2 2.Sxe7+ Kh8 3.Sxd2"
+hinweis = "Noch eine lose Figur fällt: Der Springer gibt die Linie zur Dame a5 frei, 2.Sxe7+ ist Zwischenschach, Weiß hat eine Figur mehr."
+
+[[aufgabe]]
+nr = 661
+kapitel = 14
+seite = 89
+fen = "r2r2k1/2q2ppp/8/pp1RP3/8/1pP1Q3/1P3PPP/3R2K1 w - - 0 1"
+loesung = "1.Da7!! Txa7 2.Txd8+ Dxd8 3.Txd8#"
+varianten = ["1.Dc5? Txd5!", "1...Txd5 2.Dxa8+ Dd8 3.Dxd8+ Txd8 4.Txd8#"]
+hinweis = "Die Grundreihe lockt."
+
+[[aufgabe]]
+nr = 662
+kapitel = 14
+seite = 89
+fen = "4r2k/ppp2Qpp/8/8/3n4/2N5/1P4PP/4qR1K w - - 0 1"
+loesung = "1.Se4!! Dxe4 2.Df8+ Txf8 3.Txf8#"
+varianten = ["1.Df8+?? Txf8", "1...Txe4 2.Df8#"]
+hinweis = "Eine Linie wird geschlossen: Dame und Turm hängen. Nach 1.Df8+?? Txf8 ist der Turm f1 gefesselt."
+
+[[aufgabe]]
+nr = 663
+kapitel = 14
+seite = 89
+fen = "4rrk1/pp3Npp/2pPQ3/8/8/7P/PP3bPK/8 w - - 0 1"
+loesung = "1.Sh6+ Kh8 2.Dg8+ Txg8 3.Sf7#"
+hinweis = "Ersticktes Matt zur Auffrischung."
+
+[[aufgabe]]
+nr = 664
+kapitel = 14
+seite = 89
+fen = "5r1k/3rbppp/p4n2/1p2q3/3QPN2/1B5R/PPP3PP/5R1K w - - 0 1"
+loesung = "1.Lxf7!! Txf7 2.Sg6+ Kg8 3.Sxe5"
+varianten = ["1...Dxd4 2.Sg6#"]
+hinweis = "Behalte g6 im Auge: Der Bauer h7 ist gefesselt."
+
+[[aufgabe]]
+nr = 665
+kapitel = 14
+seite = 89
+fen = "5rk1/p3qp2/1b2n1p1/1p1p2Np/2b5/4P2P/1B3PP1/1BRQ2K1 w - - 0 1"
+loesung = "1.Dxh5 gxh5 2.Lh7#"
+varianten = ["1...f6 2.Dxg6+ Dg7 3.Sxe6"]
+hinweis = "Durchbruch: Das Damenopfer öffnet die Diagonale."
+
+[[aufgabe]]
+nr = 666
+kapitel = 14
+seite = 89
+fen = "2r4k/p5qp/1p3p2/2p3bP/4QB2/P7/1PP5/1K4R1 w - - 0 1"
+loesung = "1.Txg5! fxg5 2.Le5"
+hinweis = "Eine Diagonale wird geöffnet: Die Dame ist gefesselt."
+
+[[aufgabe]]
+nr = 667
+kapitel = 14
+seite = 90
+fen = "3q1rk1/1b1p1p2/r4n1Q/pp1pB1N1/8/8/P1B2bPP/7K w - - 0 1"
+loesung = "1.Dh7+! Sxh7 2.Lxh7#"
+hinweis = "Ein Hindernis wird beseitigt: Der Springer f6 versperrte die Diagonale e5–h8."
+
+[[aufgabe]]
+nr = 668
+kapitel = 14
+seite = 90
+fen = "4r3/p2p2pk/1qp1pb2/8/8/1P2N3/P4PPP/2RQ2K1 w - - 0 1"
+loesung = "1.Dh5+ Kg8 2.Dxe8+"
+hinweis = "Doppelangriff."
+
+[[aufgabe]]
+nr = 669
+kapitel = 14
+seite = 90
+fen = "3rk2r/2p1qppp/2p3n1/p3P3/2PN3P/P5P1/1P2PP2/R2QK2R w KQk - 0 1"
+loesung = "1.Sxc6 Txd1+ 2.Txd1"
+hinweis = "Material für einen Moment hergeben: Weiß holt die Dame zurück und hat die Qualität mehr."
+
+[[aufgabe]]
+nr = 670
+kapitel = 14
+seite = 90
+fen = "2r5/5r1p/8/3p1p2/2P5/2PNk3/1K4PP/7R w - - 0 1"
+loesung = "1.Kc2 Txc4 2.Te1#"
+hinweis = "Mattnetz."
+
+[[aufgabe]]
+nr = 671
+kapitel = 14
+seite = 90
+fen = "4r2r/1ppk1ppp/p2b4/7q/3P2b1/4BN2/PPP1BPPP/3QK2R w K - 0 1"
+loesung = "1.Se5+ Lxe5 2.Lxg4+"
+hinweis = "Schach und Abzugsangriff: Weiß gewinnt eine Figur."
+
+[[aufgabe]]
+nr = 672
+kapitel = 14
+seite = 90
+fen = "3q4/4np1b/4pk2/8/1Pn2B1K/4QB2/8/8 w - - 0 1"
+loesung = "1.Le5+!! Sxe5 2.Dg5#"
+hinweis = "Freie Diagonale."
