@@ -107,6 +107,10 @@
 # Lösungen Buchseite 141 rechte Spalte und 142 oben. 943 nennt den Fehlversuch 1.Dxh7+? Kxh7 2.Th1+ Kg6! – als Variante
 # mit „?“ übernommen und im Hinweis erklärt. 942 hat zwei schwarze Damen (a5, c1), so im Diagramm. Alle 45 Lösungen und
 # 12 Varianten nachgespielt.
+# 2026-12-19: Kapitel 17 „Mate in four“: 946–978 (Buchseiten 117–119 = PDF 101–103), in einem Teil. Lösungen Buchseite
+# 142 (PDF 124), zwischen 945 und „Curiosities“. 947 ist eine Studie von Troitzky (1895). Beim Ablesen 952 zuerst falsch
+# abgeschrieben (Dame g5 statt h5), beim Nachspielen gefunden und am Diagramm korrigiert. Keine Druckfehler gefunden.
+# Alle 33 Lösungen und 15 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -8097,3 +8101,299 @@ seite = 115
 fen = "r4r1k/pb2b1p1/1pp1p1Qp/3nN3/4NP1q/3B4/PPP3PP/1K1R3R w - - 0 1"
 loesung = "1.Dh7+! Kxh7 2.Sf6+ Kh8 3.Sg6#"
 hinweis = "Abzüge sind gefährlich: 2.Sf6+ ist Doppelschach."
+
+[[aufgabe]]
+nr = 946
+kapitel = 17
+seite = 117
+fen = "r3r2k/1R6/8/8/4N3/6P1/p4PK1/8 w - - 0 1"
+loesung = "1.Sf6 Te7 2.Txe7 Ta7 3.Txa7 a1D 4.Th7#"
+hinweis = "Noch ein arabisches Matt: Nach 1.Sf6 droht Th7 matt; die schwarzen Türme können die siebte Reihe nur zweimal kurz sperren."
+
+[[aufgabe]]
+nr = 947
+kapitel = 17
+seite = 117
+fen = "8/4pkPp/7B/3K4/8/8/8/8 w - - 0 1"
+partie = "Studie von Troitzky"
+turnier = "1895"
+loesung = "1.g8D+ Kxg8 2.Ke6 Kh8 3.Kf7 e5 4.Lg7#"
+varianten = ["1...Kf6 2.De6#"]
+hinweis = "Gerade genug zum Gewinnen: Nach dem Damenopfer steht Schwarz nach 2.Ke6 im Zugzwang. Laut Buch eine berühmte Studie."
+
+[[aufgabe]]
+nr = 948
+kapitel = 17
+seite = 117
+fen = "4r2k/pppb2pp/8/3Q2N1/1P1P1P2/P5K1/1B3PPP/n2q4 w - - 0 1"
+loesung = "1.Sf7+ Kg8 2.Sh6+ Kh8 3.Dg8+ Txg8 4.Sf7#"
+hinweis = "Kommt einem bekannt vor? Das erstickte Matt: Doppelschach, Damenopfer auf g8, Springermatt auf f7."
+
+[[aufgabe]]
+nr = 949
+kapitel = 17
+seite = 117
+fen = "1rr3k1/3R1p1p/b3P1p1/6P1/p7/P7/K7/B3R3 w - - 0 1"
+loesung = "1.exf7+ Kf8 2.Te8+ Txe8 3.Lg7+ Kxg7 4.fxe8D#"
+hinweis = "Erzwungen: Nach zwei Opfern schlägt der Bauer auf e8 und wird Dame, zugleich gibt der Turm d7 Abzugsschach."
+
+[[aufgabe]]
+nr = 950
+kapitel = 17
+seite = 117
+fen = "4Q3/8/5K1k/8/8/8/8/1q6 w - - 0 1"
+partie = "Martens – Grabchevsky"
+turnier = "1968"
+loesung = "1.De3+ Kh7 2.Da7+ Kh6 3.Dg7+ Kh5 4.Dg5#"
+varianten = ["2...Kh8 3.Dg7#"]
+hinweis = "Materialgleichheit, aber kein Remis: Die Dame treibt den König mit Schachs an den Rand, der weiße König deckt die Fluchtfelder."
+
+[[aufgabe]]
+nr = 951
+kapitel = 17
+seite = 117
+fen = "4R3/5ppk/7p/3BpP2/3b4/1P4QP/r5PK/3q4 w - - 0 1"
+loesung = "1.Dg6+ fxg6 2.Lg8+ Kh8 3.Lf7+ Kh7 4.fxg6#"
+varianten = ["4.Lxg6#"]
+hinweis = "Eine Diagonale öffnen: Das Damenopfer öffnet dem Läufer den Weg nach g8, 3.Lf7+ ist Abzugsschach des Turms e8. Laut Buch setzt auch 4.Lxg6 matt."
+
+[[aufgabe]]
+nr = 952
+kapitel = 17
+seite = 117
+fen = "rq3rk1/pp4p1/4b3/2bNpp1Q/2B4P/8/PPP3P1/2KR3R w - - 0 1"
+loesung = "1.Se7+ Lxe7 2.Lxe6+ Tf7 3.Dxf7+ Kh8 4.Dh5#"
+hinweis = "Glatte Abfolge: Das Springeropfer lenkt den Läufer c5 ab, danach öffnet 2.Lxe6+ die Diagonale nach g8."
+
+[[aufgabe]]
+nr = 953
+kapitel = 17
+seite = 117
+fen = "3r3k/p3N1b1/6pp/8/5p1P/1Q1BP3/1P4PK/4q3 w - - 0 1"
+loesung = "1.Dg8+ Txg8 2.Sxg6+ Kh7 3.Se5+ Kh8 4.Sf7#"
+hinweis = "Eine Diagonale öffnen: Nach dem Damenopfer gibt der Springer zusammen mit dem Läufer d3 Schach um Schach; am Ende ein ersticktes Matt."
+
+[[aufgabe]]
+nr = 954
+kapitel = 17
+seite = 117
+fen = "2q1bbk1/1p4rp/4pQ2/1P6/3B2P1/3B4/2P4R/6K1 w - - 0 1"
+loesung = "1.Lxh7+ Txh7 2.Txh7 Kxh7 3.Dh8+ Kg6 4.Dh5#"
+hinweis = "Schlecht geschützter König: Nach 2.Txh7 droht Dh8 matt."
+
+[[aufgabe]]
+nr = 955
+kapitel = 17
+seite = 118
+fen = "r1bq3r/ppp2pkp/2nb4/7Q/2pp4/2P5/PP3PPP/RNB1R1K1 w - - 0 1"
+loesung = "1.Lh6+ Kg8 2.Dg5+ Dxg5 3.Te8+ Lf8 4.Txf8#"
+hinweis = "Die Dame für einen König: 2.Dg5+!! ist eine Ablenkung, die schwarze Dame verlässt die Grundreihe."
+
+[[aufgabe]]
+nr = 956
+kapitel = 17
+seite = 118
+fen = "1nr1r2k/2q1b1pp/p3P2N/1p1P4/1p2Q3/7P/6P1/BR3RK1 w - - 0 1"
+loesung = "1.Lxg7+ Kxg7 2.Tf7+ Kxh6 3.Dxh7+ Kg5 4.Tf5#"
+hinweis = "Eine schwache Mauer: Der Läufer reißt den Königsflügel auf, Turm und Dame jagen den König nach g5."
+
+[[aufgabe]]
+nr = 957
+kapitel = 17
+seite = 118
+fen = "5rr1/1P1K4/1k6/1p2B3/1p6/8/8/2R5 w - - 0 1"
+loesung = "1.b8D+ Txb8 2.Ld4+ Kb7 3.Tc7+ Ka6 4.Ta7#"
+varianten = ["2...Ka6 3.Ta1+ Kb7 4.Ta7#"]
+hinweis = "Weniger ist mehr: Der Bauer wird Dame, nur damit der Turm sie auf b8 schlägt und dort seinem König ein Fluchtfeld nimmt."
+
+[[aufgabe]]
+nr = 958
+kapitel = 17
+seite = 118
+fen = "2q4k/2P2Kp1/6P1/5nP1/8/1R6/8/8 w - - 0 1"
+loesung = "1.Th3+ Sh6+ 2.Txh6+ gxh6 3.g7+ Kh7 4.g6#"
+hinweis = "Erzwungenes Matt: Der Turm opfert sich auf h6, die beiden Bauern setzen matt."
+
+[[aufgabe]]
+nr = 959
+kapitel = 17
+seite = 118
+fen = "8/1p3Q2/3q2p1/8/3r2k1/8/1P1np2P/R6K w - - 0 1"
+loesung = "1.Tg1+ Kh3 2.Dh7+ Th4 3.Dd7+ Dxd7 4.Tg3#"
+varianten = ["3...Tg4 4.Dxg4#"]
+hinweis = "Ein König in Gefahr: 3.Dd7+!! ist eine Ablenkung."
+
+[[aufgabe]]
+nr = 960
+kapitel = 17
+seite = 118
+fen = "r3rk2/p3Rp1p/1qp1bQ2/8/1p1P4/6R1/PP3PPP/6K1 w - - 0 1"
+loesung = "1.Td7 Lxd7 2.Dd6+ Te7 3.Dh6+ Ke8 4.Tg8#"
+hinweis = "Der erste Zug ist der schwerste: 1.Td7!! droht 2.Dh6 matt."
+
+[[aufgabe]]
+nr = 961
+kapitel = 17
+seite = 118
+fen = "r3r2k/p2n1Qpp/b7/q2NNp2/1pB5/8/P4PPP/3R1RK1 w - - 0 1"
+loesung = "1.Dg8+ Kxg8 2.Se7+ Kf8 3.S5g6+ hxg6 4.Sxg6#"
+varianten = ["1...Txg8 2.Sf7#"]
+hinweis = "Ein paar Figuren setzen matt: 1.Dg8+ ist ein Hinlenkungsopfer, 2.Se7+ ein Abzugsschach."
+
+[[aufgabe]]
+nr = 962
+kapitel = 17
+seite = 118
+fen = "r1b1kbr1/1p2qp1p/pn6/5p1N/8/1BP3P1/PP1Q1P1P/3R1RK1 w - - 0 1"
+loesung = "1.Sf6+ Dxf6 2.Tfe1+ Le6 3.La4+ Sxa4 4.Dd7#"
+varianten = ["2...Le7 3.Dd8#"]
+hinweis = "Fertig, zielen, Feuer! Springeropfer, Turm auf die e-Linie, Läuferopfer auf a4, dann Damenmatt."
+
+[[aufgabe]]
+nr = 963
+kapitel = 17
+seite = 118
+fen = "r1nqb1rk/1ppn3p/p2p1pp1/3Pp3/4P1Q1/P1P4R/1PB2PPP/2BR2K1 w - - 0 1"
+loesung = "1.Txh7+ Kxh7 2.Dh3+ Kg7 3.Lh6+ Kh7 4.Lf8#"
+varianten = ["3...Kf7 4.De6#"]
+hinweis = "Nichts allzu Schweres: Turmopfer auf h7, dann Abzugsmatt mit dem Läufer."
+
+[[aufgabe]]
+nr = 964
+kapitel = 17
+seite = 118
+fen = "2r1rk2/p1q3pQ/4p3/1pppP1N1/7p/4P2P/PP3P2/1K4R1 w - - 0 1"
+partie = "Miles – Jakobsen"
+turnier = "1984"
+loesung = "1.Sxe6+ Ke7 2.Txg7+ Kxe6 3.Dg6+ Kxe5 4.f4#"
+varianten = ["1...Txe6 2.Dh8+ Kf7 3.Txg7#"]
+hinweis = "Matt in der Mitte: Der König wird bis nach e5 getrieben, der f-Bauer setzt matt."
+
+[[aufgabe]]
+nr = 965
+kapitel = 17
+seite = 118
+fen = "k5r1/p4b2/2P5/5p2/3P1P2/4QBrq/P5P1/4R1K1 w - - 0 1"
+partie = "Mieses – Von Bardeleben"
+turnier = "1905"
+loesung = "1.De8+ Txe8 2.Txe8+ Lxe8 3.c7+ Txf3 4.c8D#"
+varianten = ["1...Lxe8 2.c7+ Txf3 3.c8D#"]
+hinweis = "Abzugsschach ist der Schlüssel: 3.c7+ öffnet die Diagonale des Läufers f3. Nach 1...Lxe8 verstellt der Läufer dem Turm die Kontrolle über c8."
+
+[[aufgabe]]
+nr = 966
+kapitel = 17
+seite = 118
+fen = "1rb2rk1/3n1ppp/8/3Pp1P1/1p1qN3/p2B2RQ/PPP4P/2K2R2 w - - 0 1"
+loesung = "1.Dxh7+ Kxh7 2.Sf6+ Kh8 3.Th3+ Dh4 4.Txh4#"
+hinweis = "Geradlinig: Damenopfer auf h7, 2.Sf6+ ist Doppelschach."
+
+[[aufgabe]]
+nr = 967
+kapitel = 17
+seite = 119
+fen = "r3r1k1/pbqpnpp1/1p1bp3/4n1NQ/1P2N3/2P4P/P4PP1/R1B2RK1 w - - 0 1"
+partie = "Medrutchi – Freytag"
+turnier = "1935"
+loesung = "1.Sf6+ gxf6 2.Dh7+ Kf8 3.Sxe6+ fxe6 4.Lh6#"
+hinweis = "Matt mit Dame und Läufer: Zwei Springeropfer öffnen dem Läufer c1 den Weg nach h6."
+
+[[aufgabe]]
+nr = 968
+kapitel = 17
+seite = 119
+fen = "1rb2r2/p3Rpkp/1p3Np1/2n2pQ1/8/1B6/Pq3PPP/2R3K1 w - - 0 1"
+loesung = "1.Txf7+ Txf7 2.Sh5+ Kh8 3.Dd8+ Tf8 4.Dxf8#"
+varianten = ["2...Kg8 3.Dd8#"]
+hinweis = "Chancen auf der Grundreihe: Nach 2...Kg8 ist der Turm f7 durch den Läufer b3 gefesselt und kann nicht nach f8."
+
+[[aufgabe]]
+nr = 969
+kapitel = 17
+seite = 119
+fen = "2q2r2/5rk1/4pNpp/p2pPn2/P1pP2QP/2P2R2/2B3P1/6K1 w - - 0 1"
+loesung = "1.Dxg6+ Kh8 2.Lxf5 exf5 3.Dxh6+ Th7 4.Dxh7#"
+varianten = ["1...Kxg6 2.Tg3#", "2...Txf6 3.Dh7#"]
+hinweis = "Die Angriffslust von Weiß zahlt sich aus: 2.Lxf5 beseitigt den Verteidiger."
+
+[[aufgabe]]
+nr = 970
+kapitel = 17
+seite = 119
+fen = "1r2qk2/p3p2R/3pBb2/2pP2p1/8/P5P1/2Q2PK1/8 w - - 0 1"
+partie = "Martinez – Vaganian"
+turnier = "Moskau 1975"
+loesung = "1.Th8+ Lxh8 2.Dh7 Dg6 3.Dxh8+ Dg8 4.Dxg8#"
+hinweis = "Kein Ausweg: Nach dem Turmopfer droht 2.Dh7 Matt auf g8."
+
+[[aufgabe]]
+nr = 971
+kapitel = 17
+seite = 119
+fen = "7k/pp2b2p/3pQ1pB/3nP3/5p2/2r2P2/q1BK4/2R4R w - - 0 1"
+loesung = "1.Lg7+ Kxg7 2.Txh7+ Kxh7 3.Dxg6+ Kh8 4.Dh7#"
+hinweis = "Der erste Zug ist der Schlüssel: 1.Lg7+!! lenkt den König hin und öffnet die h-Linie."
+
+[[aufgabe]]
+nr = 972
+kapitel = 17
+seite = 119
+fen = "r4r2/pb3pk1/1pn3p1/2ppqPQ1/8/2NBP3/PP4P1/2KR3R w - - 0 1"
+partie = "Marshall – Marco"
+turnier = "1900"
+loesung = "1.f6+ Kg8 2.Th8+ Kxh8 3.Dh6+ Kg8 4.Dg7#"
+varianten = ["1...Dxf6 2.Dh6+ Kg8 3.Dh7#"]
+hinweis = "Marshalls Matt: Bauernschach, Turmopfer auf h8, dann Damenmatt auf g7."
+
+[[aufgabe]]
+nr = 973
+kapitel = 17
+seite = 119
+fen = "b5rk/4bR2/p6P/3pP2R/Pq1N4/1P6/7P/6QK w - - 0 1"
+loesung = "1.Dg7+ Txg7 2.hxg7+ Kg8 3.Th8+ Kxf7 4.g8D#"
+hinweis = "Erst hinlenken, dann matt: Das Damenopfer holt den Turm nach g7, der Bauer wird mit Matt zur Dame."
+
+[[aufgabe]]
+nr = 974
+kapitel = 17
+seite = 119
+fen = "r1k2b1r/pp4pp/2p1n3/3NQ1B1/6q1/8/PPP2P1P/2KR4 w - - 0 1"
+partie = "Manka – Braga"
+turnier = "1992"
+loesung = "1.Dc7+ Sxc7 2.Sb6+ Kb8 3.Td8+ Dc8 4.Txc8#"
+varianten = ["2...axb6 3.Td8#"]
+hinweis = "Höchste Zusammenarbeit der Figuren: 1.Dc7+! nimmt dem König ein Fluchtfeld, 2.Sb6+!! zieht den nächsten Verteidiger weg."
+
+[[aufgabe]]
+nr = 975
+kapitel = 17
+seite = 119
+fen = "r1bn1r1k/1p2b1p1/p4nQ1/3qN3/3P3N/2P5/P1B2PPP/R4RK1 w - - 0 1"
+partie = "Majewskaja – Kirjenko"
+turnier = "1974"
+loesung = "1.Dh7+ Sxh7 2.Shg6+ Kg8 3.Sxe7+ Kh8 4.S5g6#"
+hinweis = "Edle Springer: Nach dem Damenopfer geben die Springer abwechselnd Schach, der Läufer c2 deckt die Diagonale nach h7."
+
+[[aufgabe]]
+nr = 976
+kapitel = 17
+seite = 119
+fen = "r1bq2r1/pp3pk1/4p1p1/2p3b1/3P1BN1/7Q/PPP2PP1/R3K2R w KQ - 0 1"
+loesung = "1.Dh6+ Lxh6 2.Lxh6+ Kh7 3.Lf8+ Dh4 4.Txh4#"
+hinweis = "Der Weg zum Sieg: Damenopfer auf h6, 3.Lf8+ ist Abzugsschach des Turms h1."
+
+[[aufgabe]]
+nr = 977
+kapitel = 17
+seite = 119
+fen = "r3kb1r/pp1n1ppp/8/1BqN1pB1/3p4/8/PPP3PP/R2Q2K1 w kq - 0 1"
+loesung = "1.Sc7+ Dxc7 2.De2+ De5 3.Dxe5+ Le7 4.Dxe7#"
+hinweis = "Gar nicht so schwer: Das Springeropfer lenkt die Dame nach c7, danach entscheidet die offene e-Linie."
+
+[[aufgabe]]
+nr = 978
+kapitel = 17
+seite = 119
+fen = "r1b1Rn1k/1pbqNrp1/p6p/2Bp4/1P5Q/P5P1/4P1P1/1B4K1 w - - 0 1"
+loesung = "1.Dxh6+ gxh6 2.Ld4+ Le5 3.Lxe5+ Tf6 4.Lxf6#"
+hinweis = "Zwei Läufer genügen: Das Damenopfer öffnet die lange Diagonale, der Springer e7 deckt g8, der Läufer b1 deckt h7."
