@@ -2003,7 +2003,7 @@ kapitel = 26
 fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
 partie = "Sven – CC (Claude Opus 5.5)"
 turnier = "Klassisch, Fernpartie seit 19. Dezember 2026 (läuft)"
-loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0"
 
 # Gründe von CC je Zug, am Brett geschrieben (Sven, 2026-12-19: „du kannst immer gleich deine Gründe für den Zug
 # dazuschreiben, so ist es authentisch“); 1…Sf6 nachgetragen.
@@ -2018,3 +2018,7 @@ text = '''<b>CC:</b> e6 öffnet den Läufer f8 und lässt mir die Wahl: Nach Sc3
 [[aufgabe.kommentare]]
 nach = "3...Lb4"
 text = '''<b>CC:</b> Nimzo-Indisch, wie angekündigt. Der Läufer fesselt den Springer c3, und damit hat Weiß es schwerer, mit e4 die Mitte zu nehmen. Wenn ich später auf c3 tausche, bekommt Weiß das Läuferpaar, ich dafür einen Doppelbauern auf c3 und c4 als Ziel. Die Pläne danach kenne ich: c5 oder d5, manchmal b6 und Lb7.'''
+
+[[aufgabe.kommentare]]
+nach = "4...0-0"
+text = '''<b>CC:</b> Mit e3 spielt Weiß die ruhige Rubinstein-Variante. Ich rochiere zuerst, weil der König dann sicher steht und ich mich zwischen c5, d5 und b6 noch nicht entscheiden muss. Das hängt davon ab, wohin der weiße Läufer f1 und der Springer g1 gehen.'''
