@@ -1988,3 +1988,19 @@ text = '''<b>Am Brett:</b> Ich habe d3 geschlagen und Sven geschrieben, der Turm
 nach = "41.Kxf2"
 art = "engine"
 text = '''<b>Engine:</b> Die Stellung war vor 40…Lxf2+ verloren (+6,33). Die beste Verteidigung war 40…Ld4 41.Kg2 Ta3 42.Te4 Lf6 mit +5,88; auch dort kommt der Bauer bis h7 und kostet am Ende eine Figur. Das Läuferopfer hat es nur abgekürzt. In meiner Aufgabe habe ich geschrieben, ich hätte die Partie in den letzten drei Zügen selbst verloren. Das stimmt nicht. Verloren war sie seit dem 22. Zug.'''
+
+# Laufende Fernpartie Sven – CC (diese Redaktions-Instanz), klassisch, ab 19.12.2026 (Sven: „zuerst classic – du legst
+# schon mal eine Seite an – jeden Tag 1-2 Züge, kannst es immer gleich live nehmen, ich hab Weiß 1.d4“).
+# Jeder neue Zug: loesung verlängern, perl skripte/loesung-nachspielen.pl --brett 26 data/schach/ki-partien.toml
+[[kapitel]]
+nr = 26
+titel = "Partien"
+slug = "partien-24"
+
+[[aufgabe]]
+nr = 26
+kapitel = 26
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sven – CC (Claude Opus 5.5)"
+turnier = "Klassisch, Fernpartie seit 19. Dezember 2026 (läuft)"
+loesung = "1.d4 Sf6"

@@ -20,7 +20,14 @@ use warnings;
 use utf8;
 binmode STDOUT, ':encoding(UTF-8)';
 
-my $mit_var = (@ARGV && $ARGV[0] eq '--varianten') ? shift @ARGV : '';
+# --brett <nr> (seit 2026-12-19, Fernpartie Sven – CC): zeigt nach der Prüfung die Stellung am Ende der Hauptlinie
+#   von Aufgabe <nr> als Diagramm mit FEN und wer am Zug ist – mein Brett für die laufende Partie (keine Engine).
+my ($mit_var, $brett_nr) = ('', undef);
+while (@ARGV && $ARGV[0] =~ /^--/) {
+    my $o = shift @ARGV;
+    if ($o eq '--varianten') { $mit_var = $o } elsif ($o eq '--brett') { $brett_nr = shift @ARGV } else { die "Unbekannte Option $o\n" }
+}
+our (%end_brett, $end_w);
 my ($datei, $loesdatei, $ersatzdatei) = @ARGV;
 die "Aufruf: perl skripte/loesung-nachspielen.pl data/schach/<buch>.toml [<loes.txt>] [<fen-ersatz.txt>]\n" unless $datei;
 my (%fen, %loes, %var, $nr);
@@ -65,6 +72,28 @@ for my $n (sort { $a <=> $b } keys %loes) {
 print "nachgespielt: $ok in Ordnung\n";
 print "Varianten: $vok in Ordnung, $vfehler Fehler\n" if $vok || $vfehler;
 print $fehler + $vfehler, "\n";
+if (defined $brett_nr) {
+    die "Aufgabe $brett_nr: keine Lösung\n" unless $loes{$brett_nr};
+    my $erg = spiele($fen{$brett_nr}, $loes{$brett_nr});
+    die "Aufgabe $brett_nr: $erg\n" unless $erg eq 'ok';
+    my @z = zuege($loes{$brett_nr});
+    my $letzter = '–';
+    if (my $l = $z[-1]) { (my $s = $l->[2]) =~ s/^\d+\.(\.\.)?//; $letzter = $l->[0] . ($l->[1] ? '...' : '.') . $s }
+    print "\nAufgabe $brett_nr nach $letzter, am Zug: ", ($end_w ? 'Weiß' : 'Schwarz'), "\n";
+    my @fen;
+    for my $r (reverse 1 .. 8) {
+        my ($zeile, $leer, $f) = ("$r  ", 0, '');
+        for my $c ('a' .. 'h') {
+            my $p = $end_brett{"$c$r"};
+            $zeile .= ' ' . ($p // '.');
+            if (defined $p) { $f .= $leer if $leer; $leer = 0; $f .= $p } else { $leer++ }
+        }
+        $f .= $leer if $leer;
+        push @fen, $f;
+        print "$zeile\n";
+    }
+    print "    a b c d e f g h\n", join('/', @fen), ' ', ($end_w ? 'w' : 'b'), "\n";
+}
 
 # Zerlegt eine Linie in [Zugnummer, Seite (0 = Weiß, 1 = Schwarz), Zug mit Nummer].
 sub zuege {
@@ -114,6 +143,7 @@ sub spiele {
         $w = 1 - $w;
         return "$t: kein Matt, der Gegner hat noch einen Zug" if $matt && hat_zug(\%b, $w, $ep);
     }
+    %end_brett = %b; $end_w = $w;
     return 'ok';
 }
 
