@@ -66,7 +66,9 @@
 # rechte Spalte) bis 137 (691 beginnt „Mixed motifs: Black“). Keine Druckfehler gefunden. Alle 36 Lösungen und 13 Varianten
 # nachgespielt. Teil 2: 529–564 (Buchseiten 78 untere Hälfte bis 81 obere Hälfte; PDF 66 hat ein kleineres Seitenformat).
 # Druckfehler bei 560: In der Nebenvariante steht „32.Rf6+“ statt „2.Rf6+“. 546 mit den Zugnummern der Partie (24.).
-# Alle 36 Lösungen und 15 Varianten nachgespielt.
+# Alle 36 Lösungen und 15 Varianten nachgespielt. Teil 3: 565–600 (Buchseiten 81 untere Hälfte bis 84 obere Hälfte), Lösungen
+# Buchseite 134 (= PDF 116, rechte Spalte unten) und 135 (= PDF 117). Keine Druckfehler gefunden; Partienamen wie im Buch.
+# Alle 36 Lösungen und 24 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -4759,3 +4761,311 @@ kapitel = 14
 seite = 81
 fen = "1r4b1/3R4/5kp1/2nBppN1/7P/4P3/5PP1/6K1 w - - 0 1"
 loesung = "1.Sh7+ Lxh7 2.Tf7#"
+
+[[aufgabe]]
+nr = 565
+kapitel = 14
+seite = 81
+fen = "1rq5/7p/3bQppk/3Pp3/4P2N/6PK/7P/5B2 w - - 0 1"
+loesung = "1.Sf5+! Kg5 2.Sxd6 Dxe6+ 3.dxe6"
+varianten = ["1...gxf5 2.Dxf6+ Kh5 3.Le2#"]
+hinweis = "Weiß gewinnt."
+
+[[aufgabe]]
+nr = 566
+kapitel = 14
+seite = 81
+fen = "R7/P1r2p2/4p3/2b1PkPp/3p1B2/6P1/5P1K/8 w - - 0 1"
+loesung = "1.g6! fxg6 2.Tf8+ Lxf8 3.a8D"
+varianten = ["1...Lxa7 2.g7", "1...Kxg6 2.Tg8+", "1...Txa7 2.Txa7 Lxa7 3.g7"]
+hinweis = "1.g6 droht g7 und gibt dem Turm die f-Linie frei."
+
+[[aufgabe]]
+nr = 567
+kapitel = 14
+seite = 81
+fen = "1n3q1k/r2r3p/p3Q3/1p6/8/2P3R1/P4PPP/4R1K1 w - - 0 1"
+partie = "Topalov – Naiditsch"
+turnier = "2005"
+loesung = "1.Df6+! Dxf6 2.Te8+ Df8 3.Txf8#"
+
+[[aufgabe]]
+nr = 568
+kapitel = 14
+seite = 81
+fen = "8/p1Q1qk2/1pP2pp1/6p1/6P1/7P/P4P2/6K1 w - - 0 1"
+loesung = "1.Db7 Ke6 2.c7"
+hinweis = "Die Dame macht dem Bauern den Weg frei."
+
+[[aufgabe]]
+nr = 569
+kapitel = 14
+seite = 81
+fen = "5rk1/R1R4p/3p2p1/5p2/8/6QP/1qr3PK/8 w - - 0 1"
+loesung = "1.Db3+! Dxb3 2.Tg7+ Kh8 3.Txh7+ Kg8 4.Tag7#"
+varianten = ["1...Kh8 2.Txh7#"]
+hinweis = "Ablenkung der Dame."
+
+[[aufgabe]]
+nr = 570
+kapitel = 14
+seite = 81
+fen = "4R3/pp3pkn/6p1/2rN1qPp/7P/8/PPP5/2K4Q w - - 0 1"
+loesung = "1.Tg8+! Kxg8 2.Se7+ Kg7 3.Sxf5+ Txf5 4.Dxb7"
+hinweis = "Hinlenkungsopfer; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 571
+kapitel = 14
+seite = 82
+fen = "3r3k/4R3/4B2p/8/4r1P1/3b4/5P2/3R2K1 w - - 0 1"
+loesung = "1.Th7+!! Kxh7 2.Lf5+ Kg7 3.Lxe4 Lxe4 4.Txd8"
+hinweis = "Weiß bleibt mit Turm gegen Läufer."
+
+[[aufgabe]]
+nr = 572
+kapitel = 14
+seite = 82
+fen = "2b5/4q1kp/p4np1/P7/1n6/2N4P/5QP1/1R4BK w - - 0 1"
+loesung = "1.Txb4!! Dxb4 2.Dxf6+! Kxf6 3.Sd5+ Ke5 4.Sxb4"
+hinweis = "Springergabel; Weiß hat entscheidenden Vorteil."
+
+[[aufgabe]]
+nr = 573
+kapitel = 14
+seite = 82
+fen = "7k/1b4b1/p2rq2p/6p1/8/4N1Q1/1BR2P1P/6K1 w - - 0 1"
+loesung = "1.Lxg7+ Kxg7 2.Dxd6!! Dxd6 3.Sf5+ Kf6 4.Sxd6"
+hinweis = "Springergabel: Schwarz verliert Material."
+
+[[aufgabe]]
+nr = 574
+kapitel = 14
+seite = 82
+fen = "3r1bk1/3q2pp/8/3p1NQ1/P5PP/1P1R3K/8/8 w - - 0 1"
+loesung = "1.Sh6+ Kh8 2.Dxd8 Dxd8 3.Sf7+ Kg8 4.Sxd8"
+hinweis = "Weiß hat entscheidenden Vorteil."
+
+[[aufgabe]]
+nr = 575
+kapitel = 14
+seite = 82
+fen = "3rb1k1/1p1q2p1/p2r2B1/6Q1/3P4/5RR1/6PP/6K1 w - - 0 1"
+loesung = "1.Lf7+ Dxf7 2.Txf7 Kxf7 3.Dxg7+ Ke6 4.Te3+"
+varianten = ["1...Lxf7 2.Dxg7#"]
+hinweis = "Der Läufer unterbricht die Deckung des Bauern g7; Matt folgt."
+
+[[aufgabe]]
+nr = 576
+kapitel = 14
+seite = 82
+fen = "r2r2kb/pp1bpp1p/2np1npB/q1p5/4PP2/2NP2PP/PPPQN1B1/R4RK1 w - - 0 1"
+loesung = "1.e5! dxe5 2.Lxc6 Lxc6 3.Sd5 Sxd5 4.Dxa5"
+varianten = ["3...Dxd2 4.Sxe7#"]
+hinweis = "Beseitigung des Verteidigers: Weiß gewinnt die Dame."
+
+[[aufgabe]]
+nr = 577
+kapitel = 14
+seite = 82
+fen = "4R3/6p1/p3p3/p1p1Pq2/2PkN3/3P4/2PK1P2/8 w - - 0 1"
+loesung = "1.Tf8!! Dxf8 2.Sf6!! gxf6 3.f4!! fxe5 4.c3#"
+varianten = ["1...Dxe5 2.c3#", "1...Dh3 2.c3+ Kxe5 3.f4#", "2...Da8 3.Sd7 Df3 4.c3#", "2...Dc8 3.f4 gxf6 4.c3#", "2...Db8 3.c3+ Kxe5 4.Sd7+ Kd6 5.Sxb8 Kc7 6.Sxa6+ Kb6 7.Sxc5 Kxc5 8.Kc2 e5 9.Kb3"]
+hinweis = "Eine schwierige Studie; nach 2...Db8 gewinnt Weiß das Bauernendspiel."
+
+[[aufgabe]]
+nr = 578
+kapitel = 14
+seite = 82
+fen = "r3rb1k/3b1pR1/p2p1P1p/q4P2/1p1B2Q1/1P6/1PP3PP/2K5 w - - 0 1"
+loesung = "1.Tg8+! Kh7 2.Dg6+!! fxg6 3.fxg6+ Kxg8 4.f7#"
+hinweis = "Die Bauern setzen Matt."
+
+[[aufgabe]]
+nr = 579
+kapitel = 14
+seite = 82
+fen = "7k/p2R4/2p2p1P/5K2/1PP5/8/r2B2pb/8 w - - 0 1"
+loesung = "1.Lg5!! g1D 2.Lxf6+ Dg7 3.Lxg7+ Kg8 4.Ld4"
+varianten = ["1.Kg6?? g1D+", "1...fxg5 2.Kg6"]
+hinweis = "Und Matt folgt. Nach 1...fxg5 2.Kg6 schützt der Bauer g5 den weißen König; falsch wäre 1.Kg6?? wegen 1...g1D+."
+
+[[aufgabe]]
+nr = 580
+kapitel = 14
+seite = 82
+fen = "rk5r/ppp1bq1p/2n5/2N3B1/6Q1/8/PPP2PPP/R5K1 w - - 0 1"
+loesung = "1.Sd7+ Kc8 2.Sb6+ Kb8 3.Dc8+ Txc8 4.Sd7#"
+hinweis = "Ersticktes Matt."
+
+[[aufgabe]]
+nr = 581
+kapitel = 14
+seite = 82
+fen = "6k1/R5P1/1K6/3rp3/3p4/8/8/8 w - - 0 1"
+loesung = "1.Ta8+!! Kxg7 2.Kc6 Tb5 3.Kxb5 d3 4.Td8 e4 5.Kc4 Kf6 6.Kd4 Kf5 7.Ke3"
+hinweis = "Eine Studie von Troitzky: Der schwarze Turm hat kein Fluchtfeld; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 582
+kapitel = 14
+seite = 82
+fen = "8/4k1pq/4r2p/2p2p2/2P5/1P3N1N/6PP/4R1K1 w - - 0 1"
+loesung = "1.Txe6+ Kxe6 2.Shg5+! hxg5 3.Sxg5+ Kf6 4.Sxh7+ Kg6 5.Sf8+ Kf7 6.Sd7"
+hinweis = "Weiß gewinnt."
+
+[[aufgabe]]
+nr = 583
+kapitel = 14
+seite = 83
+fen = "4qrk1/6p1/p5P1/1p3r2/1Bn5/P7/1P2P3/K1NQ2RR w - - 0 1"
+loesung = "1.Th8+ Kxh8 2.Th1+ Kg8 3.Th8+ Kxh8 4.Dh1+ Th5 5.Dxh5+ Kg8 6.Dh7#"
+hinweis = "Das historische Matt von Damiano, ein Matt in sechs Zügen aus dem 16. Jahrhundert."
+
+[[aufgabe]]
+nr = 584
+kapitel = 14
+seite = 83
+fen = "8/3b3k/4p2n/pp2Rp1Q/P3B1p1/1q4P1/5PK1/8 w - - 0 1"
+partie = "Arik – Van Wely"
+turnier = "2005"
+loesung = "1.Lxf5+! exf5 2.Te7+"
+varianten = ["1...Kg7 2.Dg6+"]
+hinweis = "Matt folgt."
+
+[[aufgabe]]
+nr = 585
+kapitel = 14
+seite = 83
+fen = "rnb2r1k/pp2p2p/2pp2p1/q2P1p2/8/1Pb2NP1/PB2PPBP/R2Q1RK1 w - - 0 1"
+partie = "Robach – Jansa"
+turnier = "Sotschi 1974"
+loesung = "1.Dd2!!"
+varianten = ["1.De1!"]
+hinweis = "Kreuzfesselung: Der Läufer c3 ist an die Dame a5 und an den König h8 gefesselt. 1.De1! gewinnt mit derselben Idee."
+
+[[aufgabe]]
+nr = 586
+kapitel = 14
+seite = 83
+fen = "6k1/p5p1/qp2P2p/7P/8/6P1/r5QP/6K1 w - - 0 1"
+loesung = "1.Da8+ Kh7 2.De4+ Kh8 3.Da8+ Kh7 4.De4+ g6 5.Dxg6+ Kh8 6.Dxh6+ Kg8 7.Dg6+ Kh8"
+hinweis = "Remis durch Dauerschach."
+
+[[aufgabe]]
+nr = 587
+kapitel = 14
+seite = 83
+fen = "4rk2/1pq2Pb1/2p4Q/p7/P1n5/2P4P/2P5/R6K w - - 0 1"
+loesung = "1.Dxg7+! Kxg7 2.fxe8S+! Kf8 3.Sxc7 Ke7 4.Td1"
+hinweis = "Die Unterverwandlung ist sicherer als eine Dame, die aber auch gewinnt; Weiß bleibt mit einem Turm mehr."
+
+[[aufgabe]]
+nr = 588
+kapitel = 14
+seite = 83
+fen = "3r3k/1pp1q2n/2np1p2/1B2pQ2/3PP3/2P2PB1/1P3K2/7R w - - 0 1"
+loesung = "1.Lxc6 bxc6 2.Txh7+ Dxh7 3.Dxf6+ Dg7 4.Dxd8+"
+hinweis = "Die schwarzen Figuren sind überlastet."
+
+[[aufgabe]]
+nr = 589
+kapitel = 14
+seite = 83
+fen = "5r1k/6p1/5pPp/2pBpP1P/p2nP3/q7/3Q4/6RK w - - 0 1"
+loesung = "1.Dxh6+! gxh6 2.g7+ Kh7 3.gxf8S+! Kh8 4.Tg8#"
+hinweis = "Opfer, Unterverwandlung und Matt."
+
+[[aufgabe]]
+nr = 590
+kapitel = 14
+seite = 83
+fen = "r4rk1/p1q2ppp/1p1b4/n2P4/Q7/3BPN2/P5P1/R4R1K w - - 0 1"
+loesung = "1.Lxh7+ Kxh7 2.Dh4+ Kg8 3.Sg5 Tfe8 4.Dh7+ Kf8 5.Dh8+ Ke7 6.Txf7+"
+varianten = ["2.Sg5+? Kg6", "2...Kg6 3.Dg5+"]
+hinweis = "Falsch wäre 2.Sg5+? Kg6."
+
+[[aufgabe]]
+nr = 591
+kapitel = 14
+seite = 83
+fen = "2r2r1k/6pp/2NN4/5p2/2Q2nq1/8/6PP/2R4K w - - 0 1"
+loesung = "1.Dg8+!! Kxg8 2.Se7+ Kh8 3.Sf7+ Txf7 4.Txc8+ Tf8 5.Txf8#"
+varianten = ["1...Txg8 2.Sf7#"]
+hinweis = "Nach Del Rio (1750)."
+
+[[aufgabe]]
+nr = 592
+kapitel = 14
+seite = 83
+fen = "1r6/RN1nbkpp/5p2/8/3Np3/8/4KPPP/8 w - - 0 1"
+loesung = "1.Sd6+ Lxd6 2.Txd7+ Le7 3.Txe7+ Kxe7 4.Sc6+ Kd6 5.Sxb8"
+hinweis = "Springergabel; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 593
+kapitel = 14
+seite = 83
+fen = "r1bqrk2/pp2bppB/2pn3p/3pN2Q/3P1P2/2N5/PP4PP/R4RK1 w - - 0 1"
+loesung = "1.Dxf7+!! Sxf7 2.Sg6#"
+
+[[aufgabe]]
+nr = 594
+kapitel = 14
+seite = 83
+fen = "1B6/1P6/8/8/8/3k4/6r1/K7 w - - 0 1"
+loesung = "1.Lg3! Txg3 2.b8D"
+hinweis = "Der Läufer räumt b8 und verstellt die g-Linie; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 595
+kapitel = 14
+seite = 84
+fen = "3R1rk1/6pp/3Q4/5qP1/4Nn2/7P/6P1/6K1 w - - 0 1"
+loesung = "1.Sf6+! Dxf6 2.gxf6"
+varianten = ["1...gxf6 2.Dxf8#"]
+hinweis = "Der Springer unterbricht die Deckung von f8."
+
+[[aufgabe]]
+nr = 596
+kapitel = 14
+seite = 84
+fen = "q4r1k/5p1p/p2pp2Q/1p2b3/8/2P2R2/P1P4P/6RK w - - 0 1"
+partie = "Sultanbeev – Colle"
+turnier = "1928"
+loesung = "1.Tg2!! Dxf3 2.Dxf8#"
+varianten = ["1...Dc8 2.Th3", "1...Tg8 2.Dxh7+ Kxh7 3.Th3#"]
+hinweis = "Der Turm löst die Fesselung; nach 1...Dc8 2.Th3 droht Matt auf h7."
+
+[[aufgabe]]
+nr = 597
+kapitel = 14
+seite = 84
+fen = "6k1/p2p1ppp/8/P7/3R4/3P2P1/1qrQ1P1K/8 w - - 0 1"
+loesung = "1.Tc4!! Txc4 2.Dxb2"
+varianten = ["1...Txd2 2.Tc8#"]
+hinweis = "Weiß steht auf Gewinn."
+
+[[aufgabe]]
+nr = 598
+kapitel = 14
+seite = 84
+fen = "1R6/1brk2p1/4p2p/p1P1Pp2/P7/6P1/1P4P1/2R3K1 w - - 0 1"
+loesung = "1.Txb7 Txb7 2.c6+"
+hinweis = "Bauerngabel."
+
+[[aufgabe]]
+nr = 599
+kapitel = 14
+seite = 84
+fen = "4rk2/p1p3p1/1nNp1n1p/8/8/1B5P/1Q1BqPP1/6K1 w - - 0 1"
+loesung = "1.Dxf6+! gxf6 2.Lxh6#"
+
+[[aufgabe]]
+nr = 600
+kapitel = 14
+seite = 84
+fen = "5rk1/5pbp/6p1/1q3N2/3B4/4Q1PP/1p3P1K/2n5 w - - 0 1"
+loesung = "1.Dh6! Lxh6 2.Sxh6#"
+varianten = ["1...Lxd4 2.Se7+ Kh8 3.Dxf8#"]
+hinweis = "1.Dh6 droht Dxg7#."
