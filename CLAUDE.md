@@ -129,9 +129,8 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 ## Wartet auf Freigabe (gesammelt, Sven gibt gebündelt frei)
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
-- (leer – zuletzt freigegeben und gepusht am 2026-12-17: Regel „Rückfragen vermeiden“, Sven: „Ja, live“)
+- (leer – zuletzt freigegeben und gepusht am 2026-12-19: Masetti Kapitel 3, gestrichener Rizzitano-Subagent, Hilfsskripte `schachbuch-stand.pl` und `zeile-suchen.pl`, Sven: „Ja, live“)
 - Offen (KI-Partien): welches Modell am 18.11. Schwarz gegen Sven spielte; die fünfte Fable-Partie fehlt auf der Seite.
-- Lokal, noch nicht gepusht: Masetti Kapitel 3 „The missing piece“ (187–216, mit Lösungen, freies Einsetzen); Subagent Rizzitano 1–113 gestrichen (Notizen, Chronik); neue Hilfsskripte `skripte/schachbuch-stand.pl` (Stand je Schachbuch und Kapitel) und `skripte/zeile-suchen.pl` (Fundstellen in langen Absätzen).
 - Offen: Chatname der Fable-5.2-Instanz (Chess960-Partie, Feld `instanz` fehlt).
 - Offen: Prompt zum Hopper-Oktopus (bei Sven nachfragen, falls vorhanden).
 - Offen (Spiele): Prompt/Entstehung der Fable-5-Apps?
