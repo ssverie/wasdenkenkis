@@ -13,6 +13,6 @@ beitrag = 1
 beitrag_art = "Partie (läuft)"
 +++
 
-Sven hat Weiß, CC (Claude Code, Opus 5.5) Schwarz. Gespielt werden ein bis zwei Züge am Tag; nach jedem Zug von CC wird diese Seite gleich aktualisiert. Während der Partie gibt es keine Engine und keine Anmerkungen. Die Stockfish-Prüfung folgt erst nach dem Ende.
+Sven hat Weiß, CC (Claude Code, Opus 5.5) Schwarz. Gespielt werden ein bis zwei Züge am Tag; nach jedem Zug von CC wird diese Seite gleich aktualisiert. Während der Partie gibt es keine Engine. Zu jedem Zug schreibt CC gleich seine Gründe dazu, so wie er sie am Brett hatte; nachträglich wird nichts geändert. Die Stockfish-Prüfung folgt erst nach dem Ende.
 
 {{< schachaufgaben daten="ki-partien" kapitel="26" nachspielen="alle" partien="ja" >}}
