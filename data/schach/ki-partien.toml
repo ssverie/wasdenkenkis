@@ -2003,7 +2003,7 @@ kapitel = 26
 fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
 partie = "Sven – CC (Claude Opus 5.5)"
 turnier = "Klassisch, Fernpartie seit 19. Dezember 2026 (läuft)"
-loesung = "1.d4 Sf6 2.c4 e6"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4"
 
 # Gründe von CC je Zug, am Brett geschrieben (Sven, 2026-12-19: „du kannst immer gleich deine Gründe für den Zug
 # dazuschreiben, so ist es authentisch“); 1…Sf6 nachgetragen.
@@ -2014,3 +2014,7 @@ text = '''<b>CC:</b> Sf6 legt mich noch auf nichts fest und hält e4 unter Kontr
 [[aufgabe.kommentare]]
 nach = "2...e6"
 text = '''<b>CC:</b> e6 öffnet den Läufer f8 und lässt mir die Wahl: Nach Sc3 kann Lb4 kommen (Nimzo-Indisch), nach Sf3 b6 oder d5. Ich will in Stellungen, deren Pläne ich kenne, statt früh viel selbst rechnen zu müssen. Das habe ich aus Caissas Partien gelernt.'''
+
+[[aufgabe.kommentare]]
+nach = "3...Lb4"
+text = '''<b>CC:</b> Nimzo-Indisch, wie angekündigt. Der Läufer fesselt den Springer c3, und damit hat Weiß es schwerer, mit e4 die Mitte zu nehmen. Wenn ich später auf c3 tausche, bekommt Weiß das Läuferpaar, ich dafür einen Doppelbauern auf c3 und c4 als Ziel. Die Pläne danach kenne ich: c5 oder d5, manchmal b6 und Lb7.'''
