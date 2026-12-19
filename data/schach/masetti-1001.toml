@@ -52,6 +52,10 @@
 # beginnt auf Buchseite 65) am 2026-12-19 genauso eingebaut (Sven: „11 „Decoy sacrifice““). Lösungen Buchseiten 131–132
 # (= PDF 113–114). Druckfehler: bei 415 nennt das Buch „1.Qxh7+“ (h7 ist leer, gemeint 1.Dh7+), bei 427 „4...Bxe6“ statt
 # 1...Lxe6. Alle 24 Lösungen und 14 Varianten nachgespielt.
+# Kapitel 12 „Pawn promotion“ (433–468, Buchseiten 67–69 = PDF 56–58; Einleitung Buchseiten 65–66, Kapitel 13 „Drawing
+# tactics“ beginnt auf Buchseite 71) am 2026-12-19 genauso eingebaut (Sven: „12“). Lösungen Buchseiten 132–133 (= PDF
+# 114–115). Verrutschte Zählung im Buch bei 440, 450, 465 (beginnt mit „4.h3“) und 466 – hier ab 1 durchgezählt, im
+# Hinweis vermerkt. 456 mit Rochaderecht (4...0-0). Alle 36 Lösungen und 29 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -3645,3 +3649,311 @@ fen = "r1b1k2r/pp1n3p/2pb3q/3pN1p1/3PpP2/2N1P3/PP4PP/R2QBRK1 w - - 0 1"
 loesung = "1.Sf7! Kxf7 2.fxg5+"
 varianten = ["1...Df6 2.fxg5"]
 hinweis = "Schwarz verliert die Dame."
+
+[[aufgabe]]
+nr = 433
+kapitel = 12
+seite = 67
+fen = "5k2/NP3pp1/3p4/7p/P2Pp1bP/1r2P1P1/3K1P2/8 w - - 0 1"
+loesung = "1.Sb5!"
+hinweis = "Der Springer sperrt die b-Linie, der Bauer wandelt um."
+
+[[aufgabe]]
+nr = 434
+kapitel = 12
+seite = 67
+fen = "8/1P6/k7/p7/K7/8/8/8 w - - 0 1"
+loesung = "1.b8T!"
+varianten = ["1.b8D?"]
+hinweis = "Mit einer Dame wäre Schwarz sofort patt."
+
+[[aufgabe]]
+nr = 435
+kapitel = 12
+seite = 67
+fen = "B2k4/P6r/3P4/8/2p5/8/8/2K5 w - - 0 1"
+loesung = "1.Lb7! Txb7 2.a8D+"
+hinweis = "Der Läufer opfert sich, damit der Bauer im nächsten Zug umwandeln kann."
+
+[[aufgabe]]
+nr = 436
+kapitel = 12
+seite = 67
+fen = "8/k7/1b3P2/8/8/8/1B4K1/8 w - - 0 1"
+loesung = "1.f7 Lc5 2.Ld4! Lxd4 3.f8D"
+varianten = ["2...Kb7 3.Lxc5"]
+hinweis = "2.Ld4 fesselt den Läufer, damit der Bauer umwandeln kann."
+
+[[aufgabe]]
+nr = 437
+kapitel = 12
+seite = 67
+fen = "1N6/2k5/P7/8/8/8/8/1K6 w - - 0 1"
+loesung = "1.Sd7! Kc6 2.Kb2 Kc7 3.Kc3 Kc6 4.Kd4 Kc7 5.Kd5 Kc8 6.Kd6"
+varianten = ["1.a7? Kb7 2.Sc6 Ka8", "1...Kxd7 2.a7"]
+hinweis = "Der Springer nimmt dem König das Feld b6. Nach 1.a7? Kb7 2.Sc6 Ka8 ist es theoretisch remis: Kommt der weiße König näher, ist Schwarz patt. Nach 6.Kd6 setzt Weiß in vier Zügen matt."
+
+[[aufgabe]]
+nr = 438
+kapitel = 12
+seite = 67
+fen = "1k3r2/pp3rpp/1P6/P7/8/8/2R2PPP/2R3K1 w - - 0 1"
+loesung = "1.Tc8+! Txc8 2.Txc8+ Kxc8 3.bxa7"
+
+[[aufgabe]]
+nr = 439
+kapitel = 12
+seite = 67
+fen = "8/p7/Pp4R1/8/1n4K1/8/8/1k6 w - - 0 1"
+loesung = "1.Txb6! axb6 2.a7"
+hinweis = "Der Bauer wandelt um. Im Buch steht über dem Diagramm „Mate in 19!“."
+
+[[aufgabe]]
+nr = 440
+kapitel = 12
+seite = 67
+fen = "8/5k2/7P/8/8/5K2/2B5/8 w - - 0 1"
+loesung = "1.Lh7! Kf8 2.Kg4 Kf7 3.Kf5 Kf8 4.Kf6 Ke8 5.Lf5 Kf8 6.h7"
+hinweis = "Beherrscht der Läufer das Umwandlungsfeld nicht und erreicht der König die Ecke, ist es remis. Nach 6.h7 folgt im nächsten Zug Matt. Im Buch springt die Zählung von 3...Kf8 auf „5.Kf6“; hier durchgezählt."
+
+[[aufgabe]]
+nr = 441
+kapitel = 12
+seite = 67
+fen = "1k3K2/pPr5/P7/8/5B2/6p1/8/8 w - - 0 1"
+loesung = "1.Ke8! g2 2.Kd8 g1D 3.Lxc7#"
+
+[[aufgabe]]
+nr = 442
+kapitel = 12
+seite = 67
+fen = "4k3/p3r3/1pP1R1p1/7p/8/6P1/P4P1P/6K1 w - - 0 1"
+loesung = "1.c7 Txe6 2.c8D+"
+varianten = ["1...Kd7 2.Txe7+"]
+
+[[aufgabe]]
+nr = 443
+kapitel = 12
+seite = 67
+fen = "3Q4/p3b1k1/2p2rPp/2q5/4B3/P2P4/7P/6RK w - - 0 1"
+loesung = "1.Dh8+!! Kxh8 2.g7+ Kg8 3.Lh7+! Kxh7 4.g8D#"
+hinweis = "Die Dame macht dem Bauern den Weg frei."
+
+[[aufgabe]]
+nr = 444
+kapitel = 12
+seite = 67
+fen = "4k3/4pp2/pPp3p1/P2RP2p/r4P2/5K1P/6P1/8 w - - 0 1"
+loesung = "1.Tb5!! axb5 2.b7 Txa5 3.b8D+ Kd7 4.Db7+"
+varianten = ["1...cxb5 2.b7"]
+hinweis = "Der Turm sperrt die Linie und schützt so den Bauern; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 445
+kapitel = 12
+seite = 68
+fen = "1k6/ppp3pp/4P1n1/8/8/1P4bP/P5P1/5R1K w - - 0 1"
+loesung = "1.Tf8+! Sxf8 2.e7"
+hinweis = "Ein typischer Endspielkniff: Der Bauer greift den Springer an und wandelt dann um."
+
+[[aufgabe]]
+nr = 446
+kapitel = 12
+seite = 68
+fen = "5nk1/pp4pp/1n3p2/P7/2q5/1QN3BP/1P2PPP1/7K w - - 0 1"
+loesung = "1.axb6! Dxb3 2.bxa7 Dxb2 3.a8D Dxc3 4.Ld6"
+hinweis = "Weiß gewinnt."
+
+[[aufgabe]]
+nr = 447
+kapitel = 12
+seite = 68
+fen = "2r1k3/ppP1r1pp/3R4/5R2/8/6P1/P4PP1/6K1 w - - 0 1"
+loesung = "1.Td8+ Txd8 2.Tf8+ Kxf8 3.cxd8D+"
+
+[[aufgabe]]
+nr = 448
+kapitel = 12
+seite = 68
+fen = "8/6P1/8/8/5N2/7p/7p/4K2k w - - 0 1"
+loesung = "1.g8L! Kg1 2.Se2+ Kg2 3.Ld5#"
+varianten = ["1.g8D?"]
+hinweis = "Eine Dame oder ein Turm auf g8 setzt Schwarz sofort patt."
+
+[[aufgabe]]
+nr = 449
+kapitel = 12
+seite = 68
+fen = "8/2k3p1/1pp2p2/4pn1P/5r1P/1PP5/2P5/2K3RR w - - 0 1"
+loesung = "1.Txg7+!! Sxg7 2.h6 Tg4 3.h7"
+hinweis = "Der schnellste und eleganteste Weg: Der Bauer wandelt um."
+
+[[aufgabe]]
+nr = 450
+kapitel = 12
+seite = 68
+fen = "8/8/p4kpP/5p2/b2N4/8/5PP1/6K1 w - - 0 1"
+loesung = "1.Se6! Lb3 2.h7"
+varianten = ["1...Kxe6 2.h7"]
+hinweis = "Der Springer beherrscht g7, die Umwandlung ist sicher. Im Buch steht über dem Diagramm „Mr Tal does it again“. Im Buch ist die Zählung verrutscht („2...Bb3 [2...Kxe6 3.h7] 3.h7“); hier ab 1 gezählt."
+
+[[aufgabe]]
+nr = 451
+kapitel = 12
+seite = 68
+fen = "6k1/5p2/2p1P1n1/3P4/8/8/8/1K6 w - - 0 1"
+loesung = "1.e7 Sxe7 2.d6 Kf8 3.d7"
+varianten = ["2...Sd5 3.d7", "2...f5 3.d7"]
+hinweis = "Weiß gewinnt: Der Bauer auf c6 verhindert Sc6, und der Springer auf e7 hält den eigenen König fern."
+
+[[aufgabe]]
+nr = 452
+kapitel = 12
+seite = 68
+fen = "5rk1/ppp3p1/4p1P1/P5N1/3P4/6K1/1Pr5/7R w - - 0 1"
+loesung = "1.Sf7 Txf7 2.Th8+!! Kxh8 3.gxf7"
+varianten = ["2.gxf7+? Kxf7"]
+hinweis = "1.Sf7 droht Matt; der Witz der Aufgabe ist 2.Th8+!!. Nach 2.gxf7+? Kxf7 gewinnt Schwarz. Nach 3.gxf7 wandelt der Bauer um."
+
+[[aufgabe]]
+nr = 453
+kapitel = 12
+seite = 68
+fen = "8/1p6/6k1/2R5/p7/8/PPP2pP1/7K w - - 0 1"
+loesung = "1.Tf5!! Kxf5 2.g4+ Kxg4 3.Kg2"
+hinweis = "Die Idee ist der Vorstoß nach g4, der das Feld g2 freimacht. Das Endspiel drei gegen zwei Bauern gewinnt Weiß."
+
+[[aufgabe]]
+nr = 454
+kapitel = 12
+seite = 68
+fen = "8/8/5p1p/5P1P/4k1P1/2p5/4K3/8 w - - 0 1"
+loesung = "1.g5 Kxf5 2.gxh6 c2 3.Kd2 Kg5 4.h7"
+varianten = ["1...fxg5 2.f6"]
+hinweis = "Nach 2.gxh6 kommt der König nicht heran; stünde kein Bauer auf f6, könnte er nach f6 und hielte remis."
+
+[[aufgabe]]
+nr = 455
+kapitel = 12
+seite = 68
+fen = "3qk1r1/pb1pppQp/1p3n2/2r1P3/2P5/1P3P2/P2BB2P/N3K2R w - - 0 1"
+loesung = "1.exf6! Txg7 2.fxg7"
+hinweis = "Der Bauer wandelt um."
+
+[[aufgabe]]
+nr = 456
+kapitel = 12
+seite = 68
+fen = "r1b1k2r/pp2qpp1/1P4np/2p1p3/1nB1P3/Q2PBN2/1P3PPP/R3K2R w KQkq - 0 1"
+loesung = "1.Dxa7! Txa7 2.bxa7 Sc2+ 3.Kd2 Sxa1 4.Txa1 0-0 5.a8D"
+hinweis = "Der Bauer bringt einen entscheidenden Vorteil."
+
+[[aufgabe]]
+nr = 457
+kapitel = 12
+seite = 69
+fen = "3q4/5pPk/p3p2P/8/8/1Pp2P2/P1P5/1K4Q1 w - - 0 1"
+partie = "Svidler – Dreev"
+turnier = "2004"
+loesung = "1.g8D+! Dxg8 2.Dxg8+ Kxg8 3.b4 Kh7 4.a4 Kxh6 5.b5"
+hinweis = "Am einfachsten: Das entstehende Bauernendspiel gewinnt Weiß (1–0)."
+
+[[aufgabe]]
+nr = 458
+kapitel = 12
+seite = 69
+fen = "7k/p4q1p/3b1Pp1/1p4P1/3B1n2/P2P3P/1PP2P2/2K1R3 w - - 0 1"
+loesung = "1.Te8+ Dxe8 2.f7+ De5 3.Lxe5+ Lxe5 4.f8D#"
+varianten = ["1...Lf8 2.Txf8+ Dxf8 3.f7+ Dg7 4.f8T#"]
+
+[[aufgabe]]
+nr = 459
+kapitel = 12
+seite = 69
+fen = "r2qkbn1/pp3ppr/2p3P1/3p4/Q3b3/2P5/PP2PPP1/RNB1KB2 w - - 0 1"
+loesung = "1.Dxe4+! dxe4 2.gxh7"
+varianten = ["1.gxh7? Lxh7"]
+hinweis = "Weiß gewinnt; nach 1.gxh7? Lxh7 steht Schwarz besser."
+
+[[aufgabe]]
+nr = 460
+kapitel = 12
+seite = 69
+fen = "6K1/8/7p/8/k7/2B5/1P6/8 w - - 0 1"
+partie = "Studie von Fritz"
+turnier = "1939"
+loesung = "1.Kf7 h5 2.Ke6 h4 3.Kd5 h3 4.Kc4 h2 5.Lb4! h1D 6.b3#"
+varianten = ["3...Kb3 4.Ke4"]
+hinweis = "1.Kf7 droht den Bauern zu schlagen."
+
+[[aufgabe]]
+nr = 461
+kapitel = 12
+seite = 69
+fen = "k7/1qP5/1P6/KP6/8/7B/7p/8 w - - 0 1"
+loesung = "1.Lg2! h1D 2.c8D#"
+varianten = ["1...Dxg2 2.c8D#"]
+
+[[aufgabe]]
+nr = 462
+kapitel = 12
+seite = 69
+fen = "8/p1kP3p/4K1p1/2N2p2/1n6/8/6PP/8 w - - 0 1"
+loesung = "1.Sa6+! Sxa6 2.Ke7"
+varianten = ["1.Ke7? Sc6+"]
+hinweis = "Eine seltene Gabel von König und Springer. Nach 1.Ke7? Sc6+ beherrscht Schwarz das Umwandlungsfeld; nach 1.Sa6+ ist der schwarze Springer nach a6 abgelenkt, die Umwandlung ist nicht aufzuhalten."
+
+[[aufgabe]]
+nr = 463
+kapitel = 12
+seite = 69
+fen = "8/1n6/3k4/P7/8/8/8/K7 w - - 0 1"
+loesung = "1.a6 Kc7 2.a7"
+varianten = ["1...Sc5 2.a7"]
+hinweis = "Der König kommt ins Quadrat, und Schwarz hat einen Springer – trotzdem wandelt der Bauer um: Gerade der Springer hält den König fern."
+
+[[aufgabe]]
+nr = 464
+kapitel = 12
+seite = 69
+fen = "8/p4p2/5k1P/1p2N1p1/2p1P1K1/2P5/PP6/2b5 w - - 0 1"
+loesung = "1.Kh5! Kxe5 2.h7"
+hinweis = "Der König beherrscht g6 und droht Sg4+ und h7; der Bauer wandelt um."
+
+[[aufgabe]]
+nr = 465
+kapitel = 12
+seite = 69
+fen = "6b1/6K1/7P/6k1/8/8/7P/8 w - - 0 4"
+loesung = "1.h3!! Kh5 2.h4 Kxh4 3.Kxg8"
+varianten = ["1.h4+? Kh5", "2.Kxg8? Kxh6", "2...Lb3 3.h7"]
+hinweis = "Matt in 16. Nach 1.h4+? Kh5 steht Weiß im Zugzwang, nach 2.h4 Schwarz; 2.Kxg8?? Kxh6 ist remis. Im Buch beginnt die Lösung mit „4.h3!!“; hier ab 1 gezählt."
+
+[[aufgabe]]
+nr = 466
+kapitel = 12
+seite = 69
+fen = "2k5/P2pP3/1p1P1pBK/1P6/5P1p/7p/8/4q2q w - - 0 1"
+loesung = "1.Le4!! Dexe4 2.a8D+ Dxa8 3.e8D+ Kb7 4.Dxd7+ Kb8 5.Dc7#"
+varianten = ["1...Dhxe4 2.e8D+ Dxe8 3.a8D#", "1...Dhxe4 2.e8D+ Kb7 3.a8D#"]
+hinweis = "Wieder das Novotny-Thema: Schwarz kann nicht a8 und e8 zugleich beherrschen. Im Buch ist die Zählung verrutscht (nach 1...Dexe4 folgen „3.a8Q+“ und „5.e8Q+“); hier durchgezählt."
+
+[[aufgabe]]
+nr = 467
+kapitel = 12
+seite = 69
+fen = "6k1/pn4pp/2P5/8/2P5/1r6/P5PK/8 w - - 0 1"
+loesung = "1.c5!! Tb5 2.a4!! Txc5 3.cxb7"
+varianten = ["1.c7? Sd6 2.c5 Sc8 3.axb3 Kf7", "1.axb3? Sd6", "1...Sxc5 2.c7", "1...Te3 2.cxb7 Te8 3.c6", "2...Sxc5 3.c7"]
+hinweis = "Gar nicht leicht zu finden: Weil der Bauer nicht auf die 7. Reihe zieht, gewinnt Weiß Springer oder Turm. 1.c5 verhindert Sd6 und droht c7; 2.a4 nimmt dem Turm das Schlüsselfeld b5. Nach 1.c7? gewinnt Schwarz."
+
+[[aufgabe]]
+nr = 468
+kapitel = 12
+seite = 69
+fen = "8/2P5/8/8/3r4/8/2K5/k7 w - - 0 1"
+partie = "Studie von Saavedra"
+turnier = "1895"
+loesung = "1.c8T!! Ta4 2.Kb3"
+varianten = ["1.c8D? Tc4+ 2.Dxc4"]
+hinweis = "Der Schluss der berühmten Studie. 1.c8T droht Matt auf a8 (nach 1.c8D? Tc4+ 2.Dxc4 ist Schwarz patt); 1...Ta4 ist erzwungen, 2.Kb3 greift den Turm an und droht Matt auf c1."
