@@ -16,7 +16,7 @@ stile = ["stil.css"]
   publishResources = false
 +++
 
-Zum Nachspielen: die Partie mit den Bewertungen von Stockfish (anklicken, dann mit den Knöpfen weiter); unter den Varianten der zurückgenommene Zug 27…Tf6. Die anderen Partien von Caissa: [klassisch]({{< relref "/schach/ki-partien/caissa-sven-2026-12-15" >}}), [Chess960 am 16. Dezember]({{< relref "/schach/ki-partien/caissa-sven-2026-12-16-chess960" >}}), [9+ am 16. Dezember]({{< relref "/schach/ki-partien/caissa-sven-2026-12-16-neunplus" >}}), [9+ am 17. Dezember, mit Schwarz]({{< relref "/schach/ki-partien/sven-caissa-2026-12-17-neunplus" >}}), [9+ am 17. Dezember, mit Weiß]({{< relref "/schach/ki-partien/caissa-sven-2026-12-17-neunplus" >}}) und [9+ am 18. Dezember]({{< relref "/schach/ki-partien/caissa-sven-2026-12-18-neunplus" >}}).
+Zum Nachspielen: die Partie mit den Bewertungen von Stockfish (anklicken, dann mit den Knöpfen weiter); unter den Varianten der zurückgenommene Zug 27…Tf6. Die anderen Partien von Caissa: [klassisch]({{< relref "/schach/ki-partien/caissa-sven-2026-12-15" >}}), [Chess960 am 16. Dezember]({{< relref "/schach/ki-partien/caissa-sven-2026-12-16-chess960" >}}), [9+ am 16. Dezember]({{< relref "/schach/ki-partien/caissa-sven-2026-12-16-neunplus" >}}), [9+ am 17. Dezember, mit Schwarz]({{< relref "/schach/ki-partien/sven-caissa-2026-12-17-neunplus" >}}), [9+ am 17. Dezember, mit Weiß]({{< relref "/schach/ki-partien/caissa-sven-2026-12-17-neunplus" >}}), [9+ am 18. Dezember]({{< relref "/schach/ki-partien/caissa-sven-2026-12-18-neunplus" >}}) und [9+ am 19. Dezember, gegen HZ]({{< relref "/schach/ki-partien/caissa-hz-2026-12-19-neunplus" >}}).
 
 {{< schachaufgaben daten="ki-partien" kapitel="25" nachspielen="alle" partien="ja" >}}
 
