@@ -27,6 +27,10 @@
 # wieder halbe Hinweise und bleiben weg. Lösungen Buchseiten 127–128 (= PDF 109–110): Züge als loesung, Klammerlinien als
 # varianten, die Erklärung des Buchs knapp auf Deutsch als hinweis, Partien wie im Buch (Maric ohne Akzent). Druckfehler des
 # Buchs bei 252 („11.Dxg4“) als „2.Dxg4“. Alle 36 Lösungen und 6 Varianten nachgespielt.
+# Kapitel 5 „Discovered attack“ (253–276, Buchseiten 36–37 = PDF 32–33; Buchseite 38 fehlt im PDF) am 2026-12-19 genauso
+# eingebaut (Sven: „ja“ auf Kapitel 5). Lösungen Buchseite 128 (= PDF 110). Druckfehler: 253 Nebenlinie „3.Dxh7#“ als
+# „2.Dxh7#“; bei 255 fehlt im Buch das + hinter dem Abzugsschach 2.Kb6. Wo das Buch hinter einem Zug „1-0“ nennt, steht nur
+# „Die Partie endete 1-0“ im Hinweis. Alle 24 Lösungen und 21 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -2064,3 +2068,215 @@ fen = "r3k2r/ppqn1ppp/2nbp3/1Bpp4/Q2P2b1/2P1PN2/PP1N1PPP/R1B2RK1 w kq - 0 1"
 loesung = "1.dxc5 Lxf3 2.cxd6 Dxd6 3.Sxf3"
 varianten = ["1...Sxc5 2.Dxg4"]
 hinweis = "Nach 1.dxc5 sind beide Läufer angegriffen."
+
+[[aufgabe]]
+nr = 253
+kapitel = 5
+seite = 36
+fen = "r1bq1rk1/ppp2ppp/8/2n3PQ/3pP3/P7/1PP2PBP/3RK1NR w K - 0 1"
+loesung = "1.g6 hxg6 2.Dxc5"
+varianten = ["1...Se6 2.Dxh7#"]
+hinweis = "1.g6 droht Matt und greift den Springer an; nach 2.Dxc5 gewinnt Weiß."
+
+[[aufgabe]]
+nr = 254
+kapitel = 5
+seite = 36
+fen = "2r3k1/3q2bp/1p2p1p1/4n3/3Np3/B1P1P1P1/1P2QP2/3R2K1 w - - 0 1"
+loesung = "1.Sf5 De8 2.Se7+ Kf7 3.Sxc8"
+hinweis = "1.Sf5 greift die Dame an und droht die Gabel auf e7; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 255
+kapitel = 5
+seite = 36
+fen = "R7/P7/2K5/8/2k5/8/8/r7 w - - 0 1"
+loesung = "1.Tc8! Txa7 2.Kb6+"
+varianten = ["1...Kb4 2.a8D"]
+hinweis = "2.Kb6 ist ein Abzugsschach und greift zugleich den Turm an (das Buch schreibt den Zug ohne +)."
+
+[[aufgabe]]
+nr = 256
+kapitel = 5
+seite = 36
+fen = "2rr2k1/p4bpp/5p2/1qBn4/3p2Q1/P5P1/5PBP/2R2RK1 w - - 0 1"
+loesung = "1.Lf8!! Txf8 2.Txc8"
+varianten = ["1...Txc1 2.Dxg7#"]
+hinweis = "Weiß hat die Qualität gewonnen."
+
+[[aufgabe]]
+nr = 257
+kapitel = 5
+seite = 36
+fen = "1R3b2/3p1k1p/6r1/5q2/5B2/5Q2/6PP/6K1 w - - 0 1"
+loesung = "1.Txf8+! Kxf8 2.Ld6+ Txd6 3.Dxf5+"
+
+[[aufgabe]]
+nr = 258
+kapitel = 5
+seite = 36
+fen = "r3r1k1/1p1q1pp1/p1pb4/6Np/3PR2P/PP1Q2P1/1B3PK1/8 w - - 0 1"
+loesung = "1.Te7! Txe7 2.Dh7+ Kf8 3.Dh8#"
+varianten = ["1...g6 2.Txd7"]
+
+[[aufgabe]]
+nr = 259
+kapitel = 5
+seite = 36
+fen = "r1b2rk1/2p1qnbp/p1pp2p1/5p2/2PQP3/1PN2N1P/PB3PP1/3R1RK1 w - - 0 1"
+loesung = "1.Sd5!! Lxd4 2.Sxe7+"
+hinweis = "Weiß bleibt mit einer Mehrfigur."
+
+[[aufgabe]]
+nr = 260
+kapitel = 5
+seite = 36
+fen = "r4rk1/1p1qnppp/p2p1b2/3P1N2/8/5Q2/PP3PPP/R1B1R1K1 w - - 0 1"
+loesung = "1.Txe7 Lxe7 2.Dg4 g6 3.Sh6+"
+varianten = ["2...Lf6 3.Sh6+"]
+hinweis = "2.Dg4 droht Matt und das Schach auf h6."
+
+[[aufgabe]]
+nr = 261
+kapitel = 5
+seite = 36
+fen = "2Q4r/5ppk/7p/8/4N3/3q3P/5PP1/6K1 w - - 0 1"
+loesung = "1.Df5+ Kg8 2.Sf6+ gxf6 3.Dxd3"
+varianten = ["1...g6 2.Dxf7#"]
+
+[[aufgabe]]
+nr = 262
+kapitel = 5
+seite = 36
+fen = "r1b3rk/p3q1pp/2pR4/5p2/5N2/Q5PP/PP3P2/3R2K1 w - - 0 1"
+partie = "Dlugy – Stojko"
+turnier = "1991"
+loesung = "1.Th6!! Dg5 2.Sg6+ Dxg6 3.Txg6 hxg6 4.De7"
+varianten = ["1...Dxa3 2.Sg6#"]
+hinweis = "Die Partie endete 1-0. Nach 4.De7 ist die Drohung Dh4 nicht mehr aufzuhalten."
+
+[[aufgabe]]
+nr = 263
+kapitel = 5
+seite = 36
+fen = "8/3q4/7p/6p1/r4pk1/1pQB4/1P2PP1K/8 w - - 0 1"
+loesung = "1.Lb5 Dxb5 2.Dh3#"
+
+[[aufgabe]]
+nr = 264
+kapitel = 5
+seite = 36
+fen = "r5rk/n2R2pp/4p3/qN4Q1/5p2/8/P1b2PPP/5RK1 w - - 0 1"
+loesung = "1.Sd6 Dxg5 2.Sf7#"
+varianten = ["1...Lg6 2.Dxa5"]
+
+[[aufgabe]]
+nr = 265
+kapitel = 5
+seite = 37
+fen = "2kr2nr/1ppq2pp/p1pB4/8/6Q1/8/PP3PPP/RN1R2K1 w - - 0 1"
+partie = "Volchov – Kreslavsky"
+turnier = "1970"
+loesung = "1.Le7! Sf6 2.Txd7 Sxg4 3.Txd8+ Txd8 4.Lxd8 Kxd8"
+varianten = ["1...Dxg4 2.Txd8#"]
+hinweis = "Mit 1.Le7 ist der Läufer gerettet; die Partie endete 1-0."
+
+[[aufgabe]]
+nr = 266
+kapitel = 5
+seite = 37
+fen = "3rk1r1/5p1p/p2p1bp1/3Qn3/Np2P3/1P3B2/P1q3PP/R4R1K w - - 0 1"
+loesung = "1.Ld1 Dd3 2.Txf6"
+hinweis = "Doppelangriff."
+
+[[aufgabe]]
+nr = 267
+kapitel = 5
+seite = 37
+fen = "3rn3/pp1q1rbR/3k4/2p1pP1Q/3pP3/P2P1N2/1PP4P/6RK w - - 0 1"
+partie = "Smyslov – Kotov"
+turnier = "1943"
+loesung = "1.f6! Sxf6 2.Dxe5+ Kc6 3.Thxg7"
+varianten = ["1...Lxf6 2.Txf7"]
+hinweis = "Weiß gewinnt."
+
+[[aufgabe]]
+nr = 268
+kapitel = 5
+seite = 37
+fen = "3r1k2/ppqnrpp1/2pNpn1p/2P4P/3P1B2/3R2R1/PP2QPP1/1K6 w - - 0 1"
+partie = "Nikolenko – Ivanov"
+turnier = "1999"
+loesung = "1.Txg7! Kxg7 2.Tg3+! Kh7 3.Dc2+ Kh8 4.Sxf7+ Txf7 5.Lxc7"
+varianten = ["2...Kf8 3.Lxh6#"]
+hinweis = "Möglich wird 1.Txg7 durch einen drohenden Abzugsangriff auf die Dame; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 269
+kapitel = 5
+seite = 37
+fen = "2R2bk1/3r3p/4ppp1/7n/8/8/3B1PPP/3R1K2 w - - 0 1"
+loesung = "1.Txf8+! Kxf8 2.Lh6+! Ke8 3.Txd7 Kxd7 4.g4"
+varianten = ["2...Tg7 3.g4", "1.Lh6?! Txd1+ 2.Ke2 Sg7 3.Kxd1 e5"]
+hinweis = "Nach 4.g4 hat der Springer kein Feld mehr. 1.Lh6 wäre unsicher; nach 2...Tg7 gewinnt 3.g4."
+
+[[aufgabe]]
+nr = 270
+kapitel = 5
+seite = 37
+fen = "1kr5/ppp5/2nP1qp1/5p2/P2R3p/1P3Q1P/1BP3P1/7K w - - 0 1"
+loesung = "1.Dxc6!! bxc6 2.Tb4+"
+varianten = ["1...Dxd4 2.dxc7+ Txc7 3.De8+ Tc8 4.Dxc8+ Kxc8 5.Lxd4"]
+hinweis = "2.Tb4+ gewinnt eine Figur; auch in der Nebenlinie gewinnt Weiß."
+
+[[aufgabe]]
+nr = 271
+kapitel = 5
+seite = 37
+fen = "4rbk1/pq4pp/1p3p2/3b1Q2/1P1P4/5NP1/5PBP/1R4K1 w - - 0 1"
+loesung = "1.Sg5! fxg5 2.Lxd5+"
+varianten = ["1...Lxg2 2.Dxh7#"]
+hinweis = "1.Sg5 öffnet die Diagonale des Läufers g2 und droht Matt auf h7; 2.Lxd5+ gewinnt die Dame."
+
+[[aufgabe]]
+nr = 272
+kapitel = 5
+seite = 37
+fen = "2r3k1/b1N1npp1/7p/3p4/3P4/1N2P3/1P1K3P/2R5 w - - 0 1"
+loesung = "1.Sxd5 Txc1 2.Sxe7+ Kf8 3.Sg6+! fxg6 4.Kxc1"
+hinweis = "2.Sxe7+ ist ein Zwischenschach; nach 4.Kxc1 hat Weiß entscheidenden Vorteil."
+
+[[aufgabe]]
+nr = 273
+kapitel = 5
+seite = 37
+fen = "1r4k1/pQp2ppp/n7/2q2b2/8/6P1/PB1PPP1P/1R2K2R w K - 0 1"
+loesung = "1.Dxb8+! Sxb8 2.La3 Lxb1 3.Lxc5"
+varianten = ["2...Dxa3 3.Txb8+ Df8 4.Txf8+"]
+hinweis = "Weiß gewinnt, auch in der Nebenlinie."
+
+[[aufgabe]]
+nr = 274
+kapitel = 5
+seite = 37
+fen = "r4rk1/2bn1pp1/p1bqp1p1/2NpN1B1/3P4/8/PP3PPP/2RQR1K1 w - - 0 1"
+loesung = "1.Se4! dxe4 2.Txc6 Dd5 3.Txc7"
+
+[[aufgabe]]
+nr = 275
+kapitel = 5
+seite = 37
+fen = "2r2rn1/pp3p1p/5qpk/2p1Q3/3pPNP1/3P1R2/PPP4P/R5K1 w - - 0 1"
+loesung = "1.Se6! Dxf3 2.Dg7#"
+varianten = ["1...Dxe6 2.Th3#", "1...Dxe5 2.Th3+ Dh5 3.g5#"]
+
+[[aufgabe]]
+nr = 276
+kapitel = 5
+seite = 37
+fen = "r3r1k1/p3npp1/bb2p2p/3pN2n/P2P2P1/1P2QN1q/1B3P1P/1BR1R1K1 w - - 0 1"
+partie = "Prasad – Aaron"
+turnier = "1982"
+loesung = "1.Sg5! Dxe3 2.Lh7+ Kh8 3.Sexf7#"
+varianten = ["1...hxg5 2.Dxh3", "2...Kf8 3.Sd7#", "1.Lh7+ Kxh7 2.Sg5+ Kg8 3.Sxh3"]
+hinweis = "Die Partie endete 1-0. 1.Sg5 ist einfacher als 1.Lh7+ Kxh7 2.Sg5+ Kg8 3.Sxh3, das ebenfalls gewinnt."
