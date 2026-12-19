@@ -130,6 +130,7 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
 - (leer – zuletzt freigegeben und gepusht am 2026-12-19: Masetti Kapitel 6; davor Kapitel 5, Kapitel 4, Masetti Kapitel 3, gestrichener Rizzitano-Subagent, Hilfsskripte `schachbuch-stand.pl` und `zeile-suchen.pl`, Sven: „Ja, live“)
+- Lokal, noch nicht gepusht: Masetti Kapitel 7 „Double check“ (301–324, mit Lösungen und deutschem Hinweis).
 - Offen (KI-Partien): welches Modell am 18.11. Schwarz gegen Sven spielte; die fünfte Fable-Partie fehlt auf der Seite.
 - Offen: Chatname der Fable-5.2-Instanz (Chess960-Partie, Feld `instanz` fehlt).
 - Offen: Prompt zum Hopper-Oktopus (bei Sven nachfragen, falls vorhanden).
