@@ -16,6 +16,12 @@
 # ausschreibt) und alle 186 als Matt nachgespielt. Dabei sieben Lesefehler gefunden und alle Diagramme 58–186 in
 # fünffacher Größe gegengelesen: 68 (Bauer h5 fehlte), 70 (Bauer h3 fehlte), 71 (Bauer c3 statt c2), 72 (Bauer b2 statt
 # Läufer), 77 (zwei Reihen verschoben), 85 (Springer e6 statt d6), 182 (Bauer d7 fehlte).
+# Kapitel 3 „The missing piece“ (187–216, Buchseiten 25–27 = PDF 23–25) am 2026-12-19 gleich mit Lösungen eingebaut (Sven: „nur
+# kapitel 3 erstmal mit lösung einbauen“), jedes Diagramm einzeln in 2,6-facher Größe abgelesen. Hier ist die Bildunterschrift
+# die Aufgabe selbst („Add a knight and it's mate“) und steht darum im Feld aufgabe. Die einzusetzende Figur steht als Reserve
+# „[!N]“ in der FEN (das „!“ erlaubt das Einsetzen auf jedes freie Feld), die Lösung als Einsetzen „1.S@g6#“ (Bauer „1.@h6#“) –
+# so wie das Buch sie schreibt („187 – 1.Sg6#“, Lösungen Buchseite 127 = PDF 109). Alle 30 nachgespielt: 27 Matts, 214/215
+# Schach, 216 ohne Schach – wie im Buch; kein Lesefehler. 206 und 207 haben dieselbe Stellung (einmal Läufer, einmal Turm).
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -1510,3 +1516,243 @@ kapitel = 2
 seite = 23
 fen = "r4rk1/ppp1qpp1/1bnp1B1p/6NQ/2BPP1b1/4n3/PP4PP/RN3RK1 w - - 0 1"
 loesung = "1.Dg6 Dxf6 2.Dh7#"
+
+[[aufgabe]]
+nr = 187
+kapitel = 3
+seite = 25
+fen = "6rk/6pp/8/1p1b4/p7/3P4/PPP5/1K5R[!N] w - - 0 1"
+aufgabe = "Add a knight and it's mate"
+loesung = "1.S@g6#"
+
+[[aufgabe]]
+nr = 188
+kapitel = 3
+seite = 25
+fen = "7r/p1q1n3/bk6/p6p/6p1/5Q2/4BPPP/R5K1[!N] w - - 0 1"
+aufgabe = "Add a knight and it's mate"
+loesung = "1.S@a4#"
+
+[[aufgabe]]
+nr = 189
+kapitel = 3
+seite = 25
+fen = "8/pp6/2p1qbp1/4k2b/4P3/B1P4P/5NPK/3Q4[!N] w - - 0 1"
+aufgabe = "Add a knight and it's mate"
+loesung = "1.S@d3#"
+
+[[aufgabe]]
+nr = 190
+kapitel = 3
+seite = 25
+fen = "5bkr/3p2p1/1n4Pp/4p3/8/4PNN1/5PPP/2n2RK1[!B] w - - 0 1"
+aufgabe = "Add a bishop and it's mate"
+loesung = "1.L@f7#"
+
+[[aufgabe]]
+nr = 191
+kapitel = 3
+seite = 25
+fen = "1b2r2k/7p/6pN/2p5/8/pn2P3/5PPP/3R2K1[!B] w - - 0 1"
+aufgabe = "Add a bishop and it's mate"
+loesung = "1.L@f6#"
+
+[[aufgabe]]
+nr = 192
+kapitel = 3
+seite = 25
+fen = "2r4n/8/Q7/6pk/4p2p/3qN3/5PPP/6K1[!B] w - - 0 1"
+aufgabe = "Add a bishop and it's mate"
+loesung = "1.L@g4#"
+
+[[aufgabe]]
+nr = 193
+kapitel = 3
+seite = 26
+fen = "4qk1n/4b3/8/4p3/5p2/1B1N4/P1P5/1K6[!B] w - - 0 1"
+aufgabe = "Add a bishop and it's mate"
+loesung = "1.L@h6#"
+
+[[aufgabe]]
+nr = 194
+kapitel = 3
+seite = 26
+fen = "k2q4/b1n5/Np6/8/8/8/PPP5/1K6[!B] w - - 0 1"
+aufgabe = "Add a bishop and it's mate"
+loesung = "1.L@c6#"
+
+[[aufgabe]]
+nr = 195
+kapitel = 3
+seite = 26
+fen = "q7/2np4/4k3/4p3/2P2pN1/8/5PPP/7K[!Q] w - - 0 1"
+aufgabe = "Add a queen and it's mate"
+loesung = "1.D@f6#"
+
+[[aufgabe]]
+nr = 196
+kapitel = 3
+seite = 26
+fen = "R1rkr3/2p1p3/1b5p/7B/8/8/5PPP/6K1[!R] w - - 0 1"
+aufgabe = "Add a rook and it's mate"
+loesung = "1.T@d5#"
+
+[[aufgabe]]
+nr = 197
+kapitel = 3
+seite = 26
+fen = "6rk/3pp1n1/2p5/1p6/p4p2/4NP2/PPPP2P1/2K5[!R] w - - 0 1"
+aufgabe = "Add a rook and it's mate"
+loesung = "1.T@h6#"
+
+[[aufgabe]]
+nr = 198
+kapitel = 3
+seite = 26
+fen = "3rkn2/8/3P1p2/8/8/2N4P/3p2P1/7K[!R] w - - 0 1"
+aufgabe = "Add a rook and it's mate"
+loesung = "1.T@e7#"
+
+[[aufgabe]]
+nr = 199
+kapitel = 3
+seite = 26
+fen = "Q6r/q3pbkp/1b6/3N4/8/P7/1PB5/1K5R[!P] w - - 0 1"
+aufgabe = "Add a pawn and it's mate"
+loesung = "1.@h6#"
+
+[[aufgabe]]
+nr = 200
+kapitel = 3
+seite = 26
+fen = "1R6/4nk2/8/3P3P/7K/8/1B6/6r1[!P] w - - 0 1"
+aufgabe = "Add a pawn and it's mate"
+loesung = "1.@e6#"
+
+[[aufgabe]]
+nr = 201
+kapitel = 3
+seite = 26
+fen = "7k/4Np2/7p/q5p1/8/P5PP/1PB2PK1/4R3[!B] w - - 0 1"
+aufgabe = "Add a bishop and it's mate"
+loesung = "1.L@f6#"
+
+[[aufgabe]]
+nr = 202
+kapitel = 3
+seite = 26
+fen = "2B5/p2bpq2/p3k3/2P5/4PP1B/5K1P/8/8[!R] w - - 0 1"
+aufgabe = "Add a rook and it's mate"
+loesung = "1.T@c6#"
+
+[[aufgabe]]
+nr = 203
+kapitel = 3
+seite = 26
+fen = "4kq2/n3p3/p3Pp2/8/8/6BP/5PP1/7K[!Q] w - - 0 1"
+aufgabe = "Add a queen and it's mate"
+loesung = "1.D@d7#"
+
+[[aufgabe]]
+nr = 204
+kapitel = 3
+seite = 26
+fen = "6bk/1N5p/3p2p1/5p2/1p6/pn4PP/5P1K/8[!B] w - - 0 1"
+aufgabe = "Add a bishop and it's mate"
+loesung = "1.L@f6#"
+
+[[aufgabe]]
+nr = 205
+kapitel = 3
+seite = 27
+fen = "7R/1b2rkn1/p2pp3/1p4P1/4p3/r2B4/2P4P/7K[!R] w - - 0 1"
+aufgabe = "Add a rook and it's mate"
+loesung = "1.T@f6#"
+
+[[aufgabe]]
+nr = 206
+kapitel = 3
+seite = 27
+fen = "8/q3p3/5p2/4pP2/4Pk2/3KN2R/8/8[!B] w - - 0 1"
+aufgabe = "Add a bishop and it's mate"
+loesung = "1.L@h6#"
+
+[[aufgabe]]
+nr = 207
+kapitel = 3
+seite = 27
+fen = "8/q3p3/5p2/4pP2/4Pk2/3KN2R/8/8[!R] w - - 0 1"
+aufgabe = "Add a rook and it's mate"
+loesung = "1.T@g4#"
+
+[[aufgabe]]
+nr = 208
+kapitel = 3
+seite = 27
+fen = "3R4/p1r2kp1/2p2n1p/2P5/Pp1P4/1P5r/2K1RP2/8[!N] w - - 0 1"
+aufgabe = "Add a knight and it's mate"
+loesung = "1.S@h8#"
+
+[[aufgabe]]
+nr = 209
+kapitel = 3
+seite = 27
+fen = "4kb2/1R4pp/q1r1bp2/p4p1P/3P1B2/P7/1P1K1P2/4R3[!Q] w - - 0 1"
+aufgabe = "Add a queen and it's mate"
+loesung = "1.D@d7#"
+
+[[aufgabe]]
+nr = 210
+kapitel = 3
+seite = 27
+fen = "6r1/1b3pnk/1p6/p1pqP2P/P7/R7/1P3PP1/2B3K1[!R] w - - 0 1"
+aufgabe = "Add a rook and it's mate"
+loesung = "1.T@h6#"
+
+[[aufgabe]]
+nr = 211
+kapitel = 3
+seite = 27
+fen = "4rrk1/p1b4p/1p6/2p4R/4q3/1PQ4P/P1P2PP1/3R2K1[!N] w - - 0 1"
+aufgabe = "Add a knight and it's mate"
+loesung = "1.S@h6#"
+
+[[aufgabe]]
+nr = 212
+kapitel = 3
+seite = 27
+fen = "2r5/ppr2p2/1k2p3/3pPp1p/1P1NbP2/2P1K1PP/1P6/R7[!R] w - - 0 1"
+aufgabe = "Add a rook and it's mate"
+loesung = "1.T@b5#"
+
+[[aufgabe]]
+nr = 213
+kapitel = 3
+seite = 27
+fen = "1k5r/6p1/KN6/2p2pp1/1b4P1/4P2P/5P2/8[!R] w - - 0 1"
+aufgabe = "Add a rook and it's mate"
+loesung = "1.T@b7#"
+
+[[aufgabe]]
+nr = 214
+kapitel = 3
+seite = 27
+fen = "4n1k1/1p4pp/p6Q/1b1q4/8/7P/P4P1K/6R1[!B] w - - 0 1"
+aufgabe = "Add a bishop and win"
+loesung = "1.L@e6+"
+
+[[aufgabe]]
+nr = 215
+kapitel = 3
+seite = 27
+fen = "6k1/1b3pp1/2q4p/8/6Q1/7P/2B1nPP1/7K[!N] w - - 0 1"
+aufgabe = "Add a knight and win"
+loesung = "1.S@e7+"
+
+[[aufgabe]]
+nr = 216
+kapitel = 3
+seite = 27
+fen = "4q1k1/P5pp/8/8/8/6bB/5PP1/7K[!R] w - - 0 1"
+aufgabe = "Add a rook and win"
+loesung = "1.T@c8"

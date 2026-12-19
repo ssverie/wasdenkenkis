@@ -223,12 +223,14 @@ sub hat_zug {
 sub zug {
     my ($b, $w, $s, $epref) = @_;
     my $grund = $w ? 1 : 8;
-    if ($s =~ /^([KDTLS])@([a-h])([1-8])$/) {    # 9+: Einsetzen aus der Reserve
-        my ($p, $ziel, $reihe) = ($w ? $de{$1} : lc $de{$1}, "$2$3", $3);   # Treffer sichern, s/// unten setzt $2/$3 zurück
+    if ($s =~ /^([KDTLS]?)@([a-h])([1-8])$/) {    # 9+: Einsetzen aus der Reserve; „@h6“ ohne Buchstaben = Bauer
+        my $typ = $1 eq '' ? 'P' : $de{$1};
+        my ($p, $ziel, $reihe) = ($w ? $typ : lc $typ, "$2$3", $3);   # Treffer sichern, s/// unten setzt $2/$3 zurück
         return 'Einsetzen ohne Reserve' unless defined $reserve;
         return 'Figur nicht in der Reserve' unless index($reserve, $p) >= 0;
         return 'Zielfeld besetzt' if defined $b->{$ziel};
-        return 'Einsetzen nur in den eigenen ersten drei Reihen' if $w ? $reihe > 3 : $reihe < 6;
+        # Reserve mit „!“ vorne („[!N]“, Masetti „The missing piece“, seit 2026-12-19): Einsetzen auf jedes freie Feld.
+        return 'Einsetzen nur in den eigenen ersten drei Reihen' if substr($reserve, 0, 1) ne '!' && ($w ? $reihe > 3 : $reihe < 6);
         $reserve =~ s/\Q$p\E//;
         $b->{$ziel} = $p; $$epref = '';
         return '';

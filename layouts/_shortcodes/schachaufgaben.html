@@ -11,7 +11,9 @@
        partien="ja": ganze Partien statt Aufgaben (Ivanchuk-Buch, seit 2026-11-02) – Beschriftung „Partie 1“ mit den Spielern,
        die FEN der Grundstellung bleibt unsichtbar (das Nachspiel-Skript liest sie), die Partie ist aufgeklappt.
        Nachspielbare Bretter tragen data-pgn (PGN aus dem Partial schach-pgn.html) und data-pgn-name – daraus macht das
-       Nachspiel-Skript den Knopf „PGN ⬇“ (Sven, 2026-11-02). */ -}}
+       Nachspiel-Skript den Knopf „PGN ⬇“ (Sven, 2026-11-02).
+       Feld aufgabe (optional): Text statt „Weiß am Zug“ in der Bildunterschrift; mit einer Reserve „[!N]“ in der FEN und der
+       Lösung „1.S@g6#“ ist das Einsetzen einer Figur nachspielbar (Masetti Kapitel 3, seit 2026-12-19). */ -}}
 {{- $d := index site.Data.schach (.Get "daten") }}
 {{- $nur := .Get "kapitel" }}
 {{- $partien := eq (.Get "partien") "ja" }}
@@ -46,7 +48,8 @@
       {{- if $partien }}
       <figcaption><strong>Partie {{ .nr }}</strong>{{ with .seite }} · S. {{ . }}{{ end }}<code class="fen" hidden>{{ .fen }}</code></figcaption>
       {{- else }}
-      <figcaption><strong>{{ .nr }}) {{ cond $schwarz "Schwarz" "Weiß" }} am Zug</strong><code class="fen">{{ .fen }}</code></figcaption>
+      {{- /* Feld aufgabe: Aufgabenstellung statt „am Zug“ (Masetti „The missing piece“: „Add a knight and it's mate“, seit 2026-12-19) */}}
+      <figcaption><strong>{{ .nr }}) {{ with .aufgabe }}{{ . }}{{ else }}{{ cond $schwarz "Schwarz" "Weiß" }} am Zug{{ end }}</strong><code class="fen">{{ .fen }}</code></figcaption>
       {{- end }}
     </figure>
     <details class="schachloesung"{{ if $partien }} open{{ end }}>

@@ -78,12 +78,15 @@
   function zug(alt, w, s, ep) {
     var b = alt.slice(), grund = w ? 1 : 8;
     // Einsetzen aus der Reserve (9+): „S@f3“ – Figur in der Reserve, Feld frei und in den eigenen ersten drei Reihen.
-    var ein = /^([KDTLS])@([a-h][1-8])$/.exec(s);
+    // Ohne Buchstaben („@h6“) ist es ein Bauer (nur bei freiem Einsetzen, Reserve „[!P]“).
+    var ein = /^([KDTLS]?)@([a-h][1-8])$/.exec(s);
     if (ein) {
-      var rf = w ? TYP[ein[1]] : TYP[ein[1]].toLowerCase(), rr = Number(ein[2][1]);
+      var typE = ein[1] ? TYP[ein[1]] : 'P';
+      var rf = w ? typE : typE.toLowerCase(), rr = Number(ein[2][1]);
       if (typeof b[64] !== 'string' || b[64].indexOf(rf) < 0) return 'nicht in der Reserve';
       if (b[index(ein[2])]) return 'Zielfeld besetzt';
-      if (w ? rr > 3 : rr < 6) return 'Einsetzen nur in den eigenen ersten drei Reihen';
+      // Reserve mit „!“ vorne („[!N]“, Masetti „The missing piece“, seit 2026-12-19): Einsetzen auf jedes freie Feld.
+      if (b[64][0] !== '!' && (w ? rr > 3 : rr < 6)) return 'Einsetzen nur in den eigenen ersten drei Reihen';
       b[64] = b[64].replace(rf, '');
       b[index(ein[2])] = rf;
       if (imSchach(b, w)) return 'eigener König im Schach';
@@ -154,7 +157,7 @@
     return { b: b, von: start, nach: nach, ep: neuEp };
   }
 
-  var ZUG = /^(?:(\d+)(\.\.\.|\.))?([KDTLS]?[a-h]?[1-8]?x?[a-h][1-8](?:=?[DTLS])?|[KDTLS]@[a-h][1-8]|[0O]-[0O](?:-[0O])?)([+#]*)([!?]*)$/;   // „++“ = Doppelschach
+  var ZUG = /^(?:(\d+)(\.\.\.|\.))?([KDTLS]?[a-h]?[1-8]?x?[a-h][1-8](?:=?[DTLS])?|[KDTLS]?@[a-h][1-8]|[0O]-[0O](?:-[0O])?)([+#]*)([!?]*)$/;   // „++“ = Doppelschach
 
   function einrichten(li) {
     var brett = li.querySelector('.brett'), loesung = li.querySelector('details.schachloesung');
@@ -203,21 +206,23 @@
     function zeigeReserve(r) {
       if (!reserveEl) return;
       reserveEl.textContent = '';
-      [['Reserve Weiß', /[A-Z]/], ['Schwarz', /[a-z]/]].forEach(function (s, j) {
+      // Freies Einsetzen („[!N]“): nur eine Zeile „Einsetzen:“ mit der Figur, „eingesetzt“ sobald sie auf dem Brett steht.
+      var frei = (startBrett[64] || '')[0] === '!';
+      (frei ? [['Einsetzen', /[A-Za-z]/]] : [['Reserve Weiß', /[A-Z]/], ['Schwarz', /[a-z]/]]).forEach(function (s, j) {
         var teil = document.createElement('span');
         teil.className = 'np-reserve-seite';
         teil.appendChild(document.createTextNode((j ? ' · ' : '') + s[0] + ': '));
         var n = 0;
-        'QRBN'.split('').forEach(function (typ) {
+        'QRBNP'.split('').forEach(function (typ) {
           (r || '').split('').forEach(function (ch) {
             if (ch.toUpperCase() !== typ || !s[1].test(ch)) return;
             var img = document.createElement('img');
-            img.className = 'np-fig'; img.src = basis + (j ? 'b' : 'w') + typ + '.svg';
+            img.className = 'np-fig'; img.src = basis + (ch === typ ? 'w' : 'b') + typ + '.svg';
             img.alt = ch; img.title = NAME[typ];
             teil.appendChild(img); n++;
           });
         });
-        if (!n) teil.appendChild(document.createTextNode('leer'));
+        if (!n) teil.appendChild(document.createTextNode(frei ? 'eingesetzt' : 'leer'));
         reserveEl.appendChild(teil);
       });
     }

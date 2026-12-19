@@ -21,6 +21,7 @@
 {{- $z = replaceRE `([\s.])T` "${1}R" $z }}
 {{- $z = replaceRE `([\s.])L` "${1}B" $z }}
 {{- $z = replaceRE `([\s.])S` "${1}N" $z }}
+{{- $z = replaceRE `([\s.])@` "${1}P@" $z }}{{/* Bauer einsetzen „@h6“ → „P@h6“ (Masetti Kapitel 3) */}}
 {{- $z = replaceRE `\s+` " " $z | strings.TrimSpace }}
 {{- $ergebnis := "*" }}
 {{- with findRE `(1-0|0-1|1/2-1/2)$` $z 1 }}{{ $ergebnis = index . 0 }}{{ else }}{{ $z = printf "%s *" $z }}{{ end }}
@@ -38,10 +39,16 @@
       (printf "[Black \"%s\"]" (replace $schwarz $q "'"))
       (printf "[Result \"%s\"]" $ergebnis) }}
 {{- /* 9+ (Reserve in eckigen Klammern): Variante wie in Fairy-Stockfish benannt; Einsetzen „S@f3“ wird oben zu „N@f3“ */}}
-{{- if in $a.fen "[" }}
+{{- /* Reserve mit „!“ vorne („[!N]“, Masetti „The missing piece“): freies Einsetzen wie im Crazyhouse – Variante „crazyhouse“,
+       das „!“ fällt in der FEN weg */}}
+{{- $fen := $a.fen }}
+{{- if in $fen "[!" }}
+  {{- $fen = replace $fen "[!" "[" }}
+  {{- $kopf = $kopf | append `[Variant "crazyhouse"]` }}
+{{- else if in $fen "[" }}
   {{- $kopf = $kopf | append `[Variant "neunplus"]` }}
 {{- end }}
-{{- if ne $a.fen "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1" }}
-  {{- $kopf = $kopf | append `[SetUp "1"]` (printf "[FEN \"%s\"]" $a.fen) }}
+{{- if ne $fen "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1" }}
+  {{- $kopf = $kopf | append `[SetUp "1"]` (printf "[FEN \"%s\"]" $fen) }}
 {{- end }}
 {{- return printf "%s\n\n%s\n" (delimit $kopf "\n") $z }}
