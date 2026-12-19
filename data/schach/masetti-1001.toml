@@ -60,7 +60,7 @@
 # nummeriert; Einleitung Buchseite 71 = PDF 59, „Mixed motifs: White“ beginnt auf Buchseite 75) am 2026-12-19 genauso
 # eingebaut (Sven: „13“). Lösungen Buchseite 133 (= PDF 115, linke Spalte). Keine Druckfehler gefunden. Alle 24 Lösungen
 # und 7 Varianten nachgespielt.
-# Kapitel 14 „Mixed motifs: White“ (493–690, Buchseiten 75–92 = PDF 62–79; Einleitung und sechs Diagramme auf Buchseite 75,
+# Kapitel 14 „Mixed motifs: White“ (493–690, Buchseiten 75–91 = PDF 62–78; Einleitung und sechs Diagramme auf Buchseite 75,
 # danach je Seite vier Reihen zu je drei Diagrammen, zeilenweise nummeriert) kommt wegen seiner Größe in Teilen zu je drei
 # Buchseiten (Sven, 2026-12-19: „Ja, in Teilen“). Teil 1: 493–528 (Buchseiten 75–78). Lösungen Buchseite 133 (= PDF 115,
 # rechte Spalte) bis 137 (691 beginnt „Mixed motifs: Black“). Keine Druckfehler gefunden. Alle 36 Lösungen und 13 Varianten
@@ -73,7 +73,10 @@
 # („2.Rxe8# or 2.Qxf6#“); übernommen als Drohungen ohne Mattzeichen. Alle 36 Lösungen und 9 Varianten nachgespielt.
 # Teil 5: 637–672 (Buchseiten 87 untere Hälfte bis 90 obere Hälfte), Lösungen Buchseite 136 (= PDF 118). 655 ist eine
 # Partiestellung mit Zugzahl 5 (Lösung „5.Bf5+ …“), 639 braucht das Rochaderecht. Keine Druckfehler gefunden.
-# Alle 36 Lösungen und 16 Varianten nachgespielt.
+# Alle 36 Lösungen und 16 Varianten nachgespielt. Teil 6: 673–690 (Buchseiten 90 untere Hälfte und 91), Lösungen
+# Buchseite 136 (= PDF 118, rechte Spalte) und 137 (= PDF 119, oben); dort beginnt mit 691 „Mixed motifs: Black“.
+# 675 ist eine Studie von Troitzky (1924). Keine Druckfehler gefunden. Alle 18 Lösungen und 12 Varianten nachgespielt.
+# Damit ist Kapitel 14 vollständig (493–690).
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -5674,3 +5677,160 @@ seite = 90
 fen = "3q4/4np1b/4pk2/8/1Pn2B1K/4QB2/8/8 w - - 0 1"
 loesung = "1.Le5+!! Sxe5 2.Dg5#"
 hinweis = "Freie Diagonale."
+
+[[aufgabe]]
+nr = 673
+kapitel = 14
+seite = 90
+fen = "8/pp2r1kp/q1pRbpp1/2Pn4/r7/P3P1P1/1Q1N1PBP/1R4K1 w - - 0 1"
+loesung = "1.Lxd5 Lxd5 2.Dxf6+"
+varianten = ["1...cxd5 2.Txa6"]
+hinweis = "Chancen auf einer Reihe: Der Springer d5 deckte f6."
+
+[[aufgabe]]
+nr = 674
+kapitel = 14
+seite = 90
+fen = "8/pp4pp/2p1kp2/b7/2nP4/3K3P/PP3PP1/2B1N3 w - - 0 1"
+loesung = "1.b4!! Lxb4 2.Sc2"
+hinweis = "Nur ein kleines Stück näher: Hinlenkungsopfer, danach greift der Springer den Läufer an und der König den Springer c4."
+
+[[aufgabe]]
+nr = 675
+kapitel = 14
+seite = 90
+fen = "1K6/7P/k7/1p1r4/1P6/8/8/8 w - - 0 1"
+partie = "Studie von Troitzky"
+turnier = "1924"
+loesung = "1.h8T Td6 2.Kc7"
+varianten = ["1.h8D?? Td8+ 2.Dxd8", "1...Td7 2.Th6+ Td6 3.Txd6#"]
+hinweis = "Die richtige Umwandlung: Droht Matt auf h6. Nach 1.h8D?? Td8+ 2.Dxd8 ist Schwarz patt. Nach 2.Kc7 verliert Schwarz den Turm oder wird matt."
+
+[[aufgabe]]
+nr = 676
+kapitel = 14
+seite = 90
+fen = "4rk2/1pq2p2/r2nP3/p3p3/P6Q/3R4/1PP5/3R2K1 w - - 0 1"
+loesung = "1.e7+ Dxe7 2.Dh8#"
+varianten = ["1...Txe7 2.Dh8#"]
+hinweis = "Wunderbar einfach."
+
+[[aufgabe]]
+nr = 677
+kapitel = 14
+seite = 90
+fen = "2r5/2P4R/p3kp1p/n3pNpP/1b2P1P1/4B3/5P2/6K1 w - - 0 1"
+loesung = "1.Ld2!! Lc5 2.Lxa5"
+varianten = ["1...Lxd2 2.Te7#"]
+hinweis = "Läufer gegen Läufer: Der Springer a5 fällt."
+
+[[aufgabe]]
+nr = 678
+kapitel = 14
+seite = 90
+fen = "2r2bk1/ppqr1p1p/2n3p1/3B4/4Q3/6P1/PB3P1P/2R1R1K1 w - - 0 1"
+loesung = "1.Txc6 bxc6 2.Dd4"
+hinweis = "Die lange Diagonale: Matt folgt."
+
+[[aufgabe]]
+nr = 679
+kapitel = 14
+seite = 91
+fen = "8/3P4/6k1/6B1/8/8/p5n1/3K4 w - - 0 1"
+loesung = "1.Lf6!! Kxf6 2.d8D+"
+hinweis = "Einen Schritt voraus: Die neue Dame gibt Schach."
+
+[[aufgabe]]
+nr = 680
+kapitel = 14
+seite = 91
+fen = "rr3k2/pp3p2/2pq1P2/3p2Q1/2n5/2P3PB/P3P2P/1R4K1 w - - 0 1"
+loesung = "1.Ld7!! Dxd7 2.Dh6+"
+varianten = ["2.Dg7+ Ke8 3.Dg8#"]
+hinweis = "Ein Fluchtfeld wird beseitigt."
+
+[[aufgabe]]
+nr = 681
+kapitel = 14
+seite = 91
+fen = "rr2qnk1/p1b4p/4p3/2PpNpp1/P1p2B2/5PP1/2Q1P1BP/1R3RK1 w - - 0 1"
+loesung = "1.Sg4! fxg4 2.Lxc7"
+varianten = ["1...gxf4 2.Sf6+"]
+hinweis = "Die Mehrfigur behalten."
+
+[[aufgabe]]
+nr = 682
+kapitel = 14
+seite = 91
+fen = "r3r1k1/p2R1ppp/1p4q1/8/8/5Q2/PP3PPP/3R2K1 w - - 0 1"
+loesung = "1.Dxa8! Tf8 2.Td8"
+varianten = ["1...Txa8 2.Td8+ Txd8 3.Txd8#"]
+hinweis = "Tödliche Schwäche der Grundreihe: Weiß steht auf Gewinn."
+
+[[aufgabe]]
+nr = 683
+kapitel = 14
+seite = 91
+fen = "k7/p4r1R/1np2q2/2Np2p1/3P4/1P1QP3/5P2/2K5 w - - 0 1"
+loesung = "1.Dg6! Dxg6 2.Th8+"
+varianten = ["1...Txh7 2.De8+"]
+hinweis = "Den schwarzen Figuren fehlt das Zusammenspiel: Matt folgt."
+
+[[aufgabe]]
+nr = 684
+kapitel = 14
+seite = 91
+fen = "8/1p6/k1r1p1pp/b3Pp2/P3pP1P/2P3P1/1P2N1K1/3R4 w - - 0 1"
+loesung = "1.b4 Lc7 2.b5+"
+hinweis = "Einfacher geht es nicht: Die Bauerngabel gewinnt den Turm."
+
+[[aufgabe]]
+nr = 685
+kapitel = 14
+seite = 91
+fen = "1r4k1/3r1ppp/1qp2b2/p7/2Q5/P1N2R1P/1P3PP1/4R1K1 w - - 0 1"
+loesung = "1.Txf6! gxf6 2.Dg4+ Kf8 3.Dxd7"
+hinweis = "Lose Figuren fallen (LPDO): Weiß hat entscheidenden Vorteil."
+
+[[aufgabe]]
+nr = 686
+kapitel = 14
+seite = 91
+fen = "8/3bk1q1/1p2p3/2p2p1p/1p6/1P5P/5PP1/R2R2K1 w - - 0 1"
+loesung = "1.Txd7+! Kxd7 2.Ta7+"
+hinweis = "Hinlenkungsopfer und Spieß: Weiß gewinnt die Dame."
+
+[[aufgabe]]
+nr = 687
+kapitel = 14
+seite = 91
+fen = "6k1/p4ppp/bpn5/2p2N2/5b2/8/PB3PPP/3R2K1 w - - 0 1"
+loesung = "1.Se7+! Sxe7 2.Td8#"
+varianten = ["1...Kf8 2.Sxc6"]
+hinweis = "Beseitigung des Verteidigers."
+
+[[aufgabe]]
+nr = 688
+kapitel = 14
+seite = 91
+fen = "r2q1k1r/2pn1pp1/p2p1b1p/1p1n4/3NN3/8/PP3PPP/R1BQR1K1 w - - 0 1"
+loesung = "1.Sc6 Dc8 2.Dxd5"
+hinweis = "Was war mit losen Figuren? Der Springer greift die Dame an und gibt die d-Linie frei."
+
+[[aufgabe]]
+nr = 689
+kapitel = 14
+seite = 91
+fen = "4bk1r/Q4ppp/2p1q3/8/4B3/8/P4PPP/4R1K1 w - - 0 1"
+loesung = "1.Da3+ Kg8 2.Lxh7+"
+varianten = ["1...De7 2.Lxc6! Dxa3 3.Txe8#"]
+hinweis = "Abzug: Der Turm e1 gewinnt die Dame."
+
+[[aufgabe]]
+nr = 690
+kapitel = 14
+seite = 91
+fen = "r1b1qrk1/1p4b1/p2p2Qp/P1pP1pp1/4N3/3BP1P1/1P4PP/R4RK1 w - - 0 1"
+loesung = "1.Sf6+ Txf6 2.Dxe8+"
+varianten = ["1...Kh8 2.Dh7#"]
+hinweis = "Überlastung."
