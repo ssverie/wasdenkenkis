@@ -68,7 +68,9 @@
 # Druckfehler bei 560: In der Nebenvariante steht „32.Rf6+“ statt „2.Rf6+“. 546 mit den Zugnummern der Partie (24.).
 # Alle 36 Lösungen und 15 Varianten nachgespielt. Teil 3: 565–600 (Buchseiten 81 untere Hälfte bis 84 obere Hälfte), Lösungen
 # Buchseite 134 (= PDF 116, rechte Spalte unten) und 135 (= PDF 117). Keine Druckfehler gefunden; Partienamen wie im Buch.
-# Alle 36 Lösungen und 24 Varianten nachgespielt.
+# Alle 36 Lösungen und 24 Varianten nachgespielt. Teil 4: 601–636 (Buchseiten 84 untere Hälfte bis 87 obere Hälfte), Lösungen
+# Buchseite 135 (= PDF 117, rechte Spalte) und 136 (= PDF 118). Bei 620 setzt das Buch hinter beide Drohungen „#“
+# („2.Rxe8# or 2.Qxf6#“); übernommen als Drohungen ohne Mattzeichen. Alle 36 Lösungen und 9 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -5069,3 +5071,303 @@ fen = "5rk1/5pbp/6p1/1q3N2/3B4/4Q1PP/1p3P1K/2n5 w - - 0 1"
 loesung = "1.Dh6! Lxh6 2.Sxh6#"
 varianten = ["1...Lxd4 2.Se7+ Kh8 3.Dxf8#"]
 hinweis = "1.Dh6 droht Dxg7#."
+
+[[aufgabe]]
+nr = 601
+kapitel = 14
+seite = 84
+fen = "3n1k2/2Q1R3/5Pb1/3q4/8/8/3p2P1/6K1 w - - 0 1"
+loesung = "1.Te8+! Kxe8 2.De7#"
+varianten = ["1...Lxe8 2.Dg7#"]
+hinweis = "Matt in zwei Zügen."
+
+[[aufgabe]]
+nr = 602
+kapitel = 14
+seite = 84
+fen = "1b6/3K4/Pk6/8/8/R7/8/8 w - - 0 1"
+partie = "Larsen – Miles"
+loesung = "1.a7 Lxa7 2.Kc8"
+hinweis = "Zugzwang: Weiß gewinnt den Läufer."
+
+[[aufgabe]]
+nr = 603
+kapitel = 14
+seite = 84
+fen = "3r4/3r4/1pb3p1/2pp1p2/p3k2p/PB2P3/1PP2PPP/4RNK1 w - - 0 1"
+loesung = "1.f4! axb3 2.Sd2#"
+varianten = ["1...d4 2.Sd2#"]
+hinweis = "Der Bauer f4 schneidet dem König die Felder ab."
+
+[[aufgabe]]
+nr = 604
+kapitel = 14
+seite = 84
+fen = "5rk1/1n3pp1/7p/4N3/7q/Q6P/PP4P1/1K3R2 w - - 0 1"
+loesung = "1.Dxf8+!! Kxf8 2.Sg6+"
+hinweis = "Hinlenkungsopfer: Der Bauer f7 ist gefesselt, der Springer gabelt König und Dame."
+
+[[aufgabe]]
+nr = 605
+kapitel = 14
+seite = 84
+fen = "1r2k3/3n1p2/4q1p1/6Bp/8/1Q6/PP4PP/1K1R4 w - - 0 1"
+loesung = "1.Dxb8+!! Sxb8 2.Td8#"
+hinweis = "Das Mattbild aus Morphys Opernpartie (1858)."
+
+[[aufgabe]]
+nr = 606
+kapitel = 14
+seite = 84
+fen = "6k1/4p3/5p1p/R5b1/8/7P/2Nr1PP1/4K3 w - - 0 1"
+loesung = "1.Txg5+ hxg5 2.Kxd2"
+hinweis = "Schwarz hat keine Verteidigung: Weiß gewinnt den Turm."
+
+[[aufgabe]]
+nr = 607
+kapitel = 14
+seite = 85
+fen = "5rk1/ppp1qn1p/3pB1pr/3Pp3/2P1Pn2/PPB5/1Q4RP/5RK1 w - - 0 1"
+loesung = "1.Txf4! exf4 2.Lh8!"
+hinweis = "Die lange Diagonale: Matt auf g7 folgt."
+
+[[aufgabe]]
+nr = 608
+kapitel = 14
+seite = 85
+fen = "2R1r1k1/pp2pr1p/4QnpB/8/3q4/8/P4PPP/4R1K1 w - - 0 1"
+loesung = "1.Dxf6 Txc8 2.Dxd4"
+varianten = ["1...Dxf6 2.Txe8+ Tf8 3.Txf8+"]
+hinweis = "Ein wichtiger Verteidiger fällt."
+
+[[aufgabe]]
+nr = 609
+kapitel = 14
+seite = 85
+fen = "4rk2/1pp3p1/p6p/4b1n1/6N1/2N4P/PPP2PP1/3R2K1 w - - 0 1"
+loesung = "1.Sxe5 Txe5 2.f4"
+hinweis = "Bauerngabel gegen Turm und Springer."
+
+[[aufgabe]]
+nr = 610
+kapitel = 14
+seite = 85
+fen = "r4rk1/ppp2ppp/2n5/2bqp3/8/P2PB3/1PP1NPPP/R2Q1RK1 w - - 0 1"
+loesung = "1.Sc3 Dd6 2.Se4"
+hinweis = "Der Springer greift Dame und Läufer an."
+
+[[aufgabe]]
+nr = 611
+kapitel = 14
+seite = 85
+fen = "7k/3r2pp/1p6/p4q2/1bP1R3/3r2B1/4QPPP/R5K1 w - - 0 1"
+loesung = "1.Ld6!! Lxd6 2.Dxd3"
+varianten = ["1...T7xd6 2.Te8+ Df8 3.Txf8#"]
+hinweis = "Der Läufer verstellt die Diagonale b4–f8 und hebt so die Deckung von f8 auf; Weiß steht auf Gewinn."
+
+[[aufgabe]]
+nr = 612
+kapitel = 14
+seite = 85
+fen = "6k1/3b1ppp/1p4r1/7q/7B/r5P1/P1Q2P1K/1R2R3 w - - 0 1"
+loesung = "1.Dc8+! Lxc8 2.Te8#"
+hinweis = "Ein einfaches Grundreihenmatt."
+
+[[aufgabe]]
+nr = 613
+kapitel = 14
+seite = 85
+fen = "2Q5/4r2k/2pbBn1p/1p6/3B3q/7P/p4PP1/6K1 w - - 0 1"
+loesung = "1.Dg8+!! Sxg8 2.Lf5#"
+hinweis = "Dem König fehlt ein Feld."
+
+[[aufgabe]]
+nr = 614
+kapitel = 14
+seite = 85
+fen = "5k2/r5pp/5pP1/6n1/6R1/7P/4B1PK/8 w - - 0 1"
+loesung = "1.Txg5 fxg5 2.gxh7"
+hinweis = "Beseitigung des Verteidigers: Der Bauer wandelt um."
+
+[[aufgabe]]
+nr = 615
+kapitel = 14
+seite = 85
+fen = "r1b2rk1/p4ppp/1p6/2pNq3/5N2/P7/1P4PQ/K1R5 w - - 0 1"
+loesung = "1.Sg6!! Dxh2 2.Sde7#"
+varianten = ["1...fxg6 2.Dxe5"]
+hinweis = "Schwarz hat die Qualität und Bauern mehr, doch jetzt drohen Damenverlust und Matt; nach 1...fxg6 2.Dxe5 hat Weiß entscheidenden Vorteil."
+
+[[aufgabe]]
+nr = 616
+kapitel = 14
+seite = 85
+fen = "6R1/kp2qp2/p4p2/PP6/3br1P1/2PQ4/1K6/8 w - - 0 1"
+loesung = "1.Dxd4+ Txd4 2.b6#"
+hinweis = "Der Läufer d4 wird beseitigt."
+
+[[aufgabe]]
+nr = 617
+kapitel = 14
+seite = 85
+fen = "6k1/q5p1/1p4N1/2p2P2/8/8/1PP5/2KR4 w - - 0 1"
+loesung = "1.Td8+ Kf7 2.Tf8#"
+varianten = ["1...Kh7 2.Th8#"]
+hinweis = "Das Matt ist unterwegs."
+
+[[aufgabe]]
+nr = 618
+kapitel = 14
+seite = 85
+fen = "r5k1/2p2ppp/1pn5/p7/4n3/P1P2N1P/BP3PP1/5RK1 w - - 0 1"
+loesung = "1.Ld5"
+hinweis = "Doppelangriff auf der Diagonale gegen beide Springer."
+
+[[aufgabe]]
+nr = 619
+kapitel = 14
+seite = 86
+fen = "8/8/pppn2pp/2k1pq2/P7/2PP1P1Q/1P2P3/7K w - - 0 1"
+loesung = "1.b4+ Kd5 2.e4+"
+hinweis = "Bauerngabel gegen König und Dame."
+
+[[aufgabe]]
+nr = 620
+kapitel = 14
+seite = 86
+fen = "4r1k1/5p1p/5qpB/1P1b4/P2R4/2Q4P/5PP1/7K w - - 0 1"
+loesung = "1.Te4!!"
+hinweis = "Abzug: Droht 2.Txe8+ und 2.Dxf6."
+
+[[aufgabe]]
+nr = 621
+kapitel = 14
+seite = 86
+fen = "2k5/8/3K4/1r6/8/8/8/4R3 w - - 0 1"
+loesung = "1.Kc6!"
+hinweis = "Doppeldrohung: Der König greift den Turm an, und Te8# droht."
+
+[[aufgabe]]
+nr = 622
+kapitel = 14
+seite = 86
+fen = "1b3rk1/2q3p1/p7/1pp3N1/7P/2PB2n1/1PQ3P1/4R1K1 w - - 0 1"
+loesung = "1.Lc4+!!"
+hinweis = "Der Läufer räumt die Diagonale: 2.Dh7# folgt."
+
+[[aufgabe]]
+nr = 623
+kapitel = 14
+seite = 86
+fen = "6k1/p3b3/5p2/2p1p3/2P1P3/5P2/P7/nN2B1K1 w - - 0 1"
+loesung = "1.Sa3"
+hinweis = "Sieht nach Remis aus, aber nach 2.Lc3 ist der Springer a1 verloren."
+
+[[aufgabe]]
+nr = 624
+kapitel = 14
+seite = 86
+fen = "r3rk2/2p1qp2/1p1n2p1/p6p/3N1P2/1P2P3/P5PP/Q2R1RK1 w - - 0 1"
+loesung = "1.Sf5!"
+hinweis = "Droht die Dame zu schlagen und Matt auf h8."
+
+[[aufgabe]]
+nr = 625
+kapitel = 14
+seite = 86
+fen = "2kr3r/ppp2pp1/1bnp2qp/3Np3/1PB1P1b1/2PP1N2/P3QPPP/R3K2R w KQ - 0 1"
+loesung = "1.b5!"
+hinweis = "Flieht der Springer, folgt eine Gabel auf e7."
+
+[[aufgabe]]
+nr = 626
+kapitel = 14
+seite = 86
+fen = "3r2k1/1p3ppp/p7/2b2n2/8/1B3N1P/PP3PP1/4R1K1 w - - 0 1"
+loesung = "1.Te5"
+hinweis = "Doppelangriff auf Läufer und Springer."
+
+[[aufgabe]]
+nr = 627
+kapitel = 14
+seite = 86
+fen = "5k2/4b2p/7N/8/p7/1pPqP3/1P3P2/2K3R1 w - - 0 1"
+loesung = "1.Tg8#"
+hinweis = "Fast ein Arabisches Matt."
+
+[[aufgabe]]
+nr = 628
+kapitel = 14
+seite = 86
+fen = "4r2k/p2R1Qp1/1p5p/7P/q1p5/2b3B1/PP2rPP1/K2R4 w - - 0 1"
+partie = "Miles – Pritchett"
+turnier = "1982"
+loesung = "1.Le5!!"
+hinweis = "g7 und e8 sind nicht beide zu verteidigen."
+
+[[aufgabe]]
+nr = 629
+kapitel = 14
+seite = 86
+fen = "3r2k1/p7/1p4p1/3q1p1p/5P1P/6PK/P3R3/3Q4 w - - 0 1"
+loesung = "1.Te8+! Kg7 2.Txd8"
+varianten = ["1...Txe8 2.Dxd5+"]
+hinweis = "Ablenkung."
+
+[[aufgabe]]
+nr = 630
+kapitel = 14
+seite = 86
+fen = "rr4k1/1q3ppp/1bQ1p3/8/5P2/P2R3P/1PN3P1/K3R3 w - - 0 1"
+loesung = "1.Td8+!! Txd8 2.Dxb7"
+varianten = ["1...Lxd8 2.De8#"]
+hinweis = "Noch einmal Ablenkung."
+
+[[aufgabe]]
+nr = 631
+kapitel = 14
+seite = 87
+fen = "rq3b1k/pbR3p1/1p2pN1p/7Q/7P/3B4/PPP2Pr1/2K4R w - - 0 1"
+loesung = "1.Dxh6+ gxh6 2.Th7#"
+hinweis = "Arabisches Matt."
+
+[[aufgabe]]
+nr = 632
+kapitel = 14
+seite = 87
+fen = "6k1/p2nr2p/4N1p1/2PpQ3/1p1P4/2q4P/5RP1/6K1 w - - 0 1"
+loesung = "1.Db8+! Sxb8 2.Tf8#"
+hinweis = "Ablenkung des Springers."
+
+[[aufgabe]]
+nr = 633
+kapitel = 14
+seite = 87
+fen = "1R6/2p2p2/kpN5/5p2/2P5/Pq2PPPK/8/8 w - - 0 1"
+loesung = "1.Sa5!! bxa5 2.Txb3"
+varianten = ["1...Kxa5 2.Ta8#"]
+hinweis = "Matt droht, und die Dame ist angegriffen."
+
+[[aufgabe]]
+nr = 634
+kapitel = 14
+seite = 87
+fen = "r5k1/pp2rpp1/2n4p/4P3/2PpR3/P2P3q/6R1/Q4BK1 w - - 0 1"
+loesung = "1.Txg7+ Kxg7 2.Lxh3"
+hinweis = "Turm gegen Dame."
+
+[[aufgabe]]
+nr = 635
+kapitel = 14
+seite = 87
+fen = "r4rk1/ppq2ppp/3p4/n2Qp3/7b/2P5/PPB2PPP/R1B2RK1 w - - 0 1"
+loesung = "1.De4"
+hinweis = "Droht Matt auf h7 und den Läufer h4 zu schlagen."
+
+[[aufgabe]]
+nr = 636
+kapitel = 14
+seite = 87
+fen = "2k5/pp2b1pp/2p5/8/4n3/1P5P/P4PP1/5RK1 w - - 0 1"
+loesung = "1.Te1!"
+hinweis = "Springer oder Läufer geht verloren."
