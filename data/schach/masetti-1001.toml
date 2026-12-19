@@ -111,6 +111,13 @@
 # 142 (PDF 124), zwischen 945 und „Curiosities“. 947 ist eine Studie von Troitzky (1895). Beim Ablesen 952 zuerst falsch
 # abgeschrieben (Dame g5 statt h5), beim Nachspielen gefunden und am Diagramm korrigiert. Keine Druckfehler gefunden.
 # Alle 33 Lösungen und 15 Varianten nachgespielt.
+# 2026-12-19: Kapitel 18 „Curiosities“: 979–1001 (Buchseite 121 = PDF 104 ist die Einleitung, Diagramme Buchseiten
+# 122–123 = PDF 105–106), in einem Teil; damit ist das Buch vollständig. Lösungen Buchseite 142 unten rechts (979) und 143.
+# Keine reinen Mattaufgaben: oft verpasste Gewinne oder voreilige Aufgaben aus echten Partien; Schwarz am Zug bei 981,
+# 985, 990 und 995. 989 und 1001 sind Studien (Kubbel 1937, Kasparian 1935). Druckfehler im Lösungsteil berichtigt:
+# 979 „1...gxf6“ (gemeint gxf4), 984 Zugnummern („c1.Bh7“, „23.Qxc5+“, „34.Bxd6+“), 990 Nummerierung der Variante
+# („3.fxg3 … 4.Kh1“). 980: Das Buch nennt den Patzer „…d4??“, im Diagramm steht der Bauer auf d3.
+# Alle 23 Lösungen und 21 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -8397,3 +8404,233 @@ seite = 119
 fen = "r1b1Rn1k/1pbqNrp1/p6p/2Bp4/1P5Q/P5P1/4P1P1/1B4K1 w - - 0 1"
 loesung = "1.Dxh6+ gxh6 2.Ld4+ Le5 3.Lxe5+ Tf6 4.Lxf6#"
 hinweis = "Zwei Läufer genügen: Das Damenopfer öffnet die lange Diagonale, der Springer e7 deckt g8, der Läufer b1 deckt h7."
+
+[[aufgabe]]
+nr = 979
+kapitel = 18
+seite = 122
+fen = "7r/5bp1/p4p2/2k2np1/PNp2B2/2P5/1P4PP/3R2K1 w - - 0 1"
+partie = "Kopylov – Karlson"
+turnier = "1961"
+loesung = "1.Td6!! Sxd6 2.Le3#"
+varianten = ["1...gxf4 2.Tc6#", "1...Tc8 2.Sxa6#"]
+hinweis = "Matt in zwei. Sieht aus wie eine Studie, stammt aber aus einer echten Partie (dort mit vertauschten Farben). Das Buch druckt „1...gxf6“; gemeint ist 1...gxf4 (der Bauer g5 schlägt den Läufer)."
+
+[[aufgabe]]
+nr = 980
+kapitel = 18
+seite = 122
+fen = "5rk1/p4p1p/4nQp1/8/6P1/3p1p1P/3B1P2/1q3BK1 w - - 0 1"
+partie = "Garcia – Ivkov"
+turnier = "1965"
+loesung = "1.Lc3"
+hinweis = "Schwarz stand völlig auf Gewinn und patzte mit …d4?? (so das Buch; im Diagramm steht der Bauer schon auf d3). Nach 1.Lc3 ist Dh8# nicht mehr zu verhindern. Ohne diesen Fehler hätte Ivkov das Turnier vor Smyslow (dem Sieger), Fischer und Geller gewonnen."
+
+[[aufgabe]]
+nr = 981
+kapitel = 18
+seite = 122
+fen = "rnbqkb1r/pp1ppppp/2p2n2/6B1/3P4/4P3/PPP2PPP/RN1QKBNR b KQkq - 0 1"
+partie = "Djordjevic – Kovacevic"
+turnier = "1984"
+loesung = "1...Da5+"
+hinweis = "Schwarz am Zug: Nach 1...Da5+ fällt der Läufer g5. Laut Buch haben Spieler mit Meisterstärke diesen Fehler danach noch achtmal gemacht – zweimal retteten sie immerhin ein Remis."
+
+[[aufgabe]]
+nr = 982
+kapitel = 18
+seite = 122
+fen = "8/7P/4KBk1/8/8/8/8/8 w - - 0 1"
+loesung = "1.h8S+!"
+hinweis = "Keine schnelle Matt-Aufgabe: Umwandlung in Dame oder Turm wäre Patt, ein Läufer ergäbe ein theoretisches Remis. Nach der Springerumwandlung ist es laut Buch bei bestem Spiel Matt in 14 Zügen."
+
+[[aufgabe]]
+nr = 983
+kapitel = 18
+seite = 122
+fen = "8/p7/2pp3q/3n2p1/3B2Pk/2P2P2/P7/6K1 w - - 0 1"
+partie = "Schlechter – Meitner"
+turnier = "1899"
+loesung = "1.Kh2!"
+hinweis = "Sieht aus wie eine Studie, ist aber eine Partie: Gegen die Drohung Lf2# gibt es keine Abwehr."
+
+[[aufgabe]]
+nr = 984
+kapitel = 18
+seite = 122
+fen = "r2q1k1r/p3bpp1/2p4p/2Bp4/4B1PP/4Q3/PPP5/2K1R3 w - - 0 1"
+partie = "Hommeles – Skoblikov"
+turnier = "1992"
+loesung = "1.Lh7! Txh7 2.Lxe7+ Kg8 3.Lxd8 Txd8 4.De8+ Txe8 5.Txe8#"
+varianten = ["1...Lxc5 2.Dxc5+", "1...Ld6 2.De8+! Dxe8 3.Lxd6+ De7 4.Lxe7+ Ke8 5.Lf5"]
+hinweis = "So seltsam wie wirksam: Der Läufer nimmt dem König das Feld g8. Nach 1...Lxc5 2.Dxc5+ folgt Matt, nach 1...Ld6 gewinnt Weiß. Die verdruckten Zugnummern des Buchs („c1.Bh7“, „23.Qxc5+“, „34.Bxd6+“) sind hier berichtigt."
+
+[[aufgabe]]
+nr = 985
+kapitel = 18
+seite = 122
+fen = "7k/1b1r2p1/p6p/1p2qN2/3bP3/3Q4/P5PP/1B1R3K b - - 0 1"
+partie = "von Popiel – Marco"
+turnier = "1902"
+loesung = "1...Lg1!! 2.Kxg1 Txd3 3.Lxd3 Lxe4"
+varianten = ["2.Dxd7 Dxh2#"]
+hinweis = "Schwarz am Zug. Die berühmte Partie: Marco sah keine Rettung für den gefesselten Läufer und gab auf. Dabei gewinnt 1...Lg1!! mit der Drohung Dxh2#."
+
+[[aufgabe]]
+nr = 986
+kapitel = 18
+seite = 122
+fen = "q7/2k5/3pp3/5pp1/3n4/2N1P2p/P1QP1P1P/7K w - - 0 1"
+loesung = "1.Sd5+ Kd8 2.Dc7+ Ke8 3.De7#"
+varianten = ["1...Kb7 2.Dc7+ Ka6 3.Db6#", "1...Kb8 2.Dc7#"]
+hinweis = "Weiß steht im Schach, und die Dame ist angegriffen – beides scheint nicht zu retten. Doch 1.Sd5 deckt ab und gibt Doppelschach."
+
+[[aufgabe]]
+nr = 987
+kapitel = 18
+seite = 122
+fen = "8/2p3k1/3bR3/3r1r1p/1p1PKPp1/6P1/P7/2B4R w - - 0 1"
+loesung = "1.Te5!! Lxe5 2.dxe5"
+varianten = ["1...Tdxe5+ 2.dxe5"]
+hinweis = "Seltsam, aber wahr: Weiß gewinnt eine Figur. Nach 2.dxe5 decken sich die Türme nicht mehr, und der König schlägt einen von ihnen."
+
+[[aufgabe]]
+nr = 988
+kapitel = 18
+seite = 122
+fen = "R1R2rk1/6p1/5r1p/4p1N1/8/3n3P/5PP1/6K1 w - - 0 1"
+partie = "Razuvaev – Mestrovic"
+turnier = "1981"
+loesung = "1.Sh7!! Txc8 2.Sxf6+ gxf6 3.Txc8+"
+varianten = ["1...Kxh7 2.Txf8"]
+hinweis = "Seltsame Gabel: 2.Sxf6+ ist ein Zwischenschach, danach gewinnt Weiß."
+
+[[aufgabe]]
+nr = 989
+kapitel = 18
+seite = 122
+fen = "8/8/8/8/5n2/8/3k1n1K/4n1N1 w - - 0 1"
+partie = "Studie von Kubbel"
+turnier = "1937"
+loesung = "1.Sf3+!! Sxf3+ 2.Kg3 Ke3"
+hinweis = "Schwarz hat gerade in einen Springer umgewandelt, um die Gabel auf f3 zu verhindern – zwei Springer gegen den König sind theoretisch Remis. Nach 1.Sf3+!! Sxf3+ 2.Kg3 greift der König alle drei Springer an; 2...Ke3 ist die einzige Chance – und Patt."
+
+[[aufgabe]]
+nr = 990
+kapitel = 18
+seite = 122
+fen = "5rk1/pp4pp/4p3/2R3Q1/3n4/2q4r/P1P2PPP/5RK1 b - - 0 1"
+partie = "Levitzky – Marshall"
+turnier = "1912"
+loesung = "1...Dg3!! 2.Dxg3 Se2+ 3.Kh1 Sxg3+ 4.fxg3 Txf1#"
+varianten = ["2.hxg3 Se2#", "2.fxg3 Se2+ 3.Kh1 Txf1#"]
+hinweis = "Schwarz am Zug. Andere, weniger spektakuläre Züge gewinnen auch; viele halten 1...Dg3!! für den spektakulärsten taktischen Zug überhaupt. Das Buch nummeriert die zweite Variante falsch („3.fxg3 … 4.Kh1“), hier berichtigt."
+
+[[aufgabe]]
+nr = 991
+kapitel = 18
+seite = 123
+fen = "3q4/1R5p/p6k/8/1P1N1pP1/4P3/7P/6K1 w - - 0 1"
+loesung = "1.Tg7!! Kxg7 2.Se6+ Kf7 3.Sxd8+"
+varianten = ["1...Dc8 2.Sf5+ Dxf5 3.gxf5 Kxg7 4.e4"]
+hinweis = "Hier nahm Weiß ein Remisangebot an. Dabei gewinnt 1.Tg7!! mit der Drohung Sf5#."
+
+[[aufgabe]]
+nr = 992
+kapitel = 18
+seite = 123
+fen = "2r2rk1/1bpR1p2/1pq1pQp1/p3P2p/P1PR3P/5N2/2P2PPK/8 w - - 0 1"
+partie = "Short – Timman"
+turnier = "1991"
+loesung = "1.Kg3!! Tce8 2.Kf4 Lc8 3.Kg5"
+hinweis = "Wer hätte das gedacht? Der König marschiert nach h6, dann folgt Dg7#, und Schwarz kann nichts dagegen tun."
+
+[[aufgabe]]
+nr = 993
+kapitel = 18
+seite = 123
+fen = "r4rk1/ppq2p1p/2p1bQ2/8/2nR1K2/1NP2B1P/P1P2PP1/4R3 w - - 0 1"
+partie = "Weenink – Gans"
+turnier = "1936"
+loesung = "1.Kg5!! Ld5 2.Kh6!"
+hinweis = "Erinnert an die Aufgabe davor: Der König geht nach h6, und Dg7# ist nicht aufzuhalten."
+
+[[aufgabe]]
+nr = 994
+kapitel = 18
+seite = 123
+fen = "1nq3k1/r3b1p1/pp2prNp/2p5/4Q3/2P1P1B1/P4PPP/2R2RK1 w - - 0 1"
+partie = "Panczyk – Schurade"
+turnier = "1978"
+loesung = "1.Da8! Txa8 2.Sxe7+ Kh7 3.Sxc8"
+varianten = ["1...Tb7 2.Dxb8 Txb8 3.Sxe7+"]
+hinweis = "Die Dame fesselt den Springer b8 und gewinnt eine Figur."
+
+[[aufgabe]]
+nr = 995
+kapitel = 18
+seite = 123
+fen = "r4rk1/pbp2ppp/1p3Q2/8/2P5/2BR3P/PP2qPP1/6K1 b - - 0 1"
+loesung = "1...Dg4! 2.hxg4 gxf6"
+varianten = ["1...gxf6? 2.Tg3+ Kh8 3.Lxf6#"]
+hinweis = "Schwarz am Zug. Weiß hatte gerade die Dame auf f6 geopfert, und Schwarz gab auf. Dabei gewinnt 1...Dg4!: Die g-Linie bleibt zu, und Weiß hat einfach einen Turm weniger."
+
+[[aufgabe]]
+nr = 996
+kapitel = 18
+seite = 123
+fen = "3r2k1/4Pp1p/Q7/8/2Nb4/8/PP2p1PP/5RK1 w - - 0 1"
+partie = "Jonasson – Angantysson"
+loesung = "1.Se3! Lxe3+ 2.Kh1 exf1D+ 3.Dxf1"
+varianten = ["1.Kh1? exf1D#"]
+hinweis = "Weiß sah Matt auf f1 oder e1 und gab auf. Dabei deckt nach 1.Se3! die Dame das Feld f1, und Weiß steht entscheidend besser."
+
+[[aufgabe]]
+nr = 997
+kapitel = 18
+seite = 123
+fen = "2k5/ppp2p1p/8/8/2Nb4/6qP/PP6/3RR2K w - - 0 1"
+loesung = "1.Te8+ Kd7 2.Te3!! Df4 3.Txd4+ Dxd4 4.Td3 Dxd3 5.Se5+"
+varianten = ["1.Txd4? Dxe1+"]
+hinweis = "Weiß gab wegen der Drohung Dxh3+ auf, hätte aber gewinnen können: Nach 4.Td3 ist die Dame gefesselt, und 5.Se5+ gabelt König und Dame."
+
+[[aufgabe]]
+nr = 998
+kapitel = 18
+seite = 123
+fen = "5k2/1p6/2p1BP2/p3P1P1/6p1/P5r1/3K4/4r3 w - - 0 1"
+loesung = "1.g6!"
+varianten = ["1.Kxe1? Te3+ 2.Kd2 Txe5"]
+hinweis = "Schwarz hat gerade auf e1 geschlagen, und Weiß gab wegen 1.Kxe1 Te3+ 2.Kd2 Txe5 auf. Der Zwischenzug 1.g6! hätte die Partie gewonnen: Das Schach auf g7 ist tödlich."
+
+[[aufgabe]]
+nr = 999
+kapitel = 18
+seite = 123
+fen = "2kr4/ppp3Pp/4RP1B/2r5/5P2/1P6/P2p4/3K4 w - - 0 1"
+partie = "Torre – NN"
+turnier = "Simultan 1924"
+loesung = "1.Td6!! Txd6 2.g8D+ Kd7 3.Dxh7+ Kc6 4.De4+ Kb6 5.Db4+ Kc6 6.Dxc5+ Kxc5 7.f7"
+varianten = ["1.f7? Tc1+ 2.Ke2 d1D+", "1...cxd6 2.f7", "2...Td8 3.Dxd8+ Kxd8 4.f7"]
+hinweis = "Hier gab Weiß auf. Dabei gewinnt 1.Td6!!; nach 1...cxd6 ist der Bauer d2 keine Gefahr mehr."
+
+[[aufgabe]]
+nr = 1000
+kapitel = 18
+seite = 123
+fen = "3r4/1Pk3pp/K3b3/pBB1Pp2/8/2P5/PP4PP/7q w - - 0 1"
+partie = "Steel – NN"
+turnier = "1886"
+loesung = "1.Ka7!!"
+hinweis = "Ein schlauer König: Er droht Lb6#."
+
+[[aufgabe]]
+nr = 1001
+kapitel = 18
+seite = 123
+fen = "4K3/4N3/3pkp2/3rpr2/8/8/4P3/8 w - - 0 1"
+partie = "Studie von Kasparian"
+turnier = "1935"
+loesung = "1.e4! Tc5 2.exf5#"
+varianten = ["1...Tg5 2.exd5#"]
+hinweis = "Megagabel: Der Bauer greift beide Türme an und droht zugleich Matt."
