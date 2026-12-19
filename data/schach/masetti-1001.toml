@@ -31,6 +31,9 @@
 # eingebaut (Sven: „ja“ auf Kapitel 5). Lösungen Buchseite 128 (= PDF 110). Druckfehler: 253 Nebenlinie „3.Dxh7#“ als
 # „2.Dxh7#“; bei 255 fehlt im Buch das + hinter dem Abzugsschach 2.Kb6. Wo das Buch hinter einem Zug „1-0“ nennt, steht nur
 # „Die Partie endete 1-0“ im Hinweis. Alle 24 Lösungen und 21 Varianten nachgespielt.
+# Kapitel 6 „Discovered check“ (277–300, Buchseiten 40–41 = PDF 35–36; Buchseite 42 fehlt im PDF, Kapitel 7 beginnt auf
+# Buchseite 43 = PDF 37) am 2026-12-19 genauso eingebaut (Sven: „ja“ auf Kapitel 6). Lösungen Buchseiten 128–129 (= PDF
+# 110–111). Druckfehler: Name bei 291 „Tseshkovky“ als „Tseshkovsky“. Alle 24 Lösungen und 7 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -2280,3 +2283,208 @@ turnier = "1982"
 loesung = "1.Sg5! Dxe3 2.Lh7+ Kh8 3.Sexf7#"
 varianten = ["1...hxg5 2.Dxh3", "2...Kf8 3.Sd7#", "1.Lh7+ Kxh7 2.Sg5+ Kg8 3.Sxh3"]
 hinweis = "Die Partie endete 1-0. 1.Sg5 ist einfacher als 1.Lh7+ Kxh7 2.Sg5+ Kg8 3.Sxh3, das ebenfalls gewinnt."
+
+[[aufgabe]]
+nr = 277
+kapitel = 6
+seite = 40
+fen = "8/8/3b4/3p4/2k1PR2/8/3K4/8 w - - 0 1"
+loesung = "1.e5+! Kc5 2.exd6 Kxd6 3.Kd3"
+hinweis = "Abzugsschach des Turms f4; der Bauer greift zugleich den Läufer an. Turm gegen Bauer gewinnt."
+
+[[aufgabe]]
+nr = 278
+kapitel = 6
+seite = 40
+fen = "1B6/6r1/8/4K3/8/2P3k1/8/8 w - - 0 1"
+loesung = "1.Kf6+"
+hinweis = "Abzugsschach des Läufers b8; der König greift zugleich den Turm g7 an."
+
+[[aufgabe]]
+nr = 279
+kapitel = 6
+seite = 40
+fen = "K7/8/2B5/3N4/8/8/8/1q5k w - - 0 1"
+loesung = "1.Sc3+"
+hinweis = "Abzugsschach des Läufers c6; der Springer greift die Dame an und gewinnt sie."
+
+[[aufgabe]]
+nr = 280
+kapitel = 6
+seite = 40
+fen = "7k/6q1/8/8/7B/8/8/K6R w - - 0 1"
+loesung = "1.Lf6+"
+hinweis = "Abzugsschach des Turms h1; der Läufer greift die Dame an und gewinnt sie."
+
+[[aufgabe]]
+nr = 281
+kapitel = 6
+seite = 40
+fen = "8/4r3/1B1p4/2P3K1/8/4k3/8/8 w - - 0 1"
+loesung = "1.cxd6+ Kd3 2.dxe7"
+hinweis = "Abzugsschach des Läufers b6; danach schlägt der Bauer den Turm."
+
+[[aufgabe]]
+nr = 282
+kapitel = 6
+seite = 40
+fen = "r6r/1p4p1/2k1bp2/p2p3p/Rb1PpB1P/1PN1P3/1P1K1PP1/2R5 w - - 0 1"
+loesung = "1.Txb4! axb4 2.Sxd5+ Kd7 3.Sb6+ Ke7 4.Tc7+ Kd8 5.Sxa8"
+varianten = ["2...Kxd5 3.Tc5#"]
+hinweis = "2.Sxd5+ ist ein Abzugsschach des Turms c1; am Ende fällt der Turm a8."
+
+[[aufgabe]]
+nr = 283
+kapitel = 6
+seite = 40
+fen = "4r3/pb4k1/1p3Rp1/3p4/3B4/2P5/P2K2PP/8 w - - 0 1"
+loesung = "1.Txb6+ Kf8 2.Txb7"
+hinweis = "Abzugsschach des Läufers d4; danach schlägt der Turm auch den Läufer b7."
+
+[[aufgabe]]
+nr = 284
+kapitel = 6
+seite = 40
+fen = "4R3/6rk/3p2r1/p2q3p/P2B4/2P4P/1P1Q2P1/6K1 w - - 0 1"
+loesung = "1.Th8+ Kxh8 2.Lxg7+ Kxg7 3.Dxd5"
+hinweis = "Der Läufer verlässt die d-Linie mit Schach; danach ist die Dame d5 verloren."
+
+[[aufgabe]]
+nr = 285
+kapitel = 6
+seite = 40
+fen = "2q2r2/R1P4k/6pp/1pQ5/1P3P2/8/6PP/6K1 w - - 0 1"
+loesung = "1.Dxf8! Dxf8 2.c8D+"
+hinweis = "Ablenkung, dann Abzugsschach des Turms a7; die neue Dame greift die Dame f8 an."
+
+[[aufgabe]]
+nr = 286
+kapitel = 6
+seite = 40
+fen = "r4rk1/pp1qn1bp/4pp2/3p4/5P1N/2PQBP2/PP3K2/6RR w - - 0 1"
+loesung = "1.Dxh7+! Kxh7 2.Sf5+ Lh6 3.Txh6#"
+hinweis = "2.Sf5+ ist ein Abzugsschach des Turms h1."
+
+[[aufgabe]]
+nr = 287
+kapitel = 6
+seite = 40
+fen = "1r4k1/q3bpp1/p2p3p/8/3n4/1N1B3P/PP2QPP1/3R2K1 w - - 0 1"
+loesung = "1.Sxd4"
+varianten = ["1...Dxd4 2.Lh7+ Kxh7 3.Txd4"]
+hinweis = "1.Sxd4 gewinnt den Springer; auf 1...Dxd4 folgt das Abzugsschach 2.Lh7+, und der Turm d1 schlägt die Dame."
+
+[[aufgabe]]
+nr = 288
+kapitel = 6
+seite = 40
+fen = "r4r2/3q4/2p3kp/2Pn2p1/4N3/6N1/6PP/1Q2R1K1 w - - 0 1"
+partie = "Petrosian – Stein"
+turnier = "1961"
+loesung = "1.Sf6+ Kxf6 2.Sh5+ Kf7 3.Dh7#"
+hinweis = "Die Partie endete 1-0. 1.Sf6+ ist ein Abzugsschach der Dame b1."
+
+[[aufgabe]]
+nr = 289
+kapitel = 6
+seite = 41
+fen = "1r3r2/4pp1k/4B1pB/n2Pp3/2q4Q/8/6PP/5RK1 w - - 0 1"
+loesung = "1.Lxf8+!! Dxh4 2.Txf7+ Kh8 3.Lg7+ Kg8 4.Txe7+ Kh7 5.Lf6+ Kh6 6.Lxh4"
+varianten = ["2...Kg8 3.Tf4+ Kh7 4.Txh4#"]
+hinweis = "Eine Kette von Abzugsschachs; nach 6.Lxh4 gewinnt Weiß."
+
+[[aufgabe]]
+nr = 290
+kapitel = 6
+seite = 41
+fen = "r1b2r2/5P1p/ppn3pk/2p1p1Nq/1bP1PQ2/3P4/PB4BP/1R3RK1 w - - 0 1"
+loesung = "1.Se6+ exf4 2.Lg7#"
+varianten = ["1...g5 2.Df6+ Dg6 3.Lc1 Lxe6 4.Lxg5+ Kh5 5.Lf3+ Lg4 6.Lxg4+ Kxg4 7.Tf4+ exf4 8.Dxf4+ Kh5 9.Dh4#"]
+hinweis = "1.Se6+ ist ein Abzugsschach der Dame f4; nach 1...exf4 ist die Diagonale des Läufers b2 frei."
+
+[[aufgabe]]
+nr = 291
+kapitel = 6
+seite = 41
+fen = "1r3kr1/2qn1pp1/3Nb3/6Pp/8/Q4P2/PPP4P/2KRR3 w - - 0 1"
+partie = "Kupreichik – Tseshkovsky"
+turnier = "1976"
+loesung = "1.Sc8+! Sc5 2.Dxc5+ Dxc5 3.Td8#"
+varianten = ["1...Dc5 2.Dxc5+ Sxc5 3.Td8#"]
+hinweis = "Die Partie endete 1-0. 1.Sc8+ ist ein Abzugsschach der Dame a3."
+
+[[aufgabe]]
+nr = 292
+kapitel = 6
+seite = 41
+fen = "2r1kb1r/1p1R2pp/p3p3/1Q3p2/4N3/8/PPP2PpP/6K1 w k - 0 1"
+loesung = "1.Txg7+!! axb5 2.Sf6+ Kd8 3.Td7#"
+hinweis = "1.Txg7+ ist ein Abzugsschach der Dame b5."
+
+[[aufgabe]]
+nr = 293
+kapitel = 6
+seite = 41
+fen = "1rr4k/5qp1/4R2p/p1p1R3/2P2P2/P1Q3P1/7P/6K1 w - - 0 1"
+loesung = "1.Txh6+ gxh6 2.Te7+ Kg8 3.Txf7 Kxf7 4.Dxa5"
+hinweis = "2.Te7+ ist ein Abzugsschach der Dame c3; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 294
+kapitel = 6
+seite = 41
+fen = "3r1rk1/2p1qp2/p5p1/1p1P3p/5b1P/P2P4/BP3P2/2RQ1KR1 w - - 0 1"
+loesung = "1.Txg6+ fxg6 2.d6+"
+hinweis = "2.d6+ ist ein Abzugsschach des Läufers a2 und greift die Dame an; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 295
+kapitel = 6
+seite = 41
+fen = "3r3k/p5qp/bp2B1p1/3P1p2/2n2N2/2R5/PQ3PPP/6K1 w - - 0 1"
+partie = "Furman – Smyslov"
+turnier = "1949"
+loesung = "1.Sxg6+ Dxg6 2.Txc4+ Dg7 3.Dxg7+ Kxg7 4.Tc7+"
+varianten = ["1...hxg6 2.Th3#"]
+hinweis = "Die Partie endete 1-0. Ablenkung und Abzugsschach: 2.Txc4+ gewinnt den Springer."
+
+[[aufgabe]]
+nr = 296
+kapitel = 6
+seite = 41
+fen = "2r2rk1/pp1qbppp/5n2/3p4/3P4/7Q/PP3PPP/RBB1R1K1 w - - 0 1"
+loesung = "1.Lxh7+ Kh8 2.Lf5+ Kg8 3.Lxd7"
+varianten = ["1...Sxh7 2.Dxd7"]
+hinweis = "Der Springer f6 ist überlastet; 2.Lf5+ ist ein schmerzhaftes Abzugsschach der Dame h3."
+
+[[aufgabe]]
+nr = 297
+kapitel = 6
+seite = 41
+fen = "8/2n5/8/4k3/8/2N5/1B6/K7 w - - 0 1"
+loesung = "1.Sb5+!"
+hinweis = "Abzugsschach des Läufers b2; der König kann seinen Springer c7 nicht mehr decken."
+
+[[aufgabe]]
+nr = 298
+kapitel = 6
+seite = 41
+fen = "8/8/8/4q3/8/8/K1k2P1R/8 w - - 0 1"
+loesung = "1.f4+"
+hinweis = "1.f4+ gibt Abzugsschach, sperrt die Diagonale der Dame zum Turm h2 und gewinnt die Dame."
+
+[[aufgabe]]
+nr = 299
+kapitel = 6
+seite = 41
+fen = "8/8/3k4/8/4K3/6N1/5bpB/8 w - - 0 1"
+loesung = "1.Sh1+ Kc6 2.Sxf2"
+hinweis = "Abzugsschach des Läufers h2; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 300
+kapitel = 6
+seite = 41
+fen = "k5r1/3P4/2K5/8/1N6/8/6Bb/8 w - - 0 1"
+loesung = "1.Kb6+!! Txg2 2.d8D+ Lb8 3.Dd5#"
+hinweis = "Matt in drei Zügen, eingeleitet vom Abzugsschach des Läufers g2."
