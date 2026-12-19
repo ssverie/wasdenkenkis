@@ -51,6 +51,10 @@ for my $t (@tok) {
         my $k = $1;
         if ($tiefe == 0) {
             my ($w) = $k =~ /^([+-]?(?:\d+\.\d+|M\d+|#\d*))/;   # „+#38“ = Matt in 38 (Fairy-Stockfish, 9+); „#“ allein = Matt gesetzt (2026-11-23)
+            if (!defined $w && $k =~ /\[%eval ([+-]?)(#?)(\d+(?:\.\d+)?)\]/) {   # Lichess-Form { [%eval 0.44] }, { [%eval #25] } (Caissa ab 2026-12-19)
+                my ($vz, $matt, $zahl) = ($1, $2, $3);
+                $w = $matt ? "${vz}M$zahl" : ($vz eq '-' ? "-$zahl" : ($zahl =~ /^0(?:\.0+)?$/ ? $zahl : "+$zahl"));
+            }
             $bew[$#haupt] //= $w if defined $w;
         } elsif ($tiefe == 1) { $aktvar->[2] .= " $k" }
         next;
@@ -78,7 +82,7 @@ for my $v (@var) {
     my ($i, $z, $k) = @$v;
     next unless @$z;
     my $s = linie($i, @$z);
-    $s .= ' (zurückgenommen)' if $k =~ /zurückgenommen/;
+    $s .= ' (zurückgenommen)' if $k =~ /zur(?:ü|ue)ckgenommen/i;   # Caissa schreibt in der PGN „zurueckgenommen“ (2026-12-19)
     push @varianten, $s;
 }
 

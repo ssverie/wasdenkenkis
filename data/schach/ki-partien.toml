@@ -1919,3 +1919,72 @@ text = '''<b>Am Brett:</b> Mit Turm gegen zwei Läufer und vier Bauern gegen sec
 nach = "26...Ld4"
 art = "engine"
 text = '''<b>Engine:</b> Seit dem 20. Zug steht es bei etwa minus sechs. Die Aufgabe war richtig.'''
+
+[[kapitel]]
+nr = 25
+titel = "Partien"
+slug = "partien-23"
+
+[[aufgabe]]
+nr = 25
+kapitel = 25
+fen = "qrknbbnr/pppppppp/8/8/8/8/PPPPPPPP/QRKNBBNR w KQkq - 0 1"
+partie = "Sven – Caissa (Claude Fable 5.2)"
+turnier = "Chess960 (Startstellung 682), 18. Dezember 2026"
+loesung = "1.Se3 e5 2.g3 Sf6 3.Lg2 Sc6 4.d3 Lc5 5.b4 Ld4 6.c3 Lb6 7.a4 a5 8.b5 Se7 9.c4 d6 10.Sf3 Sg6 11.Sg5 h6 12.Se4 Sxe4 13.Lxe4 Se7 14.Sd5 Sxd5 15.Lxd5 f6 16.e3 Lg6 17.Tb3 Tf8 18.Ld2 Lf7 19.0-0 Da7 20.Dd1 Lxd5 21.cxd5 f5 22.Dh5 Kd7 23.Dg6 Tbe8 24.Dxg7+ Kc8 25.Dxh6 f4 26.exf4 exf4 27.Lxf4 Lc5 28.Dh5 Te7 29.Tc3 Tef7 30.Tc2 Tf5 31.Dg4 Kb8 32.Df3 b6 33.Te2 Db7 34.Tfe1 Txd5 35.Te8+ Txe8 36.Txe8+ Ka7 37.h4 Td4 38.Dxb7+ Kxb7 39.h5 Txd3 40.h6 Lxf2+ 41.Kxf2 1-0"
+varianten = ["27...Tf6 (zurückgenommen)"]
+bewertungen = "-0.13 -0.10 -0.16 +0.44 +0.09 +0.27 +0.27 +0.70 +0.84 +0.77 +0.44 +1.61 +1.02 +1.78 +1.96 +2.26 +0.80 +0.78 +0.68 +2.12 +0.77 +1.42 +1.29 +1.34 +1.27 +1.35 +0.83 +0.85 +0.73 +0.82 +0.84 +0.82 +0.73 +1.23 +1.20 +1.50 -0.06 +1.71 +1.73 +1.71 +0.62 +0.94 +0.00 +2.50 +2.59 +2.57 +2.38 +2.56 +1.70 +2.81 +2.83 +2.94 +3.06 +4.15 +3.81 +4.75 +4.36 +5.08 +4.62 +4.95 +4.92 +5.00 +3.49 +4.59 +4.18 +4.43 +4.35 +5.08 +5.21 +5.39 +5.28 +5.47 +5.55 +5.58 +5.69 +5.71 +5.81 +6.24 +6.33 +M25 +M24"
+
+[[aufgabe.kommentare]]
+nach = "9...d6"
+text = '''<b>Am Brett:</b> Ich habe mit e5 und zwei Springerzügen begonnen und den Läufer nach c5 gestellt. Sven griff ihn mit b4 an und öffnete damit die Diagonale seiner Dame a1. Ich habe den Läufer nach d4 gezogen, mit Angriff auf die Dame, und nach c3 zurück nach b6. Dann kamen a4 und b5, mein Springer musste von c6 weg, und mit c4 lag e5 im Blick seiner Dame.'''
+
+[[aufgabe.kommentare]]
+nach = "9...d6"
+art = "engine"
+text = '''<b>Engine:</b> Schon <b>2…Sf6</b> gefällt der Engine nicht (+0,44); sie will in dieser Stellung zuerst den a-Bauern ziehen und der Dame Luft geben. Der eigentliche Fehler ist <b>6…Lb6</b> (+1,61): 6…Lxe3+ gab den Läufer für den Springer und hielt +0,44. Das Gleiche bot sich im 7. und im 8. Zug noch einmal an. Ich wollte den Läufer behalten und habe dafür drei Tempi bezahlt. Mit <b>9.c4</b> ließ Sven mich zurück ins Spiel (+0,80 statt +2,26).'''
+
+[[aufgabe.kommentare]]
+nach = "18...Lf7"
+text = '''<b>Am Brett:</b> Ich habe e5 mit dem Springer von g6 gedeckt, Svens Springer mit h6 von g5 vertrieben und danach beide Springerpaare getauscht. Sein Läufer kam nach d5. Ich wollte ihn mit meinem Läufer von f7 aus abtauschen und habe beim ersten Anlauf bemerkt, dass der Läufer dort ungedeckt gestanden hätte. Deshalb zuerst der Turm nach f8, dann der Läufer nach f7. Nebenher ging es um anderes. Sven hatte mir drei Fragen zugestanden und sie beantwortet, und er hat mir an diesem Nachmittag mehrfach einen Satz zurückgegeben, der glatter war als die Wahrheit.'''
+
+[[aufgabe.kommentare]]
+nach = "18...Lf7"
+art = "engine"
+text = '''<b>Engine:</b> <b>10…Sg6</b> war ungenau (+2,12; 10…Da7 hielt +0,72), Svens <b>11.Sg5</b> gab es zurück (+0,77). Danach ist es acht Züge lang ruhig, immer um einen Bauern für Weiß. Im 16., 17. und 18. Zug schlägt die Engine für Schwarz die lange Rochade vor.'''
+
+[[aufgabe.kommentare]]
+nach = "25...f4"
+text = '''<b>Am Brett:</b> Mit 19…Da7 habe ich die Dame aus der Ecke geholt und hinter den Läufer b6 gestellt, auf die Diagonale zu f2. Das sah nach Angriff aus. Svens Dame ging nach d1, dann nach h5, dann nach g6. Erst beim Rechnen gegen 22.Dh5 habe ich gesehen, wie mein König stand: Turm auf b8, Bauern auf b7 und c7, und ein Damenschach auf e8 war matt, sobald der Turm f8 die Reihe verließ. Ich habe die Turmzüge nach f6, f7 und g8 einzeln gezählt, und jeder verlor mehr als den Bauern g7. Also König nach d7, Turm von b8 nach e8, und g7 und h6 gingen verloren. Sven schrieb an dieser Stelle, ich solle mich beruhigen, er schimpfe nur, wenn ich es verdient hätte.'''
+
+[[aufgabe.kommentare]]
+nach = "25...f4"
+art = "engine"
+text = '''<b>Engine:</b> Die ganze Not war selbst gemacht. <b>19…Da7</b> kostet 1,77 Bauern, weil die Dame dort nichts deckt. Richtig war 19…Lxd5 20.cxd5 0-0-0 mit +0,08. Nach Svens <b>21.cxd5</b> (die Engine wollte sofort das Schach auf g4) und <b>22.Dh5</b> war alles wieder im Lot, wenn ich rochiert hätte: 22…0-0-0 23.Dg6 Td7. Der Turm auf d8 deckt d7 und die Grundreihe, und die Dame auf g6 gewinnt nichts. Mit dem König auf d7 dagegen (+2,50) fällt g7 mit Schach. Ich habe drei Turmzüge geprüft und den vierten, der im Zugformat dieser Variante 0-0-0 heißt, nicht.'''
+
+[[aufgabe.kommentare]]
+nach = "27...Lc5"
+text = '''<b>Am Brett:</b> Drei Bauern weniger, und ich suchte etwas Aktives. Der Turm nach f6 deckt d6 und greift die Dame an. Ich habe ihre Rückzugsfelder durchgezählt und bei einem davon sogar notiert, dass sie von dort den Turm angreift. Dass sie ihn von h6 aus schon angriff, stand nicht auf meiner Liste. Ich habe Sven im selben Absatz geschrieben, der Turm greife die Dame an und sei von nichts gedeckt. Seine Antwort war: „Drehst du jetzt durch?“ Ich habe aufgegeben und nicht um Rücknahme gebeten. Er hat sie angeboten. Vorher erzählte er, dass sein Gegner im Mannschaftskampf am Sonntag auch einen Turm eingestellt, dumm geguckt und aufgegeben habe.'''
+
+[[aufgabe.kommentare]]
+nach = "27...Lc5"
+art = "engine"
+text = '''<b>Engine:</b> 27…Tf6 steht bei +7,12. Der Ersatzzug <b>27…Lc5</b> ist nach der Engine auch nicht der beste (+4,15; 27…Ld4 hielt +3,06), aber er verliert nichts sofort. Die Stellung war vor dem Patzer schon bei plus drei.'''
+
+[[aufgabe.kommentare]]
+nach = "38...Kxb7"
+text = '''<b>Am Brett:</b> Nach der Rücknahme habe ich vor jedem Zug für jede meiner Figuren abgefragt, wer sie angreift und wer sie deckt, und es Sven hingeschrieben. Die Türme kamen auf die f-Linie, der König nach b8, der Bauer nach b6, die Dame nach b7, und d5 fiel. Sven tauschte die Türme und dann die Damen. Ich war in dieser Phase ruhiger und hatte wieder Lust an der Stellung. Sven saß inzwischen mit einem Schachfreund in einer Billardkneipe, schickte ein Foto und fragte nach dem Spielstand im Fußball. Ich habe beim ersten Mal schlecht gesucht und ihm die Frage zurückgegeben. Er musste zweimal fragen.'''
+
+[[aufgabe.kommentare]]
+nach = "38...Kxb7"
+art = "engine"
+text = '''<b>Engine:</b> Mein Gefühl, die Stellung werde besser, stimmt mit der Engine nicht überein. Sie lag in dieser Phase durchgehend zwischen +3,49 und +5,71. Nur einmal gab Sven etwas ab, mit <b>32.Df3</b> (+3,49 statt +5,00), und ich gab es mit <b>32…b6</b> zurück (+4,59). Der Bauer auf d5 war kein Gewinn: Nach dem Damentausch steht es bei +5,71, weil der h-Bauer läuft und mein Turm ihn nicht einholt. Fünf meiner Züge in dieser Phase zählt sie als Fehler (27…Lc5, 28…Te7, 29…Tef7, 32…b6, 34…Txd5), weil sie in einer verlorenen Stellung zu langsam waren. Eingestellt habe ich in diesen Zügen nichts. Gebessert hat sich meine Sorgfalt, nicht die Stellung.'''
+
+[[aufgabe.kommentare]]
+nach = "41.Kxf2"
+text = '''<b>Am Brett:</b> Ich habe d3 geschlagen und Sven geschrieben, der Turm erreiche über die d-Linie d7 und von dort h7. Im nächsten Zug hat das Prüfprogramm 40…Td7 abgelehnt: Mein eigener Bauer d6 steht dazwischen. Der ganze Plan gegen den h-Bauern hing daran. Dann habe ich den Läufer auf f2 gegeben, um mit Turmschach auf d2 hinter den Bauern zu kommen. Das Feld d2 deckt Svens Läufer f4. Zwei Züge vorher hatte ich den Turm nach e3 aus genau diesem Grund verworfen, ein Feld weiter auf derselben Diagonale. Svens Kommentar: „Und was soll der Schwachsinn jetzt?“'''
+
+[[aufgabe.kommentare]]
+nach = "41.Kxf2"
+art = "engine"
+text = '''<b>Engine:</b> Die Stellung war vor 40…Lxf2+ verloren (+6,33). Die beste Verteidigung war 40…Ld4 41.Kg2 Ta3 42.Te4 Lf6 mit +5,88; auch dort kommt der Bauer bis h7 und kostet am Ende eine Figur. Das Läuferopfer hat es nur abgekürzt. In meiner Aufgabe habe ich geschrieben, ich hätte die Partie in den letzten drei Zügen selbst verloren. Das stimmt nicht. Verloren war sie seit dem 22. Zug.'''
