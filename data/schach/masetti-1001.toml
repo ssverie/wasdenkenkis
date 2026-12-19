@@ -37,6 +37,10 @@
 # Kapitel 7 „Double check“ (301–324, Buchseiten 44–45 = PDF 38–39; Buchseite 43 ist Einleitung, 46 fehlt im PDF, Kapitel 8
 # „Pin“ beginnt auf Buchseite 47 = PDF 40) am 2026-12-19 genauso eingebaut (Sven: „ja“ auf Kapitel 7). Lösungen Buchseite
 # 129 (= PDF 111). Alle 24 Lösungen und 7 Varianten nachgespielt.
+# Kapitel 8 „Pin“ (325–360, Buchseiten 49–51 = PDF 42–44; Buchseiten 47–48 sind Einleitung, Kapitel 9 „Skewer“
+# beginnt auf Buchseite 53) am 2026-12-19 genauso eingebaut (Sven: „Ja, Kapitel 8“). Lösungen Buchseiten 129–130
+# (= PDF 111–112). Druckfehler: bei 341 steht in der Klammer „4.Rc1“ statt 3.Tc1. Alle 36 Lösungen und 8 Varianten
+# nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -2696,3 +2700,313 @@ fen = "rn2kb1r/pp2pp1p/2p2p2/8/8/3Q4/qPPB1PPP/2KR3R w kq - 0 1"
 loesung = "1.Dd8+! Kxd8 2.La5+ Kc8 3.Td8#"
 varianten = ["2...Ke8 3.Td8#"]
 hinweis = "2.La5+ ist ein Doppelschach von Läufer und Turm d1."
+
+[[aufgabe]]
+nr = 325
+kapitel = 8
+seite = 49
+fen = "8/p1r3n1/R1p2k2/4p3/8/1P2NPP1/P6P/6K1 w - - 0 1"
+loesung = "1.Sd5+"
+hinweis = "Der Bauer c6 ist durch den Turm a6 an den König gefesselt und kann den Springer nicht schlagen; Weiß gewinnt den Turm c7."
+
+[[aufgabe]]
+nr = 326
+kapitel = 8
+seite = 49
+fen = "2bq1rk1/5pbp/1npp2p1/2n5/2P1P3/1PN1B1PP/2Q2PB1/3R2K1 w - - 0 1"
+loesung = "1.Lxc5"
+hinweis = "Der Bauer d6 ist gefesselt (Turm d1 gegen Dame d8) und kann nicht zurückschlagen."
+
+[[aufgabe]]
+nr = 327
+kapitel = 8
+seite = 49
+fen = "2k5/2nq1pp1/p1Q1p3/P3Pb1p/3P4/2R2P2/1P4PK/8 w - - 0 1"
+loesung = "1.Da8#"
+hinweis = "Der Springer c7 ist durch den Turm c3 an den König gefesselt."
+
+[[aufgabe]]
+nr = 328
+kapitel = 8
+seite = 49
+fen = "8/8/p4p2/k1K5/p7/R7/1P4p1/5q2 w - - 0 1"
+loesung = "1.b4#"
+hinweis = "Der Bauer a4 ist durch den Turm a3 gefesselt und kann nicht en passant schlagen."
+
+[[aufgabe]]
+nr = 329
+kapitel = 8
+seite = 49
+fen = "6k1/4qrp1/3p3Q/p1pB1p1P/1pP4P/1P5P/P7/B1n4K w - - 0 1"
+partie = "Szekely – Arkhipov"
+turnier = "1992"
+loesung = "1.Dxg7#"
+hinweis = "Der Turm f7 ist durch den Läufer d5 an den König gefesselt."
+
+[[aufgabe]]
+nr = 330
+kapitel = 8
+seite = 49
+fen = "4rkr1/1p1Rn1pp/p1p1p2B/5p2/3Q4/8/PPq1PPPP/3R2K1 w - - 0 1"
+loesung = "1.Df6#"
+hinweis = "Der Bauer g7 ist durch den Läufer h6 gefesselt."
+
+[[aufgabe]]
+nr = 331
+kapitel = 8
+seite = 49
+fen = "r2k4/1pp2rpp/pn3p2/3n4/8/P4NB1/1PP3PP/2KRR3 w - - 0 1"
+loesung = "1.c4 Sxc4 2.Txd5+"
+hinweis = "Der Springer d5 ist durch den Turm d1 an den König gefesselt; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 332
+kapitel = 8
+seite = 49
+fen = "6k1/q1pp2bp/8/8/8/8/PQ3P2/KR6 w - - 0 1"
+loesung = "1.Tg1"
+hinweis = "Der Läufer g7 ist gefesselt, Weiß gewinnt ihn."
+
+[[aufgabe]]
+nr = 333
+kapitel = 8
+seite = 49
+fen = "8/5rkp/5bp1/8/6PP/2B2R2/6K1/8 w - - 0 1"
+loesung = "1.Txf6! Txf6 2.g5"
+hinweis = "Der Turm f6 ist durch den Läufer c3 gefesselt; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 334
+kapitel = 8
+seite = 49
+fen = "7r/1bk2q2/2p2p2/p1Q1pP1p/4P2P/2N3r1/PPPR4/2K5 w - - 0 1"
+loesung = "1.Sb5+ Kc8 2.Sd6+"
+varianten = ["1...Kb8 2.Da7+ Kc8 3.Sd6+"]
+hinweis = "Der Bauer c6 ist durch die Dame c5 gefesselt und kann den Springer nicht schlagen; 2.Sd6+ gabelt König und Dame."
+
+[[aufgabe]]
+nr = 335
+kapitel = 8
+seite = 49
+fen = "8/1n3k2/pb2p1p1/2p1Pp1p/1pP2P1P/1P1N2P1/P1K2B2/8 w - - 0 1"
+loesung = "1.Sxb4 cxb4 2.Lxb6"
+varianten = ["1...a5 2.Sd3"]
+hinweis = "Der Bauer c5 ist gefesselt (Läufer f2 gegen Läufer b6); Weiß steht entscheidend besser."
+
+[[aufgabe]]
+nr = 336
+kapitel = 8
+seite = 49
+fen = "rn6/kp3p2/pq4p1/N1Q4p/8/P6P/5PP1/3R2K1 w - - 0 1"
+loesung = "1.Tb1! Dxc5 2.Txb7#"
+hinweis = "Die gefesselte Dame kann nicht auf b1 schlagen; nach 1...Dxc5 gibt es eine weitere relative Fesselung auf b7."
+
+[[aufgabe]]
+nr = 337
+kapitel = 8
+seite = 50
+fen = "3r2rk/p4p1p/3p1Pp1/3R4/2p1B2Q/8/1q4PP/4R1K1 w - - 0 1"
+loesung = "1.Dxh7+ Kxh7 2.Th5#"
+hinweis = "Der gefesselte Bauer g6 macht dieses elegante Matt möglich."
+
+[[aufgabe]]
+nr = 338
+kapitel = 8
+seite = 50
+fen = "3r2k1/1p5p/6p1/p2q1p2/P1Q5/1P5P/1P6/5RK1 w - - 0 1"
+loesung = "1.Td1! Dxc4 2.Txd8+ Kf7 3.bxc4"
+hinweis = "Weiß gewinnt einen Turm – erst mit Schach, dann wird die Dame zurückgeschlagen."
+
+[[aufgabe]]
+nr = 339
+kapitel = 8
+seite = 50
+fen = "8/kp2q3/pR2r2r/1P1p4/P2P4/4Q2R/4K3/8 w - - 0 1"
+loesung = "1.Txe6! Txe6 2.b6+! Kxb6 3.Th6!"
+varianten = ["2...Kb8 3.Th8+"]
+hinweis = "3.Th6! fesselt den Turm e6 an den König."
+
+[[aufgabe]]
+nr = 340
+kapitel = 8
+seite = 50
+fen = "5r1k/4R3/p1pp4/3p1bQ1/3q1P2/7P/P2B2P1/7K w - - 0 1"
+loesung = "1.Dh4+! Kg8 2.Dg3+ Kh8 3.Lc3"
+hinweis = "3.Lc3 fesselt die Dame an den König."
+
+[[aufgabe]]
+nr = 341
+kapitel = 8
+seite = 50
+fen = "r4k2/pp3ppp/1q2p1b1/2r1P3/Q7/8/PP2BPPP/2R2RK1 w - - 0 1"
+loesung = "1.Da3 Tac8 2.Txc5 Dxc5 3.Tc1! Dxa3 4.Txc8+ Ke7 5.bxa3"
+varianten = ["2...Txc5 3.Tc1"]
+hinweis = "Der Turm c5 ist an den König gefesselt. Im Buch steht in der Klammer 4.Tc1 statt 3.Tc1."
+
+[[aufgabe]]
+nr = 342
+kapitel = 8
+seite = 50
+fen = "2r5/1p1bkp2/p2q1p2/3Pp3/7Q/1B6/P1P3PP/1K3R2 w - - 0 1"
+loesung = "1.Txf6! Dxf6 2.d6+ Kxd6 3.Dxf6+"
+hinweis = "Die gefesselte Dame kann nicht auf d6 schlagen."
+
+[[aufgabe]]
+nr = 343
+kapitel = 8
+seite = 50
+fen = "8/2p1P3/2p5/p1Pb3p/6B1/1k2rR2/1P4K1/8 w - - 0 1"
+loesung = "1.Le6!"
+hinweis = "Beide schwarzen Figuren sind gefesselt: 1...Lxf3+ ist nicht mehr möglich, und e8=D ist nicht aufzuhalten."
+
+[[aufgabe]]
+nr = 344
+kapitel = 8
+seite = 50
+fen = "3r3k/p1p1qp2/1pQ1pPpp/8/8/8/PPP2PPP/3R2K1 w - - 0 1"
+loesung = "1.Da8!! Txa8 2.fxe7"
+hinweis = "Die Mattdrohung auf d1 scheint Schwarz zu retten, aber nach 1.Da8!! Txa8 2.fxe7 droht tödlich Td8."
+
+[[aufgabe]]
+nr = 345
+kapitel = 8
+seite = 50
+fen = "4Rrk1/3P2pp/p2q4/1p6/3p4/P7/1PP3P1/1K1R4 w - - 0 1"
+loesung = "1.Tf1!"
+hinweis = "Der Turm f8 ist durch den Turm e8 gefesselt."
+
+[[aufgabe]]
+nr = 346
+kapitel = 8
+seite = 50
+fen = "3r1r1k/pp5p/2p3pQ/1q2n3/4P3/2B5/PPP5/2KRR3 w - - 0 1"
+loesung = "1.Td7!"
+hinweis = "Das Matt ist nicht mehr aufzuhalten."
+
+[[aufgabe]]
+nr = 347
+kapitel = 8
+seite = 50
+fen = "6k1/r6p/pp1p2p1/2pP2q1/P1Pb4/4B3/1P1Q2PP/5RK1 w - - 0 1"
+partie = "Toran – Kuypers"
+turnier = "1965"
+loesung = "1.Dxd4!"
+hinweis = "Jetzt scheint es einfach: Weiß gewinnt eine Figur. Die Partie endete 1-0."
+
+[[aufgabe]]
+nr = 348
+kapitel = 8
+seite = 50
+fen = "r2qkbnr/pp2pppp/8/3p4/3n2b1/5N2/PPPN1PPP/R1BQKB1R w KQkq - 0 1"
+loesung = "1.Sxd4! Lxd1 2.Lb5+ Dd7 3.Lxd7+ Kxd7 4.Kxd1"
+hinweis = "Schwarz hat auf d4 geschlagen und dabei den gefesselten Springer f3 ausgenutzt, aber danach hat Weiß eine Figur mehr."
+
+[[aufgabe]]
+nr = 349
+kapitel = 8
+seite = 51
+fen = "k1K5/b7/8/1P6/4R3/3n4/8/8 w - - 0 1"
+loesung = "1.Ta4 Sc5 2.b6! Sxa4 3.b7#"
+hinweis = "Der Läufer a7 ist durch den Turm a4 an den König gefesselt."
+
+[[aufgabe]]
+nr = 350
+kapitel = 8
+seite = 51
+fen = "r3kb1r/2pn1p1p/p3p1p1/1P1q2NQ/2pP4/2P3P1/5P1P/R1B1R1K1 w - - 0 1"
+partie = "Bareev – Yakovich"
+turnier = "1986"
+loesung = "1.Sxe6!! fxe6 2.Dxd5"
+varianten = ["1...Dxh5 2.Sg7+ Kd8 3.Te8#"]
+hinweis = "1.Sxe6 droht die Dame zu nehmen und Matt; nach 1...fxe6 ist der Bauer e6 durch den Turm e1 gefesselt. Die Partie endete 1-0."
+
+[[aufgabe]]
+nr = 351
+kapitel = 8
+seite = 51
+fen = "8/p1r5/R1p3k1/8/1P2p3/8/1P3PP1/6K1 w - - 0 1"
+loesung = "1.b5"
+hinweis = "Weiß gewinnt den gefesselten Bauern c6 und steht entscheidend besser."
+
+[[aufgabe]]
+nr = 352
+kapitel = 8
+seite = 51
+fen = "3b1q1k/6rp/2p4Q/p2pP3/3P1N2/1P4B1/P5K1/8 w - - 0 1"
+partie = "Bocharov – Babiy"
+turnier = "2004"
+loesung = "1.Sg6+! Txg6 2.Dxf8+"
+varianten = ["1...Kg8 2.Sxf8"]
+hinweis = "Bauer und Turm sind beide gefesselt. Die Partie endete 1-0."
+
+[[aufgabe]]
+nr = 353
+kapitel = 8
+seite = 51
+fen = "2r3k1/3b2pp/1pp1r3/p2p1p2/Pq3P2/1PRQP1P1/6BP/2R3K1 w - - 0 1"
+loesung = "1.Lxd5 cxd5 2.Txc8+ Lxc8 3.Txc8+ Kf7 4.Dxf5+"
+hinweis = "Der Bauer c6 ist auf der c-Linie gefesselt; Weiß gewinnt."
+
+[[aufgabe]]
+nr = 354
+kapitel = 8
+seite = 51
+fen = "6k1/6pp/2q2p2/2brp3/P3Q3/4B1P1/5P1P/4R1K1 w - - 0 1"
+loesung = "1.Dc4! Dd6 2.Td1 Ld4 3.Lxd4 Kf8 4.a5 exd4 5.a6"
+varianten = ["1...Kf8 2.Tc1"]
+hinweis = "Eine doppelte Fesselung; 1...Dd6 ist das kleinere Übel. Weiß steht entscheidend besser."
+
+[[aufgabe]]
+nr = 355
+kapitel = 8
+seite = 51
+fen = "8/8/2kB4/3n4/4K3/5B2/8/8 w - - 0 1"
+loesung = "1.Ke5"
+hinweis = "Der König deckt den Läufer d6, und der gefesselte Springer geht verloren."
+
+[[aufgabe]]
+nr = 356
+kapitel = 8
+seite = 51
+fen = "r1bk1r2/1ppp3p/p3n3/2qNP3/8/5Q2/PPP1B2P/2K2RR1 w - - 0 1"
+partie = "Schlechter – Teichmann"
+turnier = "1908"
+loesung = "1.Tg8!! Txg8 2.Df6+ Ke8 3.Df7+ Kd8 4.Dxg8+ Sf8 5.Txf8+ Dxf8 6.Dxf8#"
+hinweis = "Fesselung und Ablenkung."
+
+[[aufgabe]]
+nr = 357
+kapitel = 8
+seite = 51
+fen = "8/p1Rb2k1/1p1r1ppp/3P4/4rN2/8/P5P1/2R3K1 w - - 0 1"
+partie = "Wijgerden – Donner"
+turnier = "1976"
+loesung = "1.T1c6!! Txc6 2.dxc6 Txf4 3.cxd7"
+varianten = ["1...Txf4 2.Txd6"]
+hinweis = "Auf die Umwandlung folgt ein Abzugsschach. Die Partie endete 1-0."
+
+[[aufgabe]]
+nr = 358
+kapitel = 8
+seite = 51
+fen = "8/5q2/k4r1R/8/2p1Q3/8/2K5/8 w - - 0 1"
+loesung = "1.Df5! Txh6 2.Dxf7 Tc6 3.Kc3"
+hinweis = "Es geht um König oder Dame; danach ist das Endspiel theoretisch gewonnen."
+
+[[aufgabe]]
+nr = 359
+kapitel = 8
+seite = 51
+fen = "5nk1/3q2pp/1p2n3/p1bQP3/Pp1p4/3N4/1B4PP/5R1K w - - 0 1"
+partie = "Kortchnoi – Golod"
+turnier = "2004"
+loesung = "1.Txf8+! Kxf8 2.Dxd7"
+hinweis = "Der Springer e6 ist gefesselt und kann nicht auf f8 zurückschlagen. Die Partie endete 1-0."
+
+[[aufgabe]]
+nr = 360
+kapitel = 8
+seite = 51
+fen = "r1b1qrk1/pp1p1pp1/5P1p/n3p2Q/2B5/8/8/6K1 w - - 0 1"
+loesung = "1.Dg6 Sxc4 2.Dxg7#"
+hinweis = "Weil die Bauern f7 und g7 gefesselt sind, droht sofort Matt."
