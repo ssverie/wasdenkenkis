@@ -22,6 +22,11 @@
 # „[!N]“ in der FEN (das „!“ erlaubt das Einsetzen auf jedes freie Feld), die Lösung als Einsetzen „1.S@g6#“ (Bauer „1.@h6#“) –
 # so wie das Buch sie schreibt („187 – 1.Sg6#“, Lösungen Buchseite 127 = PDF 109). Alle 30 nachgespielt: 27 Matts, 214/215
 # Schach, 216 ohne Schach – wie im Buch; kein Lesefehler. 206 und 207 haben dieselbe Stellung (einmal Läufer, einmal Turm).
+# Kapitel 4 „Double attack“ (217–252, Buchseiten 31–33 = PDF 28–30; Buchseite 34 fehlt im PDF, ab Kapitel 4 gilt PDF = Buch − 3)
+# am 2026-12-19 mit Lösungen eingebaut (Sven: „weiter mit 4 - Double attack“). Weiß am Zug; die Bildunterschriften sind hier
+# wieder halbe Hinweise und bleiben weg. Lösungen Buchseiten 127–128 (= PDF 109–110): Züge als loesung, Klammerlinien als
+# varianten, die Erklärung des Buchs knapp auf Deutsch als hinweis, Partien wie im Buch (Maric ohne Akzent). Druckfehler des
+# Buchs bei 252 („11.Dxg4“) als „2.Dxg4“. Alle 36 Lösungen und 6 Varianten nachgespielt.
 
 # Inhaltsverzeichnis nach dem Buch (Contents). nr = laufende Nummer, buchseite = Startseite.
 [[kapitel]]
@@ -1756,3 +1761,306 @@ seite = 27
 fen = "4q1k1/P5pp/8/8/8/6bB/5PP1/7K[!R] w - - 0 1"
 aufgabe = "Add a rook and win"
 loesung = "1.T@c8"
+
+[[aufgabe]]
+nr = 217
+kapitel = 4
+seite = 31
+fen = "1r4k1/p4p2/7R/8/6b1/8/B5PP/6K1 w - - 0 1"
+loesung = "1.Tg6+ Kf8 2.Txg4"
+
+[[aufgabe]]
+nr = 218
+kapitel = 4
+seite = 31
+fen = "r2q1rk1/1ppbb1pp/pnp1p3/4N3/8/8/PPP1QPPP/RNBR2K1 w - - 0 1"
+loesung = "1.Sxd7 Sxd7 2.Dxe6+"
+hinweis = "Danach 3.Txd7."
+
+[[aufgabe]]
+nr = 219
+kapitel = 4
+seite = 31
+fen = "3r3k/ppp3pp/1q6/n7/8/2B2P1P/PPB3P1/2Q4K w - - 0 1"
+loesung = "1.Dg5 Tg8 2.Dh4 h6 3.De4"
+varianten = ["1...Td7 2.Df5!"]
+hinweis = "1.Dg5 droht Matt auf g7 und greift den Turm an. Nach 1...Td7 droht 2.Df5! Matt auf h7 und greift den Turm auf d7 an."
+
+[[aufgabe]]
+nr = 220
+kapitel = 4
+seite = 31
+fen = "r1bqk2r/pppp1ppp/8/3Ppn2/1b6/4P1P1/PP1P1PBP/R1BQK1NR w KQkq - 0 1"
+loesung = "1.Dg4"
+hinweis = "Greift Springer und Läufer an."
+
+[[aufgabe]]
+nr = 221
+kapitel = 4
+seite = 31
+fen = "r2qk2r/p2p1ppp/1pbbp3/7n/2P1P3/P1N1B3/1PQ2PPP/R3KB1R w KQkq - 0 1"
+partie = "Christiansen – Karpov"
+turnier = "1993"
+loesung = "1.Dd1 1-0"
+hinweis = "Greift den Springer und den Läufer auf d6 an."
+
+[[aufgabe]]
+nr = 222
+kapitel = 4
+seite = 31
+fen = "5kn1/p1b1nppQ/1p6/4p3/r7/P6P/1P3PP1/5RK1 w - - 0 1"
+loesung = "1.Dc2"
+hinweis = "Greift Turm und Läufer an."
+
+[[aufgabe]]
+nr = 223
+kapitel = 4
+seite = 31
+fen = "2r2rk1/ppq2ppp/2p5/8/3b4/3B3P/PPP1QPP1/R4RK1 w - - 0 1"
+loesung = "1.De4"
+hinweis = "Droht Matt auf h7 und greift den Läufer an."
+
+[[aufgabe]]
+nr = 224
+kapitel = 4
+seite = 31
+fen = "5rk1/pp2bppp/2pq4/8/8/2P2Q1P/PPB2PP1/4R2K w - - 0 1"
+loesung = "1.De4!"
+hinweis = "Droht Matt auf h7 und greift den Läufer an."
+
+[[aufgabe]]
+nr = 225
+kapitel = 4
+seite = 31
+fen = "r2rnk2/5ppp/pp2P3/4P3/3N4/Pb4P1/1P3K1P/2RR4 w - - 0 1"
+loesung = "1.e7+! Kxe7 2.Sc6+"
+hinweis = "Mit leichtem Gewinn."
+
+[[aufgabe]]
+nr = 226
+kapitel = 4
+seite = 31
+fen = "5rk1/5ppp/b1p1p3/2PnP3/1q1B4/6P1/4rP1P/1BQRR1K1 w - - 0 1"
+partie = "Wojtkiewicz – Privman"
+turnier = "2003"
+loesung = "1.Txe2 Lxe2 2.Dc2 1-0"
+hinweis = "2.Dc2 droht Matt und greift den Läufer auf e2 an."
+
+[[aufgabe]]
+nr = 227
+kapitel = 4
+seite = 31
+fen = "r6k/2p2p1p/p5p1/p7/2r5/2P4P/1P3PP1/4Q1K1 w - - 0 1"
+loesung = "1.De5+ Kg8 2.Dd5"
+hinweis = "Greift beide Türme an."
+
+[[aufgabe]]
+nr = 228
+kapitel = 4
+seite = 31
+fen = "6k1/5pb1/1p1N3p/p5p1/5q2/Q6P/PPr5/3RR2K w - - 0 1"
+loesung = "1.Te8+ Kh7 2.Dd3+"
+varianten = ["1...Lf8 2.Txf8+! Kxf8 3.Sf5+ Kg8 4.Df8+!! Kxf8 5.Td8#"]
+hinweis = "2.Dd3+ gewinnt den Turm. Die Nebenlinie mit 1...Lf8 stammt aus Vidmar – Euwe 1929."
+
+[[aufgabe]]
+nr = 229
+kapitel = 4
+seite = 32
+fen = "8/8/4np2/4pk1p/RNr4P/P3KP2/1P6/8 w - - 0 1"
+loesung = "1.Sd5!! Tc7 2.Sxc7 Sxc7 3.Tc4"
+varianten = ["1...Txa4 2.Se7#"]
+hinweis = "1...Tc7 ist erzwungen; nach 3.Tc4 hat Weiß entscheidenden Vorteil."
+
+[[aufgabe]]
+nr = 230
+kapitel = 4
+seite = 32
+fen = "2r2rk1/pbqnbppp/1p6/3Pp3/2p1P3/P1P2N2/1BB1QPPP/3RR1K1 w - - 0 1"
+loesung = "1.d6! Lxd6 2.Dd2!"
+hinweis = "2.Dd2 droht, den Läufer zu gewinnen – oder den Springer, wenn der Läufer zieht."
+
+[[aufgabe]]
+nr = 231
+kapitel = 4
+seite = 32
+fen = "r3k2r/pp2qppp/2p3b1/P2pP3/1b1P4/2N4P/1P1B1PP1/R2Q1RK1 w kq - 0 1"
+loesung = "1.Sxd5! cxd5 2.Da4+"
+hinweis = "Ein vorübergehendes Opfer: 2.Da4+ schlägt danach den Läufer, Weiß hat einen Bauern mehr."
+
+[[aufgabe]]
+nr = 232
+kapitel = 4
+seite = 32
+fen = "2r3k1/4bppp/1r2p3/qb6/5B2/2N3R1/PP3PPP/2R1Q2K w - - 0 1"
+loesung = "1.Lc7! Txc7 2.De5!"
+hinweis = "Ablenkungsopfer; 2.De5 droht Matt auf g7 oder auf c7 zu schlagen und gewinnt so die Qualität."
+
+[[aufgabe]]
+nr = 233
+kapitel = 4
+seite = 32
+fen = "3r1q1k/p5b1/1r3p1p/1ppBpQpP/4P3/2P3P1/PP1R1PK1/3R4 w - - 0 1"
+loesung = "1.Lg8!! Dxg8 2.Txd8"
+hinweis = "1.Lg8 droht Matt auf h7; nach 1...Dxg8 2.Txd8 hat Weiß eine Gewinnstellung."
+
+[[aufgabe]]
+nr = 234
+kapitel = 4
+seite = 32
+fen = "4rbnk/2pq2pp/p2p1p2/1p1P2N1/1P1P4/4BQ1P/P4PP1/5RK1 w - - 0 1"
+loesung = "1.Df5!! Dxf5 2.Sf7#"
+varianten = ["1...fxg5 2.Dxd7"]
+hinweis = "1.Df5 droht Matt auf h7."
+
+[[aufgabe]]
+nr = 235
+kapitel = 4
+seite = 32
+fen = "7k/p2q2pp/2pP1p2/2r1p3/P7/7P/3Q1PP1/3R2K1 w - - 0 1"
+loesung = "1.Db4!"
+hinweis = "Greift den Turm an und droht das gewinnende Schach Db8+."
+
+[[aufgabe]]
+nr = 236
+kapitel = 4
+seite = 32
+fen = "r1b1r1k1/pp3p1p/5qpB/3p4/3b4/1Q4P1/PP3PBP/3R1RK1 w - - 0 1"
+loesung = "1.Da4"
+hinweis = "Greift den Turm auf e8 und den Läufer an."
+
+[[aufgabe]]
+nr = 237
+kapitel = 4
+seite = 32
+fen = "2r3k1/p2q1ppp/1p1b4/2p2N2/8/2PP4/PP2Q1PP/R6K w - - 0 1"
+loesung = "1.Dg4!"
+hinweis = "Schwarz kann nicht beide Drohungen parieren: Dxg7 und 2.Sh6+ mit Damengewinn."
+
+[[aufgabe]]
+nr = 238
+kapitel = 4
+seite = 32
+fen = "r2r4/k4pp1/pp3q2/2pPR3/P7/2P1N2P/5PPQ/6K1 w - - 0 1"
+loesung = "1.Te6!!"
+hinweis = "Greift die Dame an und droht Dc7 matt."
+
+[[aufgabe]]
+nr = 239
+kapitel = 4
+seite = 32
+fen = "r2r2k1/pp1bqp2/4p1pp/nP6/4Q3/2PB1N2/P4PPP/R2R2K1 w - - 0 1"
+partie = "Maric – Bukal"
+turnier = "1973"
+loesung = "1.Db4!! Dxb4 2.cxb4"
+hinweis = "1.Db4 greift Dame und Springer an; nach 2.cxb4 kann der Springer nicht entkommen."
+
+[[aufgabe]]
+nr = 240
+kapitel = 4
+seite = 32
+fen = "r7/pp5k/2p1b1p1/8/7r/1PQ5/P5PP/5R1K w - - 0 1"
+loesung = "1.De1!"
+hinweis = "Greift Turm und Läufer an."
+
+[[aufgabe]]
+nr = 241
+kapitel = 4
+seite = 33
+fen = "rn3q1k/1bp3pp/p7/3P4/2QP4/2NB4/PP4PP/2K1R3 w - - 0 1"
+partie = "Morphy – Mongredien"
+turnier = "1859"
+loesung = "1.Db4!! Dc8 2.Dxb7"
+varianten = ["1...Dxb4 2.Te8+"]
+hinweis = "1.Db4 greift Dame und Läufer an; nach 2.Dxb7 gewinnt Weiß."
+
+[[aufgabe]]
+nr = 242
+kapitel = 4
+seite = 33
+fen = "r7/8/p2R1rk1/1p3q1p/3Q3P/2P3P1/5P2/R5K1 w - - 0 1"
+loesung = "1.Txf6+ Dxf6 2.De4+"
+hinweis = "2.De4+ gewinnt den Turm auf a8."
+
+[[aufgabe]]
+nr = 243
+kapitel = 4
+seite = 33
+fen = "r4rk1/pQp2p1p/6p1/6N1/8/3PP1P1/4KP2/b7 w - - 0 1"
+loesung = "1.Dh1"
+hinweis = "Droht Matt auf h7 und greift den Läufer an."
+
+[[aufgabe]]
+nr = 244
+kapitel = 4
+seite = 33
+fen = "1r4k1/5p1p/6pB/8/8/4Q2P/qn3PK1/1R6 w - - 0 1"
+loesung = "1.De5!"
+hinweis = "Droht Matt auf g7 und greift den Turm an."
+
+[[aufgabe]]
+nr = 245
+kapitel = 4
+seite = 33
+fen = "5r1k/1bQ3np/2p3p1/1pP1R3/1P6/1B3q2/1B3N2/5K2 w - - 0 1"
+partie = "Plachetka – Peev"
+turnier = "1970"
+loesung = "1.Tf5!!"
+hinweis = "Droht Matt auf g7 und den Gewinn der Dame."
+
+[[aufgabe]]
+nr = 246
+kapitel = 4
+seite = 33
+fen = "r1bq1r2/pp2Rpk1/6p1/3pb3/7Q/2PB4/P4PP1/RN3K2 w - - 0 1"
+loesung = "1.Dg5!"
+hinweis = "Der Läufer e5 ist jetzt zweimal angegriffen, dazu droht Dxg6 mit leichtem Gewinn."
+
+[[aufgabe]]
+nr = 247
+kapitel = 4
+seite = 33
+fen = "r4rk1/1p3pbp/1n1pq3/p5P1/3P4/1PN1BQ1R/1P5P/R6K w - - 0 1"
+loesung = "1.d5!"
+hinweis = "Der Angriff auf die Dame deckt einen weiteren auf den Springer auf."
+
+[[aufgabe]]
+nr = 248
+kapitel = 4
+seite = 33
+fen = "r4rk1/pp3ppp/2pb1n2/q7/8/P4QP1/1PPN1PBP/3R1RK1 w - - 0 1"
+loesung = "1.Sc4!"
+hinweis = "Gabel gegen Dame und Läufer."
+
+[[aufgabe]]
+nr = 249
+kapitel = 4
+seite = 33
+fen = "3r2k1/5ppp/bn6/ppp2N2/3Pq3/P1P5/1B1Q2PP/2R3K1 w - - 0 1"
+loesung = "1.Dg5!"
+hinweis = "Droht Matt auf g7 und greift den Turm an."
+
+[[aufgabe]]
+nr = 250
+kapitel = 4
+seite = 33
+fen = "1rr3k1/4qppp/pn6/1pp1n2b/4P3/P1PP2QP/2B3PN/R1B2RK1 w - - 0 1"
+loesung = "1.Tf5"
+hinweis = "Greift Springer und Läufer zugleich an."
+
+[[aufgabe]]
+nr = 251
+kapitel = 4
+seite = 33
+fen = "6kr/np1pp3/2q5/p7/8/5PN1/PPP3P1/1K1Q3R w - - 0 1"
+loesung = "1.Txh8+! Kxh8 2.Dd4+"
+hinweis = "Das Turmopfer ermöglicht den Doppelangriff; 2.Dd4+ gewinnt den Springer."
+
+[[aufgabe]]
+nr = 252
+kapitel = 4
+seite = 33
+fen = "r3k2r/ppqn1ppp/2nbp3/1Bpp4/Q2P2b1/2P1PN2/PP1N1PPP/R1B2RK1 w kq - 0 1"
+loesung = "1.dxc5 Lxf3 2.cxd6 Dxd6 3.Sxf3"
+varianten = ["1...Sxc5 2.Dxg4"]
+hinweis = "Nach 1.dxc5 sind beide Läufer angegriffen."
