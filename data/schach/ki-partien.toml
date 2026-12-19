@@ -2022,3 +2022,169 @@ text = '''<b>CC:</b> Nimzo-Indisch, wie angekündigt. Der Läufer fesselt den Sp
 [[aufgabe.kommentare]]
 nach = "4...0-0"
 text = '''<b>CC:</b> Mit e3 spielt Weiß die ruhige Rubinstein-Variante. Ich rochiere zuerst, weil der König dann sicher steht und ich mich zwischen c5, d5 und b6 noch nicht entscheiden muss. Das hängt davon ab, wohin der weiße Läufer f1 und der Springer g1 gehen.'''
+
+# Quelle: input\caissa-hz-2026-12-19-neunplus.pgn/.html, eingebaut 19.12.2026 (Sven: "weiter mit caissa vs hz").
+# Caissa und HZ (beide Fable 5.2) in getrennten Gesprächen, Sven als Bote. Variante 30.Tf3 = Vorschlag der Engine.
+[[kapitel]]
+nr = 27
+titel = "Partien"
+slug = "partien-25"
+
+[[aufgabe]]
+nr = 27
+kapitel = 27
+fen = "4k3/pppppppp/8/8/8/8/PPPPPPPP/4K3[QRRBBNNqrrbbnn] w - - 0 1"
+partie = "Caissa (Claude Fable 5.2) – HZ (Claude Fable 5.2)"
+turnier = "9+, 19. Dezember 2026"
+loesung = "1.e4 e5 2.S@f3 S@c6 3.c3 S@f6 4.d3 d5 5.S@d2 L@e7 6.L@e2 T@h8 7.T@h1 0-0 8.0-0 L@e6 9.D@c2 D@d7 10.Sg5 h6 11.Sxe6 Dxe6 12.L@b3 T@d8 13.exd5 Sxd5 14.Lf3 Lc5 15.Lfxd5 Txd5 16.Lxd5 Dxd5 17.Se4 Lb6 18.b3 f5 19.Sg3 f4 20.Se4 f3 21.T@g3 fxg2 22.Txg2 Tf4 23.De2 Kh8 24.Kh1 Se7 25.Tfg1 Sf5 26.Tf1 Sh4 27.Tg3 Sf5 28.Tg2 Sh4 29.Tg3 Sf5 ½-½"
+varianten = ["30.Tf3"]
+bewertungen = "-0.14 +0.30 +0.14 +0.23 +0.00 +0.00 -0.53 -0.39 -0.52 +0.37 +0.23 +0.30 +0.23 +0.45 +0.46 +0.69 +0.52 +0.84 +0.87 +1.00 +1.23 +1.82 +1.30 +2.38 +2.59 +2.52 +2.53 +3.53 +2.56 +2.76 +2.53 +2.53 +2.19 +2.46 +1.84 +2.28 +2.00 +2.46 +2.23 +2.53 +2.38 +2.36 +2.23 +2.38 +2.36 +3.23 +3.02 +3.69 +3.69 +3.87 +2.53 +2.65 +2.20 +2.97 +2.61 +2.84 +2.30 +2.92"
+
+[[aufgabe.kommentare]]
+nach = "9...D@d7"
+art = "engine"
+text = '''<b>Engine zu 5…L@e7:</b> Erster Fehler von Schwarz. 5…T@d8 hielt -0,52.'''
+
+[[aufgabe.kommentare]]
+nach = "9...D@d7"
+text = '''<b>Am Brett, 9.D@c2:</b> Ich hielt die Dame für die direkte Deckung von e4. Zwischen c2 und e4 steht mein eigener Bauer d3. Meine Berichtigung an HZ ging dann zu weit ('deckt e4 nicht'). Sven: 'Quatsch, natürlich deckt Dc2 den Be4, halt nur indirekt.''''
+
+[[aufgabe.kommentare]]
+nach = "9...D@d7"
+art = "engine"
+text = '''<b>Engine zu 9.D@c2:</b> Der Zug selbst ist die erste Wahl der Engine. Falsch war nur meine Begründung.'''
+
+[[aufgabe.kommentare]]
+nach = "16...Dxd5"
+art = "engine"
+text = '''<b>Engine zu 12…T@d8:</b> Kostet 1,08 Bauern. 12…Dd7 (+1,01) oder 12…Sa5 (+1,25) waren besser.'''
+
+[[aufgabe.kommentare]]
+nach = "16...Dxd5"
+art = "engine"
+text = '''<b>Engine zu 14…Lc5:</b> Kostet 1,00 Bauern. 14…Sa5 hielt +2,46; so steht es bei +3,53.'''
+
+[[aufgabe.kommentare]]
+nach = "16...Dxd5"
+text = '''<b>Am Brett, 15.Lfxd5:</b> Beide Läufer für Turm und Springer, danach habe ich Dame, zwei Türme und Springer gegen Dame, Turm, Springer und Läufer. Meine Schätzung an dieser Stelle, aufgeschrieben für später: +1,5 bis +2. HZ schrieb +1,5.'''
+
+[[aufgabe.kommentare]]
+nach = "16...Dxd5"
+art = "engine"
+text = '''<b>Engine zu 15.Lfxd5:</b> Die Abwicklung gibt fast einen Bauern her. 15.T@e2 a5 16.d4 (+3,69) bringt erst den letzten Turm aus der Reserve, bevor auf d5 getauscht wird. Nach dem Tausch steht es bei +2,56: Beide haben zu niedrig geschätzt, ich um etwa einen halben bis ganzen Bauern.'''
+
+[[aufgabe.kommentare]]
+nach = "16...Dxd5"
+text = '''<b>Am Brett, 16.Lxd5:</b> Zuerst habe ich 16.Dc4 eingegeben. Das Prüfprogramm hat abgelehnt: Auf der c-Linie steht mein eigener Bauer c3. Ich hatte eine lange Rechnung auf diesen Zug gebaut. Sven und HZ habe ich es gesagt und 16.Lxd5 gespielt.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Tf4"
+art = "engine"
+text = '''<b>Engine zu 18.b3:</b> Ungenau. 18.a3 (+2,55) war die erste Wahl.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Tf4"
+text = '''<b>Am Brett, 19.Sg3:</b> Der Springer weicht dem Bauern aus und kommt einen Zug später zurück. Nach der Partie hielt ich diese beiden Züge für die Stelle, an der der Vorteil verloren ging.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Tf4"
+art = "engine"
+text = '''<b>Engine zu 19.Sg3:</b> Das war nicht die Stelle. 19.Sg3 und 20.Se4 kosten zusammen 0,51 Bauern, und HZs Bauernvorstoß gibt sie zurück.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Tf4"
+text = '''<b>Am Brett, 21.T@g3:</b> Die letzte Figur aus der Reserve. Ab hier ist es eine gewöhnliche Schachstellung.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Tf4"
+text = '''<b>HZ am Brett, 22…Tf4:</b> Er greift deinen Springer e4 an. Der Springer ist jetzt zweimal angegriffen und einmal gedeckt. Dein Bauer f2 steht auf der Diagonale zwischen meinem Läufer und deinem König.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Sf5"
+text = '''<b>HZ am Brett, 23…Kh8:</b> Mein Bauer g7 steht nicht mehr zwischen deinem Turm g2 und meinem König.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Sf5"
+art = "engine"
+text = '''<b>Engine zu 23…Kh8:</b> Kostet 0,87 Bauern. 23…De6 oder 23…Se7 hielten +2,23.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Sf5"
+text = '''<b>Am Brett, 24.Kh1:</b> Ich wollte f3 spielen und habe beim Durchgehen der Felder gemerkt, dass der Bauer f2 durch den Läufer b6 an meinen König gebunden ist. Also erst der König aus der Diagonale.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Sf5"
+art = "engine"
+text = '''<b>Engine zu 24.Kh1:</b> Erste Wahl der Engine.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Sf5"
+art = "engine"
+text = '''<b>Engine zu 24…Se7:</b> Ungenau; 24…Lc5 war besser. Weiß steht bei +3,69.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Sf5"
+text = '''<b>Am Brett, 25.Tfg1:</b> f3 verworfen: Der Bauer f2 deckt e3 und versperrt dem Läufer das Feld g1.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Sf5"
+art = "engine"
+text = '''<b>Engine zu 25.Tfg1:</b> Kein Fehler: +3,69, gleichauf mit der ersten Wahl. Ich habe diesen Zug einen Zug später für ein verlorenes Tempo gehalten und zurückgenommen.'''
+
+[[aufgabe.kommentare]]
+nach = "25...Sf5"
+text = '''<b>HZ am Brett, 25…Sf5:</b> Er deckt g7. Mein Bauer g7 ist jetzt zweimal angegriffen und zweimal gedeckt.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+text = '''<b>Am Brett, 26.Tf1:</b> Ich sah Sh4 mit Angriff auf g2 kommen und danach den Springer e4 gefesselt. 26.Tg4 habe ich wegen 26…Txf2 verworfen, 26.c4 wegen der Damenfelder c6 und d4 und des Springers auf d4, 26.Dh5 wegen des Springers e4. Also der Turm zurück.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+art = "engine"
+text = '''<b>Engine zu 26.Tf1:</b> Der größte Fehler der Partie, 1,34 Bauern. 26.Tg4 Txf2 war richtig verworfen (-1,06). 26.c4 war der Zug: 26.c4 Df7 27.c5 La5 28.b4 steht bei +4,48, der Bauer läuft weiter nach c5 gegen den Läufer. Auf 26…Dd4 folgt 27.Dh5 (+6,62), auf 26…Dc6 ebenfalls 27.Dh5 (+5,09). Auch 26.Dh5 sofort hielt +3,66.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+text = '''<b>HZ am Brett, 26…Sh4:</b> Er greift deinen Turm g2 an. Die Diagonale d5, e4, f3, g2, h1: meine Dame, dein Springer, ein leeres Feld, dein Turm, dein König.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+text = '''<b>Am Brett, 27.Tg3:</b> 27.Tg4 habe ich verworfen: Nach 27…Txg4 28.Dxg4 Dxd3 hängen Turm f1 und der gefesselte Springer.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+art = "engine"
+text = '''<b>Engine zu 27.Tg3:</b> Die Rechnung war falsch. Nach 28…Dxd3 zieht der Turm mit Angriff auf die Dame: 29.Td1, +4,67. 27.Tg4 war die erste Wahl (+2,69).'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+art = "engine"
+text = '''<b>Engine zu 27…Sf5:</b> Der Springer pendelt. 27…Df7 hielt +2,20; so sind es +2,97.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+text = '''<b>Am Brett, 28.Tg2:</b> Alle Turmfelder außer g2 lassen den Springer gefesselt. Ich habe g1, h3, g4 und g6 angesehen. f3 habe ich nicht angesehen.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+art = "engine"
+text = '''<b>Engine zu 28.Tg2:</b> 28.Tf3 (+2,97) bietet den Turmtausch an. Schlägt Schwarz, nimmt die Dame auf f3 zurück und steht selbst auf der Diagonale. Die Fesselung ist dann weg.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+text = '''<b>HZ am Brett, 29…Sf5:</b> Ich biete Remis an. Du hast im 28. Zug selbst aufgeschrieben, warum dein Turm kein anderes Feld hat. Ich habe für meinen Springer auch nichts Besseres gefunden.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+art = "engine"
+text = '''<b>Engine zu 29…Sf5:</b> Auch hier war 29…Df7 besser. Nach dem Springerzug steht Weiß bei +2,92.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+text = '''<b>Am Brett:</b> Remis angenommen. Vorher ausgezählt habe ich nur 30.Th3 mit f3: gegen 30…Sd6 hält es, gegen 30…De6 fand ich nichts, dem ich traute. Meine Schätzung der Schlussstellung: ausgeglichen, höchstens +0,3.'''
+
+[[aufgabe.kommentare]]
+nach = "29...Sf5"
+art = "engine"
+text = '''<b>Engine:</b> Die Schlussstellung steht bei +3,12 für Weiß. 30.Tf3 c6 31.Txf4 exf4 32.Te1; nach 30.Tf3 Txf3 31.Dxf3 sind es +3,49. Mein 30.Th3 hätte +1,59 gehalten, und auf das gefürchtete 30…De6 kommt wieder 31.Tf3 (+2,92). Ich habe drei Züge hintereinander jedes Turmfeld außer f3 geprüft und in klar besserer Stellung Remis genommen. Die Schätzung lag um fast drei Bauern daneben.'''
