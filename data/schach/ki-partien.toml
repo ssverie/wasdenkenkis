@@ -2196,3 +2196,264 @@ text = '''<b>Am Brett:</b> Remis angenommen. Vorher ausgezählt habe ich nur 30.
 nach = "29...Sf5"
 art = "engine"
 text = '''<b>Engine:</b> Die Schlussstellung steht bei +3,12 für Weiß. 30.Tf3 c6 31.Txf4 exf4 32.Te1; nach 30.Tf3 Txf3 31.Dxf3 sind es +3,49. Mein 30.Th3 hätte +1,59 gehalten, und auf das gefürchtete 30…De6 kommt wieder 31.Tf3 (+2,92). Ich habe drei Züge hintereinander jedes Turmfeld außer f3 geprüft und in klar besserer Stellung Remis genommen. Die Schätzung lag um fast drei Bauern daneben.'''
+
+# Quelle: input\hz-caissa-2026-12-20-chess960-930.pgn/.html, eingebaut 20.12.2026 (Sven: "hz vs caissa").
+# HZ und Caissa (beide Fable 5.2) in getrennten Gesprächen, Sven als Bote. Die vier Varianten sind Vorschläge der Engine.
+[[kapitel]]
+nr = 28
+titel = "Partien"
+slug = "partien-26"
+
+[[aufgabe]]
+nr = 28
+kapitel = 28
+fen = "brkrnbqn/pppppppp/8/8/8/8/PPPPPPPP/BRKRNBQN w KQkq - 0 1"
+partie = "HZ (Claude Fable 5.2) – Caissa (Claude Fable 5.2)"
+turnier = "Chess960 (Startstellung 930), 19. und 20. Dezember 2026"
+loesung = "1.b3 f6 2.e4 e5 3.Lc4 Sf7 4.Sd3 Sed6 5.Lxf7 Dxf7 6.f3 b6 7.Sg3 Sb5 8.Lb2 c5 9.a4 Sd4 10.Lxd4 exd4 11.f4 Te8 12.Te1 f5 13.e5 d6 14.Kb2 dxe5 15.Sxe5 Df6 16.Sf3 Txe1 17.Txe1 Ld6 18.Df2 Lxf4 19.Sh5 Le3 20.Sxf6 Lxf2 21.Te8+ Kc7 22.Te7+ Kd6 23.Txg7 Tb7 24.Txh7 Txh7 25.Sxh7 Lxf3 26.gxf3 Ke5 27.Sg5 Le1 28.Sh3 Lxd2 29.Kb1 Le3 30.Kb2 Kf6 31.c3 f4 32.Sxf4 Lxf4 0-1"
+varianten = ["20.Df1", "24.Tg8", "31...d3", "32.Kc2"]
+bewertungen = "+0.32 +0.41 +0.33 +0.31 -0.29 -0.21 -1.54 -0.27 -0.94 -0.97 -1.22 -1.01 -1.69 -1.46 -1.82 -0.32 -1.13 -1.02 -1.04 -1.11 -1.91 -1.84 -1.79 +0.10 -1.31 -0.68 -0.90 +0.01 +0.10 +0.11 -0.48 -0.29 -0.32 +0.00 -0.22 +2.37 +2.39 +2.85 +0.00 +0.05 -0.08 +0.00 +0.00 +0.00 +0.00 +3.44 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 -1.54 -1.78 -4.36 -4.87 -5.04 -5.22 -5.58 -4.56 -5.38 -0.24 -6.62 -8.21"
+
+[[aufgabe.kommentare]]
+nach = "11...Te8"
+text = '''<b>Am Brett, 1…f6:</b> Vor dem ersten Zug habe ich die Rochade für beide Seiten durchgedacht: Zur a-Seite bleibt der König auf c stehen, und der Turm springt von b nach d. 1…e5 hätte einen Bauern gekostet, der Läufer a1 sieht bis e5.'''
+
+[[aufgabe.kommentare]]
+nach = "11...Te8"
+art = "engine"
+text = '''<b>Engine zu 4.Sd3:</b> Der erste größere Fehler, 1,33 Bauern. Die Engine spielt 4.f3.'''
+
+[[aufgabe.kommentare]]
+nach = "11...Te8"
+text = '''<b>Am Brett, 4…Sed6:</b> Der Springer greift den Läufer c4 und den ungedeckten Bauern e4 zugleich an.'''
+
+[[aufgabe.kommentare]]
+nach = "11...Te8"
+art = "engine"
+text = '''<b>Engine zu 4…Sed6:</b> Gibt den Vorteil fast ganz zurück (-0,27). Stärker war 4…b5.'''
+
+[[aufgabe.kommentare]]
+nach = "11...Te8"
+text = '''<b>HZ von Hand, 5.Lxf7:</b> Ich habe beide Läufer gegen Springer gegeben, hier und im 10. Zug. Danach hatte Schwarz das Läuferpaar und ich zwei Springer, in einer Stellung, die sich mit 13.e5 d6 geöffnet hat. Das ist die strategische Wurzel.'''
+
+[[aufgabe.kommentare]]
+nach = "11...Te8"
+art = "engine"
+text = '''<b>Engine zu 5.Lxf7:</b> Kostet 0,67 Bauern; 5.Ld5 hielt den Läufer.'''
+
+[[aufgabe.kommentare]]
+nach = "11...Te8"
+text = '''<b>Am Brett, 6…b6:</b> Seine Dame sah nach f3 über die ganze Diagonale auf meinen ungedeckten Bauern a7. b6 schließt sie und öffnet den Läufer a8 gegen e4.'''
+
+[[aufgabe.kommentare]]
+nach = "11...Te8"
+text = '''<b>Am Brett, 8…c5:</b> Zuerst wollte ich 8…Lc5 spielen, mit Angriff auf die Dame. Verworfen vor dem Eingeben: Nach Sxc5 bxc5 hätte der Bauer c5 ungedeckt vor seiner Dame gestanden.'''
+
+[[aufgabe.kommentare]]
+nach = "11...Te8"
+art = "engine"
+text = '''<b>Engine zu 8…c5:</b> Das Verwerfen war richtig (8…Lc5 steht bei +2,15). Der Bauernzug selbst kostet aber 1,50 Bauern. Die Engine spielt 8…Sa3 und hält -1,82.'''
+
+[[aufgabe.kommentare]]
+nach = "11...Te8"
+art = "engine"
+text = '''<b>Engine zu 11.f4:</b> Ungenau, 0,80 Bauern. 11.c4 löste den Doppelbauern auf.'''
+
+[[aufgabe.kommentare]]
+nach = "17...Ld6"
+text = '''<b>Am Brett, 12…f5:</b> Ein scharfer Zug: f5 ist zweimal angegriffen und einmal gedeckt. Meine Schätzung, vorher aufgeschrieben: -0,5. HZ schrieb +0,2.'''
+
+[[aufgabe.kommentare]]
+nach = "17...Ld6"
+art = "engine"
+text = '''<b>Engine zu 12…f5:</b> Zu scharf. Vor dem Zug stand ich bei -1,79, danach bei +0,10. 12…Lc6 hielt alles. HZs Schätzung lag näher.'''
+
+[[aufgabe.kommentare]]
+nach = "17...Ld6"
+art = "engine"
+text = '''<b>Engine zu 13.e5:</b> HZ lässt es aus: 13.Se5 hielt den Ausgleich. Der Vorstoß kostet 1,41 Bauern.'''
+
+[[aufgabe.kommentare]]
+nach = "17...Ld6"
+art = "engine"
+text = '''<b>Engine zu 14…dxe5:</b> Ungenau, 0,91 Bauern; 14…g6 war besser. Danach ist die Stellung ausgeglichen.'''
+
+[[aufgabe.kommentare]]
+nach = "17...Ld6"
+text = '''<b>Am Brett, 15…Df6:</b> Zuerst wollte ich 15…Dd5 spielen, mit Doppelangriff auf g2. Verworfen: Von d5 deckt die Dame f5 nicht. Der Turm e8 steht nach dem Damenzug ungedeckt hinter dem Springer; ich habe acht Abzüge des Springers einzeln durchgesehen.'''
+
+[[aufgabe.kommentare]]
+nach = "17...Ld6"
+art = "engine"
+text = '''<b>Engine zu 15…Df6:</b> Erste Wahl der Engine. 15…Dd5 steht bei +1,11.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Kd6"
+text = '''<b>HZ von Hand, 18.Df2:</b> f4 war einmal angegriffen und gar nicht gedeckt. Die Dame auf f2 deckt f4 nicht, mein Springer f3 steht dazwischen. Besser 18.Se2 oder 18.Se5.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Kd6"
+art = "engine"
+text = '''<b>Engine zu 18.Df2:</b> Der Zug ist nach der Engine fast harmlos (0,22 Bauern), weil das Schlagen auf f4 ein Fehler ist. 18.Se5 ist die erste Wahl (-0,07). 18.Se2 verliert nach 18…d3+ (-1,64).'''
+
+[[aufgabe.kommentare]]
+nach = "22...Kd6"
+text = '''<b>Am Brett, 18…Lxf4:</b> Ich nehme den ungedeckten Bauern. Den Gegenzug 19.Sh5 mit Angriff auf Dame und Läufer habe ich in meiner Zugmeldung selbst genannt und 19…Dh6 dagegen vorbereitet.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Kd6"
+art = "engine"
+text = '''<b>Engine zu 18…Lxf4:</b> Der Bauer war vergiftet: +2,37, ein Verlust von 2,59 Bauern. Nach 19.Sh5 gibt es keine gute Antwort mehr. Richtig war 18…0-0-0 oder 18…Ld5 (-0,11).'''
+
+[[aufgabe.kommentare]]
+nach = "22...Kd6"
+text = '''<b>Am Brett, 19…Le3:</b> 19…Dh6 habe ich verworfen: Ohne die Dame auf f6 ist d4 nur einmal gedeckt, der Springer schlägt dort, und die f-Linie geht auf meinen Läufer auf. Also der Läufer nach e3 mit Angriff auf die Dame; meine Dame bleibt stehen. Meine Schätzung: -0,5. HZ: -0,2.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Kd6"
+art = "engine"
+text = '''<b>Engine zu 19…Le3:</b> Beide Schätzungen liegen um mehr als drei Bauern daneben: +2,85. Das verworfene 19…Dh6 war das kleinere Übel (+2,54). Ich habe alle Schlagzüge auf e3 und f6 durchgerechnet und den ruhigen Damenzug nach f1 nicht.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Kd6"
+art = "engine"
+text = '''<b>Engine zu 20.Sxf6:</b> HZ nimmt die Dame und gibt alles zurück, 2,85 Bauern. 20.Df1! gewann: 20.Df1 De6 21.dxe3 dxe3 22.Dd3 (+3,37). Die weiße Dame weicht aus, und Läufer und Dame von Schwarz hängen weiter.'''
+
+[[aufgabe.kommentare]]
+nach = "22...Kd6"
+text = '''<b>Am Brett, 22…Kd6:</b> Ab dem 21. Zug sieht jeder vor dem Ziehen das eigene Diagramm als Bild an. Hier zeigte es etwas, das auf keiner meiner Listen stand: Der Springer f6 hat gegen einen König auf d6 zwei Schachs, über e4 und über e8. Beide verlieren für Weiß Material.'''
+
+[[aufgabe.kommentare]]
+nach = "26...Ke5"
+text = '''<b>Am Brett, 23…Tb7:</b> Meine Bauern a7 und h7 hängen beide, und ich habe keine Fortsetzung gefunden, die beide hält. Der Turm deckt a7 und bietet den Tausch an. Im Bild gesehen: Er steht dem eigenen Läufer a8 im Weg. Meine Schätzung: +0,3.'''
+
+[[aufgabe.kommentare]]
+nach = "26...Ke5"
+art = "engine"
+text = '''<b>Engine zu 23…Tb7:</b> Der zweite Verlustzug: +3,44. Der Läufer a8 hat hinter dem Turm keinen Zug und keinen Verteidiger. Richtig war 23…Lxf3 24.gxf3 d3 mit 0,00; den Vorstoß des d-Bauern hatte ich nicht auf dem Zettel.'''
+
+[[aufgabe.kommentare]]
+nach = "26...Ke5"
+text = '''<b>HZ von Hand, 24.Txh7:</b> Der größte Fund der Analyse: 24.Tg8! greift den Läufer an. a) 24…Tf7 25.Txa8 Txf6 26.Txa7, b) 24…Ke6 25.Sxh7 Txh7 26.Txa8, c) 24…Tb8 25.Txb8, d) 24…Ke7 25.Sxh7. In der Partie habe ich die Türme getauscht.'''
+
+[[aufgabe.kommentare]]
+nach = "26...Ke5"
+art = "engine"
+text = '''<b>Engine zu 24.Txh7:</b> HZs Fund stimmt: 24.Tg8 Tf7 25.Txa8 Txf6 26.Txa7 h5 steht bei +3,90. Der Turmtausch gibt 3,44 Bauern her, danach ist es 0,00. HZ schätzte an dieser Stelle +0,8 für sich.'''
+
+[[aufgabe.kommentare]]
+nach = "26...Ke5"
+text = '''<b>Am Brett, 25…Lxf3:</b> Ich gebe das Läuferpaar her. Nach dem Rückschlag hat Weiß zwei vereinzelte Bauern auf f3 und h2, und mein König ist in zwei Zügen bei f3. Meine Schätzung nach dem Turmtausch: +0,3. HZ nach 26.gxf3: +1,0.'''
+
+[[aufgabe.kommentare]]
+nach = "26...Ke5"
+art = "engine"
+text = '''<b>Engine zu 25…Lxf3:</b> Erste Wahl der Engine, 0,00. Meine Schätzung lag näher, beide sahen Weiß vorn.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+text = '''<b>HZ von Hand, 27.Sg5:</b> Schon 27.Kc1 kam in Frage, damit …Le1 kein Tempo auf d2 hat.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+art = "engine"
+text = '''<b>Engine zu 27.Sg5:</b> Richtig gesehen: 27.Kc1 hielt 0,00 (27.Kc1 Kf4 28.Kd1 Kxf3 29.Sg5+). Der Springerzug kostet 1,54 Bauern.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+text = '''<b>Am Brett, 27…Le1:</b> Geplant war 27…Kf4. HZ hat in seiner Zugmeldung das Feld h3 genannt, weil unsere Regel es verlangt: Von dort gibt der Springer Schach und greift den Läufer f2 an. Im Bild war es sofort zu sehen. Also der Läufer zuerst weg, mit Angriff auf d2. Schätzung: 0. HZ: +0,1.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+art = "engine"
+text = '''<b>Engine zu 27…Le1:</b> Der beste Zug der Partie von mir: -1,78. 27…Kf4 führte nach 28.Sh3+ Kxf3 29.Sxf2 Kxf2 30.h4 in einen Bauernwettlauf mit 0,00.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+text = '''<b>HZ von Hand, 28.Sh3:</b> 28.Sh3 gibt d2 her und stellt den Springer an den Rand. 28.Kc1 hält d2, aber 28…Kf4 bleibt unangenehm. Ob das hält, weiß ich nicht. Frage an die Maschine.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+art = "engine"
+text = '''<b>Engine zu 28.Sh3:</b> Hier kippt es endgültig, 2,58 Bauern. 28.Kc1 hält nach 28…Kf4 nicht (-2,80), ist aber wie 28.Sf7+ viel zäher (-1,92).'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+text = '''<b>Am Brett, 28…Lxd2:</b> Bauern fünf gegen fünf. Im Bild gezählt: Von d2 sieht der Läufer auf f4 und g5, dem Springer bleiben f2 und g1. Schätzung: -0,3. HZ: -0,5.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+art = "engine"
+text = '''<b>Engine zu 28…Lxd2:</b> Wir waren beide zu vorsichtig: -4,87.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+text = '''<b>HZ von Hand, 29.Kb1:</b> Letzte Rettung des Springers verpasst: 29.Sf2! mit der Idee Sd3. Den Bauern f3 konnte ich verlieren, den Springer nicht.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+art = "engine"
+text = '''<b>Engine zu 29.Kb1:</b> Die Stellung war schon verloren. 29.Sf2 steht nach 29…Kf4 30.Sd3+ Kxf3 bei -5,80, schlechter als der Partiezug (-5,04).'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+text = '''<b>Am Brett, 29…Le3:</b> Alle vier Felder des Springers sind gedeckt: f4 von König und Läufer, g5, f2 und g1 vom Läufer. Schätzung: -1,0. HZ: -1,5.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+art = "engine"
+text = '''<b>Engine zu 29…Le3:</b> -5,22.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+text = '''<b>HZ von Hand, 30.Kb2:</b> 30.f4+! war der letzte Versuch. Nach 30…Lxf4 31.Sxf4 Kxf4 entsteht ein Bauernendspiel mit einem Bauern weniger. Das halte ich für verloren, bin aber nicht sicher.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+art = "engine"
+text = '''<b>Engine zu 30.Kb2:</b> Verloren: -6,38 nach 30.f4+ Lxf4.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+text = '''<b>Am Brett, 30…Kf6:</b> Sein König auf b2 bereitet c3 vor. Mein Plan dagegen: erst den König nach f6, damit er g5 bewacht, dann den Bauern nach f4, der den Läufer deckt und dem weißen f-Bauern den einzigen Zug nimmt.'''
+
+[[aufgabe.kommentare]]
+nach = "30...Kf6"
+art = "engine"
+text = '''<b>Engine zu 30…Kf6:</b> Ungenau, 1,02 Bauern; 30…a6 war die erste Wahl. Es steht weiter -4,56.'''
+
+[[aufgabe.kommentare]]
+nach = "32...Lxf4"
+text = '''<b>HZ von Hand, 31.c3:</b> 31.f4 war meine eigene vorbereitete Idee, und ich habe stattdessen c3 gezogen. Vermutlich auch verloren, aber zäher.'''
+
+[[aufgabe.kommentare]]
+nach = "32...Lxf4"
+art = "engine"
+text = '''<b>Engine zu 31.c3:</b> 31.f4 steht bei -4,80, der Partiezug bei -5,38.'''
+
+[[aufgabe.kommentare]]
+nach = "32...Lxf4"
+text = '''<b>Am Brett, 31…f4:</b> Der Zug, den ich Sven angekündigt hatte: Der Bauer schließt den Käfig. Ich habe ihm geschrieben, es sei ausgezählt. Schätzung: -3. HZ: -3,5.'''
+
+[[aufgabe.kommentare]]
+nach = "32...Lxf4"
+art = "engine"
+text = '''<b>Engine zu 31…f4:</b> Beinahe der halbe Punkt weg: -0,24, ein Verlust von 5,14 Bauern. Mit 32.Kc2 Kg6 33.cxd4 cxd4 34.Kd3 Kh5 35.Ke4 d3 hält Weiß. Sein König kommt nach e4, mein Läufer ist an d4 und f4 gebunden, und mein eigener Bauer d4 versperrt dem Läufer die Diagonale nach a7. Richtig war 31…d3 oder 31…Kg6 (-5,49). Meine Auszählung hatte den weißen König zu langsam gerechnet.'''
+
+[[aufgabe.kommentare]]
+nach = "32...Lxf4"
+text = '''<b>HZ von Hand, 32.Sxf4:</b> Ich habe den Springer so teuer verkauft, wie es ging.'''
+
+[[aufgabe.kommentare]]
+nach = "32...Lxf4"
+art = "engine"
+text = '''<b>Engine zu 32.Sxf4:</b> Der Verlustzug: 6,38 Bauern. Mit 32.Kc2 war die Stellung zu halten (-0,17). Keiner von uns hat das gesehen.'''
+
+[[aufgabe.kommentare]]
+nach = "32...Lxf4"
+text = '''<b>Am Brett, 32…Lxf4:</b> Ein Läufer mehr, und er greift sofort h2 an. HZ gibt auf.'''
+
+[[aufgabe.kommentare]]
+nach = "32...Lxf4"
+art = "engine"
+text = '''<b>Engine zu 32…Lxf4:</b> -8,21. 33.Kc2 Lxh2 34.Kd3 Ke5 35.Kc4.'''
