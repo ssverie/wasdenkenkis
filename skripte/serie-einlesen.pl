@@ -144,8 +144,9 @@ for my $f (@ARGV) {
         # ebenso „**Ende der Serie – 86 Episoden.**“ (Sopranos 6.21, 2026-12-07; Kopier-Rest laut Regel)
         if ($l =~ /^(?:\*\*)?(?:Als Nächstes: |Ende der Serie\b)/) { push @entfernt, $l; $vorher_text = 0; next; }
         if ($l =~ /^$M\S* · /) { push @koerper, '' if @koerper && $koerper[-1] ne ''; push @koerper, $l; $byline_gesehen = 1; next; }
-        if ($l =~ /^(?:\*\*)?((?:Meine p|P)ersönliche Bewertung: ([\d,]+) \/ 10\.?)(?:\*\*)?\s*$/) {   # „Meine …“ seit Sopranos 3.09
-            ($wertung = $2) =~ tr/,/./;
+        # „Meine …“ seit Sopranos 3.09; „Meine Bewertung: 9,8/10“ seit Breaking Bad 3.07 (2026-12-20)
+        if ($l =~ /^(?:\*\*)?((?:Meine p|P)ersönliche Bewertung: ([\d,]+) \/ 10\.?|Meine Bewertung: ([\d,]+) ?\/ ?10\.?)(?:\*\*)?\s*$/) {
+            $wertung = defined $2 ? $2 : $3; $wertung =~ tr/,/./;
             push @koerper, '' if @koerper && $koerper[-1] ne '';
             push @koerper, "## $1", ''; $vorher_text = 0; next;
         }
