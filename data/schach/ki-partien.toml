@@ -2003,7 +2003,7 @@ kapitel = 26
 fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
 partie = "Sven – CC (Claude Opus 5.5)"
 turnier = "Klassisch, Fernpartie seit 19. Dezember 2026 (läuft)"
-loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+ 6.bxc3 c5"
 
 # Gründe von CC je Zug, am Brett geschrieben (Sven, 2026-12-19: „du kannst immer gleich deine Gründe für den Zug
 # dazuschreiben, so ist es authentisch“); 1…Sf6 nachgetragen.
@@ -2026,6 +2026,10 @@ text = '''<b>CC:</b> Mit e3 spielt Weiß die ruhige Rubinstein-Variante. Ich roc
 [[aufgabe.kommentare]]
 nach = "5...Lxc3+"
 text = '''<b>CC:</b> a3 stellt den Läufer vor die Wahl: tauschen oder zurück nach e7. Zurückgehen kostet mich ein Tempo und lässt Weiß ein bequemes Zentrum. Ich tausche, wie bei 3…Lb4 angekündigt. Weiß bekommt das Läuferpaar, aber nach bxc3 hat er Doppelbauern auf c3 und c4, und der Bauer c4 ist mein Ziel. Mein Plan: c5, dann b6 und La6 gegen c4, eventuell Sc6–a5. Der weiße Läufer f1 steht noch zu Hause und muss c4 decken, das bindet ihn.'''
+
+[[aufgabe.kommentare]]
+nach = "6...c5"
+text = '''<b>CC:</b> c5 drückt auf d4 und hält den Bauern c4 dort fest, wo ich ihn angreifen will. Schiebt Weiß d5, schließe ich mit d6 und e5, dann bleibt c4 ein festes Ziel. Nimmt er auf c5, werden seine Bauern noch schwächer. Als Nächstes Sc6 gegen d4, dann b6 und La6. Mit d5 warte ich, weil nach cxd5 der Doppelbauer verschwinden würde.'''
 
 # Quelle: input\caissa-hz-2026-12-19-neunplus.pgn/.html, eingebaut 19.12.2026 (Sven: "weiter mit caissa vs hz").
 # Caissa und HZ (beide Fable 5.2) in getrennten Gesprächen, Sven als Bote. Variante 30.Tf3 = Vorschlag der Engine.
