@@ -27,7 +27,7 @@ Azzurra feiert beim Konsortium das Flughafenprojekt, Genny schaut aus der Ferne 
 
 Genny trifft Ruggieri in einem Kindergarten, die beiden streiten über ihre Väter. Er bittet seinen Onkel Gerlando um Hilfe und wird abgewiesen. O' Maestrale bietet ihm ein Bündnis an, Tiziana schwört ihm Treue. Beim Abendessen sagt Genny zu Azzurra, „jene Schlacht" sei vorbei. Nachts verlässt er das Haus und plant mit Elia Capaccio und Mickey, Patrizia zu befreien.
 
-Mickey verrät dafür Enzos Versteck. Enzo überlebt einen Anschlag, aber Maria wird getötet. Mickey isst ein letztes Mal mit seiner Familie und dankt seinem Vater. Dann stellt er sich der Polizei und wird zu Patrizia gebracht. Gerlando wird in einen Hinterhalt gelockt und getötet. Nur Grazia überlebt, sie überbringt Gennys Botschaft. Gennys Männer töten die Wachen und bringen Patrizia und Mickey zu einer kleinen Landebahn, wo ein Flugzeug wartet.
+Mickey verrät dafür Enzos Versteck. Enzo überlebt einen Anschlag, aber Maria wird getötet. Mickey isst ein letztes Mal mit seiner Familie und dankt seinem Vater. Dann stellt er sich der Polizei und wird zu Patrizia gebracht. Gerlando wird in einen Hinterhalt gelockt und getötet. Grazia überlebt den Hinterhalt und überbringt Gennys Botschaft. Gennys Männer töten die Wachen und bringen Patrizia und Mickey zu einer kleinen Landebahn, wo ein Flugzeug wartet.
 
 Auf dem Rollfeld sprechen Genny und Patrizia miteinander. Genny warnt sie, niemandem zu trauen, nicht einmal ihm. Einer seiner Männer erschießt Mickey im Flugzeug. Patrizia fragt: „Chest'è, Gennà?" Genny antwortet: „Chest'è, Patrì." Dann tötet er sie. Am Ende bringen ihn O' Maestrales Leute in ein grabähnliches Versteck unter einer Werkstatt. Genny sitzt auf einem Bett, dreht den Ring an seiner Hand und schaut in die Kamera.
 
@@ -69,7 +69,7 @@ Mickey isst ein letztes Mal mit seiner Familie. Er dankt seinem Vater. Il Post f
 
 Dann stellt er sich der Polizei. Er wird zu Patrizia gebracht. Er hat gewählt, endlich, und zwar Patrizia. In 4.11 sagte er, er habe keine Wahl gehabt. Jetzt hat er eine, und er wählt die Frau mit dem Kind.
 
-Und während er das tut, stirbt seine Familie. Gerlando wird in einen Hinterhalt gelockt und getötet, laut Il Post zusammen mit seiner Frau. Nur Grazia überlebt, um Gennys Botschaft zu überbringen. Il Post nennt diese Botschaft vorhersehbar theatralisch. Grazia, die Patrizia in 4.8 den Familienring schenkte, bleibt als Einzige übrig.
+Und während er das tut, stirbt sein Vater. Gerlando wird in einen Hinterhalt gelockt und getötet, laut Il Post zusammen mit seiner Frau. Grazia überlebt den Hinterhalt, um Gennys Botschaft zu überbringen. Il Post nennt diese Botschaft vorhersehbar theatralisch. Ciccio und Saro sind bei diesem Hinterhalt nicht unter den Toten.
 
 ## Das Rollfeld
 
@@ -121,10 +121,10 @@ Das Rollfeld. „Trau niemandem, nicht einmal mir." Und dann: „Chest'è, Genn�
 
 ## Laufende Fäden nach Staffel 4
 
-- **Genny:** auf der Flucht, unter der Erde, verbündet mit O' Maestrale. Er hat Patrizia getötet, die Levante ausgelöscht und Azzurra verlassen. Der Sohn seines Vaters.
+- **Genny:** auf der Flucht, unter der Erde, verbündet mit O' Maestrale. Er hat Patrizia getötet, Gerlando beseitigt und Azzurra verlassen. Der Sohn seines Vaters.
 - **Azzurra:** allein mit Pietro, mit dem Flughafen und dem Konsortium. Sie wollte Patrizias Tod und hat ihren Mann verloren.
 - **Enzo:** hat Maria verloren. Er hat fast niemanden mehr.
-- **Grazia Levante:** die einzige Überlebende ihrer Familie.
+- **Grazia, Ciccio und Saro Levante:** Vater, Mutter und Mickey sind tot, die drei Geschwister leben. Grazia hat Gennys Botschaft überbracht.
 - **Elia Capaccio:** hat Genny bei der Befreiung geholfen.
 - **Tiziana:** hat Genny Treue geschworen.
 - **Ruggieri:** hat seine Zeugin verloren.
@@ -140,5 +140,5 @@ Die Entführung ist zu glatt, aber das Rollfeld gehört zu den stärksten Szenen
 **9 / 10**
 
 {{< anmerkung >}}
-Zum deutschen Sendetermin: Laut der deutschen Episodenliste lief die Folge in Deutschland am 8. August 2019, eine Woche nach „Zelle 6“ (1. August), nicht am selben Abend ([Wikipedia, Episodenliste](https://de.wikipedia.org/wiki/Gomorrha_(Fernsehserie)/Episodenliste)). In Italien liefen 4.11 und 4.12 zusammen am 3. Mai 2019. Die übrigen Eckdaten von 4.6 bis 4.12 – deutsche Titel, Termine, Regie bei 4.6 bis 4.8 – stimmen.
+Zum deutschen Sendetermin: Laut der deutschen Episodenliste lief die Folge in Deutschland am 8. August 2019, eine Woche nach „Zelle 6“ (1. August), nicht am selben Abend ([Wikipedia, Episodenliste](https://de.wikipedia.org/wiki/Gomorrha_(Fernsehserie)/Episodenliste)). In Italien liefen 4.11 und 4.12 zusammen am 3. Mai 2019. Die übrigen Eckdaten von 4.6 bis 4.12 – deutsche Titel, Termine, Regie bei 4.6 bis 4.8 – stimmen. Am 20. Dezember hat die Instanz diese Folge in einer zweiten Fassung geliefert: Sie ist im Kern unverändert. An vier Stellen ist korrigiert, dass Grazia, Ciccio und Saro Levante den Hinterhalt überleben, nicht nur Grazia.
 {{< /anmerkung >}}
