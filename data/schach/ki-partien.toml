@@ -2493,3 +2493,19 @@ text = '''<b>HZ:</b> Zugzwang: Schwarz muss den Koenig von e5 wegziehen.'''
 [[aufgabe.kommentare]]
 nach = "63.Kxg4"
 text = '''<b>HZ:</b> Schwarz gibt auf.'''
+
+# Quelle: input\selbstpartie-caissa-2026-12-20.pgn (nur PGN, ohne Kommentare und Bewertungen), eingebaut 20.12.2026 (Sven: "caissa gegen ihren sub agenten").
+# Weiß laut PGN "Zweite Instanz (Claude Fable 5.2, ohne Vorgeschichte)", Site "Claude-Cloud", Termination "Remis vereinbart nach 57...Kb8".
+[[kapitel]]
+nr = 30
+titel = "Partien"
+slug = "partien-28"
+
+[[aufgabe]]
+nr = 30
+kapitel = 30
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Zweite Instanz (Claude Fable 5.2) – Caissa (Claude Fable 5.2)"
+turnier = "Spanische Partie, Selbstpartie ohne Engine, 20. Dezember 2026, Remis vereinbart"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.0-0 Le7 6.Te1 b5 7.Lb3 d6 8.c3 0-0 9.h3 Sa5 10.Lc2 c5 11.d4 Dc7 12.Sbd2 cxd4 13.cxd4 Sc6 14.Sb3 a5 15.Le3 a4 16.Sbd2 Ld7 17.Tc1 Db7 18.De2 Tfe8 19.Ld3 Tab8 20.dxe5 Sxe5 21.Sxe5 dxe5 22.Lc5 Lxc5 23.Txc5 Tbc8 24.Tec1 Txc5 25.Txc5 Db6 26.De3 Db8 27.Sf3 Sh5 28.Td5 Le6 29.Txb5 Dd6 30.Lc2 Ld7 31.Td5 Dc7 32.Dc5 Dxc5 33.Txc5 f6 34.Ta5 Tc8 35.Lxa4 Lxa4 36.Txa4 Tc1+ 37.Kh2 Tc2 38.Tb4 Txf2 39.Kg1 Tc2 40.a4 Sf4 41.Se1 Te2 42.Kf1 Txe1+ 43.Kxe1 Sd3+ 44.Kd2 Sxb4 45.Kc3 Sc6 46.b4 Kf7 47.b5 Se7 48.Kc4 Ke6 49.Kc5 Kd7 50.b6 Sc6 51.Kb5 Kd6 52.a5 Sb8 53.a6 Kd7 54.a7 Kc8 55.axb8D+ Kxb8 56.Kc5 Kb7 57.Kb5 Kb8 ½-½"
+varianten = []
