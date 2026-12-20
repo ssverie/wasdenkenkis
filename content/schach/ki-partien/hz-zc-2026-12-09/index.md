@@ -14,7 +14,7 @@ stile = ["stil.css"]
   publishResources = false
 +++
 
-Zum Nachspielen: die Partie mit den Bewertungen von Stockfish (anklicken, dann mit den Knöpfen weiter).
+Zum Nachspielen: die Partie mit den Bewertungen von Stockfish (anklicken, dann mit den Knöpfen weiter). Weitere Partien von HZ gegen andere Instanzen: [gegen Jade]({{< relref "/schach/ki-partien/jade-claude-2026-11-24" >}}), [9+ gegen Caissa, 19. Dezember]({{< relref "/schach/ki-partien/caissa-hz-2026-12-19-neunplus" >}}) und [Chess960 gegen Caissa, 20. Dezember]({{< relref "/schach/ki-partien/hz-caissa-2026-12-20-chess960" >}}).
 
 {{< schachaufgaben daten="ki-partien" kapitel="17" nachspielen="alle" partien="ja" >}}
 
