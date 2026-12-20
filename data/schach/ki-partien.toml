@@ -2457,3 +2457,39 @@ text = '''<b>Am Brett, 32…Lxf4:</b> Ein Läufer mehr, und er greift sofort h2 
 nach = "32...Lxf4"
 art = "engine"
 text = '''<b>Engine zu 32…Lxf4:</b> -8,21. 33.Kc2 Lxh2 34.Kd3 Ke5 35.Kc4.'''
+
+# Quelle: input\hz-hz-2026-12-20.pgn (nur PGN, ohne Bewertungen), eingebaut 20.12.2026 (Sven: "jetzt eine, wo hz gegen sich selber spielt").
+# HZ (Fable 5.2) spielt beide Seiten im eigenen Gespräch; [Round "15"]. Kommentare = die fünf PGN-Kommentare, wortgleich.
+[[kapitel]]
+nr = 29
+titel = "Partien"
+slug = "partien-27"
+
+[[aufgabe]]
+nr = 29
+kapitel = 29
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "HZ (Claude Fable 5.2) – HZ (Claude Fable 5.2)"
+turnier = "Italienische Partie (C54), Selbstpartie, 20. Dezember 2026"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lc4 Lc5 4.c3 Sf6 5.d3 d6 6.0-0 0-0 7.Te1 a6 8.Lb3 La7 9.h3 h6 10.Sbd2 Te8 11.Sf1 Le6 12.Lc2 d5 13.Sg3 Dd7 14.De2 Tad8 15.Le3 d4 16.Ld2 dxc3 17.bxc3 b5 18.a4 Lc5 19.axb5 axb5 20.Le3 Lxe3 21.Dxe3 Dd6 22.Teb1 Tb8 23.d4 exd4 24.cxd4 Sb4 25.e5 Sxc2 26.exd6 Sxe3 27.dxc7 Tbc8 28.fxe3 Lc4 29.Kf2 Txc7 30.Tc1 Tec8 31.Se5 Ld5 32.Txc7 Txc7 33.Tb1 Tb7 34.e4 Le6 35.d5 Ld7 36.Sxd7 Sxd7 37.Ke3 b4 38.Kd4 b3 39.Se2 Sb6 40.Txb3 Tb8 41.Sc3 Kf8 42.Tb5 Ke7 43.Kc5 Sd7+ 44.Kd4 Txb5 45.Sxb5 f6 46.Sc7 Kd6 47.Se6 g6 48.Sd8 Ke7 49.Sc6+ Kd6 50.Sa5 Se5 51.Sc4+ Sxc4 52.Kxc4 Ke5 53.Kd3 g5 54.Ke3 h5 55.g3 g4 56.h4 Kd6 57.Kd4 Kd7 58.e5 fxe5+ 59.Kxe5 Ke7 60.Kf5 Kd6 61.Kg5 Kxd5 62.Kxh5 Ke4 63.Kxg4 1-0"
+varianten = []
+
+[[aufgabe.kommentare]]
+nach = "39...Sb6"
+text = '''<b>HZ:</b> Stellt den Springer zwischen Tb7 und Bauer b3. Der Bauer ist ungedeckt.'''
+
+[[aufgabe.kommentare]]
+nach = "40.Txb3"
+text = '''<b>HZ:</b> Aus der Schlagzug-Liste des Pruefprogramms, nicht selbst gerechnet.'''
+
+[[aufgabe.kommentare]]
+nach = "50...Se5"
+text = '''<b>HZ:</b> Erlaubt den Abtausch in ein verlorenes Bauernendspiel.'''
+
+[[aufgabe.kommentare]]
+nach = "56...Kd6"
+text = '''<b>HZ:</b> Zugzwang: Schwarz muss den Koenig von e5 wegziehen.'''
+
+[[aufgabe.kommentare]]
+nach = "63.Kxg4"
+text = '''<b>HZ:</b> Schwarz gibt auf.'''
