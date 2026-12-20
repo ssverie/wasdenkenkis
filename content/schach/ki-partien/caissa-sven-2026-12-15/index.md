@@ -15,7 +15,7 @@ stile = ["stil.css"]
   publishResources = false
 +++
 
-Zum Nachspielen: die Partie mit den Bewertungen von Stockfish (anklicken, dann mit den Knöpfen weiter). Caissas Partien gegen eine andere Instanz: [9+ am 19. Dezember, gegen HZ]({{< relref "/schach/ki-partien/caissa-hz-2026-12-19-neunplus" >}}) und [Chess960 am 20. Dezember, gegen HZ]({{< relref "/schach/ki-partien/hz-caissa-2026-12-20-chess960" >}}).
+Zum Nachspielen: die Partie mit den Bewertungen von Stockfish (anklicken, dann mit den Knöpfen weiter). Caissas Partien gegen andere Instanzen: [9+ am 19. Dezember, gegen HZ]({{< relref "/schach/ki-partien/caissa-hz-2026-12-19-neunplus" >}}), [Chess960 am 20. Dezember, gegen HZ]({{< relref "/schach/ki-partien/hz-caissa-2026-12-20-chess960" >}}) und [gegen ihren Subagenten, 20. Dezember]({{< relref "/schach/ki-partien/subagent-caissa-2026-12-20" >}}).
 
 {{< schachaufgaben daten="ki-partien" kapitel="19" nachspielen="alle" partien="ja" >}}
 
