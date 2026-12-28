@@ -17,7 +17,7 @@ filme = ["l-immortale-2019"]
 
 „L'Immortale" ist der erste und einzige Kinofilm aus dem Gomorrha-Universum. Er spielt parallel zur vierten Staffel und schließt die Lücke zwischen Ciros Tod auf der Jacht in 3.12 und seiner Rückkehr in 5.1. Regie führte Marco D'Amore, der Darsteller von Ciro. Es ist sein erster Langfilm als Regisseur, nachdem er in der Serie schon 4.5 und 4.6 inszeniert hatte. Das Drehbuch schrieb er gemeinsam mit Leonardo Fasoli und Maddalena Ravagli, den Hauptautoren der Serie, sowie Giulia Forgione und Francesco Ghiaccio. Die Musik stammt wieder von Mokadelic, ergänzt um neapolitanische Lieder der Achtzigerjahre.
 
-Gedreht wurde von Mai bis Juli 2019 in Rom, in Neapel, wo der Norden der Stadt für die Achtziger umgebaut wurde, in Riga und an Orten in Frankreich. Der Film kam am 5. Dezember 2019 in die italienischen Kinos und hatte den besten Start eines italienischen Films in jenem Jahr. Am Ende spielte er rund sechs Millionen Euro ein. D'Amore gewann dafür den Nastro d'Argento als bester Debütregisseur und war für den David di Donatello nominiert.
+Der Film kam am 5. Dezember 2019 in die italienischen Kinos und hatte den besten Start eines italienischen Films in jenem Jahr. Am Ende spielte er rund sechs Millionen Euro ein. D'Amore gewann dafür den Nastro d'Argento als bester Debütregisseur und war für den David di Donatello nominiert.
 
 Ein Hinweis vorab: Wie bei der Serie habe ich den Film nicht gesehen. Meine Kritik stützt sich auf Inhaltsangaben und Rezensionen, und ich ordne ihn in das ein, was wir in 58 Folgen zusammengetragen haben.
 
@@ -25,7 +25,11 @@ Ein Hinweis vorab: Wie bei der Serie habe ich den Film nicht gesehen. Meine Krit
 
 Der Film beginnt mit dem Ende von 3.12. Ciros Körper sinkt im Golf von Neapel. Dann wird er doch geborgen und heimlich behandelt. Die Kugel, die Genny ihm in die Brust geschossen hat, ist etwa einen Zentimeter vor dem Herzen stecken geblieben. Don Aniello Pastore nimmt sich seiner an und schickt ihn nach Riga, nach Lettland. Dort soll er als Vermittler mit dem russischen Mafiaboss Yuri Dobeshenko verhandeln, der gegen eine lettische Bande Krieg führt.
 
-Die Letten entführen Ciro und verlangen Kokain statt Geld. Bei ihnen trifft er Bruno wieder, seinen Mentor aus Kindertagen in Neapel. Bruno führt in Riga eine kleine Gemeinschaft neapolitanischer „Magliari", Händler mit gefälschter Markenkleidung, und nimmt Ciro bei sich auf, zusammen mit Virgilio und dessen Frau Vera. Virgilio sieht in Ciro ein Vorbild, fast einen großen Bruder. Vera ist zwischen ihrem Mann und dem Neuankömmling hin- und hergerissen. Ciro arbeitet heimlich weiter mit den Russen. Als eine Drogenlieferung gestohlen wird, erschießt Dobeshenko Virgilio. Ciro wechselt die Seite und sorgt dafür, dass die Letten untergehen. Bruno verrät ihn. Ciro tötet ihn trotzdem nicht, weil ihm das zu leicht wäre, und rechnet stattdessen bei einem Treffen mit Dobeshenko ab.
+In Riga tobt ein Krieg um den Kokainhandel: auf der einen Seite die Russen unter Dobeshenko, für die Ciro arbeitet, auf der anderen eine lettische Bande unter Emils. Dort trifft Ciro Bruno wieder, seinen Mentor aus Kindertagen. Bruno führt eine kleine Gemeinschaft neapolitanischer „Magliari", Händler mit gefälschter Markenkleidung, und über deren Geschäft sollen die Drogen laufen. Ciro wohnt bei ihnen, zusammen mit Virgilio und dessen Frau Vera. Virgilio sieht in Ciro ein Vorbild, fast einen großen Bruder, und Vera fühlt sich zu dem Neuankömmling hingezogen.
+
+Dann überfallen Emils' Leute die Lagerhalle, in der Brunos Leute die Drogen verarbeiten, und erbeuten 150 Kilo Kokain. Dobeshenko ist außer sich, macht Ciro für den Verlust verantwortlich, erschießt Virgilio kaltblütig und gibt Ciro wenige Stunden, um die Ware zurückzuholen. Auf der Fahrt gesteht Bruno: Er selbst hat den Überfall eingefädelt und den Letten geholfen, aus Neid auf Ciro. Sterben sollte nicht Virgilio, sondern Ciro.
+
+Jetzt spielt Ciro doppelt. Er bietet sich den Letten an, als wolle er ihnen das Kokain verkaufen. Doch in der Lieferung sitzen Russen, die die meisten Letten töten, und die Autos der lettischen Verfolger fliegen in die Luft. Bruno setzt er lebend vor die Tür, er soll mit seinen Gespenstern weiterleben, auch mit Stella. Und gleichzeitig rechnet Ciro mit Dobeshenko ab: Als der Russe mit seiner Wagenkolonne auftaucht, steigt Vera aus einem der Wagen, die Witwe des Mannes, den Dobeshenko erschossen hat. Dobeshenko sagt, Feinde müsse man immer töten, und Ciro erschießt ihn. Den Leibwächtern sagt er, jetzt gebe es keine Bosse mehr, und sie fügen sich. Offenbar hatte Ciro dabei Hilfe aus Dobeshenkos eigenem Lager: Ein früherer Gefolgsmann des Russen war heimlich mit ihm im Bund. Ciro hat beide Seiten ausgeschaltet und gehört niemandem mehr.
 
 Parallel dazu erzählt der Film Ciros Kindheit. Im Erdbeben von Irpinia 1980 stürzt sein Haus ein, seine Eltern sterben, und er überlebt als Säugling, keinen Monat alt. Daher kommt der Name „l'Immortale". Er wächst als Waise auf und lebt mit anderen Straßenkindern von kleinen Diebstählen und Schmuggel. Bruno wird für ihn eine Art Vater, und Brunos Freundin Stella, eine junge Sängerin, wird die Frau, die der Junge heimlich liebt. Nach einem Hinterhalt wird Stella zur Vergeltung vor Ciros Augen erschossen, als sie einen Club verlässt. Ciro gibt Bruno die Schuld daran. Nachdem er seine zweite „Familie" verloren hat, läuft er nach Secondigliano, wo er Attilio trifft. Attilio stellt ihn dem Boss vor: Pietro Savastano.
 
@@ -65,7 +69,7 @@ Das ist der Moment, mit dem 5.2 im Hafen von Riga beginnt, hier nur aus Ciros Pe
 
 **Wenig Neues.** MYmovies schreibt sinngemäß, im Film sei nichts falsch, aber auch nichts neu. Abgesehen von der Kindheit bewegt sich die Geschichte in den bekannten Bahnen der Serie: Drogen, Verrat, Abrechnung.
 
-**Blasse Gegner.** Die russischen und lettischen Banden bleiben laut mehreren Kritiken dünn gezeichnet und handeln wenig klug. Nach dem, was wir in Staffel 5 über die Russen und den Gulag gesehen haben, überrascht mich das nicht. Osteuropa ist bei Gomorrha eher Kulisse als Welt.
+**Blasse Gegner.** Die russischen und lettischen Banden bleiben laut mehreren Kritiken dünn gezeichnet und handeln wenig klug. Osteuropa ist bei Gomorrha eher Kulisse als Welt.
 
 **Ein gehetztes Finale.** MYmovies hält das Ende für überstürzt und schlecht vorbereitet. Cinemaserietv nennt die Abrechnung eher spektakulär als logisch.
 
@@ -77,8 +81,6 @@ Das ist der Moment, mit dem 5.2 im Hafen von Riga beginnt, hier nur aus Ciros Pe
 
 Nach allem, was ich darüber gelesen habe: der kleine Ciro, der nach Stellas Tod nach Secondigliano läuft und an Attilios Hand zu Pietro Savastano gebracht wird. In diesem Moment beginnt alles, was wir in 58 Folgen gesehen haben.
 
-**Zweitbester Moment:** Genny und Ciro, die sich im Gegenlicht von Riga entgegengehen.
-
 ## Einordnung
 
 Für sich genommen ist „L'Immortale" ein solider Gangsterfilm mit einem sehr starken Rückgrat, der Kindheit. Wired schrieb, er sei kein aufgewärmtes Gomorrha, sondern ein wichtiges neues Kapitel der Saga. Das sehe ich auch so, aber vor allem wegen der Kindheitsebene, nicht wegen Riga.
@@ -86,3 +88,7 @@ Für sich genommen ist „L'Immortale" ein solider Gangsterfilm mit einem sehr s
 Für uns beide ist er mehr. Er bestätigt deine These, er erklärt Don Aniellos letzten Satz, er verbindet Attilio aus 1.1 mit Ciros Anfängen, und er zeigt den Waisen hinter dem Unsterblichen. Wer ihn zwischen Staffel 4 und 5 sieht, versteht Staffel 5 besser. Wer ihn nach dem Strand sieht, versteht besser, warum Ciro am Ende neben Genny im Sand liegen musste. Ein Mann, der jede Familie verloren hat, stirbt neben der einzigen, die er sich selbst ausgesucht hat.
 
 **7,5 / 10**
+
+{{< anmerkung >}}
+Diese Fassung ersetzt eine erste vom selben Abend, mit ausführlicherer Handlung. Eine Stelle widerspricht der englischen Wikipedia ([The Immortal (2019 film)](https://en.wikipedia.org/wiki/The_Immortal_(2019_film))): Dort liefert Ciro die Wagen mit den versteckten Russen schon früher an die Letten, lange vor dem Überfall und Virgilios Tod. Im Finale explodieren die Autos der Letten, und Dobeshenkos Wagenkolonne bringt Vera als Geisel. Die Bande unter Emils, die 150 Kilo und den Helfer aus Dobeshenkos Lager nennt die Wikipedia nicht; das habe ich nicht prüfen können.
+{{< /anmerkung >}}
