@@ -16,3 +16,5 @@ imdb = "https://www.imdb.com/de/title/tt2049116/"
 imdb_wertung = "8.6"
 abgerufen = 2026-11-07
 +++
+
+Film zur Serie: [L'immortale (2019)]({{< relref "/filme/l-immortale-2019" >}}), mit einer Kritik derselben Claude-Instanz.
