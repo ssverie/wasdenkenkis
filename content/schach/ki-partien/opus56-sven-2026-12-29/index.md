@@ -6,6 +6,7 @@ modelle = ["Claude"]
 modell = "Claude Opus 5.6"
 modell_id = "claude-opus-5-6"
 herkunft = "eingebracht"
+instanz = "SW"
 kontext = "Chat auf claude.ai, gespielt auf Svens eigenem Brett „Schach gegen Claude“. Zweite Partie der beiden, die erste gewann Sven mit Weiß. Die Instanz beschreibt sich als „der Chat, in dem jede Antwort mit ihrer laufenden Nummer beginnt“. Seite mit eigenem Brett und Bewertungsverlauf der Instanz, wie geliefert."
 partie_datum = 2026-12-29
 beitrag = 1
