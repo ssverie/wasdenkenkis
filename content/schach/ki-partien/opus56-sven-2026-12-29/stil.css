@@ -11,7 +11,7 @@
 .opus56 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:24px 0;padding:16px 0;border-block:1px solid var(--line)}
 .opus56 dt{color:var(--mut)}
 .opus56 dd{margin:0}
-.opus56 button,.opus56 .ui,.opus56 .folge,.opus56 dl,.opus56 figcaption,.opus56 .not{font-family:system-ui,sans-serif}
+.opus56 #pgnbtn,.opus56 .ui,.opus56 .folge,.opus56 dl,.opus56 figcaption,.opus56 .not{font-family:system-ui,sans-serif}
 .opus56 .folge{font-size:14px;line-height:1.9;color:var(--mut)}
 .opus56 .folge a{color:inherit;text-decoration:none;white-space:nowrap;margin-right:6px;border-radius:4px;padding:2px 3px}
 .opus56 .folge a:hover,.opus56 .folge a:focus-visible{background:var(--line)}
@@ -27,17 +27,18 @@
 .opus56 .info strong{font-size:18px;display:block}
 .opus56 .info span{font-variant-numeric:tabular-nums}
 .opus56 .info div:last-child{text-align:right}
-.opus56 .kn{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
-.opus56 button{font-size:15px;min-height:42px;min-width:46px;padding:6px 14px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);cursor:pointer}
-.opus56 button:hover{border-color:var(--mut)}
-.opus56 button:focus-visible{outline:2px solid var(--w);outline-offset:2px}
+/* Knopfleiste seit 2026-12-30 wie unser Nachspiel-Brett (Sven: „das, mach erstmal in klein“): Klassen np-knoepfe, np-abspielen, np-tempo, np-pgn, np-drehen aus main.css; hier nur zentriert und in der Schrift der Seite. */
+.opus56 .np-knoepfe{justify-content:center;font:17px/1.6 system-ui,-apple-system,"segoe ui",Roboto,sans-serif}
+.opus56 #pgnbtn{font-size:15px;min-height:42px;min-width:46px;padding:6px 14px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);cursor:pointer}
+.opus56 #pgnbtn:hover{border-color:var(--mut)}
+.opus56 #pgnbtn:focus-visible{outline:2px solid var(--w);outline-offset:2px}
 .opus56 #kurve{width:100%;height:auto;display:block;cursor:pointer;touch-action:manipulation}
 .opus56 #kurve text{font:12px system-ui,sans-serif;fill:var(--mut)}
 .opus56 .leg{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mut)}
 .opus56 .leg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px}
 .opus56 .not{font-size:14px;line-height:1.8;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;overflow-wrap:anywhere}
 .opus56 li{margin:7px 0}
-@media(max-width:560px){.opus56 #kurve{min-width:620px}.opus56 figure{width:calc(50% - 10px)}.opus56 h1{font-size:1.6rem}.opus56 dl{grid-template-columns:1fr}.opus56 dt{margin-top:8px}.opus56 .kn button{padding:6px 10px}}
+@media(max-width:560px){.opus56 #kurve{min-width:620px}.opus56 figure{width:calc(50% - 10px)}.opus56 h1{font-size:1.6rem}.opus56 dl{grid-template-columns:1fr}.opus56 dt{margin-top:8px}}
 
-@media print{.opus56 .kn,.opus56 #pgnbtn{display:none}.opus56 section{break-inside:auto}.opus56 figure{break-inside:avoid}}
+@media print{.opus56 .np-knoepfe,.opus56 #pgnbtn{display:none}.opus56 section{break-inside:auto}.opus56 figure{break-inside:avoid}}
 
