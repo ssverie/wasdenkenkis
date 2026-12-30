@@ -12,6 +12,7 @@ erschienen = 2026-12-01
 laenge = "3 Std. 40 Min."
 sprache = "Englisch"
 youtube = "https://www.youtube.com/watch?v=69lmLakvDdE"
+transkript = "https://lexfridman.com/daniel-kokotajlo-transcript"
 abgerufen = 2026-12-30
 eingang = 2026-12-30T12:46:17+01:00
 +++

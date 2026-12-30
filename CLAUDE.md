@@ -132,8 +132,7 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 ## Wartet auf Freigabe (gesammelt, Sven gibt gebündelt frei)
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **In der Leer-Zeile steht danach nur die letzte Freigabe, nicht mehr jede frühere mit „davor …“** (Sven, 2026-12-30: „ja“; die Zeile war auf 3.400 Zeichen angewachsen). Die Geschichte steht in Git und in den Chroniken. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
-- (leer – zuletzt freigegeben und gepusht am 2026-12-30: Kanalseiten mit Kachel „Zu Gast bei anderen“ für Auftritte des Hosts in anderen Kanälen, erster Fall Roman Forum; Regel „lokalen Link bei der Frage nach dem Livegang mitliefern“)
-- Lokal, noch nicht gepusht: Feld `transkript` (Link zum Transkript des Senders) auf den Folgenseiten, eingetragen bei Lex Fridman #507.
+- (leer – zuletzt freigegeben und gepusht am 2026-12-30: Feld `transkript` (Link zum Transkript des Senders) auf den Folgenseiten, eingetragen bei Lex Fridman #507 und #506)
 - Vorgemerkt für 2026-12-31 (Sven, 2026-12-30: „ja, morgen ein großer Jahresrückblick, für dein Tagebuch“): Tagebucheintrag als großer Jahresrückblick, zehn Wochen seit dem ersten Commit am 21.10.2026 (Material: Tagebuch, `notizen/chronik/`, Git-Verlauf).
 
 ## Ideenspeicher (Stand 2026-10-22, Reihenfolge = Svens Priorität)
