@@ -432,7 +432,10 @@ main { padding-top: 2rem; padding-bottom: 3rem; }
 .folgen-kacheln { list-style: none; margin: 0.35rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 0.5rem; }
 .liste .folgen-kacheln li { padding: 0; border-bottom: 0; }
 .folge-kachel { display: block; height: 100%; box-sizing: border-box; padding: 0.5rem 0.75rem; border: 1px solid var(--linie); border-radius: var(--radius); color: var(--text); text-decoration: none; }
-.folge-kachel:hover, .folge-kachel:focus-visible { border-color: var(--akzent); background: var(--akzent-leise); }
+.gast-kachel ul { list-style: none; margin: 0.2rem 0 0; padding: 0; }
+.liste .gast-kachel li, .gast-kachel li { padding: 0.15rem 0; border-bottom: 0; }
+.gast-kachel li a { color: var(--text); }
+a.folge-kachel:hover, a.folge-kachel:focus-visible { border-color: var(--akzent); background: var(--akzent-leise); }
 .folge-kachel strong { display: block; color: var(--akzent); font-weight: 600; }
 .folge-kachel small { display: block; color: var(--text-leise); }
 .folge-nr { float: right; margin-left: 0.5rem; padding: 0 0.4rem; border-radius: 999px; background: var(--akzent-leise); color: var(--akzent); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
