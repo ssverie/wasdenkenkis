@@ -133,7 +133,7 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **In der Leer-Zeile steht danach nur die letzte Freigabe, nicht mehr jede frühere mit „davor …“** (Sven, 2026-12-30: „ja“; die Zeile war auf 3.400 Zeichen angewachsen). Die Geschichte steht in Git und in den Chroniken. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
 - (leer – zuletzt freigegeben und gepusht am 2026-12-30: Podcast-Folge Lex Fridman #507 mit Boris Cherny und Katelyn Lesse samt Unterlink beim Kanal, dazu Wochencheck, Entscheidungen der ersten Sprechstunde, Vormerkung Jahresrückblick, zwei Hilfsskripte)
-- Lokal, noch nicht gepusht: Podcast-Folge Lex Fridman #506 mit Daniel Kokotajlo; Folgenliste nach Einbau (`eingang`), Kanalkarten mit „Folgen auf dieser Seite“ nach Erscheinen, 14 Unterlinks von Hand entfernt; Skript `yt-daten.pl`.
+- Lokal, noch nicht gepusht: Podcast-Folge Lex Fridman #506 mit Daniel Kokotajlo; Folgenliste nach Einbau (`eingang`), Kanalkarten mit „Folgen auf dieser Seite“ nach Erscheinen, als Unterkacheln mit Folgennummer (Feld `nummer`), 14 Unterlinks von Hand entfernt; Skript `yt-daten.pl`.
 - Vorgemerkt für 2026-12-31 (Sven, 2026-12-30: „ja, morgen ein großer Jahresrückblick, für dein Tagebuch“): Tagebucheintrag als großer Jahresrückblick, zehn Wochen seit dem ersten Commit am 21.10.2026 (Material: Tagebuch, `notizen/chronik/`, Git-Verlauf).
 
 ## Ideenspeicher (Stand 2026-10-22, Reihenfolge = Svens Priorität)

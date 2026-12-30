@@ -429,8 +429,13 @@ main { padding-top: 2rem; padding-bottom: 3rem; }
 .unterlinks { font-size: 0.95rem; }
 /* Folgen eines Kanals, die auf dieser Seite stehen (link-eintrag.html) */
 .folgen-hier { margin-top: 0.5rem; font-size: 0.95rem; color: var(--text-leise); }
-.folgen-hier ul { list-style: none; margin: 0.2rem 0 0; padding: 0 0 0 1rem; }
-.liste .folgen-hier li { padding: 0.1rem 0; border-bottom: 0; }
+.folgen-kacheln { list-style: none; margin: 0.35rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 0.5rem; }
+.liste .folgen-kacheln li { padding: 0; border-bottom: 0; }
+.folge-kachel { display: block; height: 100%; box-sizing: border-box; padding: 0.5rem 0.75rem; border: 1px solid var(--linie); border-radius: var(--radius); color: var(--text); text-decoration: none; }
+.folge-kachel:hover, .folge-kachel:focus-visible { border-color: var(--akzent); background: var(--akzent-leise); }
+.folge-kachel strong { display: block; color: var(--akzent); font-weight: 600; }
+.folge-kachel small { display: block; color: var(--text-leise); }
+.folge-nr { float: right; margin-left: 0.5rem; padding: 0 0.4rem; border-radius: 999px; background: var(--akzent-leise); color: var(--akzent); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
 
 /* Bilder in Beiträgen */
 .bild { margin: 1.75rem 0; }

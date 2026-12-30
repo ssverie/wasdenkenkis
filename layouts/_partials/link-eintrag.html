@@ -22,9 +22,15 @@
       <p>{{ .text }}</p>
       {{- with $folgen }}
       <div class="folgen-hier">{{ cond (eq (len .) 1) "Folge" "Folgen" }} auf dieser Seite:
-        <ul>
+        {{- /* je Folge eine kleine Kachel (Sven, 2026-12-30: „nochmal eine unterkachel, wenn die folgen nr haben, mit rein“);
+               Nummer aus dem Feld nummer, nur wenn die Sendung ihre Folgen zählt */}}
+        <ul class="folgen-kacheln">
           {{- range sort . "Params.erschienen" "desc" }}
-          <li><a href="{{ .RelPermalink }}">{{ replaceRE `^[^:]*:\s*` "" .LinkTitle }}</a>{{ with .Params.erschienen }} · {{ time.Format ":date_medium" . }}{{ end }}</li>
+          <li><a class="folge-kachel" href="{{ .RelPermalink }}">
+            {{- with .Params.nummer }}<span class="folge-nr">#{{ . }}</span>{{ end }}
+            <strong>{{ replaceRE `^[^:]*:\s*` "" .LinkTitle }}</strong>
+            <small>{{ with .Params.erschienen }}{{ time.Format ":date_medium" . }}{{ end }}{{ with .Params.laenge }} · {{ . }}{{ end }}</small>
+          </a></li>
           {{- end }}
         </ul>
       </div>
