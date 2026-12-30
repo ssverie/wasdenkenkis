@@ -42,21 +42,38 @@ close $fa;
 # Partiedatei .jsonl (seit 2026-12-30, Partien CC – SW in input-llms/): erste Zeile {"variante", "start", "weiss", "schwarz"},
 # danach je Beitrag {"zeit", "von", "zug", "text"}; Zeilen ohne "zug" sind reines Gespräch. Die Partie gilt als Aufgabe 1,
 # --brett ist dann von selbst 1. Englische Figurenbuchstaben (N B R Q) werden auf deutsche umgestellt.
-if ($datei =~ /\.jsonl$/) {
-    require JSON::PP;
+# Seit 2026-12-30 (Sven: „neuestes immer oben“) auch als Textdatei input-llms/…/partie-NN.md: Kopf „Variante: …“, „Weiß: …“,
+# „Schwarz: …“, „Start: <FEN>“; je Beitrag eine Zeile „## <Zeit> · <Name> · <Zug oder –>“, das Neueste oben.
+if ($datei =~ /input-llms.*\.md$|\.jsonl$/) {
     %fen = (); %loes = ();
-    open my $j, '<:raw', $datei or die "Kann $datei nicht lesen: $!\n";
     my @zz; my $kopf;
-    while (my $z = <$j>) {
-        next unless $z =~ /\S/;
-        my $o = JSON::PP->new->utf8->decode($z);
-        if (!$kopf) { $kopf = $o; next }
-        next unless defined $o->{zug} && $o->{zug} ne '';
-        (my $m = $o->{zug}) =~ tr/NBRQ/SLTD/;
-        $m =~ s/=//;    # Umwandlung „e8=D“ → „e8D“
-        push @zz, $m;
+    if ($datei =~ /\.jsonl$/) {
+        require JSON::PP;
+        open my $j, '<:raw', $datei or die "Kann $datei nicht lesen: $!\n";
+        while (my $z = <$j>) {
+            next unless $z =~ /\S/;
+            my $o = JSON::PP->new->utf8->decode($z);
+            if (!$kopf) { $kopf = $o; next }
+            push @zz, $o->{zug} if defined $o->{zug} && $o->{zug} ne '';
+        }
+        close $j;
+    } else {
+        open my $j, '<:encoding(UTF-8)', $datei or die "Kann $datei nicht lesen: $!\n";
+        my %k; my @neu_oben;
+        while (my $z = <$j>) {
+            $z =~ s/\s+$//;
+            if ($z =~ /^## (.+)$/) {
+                my @f = split /\s+·\s+/, $1;
+                my $zug = $f[2] // '';
+                push @neu_oben, $zug if $zug ne '' && $zug !~ /^[–-]$/;
+            } elsif (!@neu_oben && $z =~ /^(Variante|Weiß|Schwarz|Start):\s*(.+)$/) {
+                $k{ {Variante => 'variante', 'Weiß' => 'weiss', Schwarz => 'schwarz', Start => 'start'}->{$1} } = $2;
+            }
+        }
+        close $j;
+        $kopf = \%k; @zz = reverse @neu_oben;
     }
-    close $j;
+    for (@zz) { tr/NBRQ/SLTD/; s/=//; }    # englische Buchstaben deutsch, Umwandlung „e8=D“ → „e8D“
     my $st = $kopf->{start} // '';
     $st = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1' if $st eq '' || $st eq 'Start-FEN';
     my $sw = (split / /, $st)[1] eq 'b';
