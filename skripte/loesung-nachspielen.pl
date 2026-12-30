@@ -39,6 +39,42 @@ while (<$fa>) {
     if ($mit_var && /^varianten = \[(.*)\]/) { my $l = $1; $var{$nr} = [ $l =~ /"([^"]*)"/g ] }
 }
 close $fa;
+# Partiedatei .jsonl (seit 2026-12-30, Partien CC – SW in input-llms/): erste Zeile {"variante", "start", "weiss", "schwarz"},
+# danach je Beitrag {"zeit", "von", "zug", "text"}; Zeilen ohne "zug" sind reines Gespräch. Die Partie gilt als Aufgabe 1,
+# --brett ist dann von selbst 1. Englische Figurenbuchstaben (N B R Q) werden auf deutsche umgestellt.
+if ($datei =~ /\.jsonl$/) {
+    require JSON::PP;
+    %fen = (); %loes = ();
+    open my $j, '<:raw', $datei or die "Kann $datei nicht lesen: $!\n";
+    my @zz; my $kopf;
+    while (my $z = <$j>) {
+        next unless $z =~ /\S/;
+        my $o = JSON::PP->new->utf8->decode($z);
+        if (!$kopf) { $kopf = $o; next }
+        next unless defined $o->{zug} && $o->{zug} ne '';
+        (my $m = $o->{zug}) =~ tr/NBRQ/SLTD/;
+        $m =~ s/=//;    # Umwandlung „e8=D“ → „e8D“
+        push @zz, $m;
+    }
+    close $j;
+    my $st = $kopf->{start} // '';
+    $st = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1' if $st eq '' || $st eq 'Start-FEN';
+    my $sw = (split / /, $st)[1] eq 'b';
+    my ($n, @l) = ((split / /, $st)[5] // 1);
+    for my $i (0 .. $#zz) {
+        my $schwarz = ($i + $sw) % 2;
+        push @l, $schwarz ? ($i == 0 ? "$n...$zz[$i]" : $zz[$i]) : "$n.$zz[$i]";
+        $n++ if $schwarz;
+    }
+    $fen{1} = $st; $loes{1} = join ' ', @l;
+    $brett_nr //= 1;
+    print "Partie: ", ($kopf->{weiss} // '?'), " – ", ($kopf->{schwarz} // '?'), ", ", ($kopf->{variante} // '?'), ", ", scalar(@zz), " Halbzüge\n";
+    print "Züge: ", ($loes{1} || '–'), "\n";
+    unless (@zz) {
+        print "\nNoch kein Zug, am Zug: ", ($sw ? 'Schwarz' : 'Weiß'), "\nStart: $st\n";
+        exit 0;
+    }
+}
 if ($loesdatei) {
     %loes = (); %var = ();
     open my $in, '<:encoding(UTF-8)', $loesdatei or die "Kann $loesdatei nicht lesen: $!\n";
