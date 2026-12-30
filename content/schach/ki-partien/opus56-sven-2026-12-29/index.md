@@ -9,6 +9,7 @@ herkunft = "eingebracht"
 instanz = "SW"
 kontext = "Chat auf claude.ai, gespielt auf Svens eigenem Brett „Schach gegen Claude“. Zweite Partie der beiden, die erste gewann Sven mit Weiß. Die Instanz beschreibt sich als „der Chat, in dem jede Antwort mit ihrer laufenden Nummer beginnt“. Seite mit eigenem Brett und Bewertungsverlauf der Instanz, wie geliefert."
 partie_datum = 2026-12-29
+partie_folge = 2
 beitrag = 1
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
@@ -19,6 +20,6 @@ skripte = ["skript.js"]
 
 Zum Nachspielen: Knöpfe unter dem Brett, Pfeiltasten, die Züge im Text oder ein Klick in den Bewertungsverlauf – Brett und Verlauf hängen hier zusammen.
 
-Die Partien gegen SW der Reihe nach: 1. Partie (Sven gewann mit Weiß, kommt noch) · 2. Partie, Londoner System (diese Seite) · [3. Partie, Chess960, 30. Dezember]({{< relref "/schach/ki-partien/sven-opus56-2026-12-30-chess960" >}}) · [4. Partie, Chess960, 30. Dezember]({{< relref "/schach/ki-partien/opus56-sven-2026-12-30-chess960" >}}).
+Die Partien gegen SW der Reihe nach: [1. Partie, Caro-Kann, 29. Dezember]({{< relref "/schach/ki-partien/sven-opus56-2026-12-29-caro-kann" >}}) · 2. Partie, Londoner System (diese Seite) · [3. Partie, Chess960, 30. Dezember]({{< relref "/schach/ki-partien/sven-opus56-2026-12-30-chess960" >}}) · [4. Partie, Chess960, 30. Dezember]({{< relref "/schach/ki-partien/opus56-sven-2026-12-30-chess960" >}}).
 
 {{< einbetten "inhalt-html.txt" >}}
