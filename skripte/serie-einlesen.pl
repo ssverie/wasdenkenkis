@@ -129,10 +129,16 @@ for my $f (@ARGV) {
     die "$f: Titel in Versalien – Tabelle mit --versalien angeben: $titel\n" if versal($titel);
     # Langer Einleitungsabsatz an der Titelstelle (GPT-Sopranos ab Staffel 2; Sven, 2026-12-06: „nur den 1. Satz, sieht ja sonst blöd aus“):
     # Titel = erster Satz, der Rest des Absatzes wird der erste Absatz des Textes (Wortlaut und Reihenfolge bleiben).
+    # Ist die lange Zeile genau ein Satz (Breaking Bad 4.11, 2026-12-30), bleibt sie ganz der Titel.
     if (length($titel) > 200) {
-        my ($s1, $rest) = $titel =~ /^(.+?[.!?…][“"’]?)\s+(\S.*)$/ or die "$f: langer Titel ohne Satzende: $titel\n";
-        push @meldung, "Titel = 1. Satz: $s1";
-        $titel = $s1; push @koerper, $rest, '';
+        if (my ($s1, $rest) = $titel =~ /^(.+?[.!?…][“"’]?)\s+(\S.*)$/) {
+            push @meldung, "Titel = 1. Satz: $s1";
+            $titel = $s1; push @koerper, $rest, '';
+        } elsif ($titel =~ /[.!?…][“"’]?\s*$/) {
+            push @meldung, "Titel = ein langer Satz (" . length($titel) . " Zeichen), bleibt ganz";
+        } else {
+            die "$f: langer Titel ohne Satzende: $titel\n";
+        }
     }
 
     my $nr = 1; my $vorher_text = 0;
@@ -142,7 +148,8 @@ for my $f (@ARGV) {
         # „Als Nächstes: …“ auch ohne Byline davor (Sopranos 3.07 ff., 2026-12-05: Byline fehlt, danach Quellen-Block, der bleibt)
         # auch fett: „**Als Nächstes: 4.04 – The Weight.**“ (Sopranos 4.03, 2026-12-06)
         # ebenso „**Ende der Serie – 86 Episoden.**“ (Sopranos 6.21, 2026-12-07; Kopier-Rest laut Regel)
-        if ($l =~ /^(?:\*\*)?(?:Als Nächstes: |Ende der Serie\b)/) { push @entfernt, $l; $vorher_text = 0; next; }
+        # ebenso „Nächste Episode: 4.13 – Face Off“ (Breaking Bad 4.12/4.13, 2026-12-30)
+        if ($l =~ /^(?:\*\*)?(?:Als Nächstes: |Nächste Episode: |Ende der Serie\b)/) { push @entfernt, $l; $vorher_text = 0; next; }
         if ($l =~ /^$M\S* · /) { push @koerper, '' if @koerper && $koerper[-1] ne ''; push @koerper, $l; $byline_gesehen = 1; next; }
         # „Meine …“ seit Sopranos 3.09; „Meine Bewertung: 9,8/10“ seit Breaking Bad 3.07 (2026-12-20)
         if ($l =~ /^(?:\*\*)?((?:Meine p|P)ersönliche Bewertung: ([\d,]+) \/ 10\.?|Meine Bewertung: ([\d,]+) ?\/ ?10\.?)(?:\*\*)?\s*$/) {
