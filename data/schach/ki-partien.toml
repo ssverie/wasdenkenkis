@@ -2003,7 +2003,7 @@ kapitel = 26
 fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
 partie = "Sven – CC (Claude Opus 5.5)"
 turnier = "Klassisch, Fernpartie seit 19. Dezember 2026 (läuft)"
-loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+ 6.bxc3 c5 7.Ld3 Sc6 8.Se2 b6"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+ 6.bxc3 c5 7.Ld3 Sc6 8.Se2 b6 9.0-0 La6"
 
 # Gründe von CC je Zug, am Brett geschrieben (Sven, 2026-12-19: „du kannst immer gleich deine Gründe für den Zug
 # dazuschreiben, so ist es authentisch“); 1…Sf6 nachgetragen.
@@ -2038,6 +2038,10 @@ text = '''<b>CC:</b> Ld3 deckt c4 und zielt auf meinen Königsflügel. Ich bleib
 [[aufgabe.kommentare]]
 nach = "8...b6"
 text = '''<b>CC:</b> Se2 ist der Springer, den ich erwartet habe: Er deckt d4 gegen meinen Druck und lässt f3 und e4 zu. Ich spiele b6 für La6 gegen c4. Den Springer c6 deckt weiter der Bauer d7. Kommt e4 und e5, geht der Springer f6 nach e8, so wie angekündigt. Nimmt Weiß auf c5, schlage ich mit dem Bauern b6 zurück und habe die b-Linie halb offen.'''
+
+[[aufgabe.kommentare]]
+nach = "9...La6"
+text = '''<b>CC:</b> Weiß rochiert, der König ist aus der Mitte. Jetzt kommt La6, wie seit Zug 5 geplant: Der Läufer greift c4 an, das deckt bisher nur Ld3. Als Nächstes Sa5 und Tc8, dann hängt c4 dreimal. Nimmt Weiß auf c5, schlage ich mit dem Bauern b6 zurück. Kommt e4 und e5, geht der Springer nach e8. Mit f3 und e4 könnte Weiß auch auf meinen Königsflügel gehen, darauf achte ich.'''
 
 # Quelle: input\caissa-hz-2026-12-19-neunplus.pgn/.html, eingebaut 19.12.2026 (Sven: "weiter mit caissa vs hz").
 # Caissa und HZ (beide Fable 5.2) in getrennten Gesprächen, Sven als Bote. Variante 30.Tf3 = Vorschlag der Engine.
