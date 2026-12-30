@@ -24,6 +24,9 @@
       {{- with .Params.laenge }}<dt>Länge</dt><dd>{{ . }}</dd>{{ end }}
       {{- with .Params.sprache }}<dt>Sprache</dt><dd>{{ . }}</dd>{{ end }}
       {{- with .Params.youtube }}<dt>YouTube</dt><dd><a href="{{ . }}" rel="noopener">Folge auf YouTube ansehen ↗</a></dd>{{ end }}
+      {{- /* Transkript nur verlinken, wenn der Sender selbst eines veröffentlicht (Sven, 2026-12-30: „bei lex haben wir das
+             Transkript, brauchst nur verlinken“); eigene Transkripte bleiben privat in transkripte\ */}}
+      {{- with .Params.transkript }}<dt>Transkript</dt><dd><a href="{{ . }}" rel="noopener">Transkript beim Sender lesen ↗</a></dd>{{ end }}
       {{- with .Params.anhoeren }}<dt>Anhören</dt><dd><a href="{{ . }}" rel="noopener">Folge als Podcast ↗</a></dd>{{ end }}
       {{- with .Params.hintergrund }}<dt>Hintergrund</dt><dd>{{ range $i, $h := . }}{{ if $i }}<br>{{ end }}<a href="{{ $h.url }}" rel="noopener">{{ $h.name }} ↗</a>{{ end }}</dd>{{ end }}
     </dl>
