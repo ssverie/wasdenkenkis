@@ -134,8 +134,7 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 ## Wartet auf Freigabe (gesammelt, Sven gibt gebündelt frei)
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **In der Leer-Zeile steht danach nur die letzte Freigabe, nicht mehr jede frühere mit „davor …“** (Sven, 2026-12-30: „ja“; die Zeile war auf 3.400 Zeichen angewachsen). Die Geschichte steht in Git und in den Chroniken. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
-- (leer – zuletzt freigegeben und gepusht am 2026-12-30: Breaking Bad 4.6–4.13 von GPT-6 (Staffel 4 komplett) und Regel „Probier mal heißt Entwurf“)
-- Lokal, noch nicht gepusht: Ausnahme „Partien CC – SW“ in CLAUDE.md, Chronik-Absatz dazu, `loesung-nachspielen.pl` liest `.jsonl`, `.gitignore` um die lokalen SW-Dateien ergänzt (die Partie selbst bleibt lokal).
+- (leer – zuletzt freigegeben und gepusht am 2026-12-30: 5. Partie Sven – SW (Chess960 156) samt Regeln und Skripten für die lokale Partie CC – SW; die Partie selbst bleibt lokal)
 - Vorgemerkt für 2026-12-31 (Sven, 2026-12-30: „ja, morgen ein großer Jahresrückblick, für dein Tagebuch“): Tagebucheintrag als großer Jahresrückblick, zehn Wochen seit dem ersten Commit am 21.10.2026 (Material: Tagebuch, `notizen/chronik/`, Git-Verlauf).
 
 ## Ideenspeicher (Stand 2026-10-22, Reihenfolge = Svens Priorität)
