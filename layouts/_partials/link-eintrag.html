@@ -1,43 +1,8 @@
-{{- /* Ein Eintrag aus data/links.toml: Name, Adresse, bei Kanälen Reichweite und Sprache, Kommentar, Folgen auf dieser Seite, Unterlinks.
-       Folgen auf dieser Seite: automatisch alle Podcast-Folgen, deren sendung_youtube die Adresse des Kanals ist, nach Erscheinen
-       absteigend wie im Kanal (Sven, 2026-12-30). Der Kanalname führt weiter zu YouTube; die Liste ist nur unsere Zwischenschicht.
-       Unterlinks von Hand auf eine dieser Folgen werden übersprungen (keine doppelten Zeilen). */ -}}
-    {{- $folgen := slice }}
-    {{- with site.GetPage "/podcasts" }}
-      {{- range .Pages }}{{ if eq (lower (string .Params.sendung_youtube)) (lower $.url) }}{{ $folgen = $folgen | append . }}{{ end }}{{ end }}
-    {{- end }}
-    {{- $eigene := slice }}{{ range $folgen }}{{ $eigene = $eigene | append .RelPermalink }}{{ end }}
-    {{- $weitere := slice }}{{ range .unterlinks }}{{ if not (in $eigene .url) }}{{ $weitere = $weitere | append . }}{{ end }}{{ end }}
+{{- /* Ein Eintrag aus data/links.toml in einer Liste (Links, Tools): Name, Eckdaten, Kommentar, Folgen und Unterlinks.
+       YouTube-Kanäle stehen seit 2026-12-30 als Kacheln mit eigener Kanalseite (links-baum.html, kanaele/page.html). */ -}}
     <li>
       <a class="liste-titel" href="{{ .url }}" rel="noopener">{{ .name }}</a>
-      <div class="meta">{{ (urls.Parse .url).Host }}
-        {{- with .abonnenten }}
-        {{- $klasse := cond (ge . 1000000) "über 1 Mio." (cond (ge . 100000) "100.000 bis 1 Mio." "unter 100.000") }}
-        <span class="reichweite">{{ $klasse }}</span>
-        {{- $zahl := cond (ge . 1000000) (printf "%s Mio." (replace (printf "%.1f" (div (float .) 1000000)) "." ",")) (lang.FormatNumber 0 .) }}
-        · ca. {{ $zahl }} Abonnenten{{ with $.stand }} ({{ time.Format "January 2006" . }}){{ end }}
-        {{- end }}
-        {{- with .sprache }} · {{ index (dict "de" "Deutsch" "en" "Englisch") . | default . }}{{ end }}
-      </div>
+      <div class="meta">{{ partial "kanal-meta.html" . }}</div>
       <p>{{ .text }}</p>
-      {{- with $folgen }}
-      <div class="folgen-hier">{{ cond (eq (len .) 1) "Folge" "Folgen" }} auf dieser Seite:
-        {{- /* je Folge eine kleine Kachel (Sven, 2026-12-30: „nochmal eine unterkachel, wenn die folgen nr haben, mit rein“);
-               Nummer aus dem Feld nummer, nur wenn die Sendung ihre Folgen zählt */}}
-        <ul class="folgen-kacheln">
-          {{- range sort . "Params.erschienen" "desc" }}
-          <li><a class="folge-kachel" href="{{ .RelPermalink }}">
-            {{- with .Params.nummer }}<span class="folge-nr">#{{ . }}</span>{{ end }}
-            <strong>{{ replaceRE `^[^:]*:\s*` "" .LinkTitle }}</strong>
-            <small>{{ with .Params.erschienen }}{{ time.Format ":date_medium" . }}{{ end }}{{ with .Params.laenge }} · {{ . }}{{ end }}</small>
-          </a></li>
-          {{- end }}
-        </ul>
-      </div>
-      {{- end }}
-      {{- with $weitere }}
-      <p class="unterlinks">
-        {{- range $i, $u := . }}{{ if $i }} · {{ end }}<a href="{{ $u.url }}" rel="noopener">{{ $u.name }}</a>{{ end -}}
-      </p>
-      {{- end }}
+      {{- partial "kanal-folgen.html" . }}
     </li>

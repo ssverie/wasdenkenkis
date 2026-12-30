@@ -1,8 +1,8 @@
 {{- /* Links und Kanäle als Baum aus Unterseiten (gemeinsam für /links/ und /podcasts/kanaele/):
        – Seite mit Unterseiten (/links/, /podcasts/kanaele/): eine Kachel je Unterseite mit Anzahl.
        – Bereichsseite ohne Unterseiten (/links/paper/ …): Einträge aus data/links.toml mit kategorie = .Params.kategorie.
-       – Themenseite (/podcasts/kanaele/ki/ …): zusätzlich thema = .Params.thema, nach Reichweite (abonnenten) absteigend,
-         mit Größenklasse, Zahl samt Monat und Sprache.
+       – Themenseite (/podcasts/kanaele/ki/ …): zusätzlich thema = .Params.thema, nach Reichweite (abonnenten) absteigend;
+         seit 2026-12-30 eine Kachel je Kanal, die zur Kanalseite führt (/podcasts/kanaele/<handle>/).
        Oben verlinkt die Elternseite; mit „oben“ im Front-Matter eine andere (Kanäle → Podcasts). */ -}}
 {{- $alle := hugo.Data.links.eintrag }}
 <header class="seitenkopf">
@@ -31,9 +31,26 @@
 {{- else }}
   {{- $eintraege := partial "links-filter.html" (dict "alle" $alle "seite" .) }}
   {{- if .Params.thema }}{{ $eintraege = sort $eintraege "abonnenten" "desc" }}{{ end }}
-  {{- with $eintraege }}
+  {{- if and $eintraege (eq .Section "kanaele") }}
+  {{- /* Kanäle seit 2026-12-30 nur als Kacheln (Sven: „bei allgemein nur die kacheln … dann klick ich drauf“);
+         die Kachel führt zur Kanalseite (kanaele/page.html), dort Kommentar, YouTube-Link und Folgen */}}
+  {{- $seiten := where site.RegularPages "Section" "kanaele" }}
+  <ul class="karten kanal-karten">
+    {{- range $eintraege }}
+    {{- $e := . }}{{ $seite := index (where $seiten "Params.kanal.url" $e.url) 0 }}
+    {{- $n := len (partial "kanal-folgen-liste.html" $e) }}
+    <li>
+      <a class="karte" href="{{ with $seite }}{{ .RelPermalink }}{{ else }}{{ $e.url }}{{ end }}">
+        <strong>{{ $e.name }}</strong>
+        <span>{{ with $e.abonnenten }}{{ cond (ge . 1000000) "über 1 Mio." (cond (ge . 100000) "100.000 bis 1 Mio." "unter 100.000") }} Abonnenten · {{ end }}{{ with $e.sprache }}{{ index (dict "de" "Deutsch" "en" "Englisch") . | default . }}{{ end }}</span>
+        <small>{{ if $n }}{{ $n }} {{ cond (eq $n 1) "Folge" "Folgen" }} auf dieser Seite{{ else }}noch keine Folge auf dieser Seite{{ end }}</small>
+      </a>
+    </li>
+    {{- end }}
+  </ul>
+  {{- else if $eintraege }}
   <ul class="liste links">
-    {{- range . }}{{ partial "link-eintrag.html" . }}{{ end }}
+    {{- range $eintraege }}{{ partial "link-eintrag.html" . }}{{ end }}
   </ul>
   {{- else }}
   <p class="meta">Die Links folgen.</p>

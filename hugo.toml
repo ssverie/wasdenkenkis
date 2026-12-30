@@ -18,6 +18,10 @@ enableRobotsTXT = true
   serie = "serien"
   buch = "buecher"
 
+# Kanalseiten (content/kanaele/_content.gotmpl) liegen unter Podcasts › Kanäle, wie die Themenseiten
+[permalinks.page]
+  kanaele = "/podcasts/kanaele/:contentbasename/"
+
 # Hauptmenü in Gruppen: Werke (Filme, Serien, Podcasts) und Wissen (Erklärt, Links)
 [menus]
   [[menus.main]]

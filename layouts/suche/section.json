@@ -16,8 +16,7 @@
     {{- end }}
     {{- /* Links: nur Seiten ohne Unterseiten nehmen ihre Einträge mit (kategorie, ggf. thema), Kachelseiten keine */}}
     {{- if and (in (slice "links" "kanaele" "tools") .Section) (eq .Kind "section") .Params.kategorie (not .Sections) }}
-      {{- $liste = where hugo.Data.links.eintrag "kategorie" .Params.kategorie }}
-      {{- with .Params.thema }}{{ $liste = where $liste "thema" . }}{{ end }}
+      {{- $liste = partial "links-filter.html" (dict "alle" hugo.Data.links.eintrag "seite" .) }}
     {{- end }}
     {{- if and (eq .Section "ideen") (eq .Kind "section") }}{{ $liste = hugo.Data.ideen.idee }}{{ end }}
     {{- if eq .RelPermalink "/fragen/" }}{{ $liste = hugo.Data.fragen.frage }}{{ end }}

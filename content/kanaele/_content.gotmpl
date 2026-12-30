@@ -1,0 +1,20 @@
+{{- /* Eine Seite je YouTube-Kanal aus data/links.toml (Sven, 2026-12-30: „bei allgemein nur die kacheln … dann klick ich drauf,
+       und sehe 507, 506“). Adresse /podcasts/kanaele/<handle>/ (YouTube-Handle klein, Permalink in hugo.toml).
+       Die Daten bleiben in links.toml; hier entsteht nur die Seite. Thema kann ein Text oder eine Liste sein
+       (Kanal in mehreren Themen, z. B. Lex Fridman unter Allgemein und KI). Feldname themen, nicht thema:
+       thema ist auf der Seite der Schlüssel der Fassungen (fassungen.html). */ -}}
+{{- range hugo.Data.links.eintrag }}
+  {{- if eq .kategorie "YouTube-Kanäle" }}
+    {{- $treffer := findRESubmatch `@([^/]+)` .url 1 }}
+    {{- if not $treffer }}{{ errorf "Kanal %q: keine @-Adresse in %s" .name .url }}{{ end }}
+    {{- $handle := lower (index (index $treffer 0) 1) }}
+    {{- $themen := .thema }}{{ if not (reflect.IsSlice $themen) }}{{ $themen = slice $themen }}{{ end }}
+    {{- $.AddPage (dict
+        "path" $handle
+        "kind" "page"
+        "title" .name
+        "content" (dict "mediaType" "text/markdown" "value" .text)
+        "params" (dict "kanal" . "themen" $themen)
+    ) }}
+  {{- end }}
+{{- end }}

@@ -1,0 +1,10 @@
+{{- /* Eckdaten eines Eintrags aus data/links.toml: Adresse, bei Kanälen Reichweite (Klasse und Zahl mit Monat), Sprache.
+       Gemeinsam für link-eintrag.html (Listen), die Kanal-Kacheln (links-baum.html) und die Kanalseite (kanaele/page.html). */ -}}
+{{ (urls.Parse .url).Host }}
+{{- with .abonnenten }}
+{{- $klasse := cond (ge . 1000000) "über 1 Mio." (cond (ge . 100000) "100.000 bis 1 Mio." "unter 100.000") }}
+<span class="reichweite">{{ $klasse }}</span>
+{{- $zahl := cond (ge . 1000000) (printf "%s Mio." (replace (printf "%.1f" (div (float .) 1000000)) "." ",")) (lang.FormatNumber 0 .) }}
+· ca. {{ $zahl }} Abonnenten{{ with $.stand }} ({{ time.Format "January 2006" . }}){{ end }}
+{{- end }}
+{{- with .sprache }} · {{ index (dict "de" "Deutsch" "en" "Englisch") . | default . }}{{ end }}

@@ -1,0 +1,26 @@
+{{- /* Folgen eines Kanals auf dieser Seite und weitere Unterlinks eines Eintrags aus data/links.toml.
+       Folgen: alle Podcast-Folgen, deren sendung_youtube die Adresse des Kanals ist (ohne Groß-/Kleinschreibung),
+       nach Erscheinen absteigend wie im Kanal, je Folge eine Kachel mit Nummer aus dem Feld nummer (Sven, 2026-12-30).
+       Unterlinks von Hand auf eine dieser Folgen werden übersprungen.
+       Aufruf: partial "kanal-folgen.html" <eintrag>; mit (partial "kanal-folgen-liste.html" <eintrag>) nur die Folgen zählen. */ -}}
+{{- $folgen := partial "kanal-folgen-liste.html" . }}
+{{- $eigene := slice }}{{ range $folgen }}{{ $eigene = $eigene | append .RelPermalink }}{{ end }}
+{{- $weitere := slice }}{{ range .unterlinks }}{{ if not (in $eigene .url) }}{{ $weitere = $weitere | append . }}{{ end }}{{ end }}
+{{- with $folgen }}
+<div class="folgen-hier">{{ cond (eq (len .) 1) "Folge" "Folgen" }} auf dieser Seite:
+  <ul class="folgen-kacheln">
+    {{- range sort . "Params.erschienen" "desc" }}
+    <li><a class="folge-kachel" href="{{ .RelPermalink }}">
+      {{- with .Params.nummer }}<span class="folge-nr">#{{ . }}</span>{{ end }}
+      <strong>{{ replaceRE `^[^:]*:\s*` "" .LinkTitle }}</strong>
+      <small>{{ with .Params.erschienen }}{{ time.Format ":date_medium" . }}{{ end }}{{ with .Params.laenge }} · {{ . }}{{ end }}</small>
+    </a></li>
+    {{- end }}
+  </ul>
+</div>
+{{- end }}
+{{- with $weitere }}
+<p class="unterlinks">
+  {{- range $i, $u := . }}{{ if $i }} · {{ end }}<a href="{{ $u.url }}" rel="noopener">{{ $u.name }}</a>{{ end -}}
+</p>
+{{- end }}

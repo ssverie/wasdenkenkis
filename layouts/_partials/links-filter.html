@@ -1,5 +1,10 @@
-{{- /* Einträge einer Links- bzw. Kanalseite: kategorie und, falls gesetzt, thema müssen passen */ -}}
+{{- /* Einträge einer Links- bzw. Kanalseite: kategorie und, falls gesetzt, thema müssen passen.
+       thema im Eintrag kann ein Text oder eine Liste sein (Kanal in mehreren Themen, seit 2026-12-30). */ -}}
 {{- $s := .seite }}
 {{- $liste := where .alle "kategorie" $s.Params.kategorie }}
-{{- with $s.Params.thema }}{{ $liste = where $liste "thema" . }}{{ end }}
+{{- with $s.Params.thema }}
+  {{- $t := . }}{{ $gefiltert := slice }}
+  {{- range $liste }}{{ $e := .thema }}{{ if not (reflect.IsSlice $e) }}{{ $e = slice $e }}{{ end }}{{ if in $e $t }}{{ $gefiltert = $gefiltert | append . }}{{ end }}{{ end }}
+  {{- $liste = $gefiltert }}
+{{- end }}
 {{- return $liste }}

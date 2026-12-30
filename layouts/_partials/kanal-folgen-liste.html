@@ -1,0 +1,7 @@
+{{- /* Podcast-Folgen auf dieser Seite, deren sendung_youtube die Adresse des Eintrags ist (ohne Groß-/Kleinschreibung) */ -}}
+{{- $url := lower .url }}
+{{- $folgen := slice }}
+{{- with site.GetPage "/podcasts" }}
+  {{- range .Pages }}{{ if eq (lower (string .Params.sendung_youtube)) $url }}{{ $folgen = $folgen | append . }}{{ end }}{{ end }}
+{{- end }}
+{{- return $folgen }}

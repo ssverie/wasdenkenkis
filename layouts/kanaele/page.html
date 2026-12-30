@@ -1,0 +1,17 @@
+{{- /* Seite eines YouTube-Kanals (erzeugt in content/kanaele/_content.gotmpl aus data/links.toml).
+       Oben die Themenseiten, unter denen der Kanal steht; dann Eckdaten, Link zum Original auf YouTube,
+       Kommentar und die Folgen dieses Kanals auf unserer Seite als Kacheln (Partial kanal-folgen.html). */ -}}
+{{ define "main" }}
+{{- $k := .Params.kanal }}
+<header class="seitenkopf">
+  {{- $themen := slice }}
+  {{- range .Params.themen }}{{ with site.GetPage (printf "/kanaele/%s" .) }}{{ $themen = $themen | append . }}{{ end }}{{ end }}
+  <div class="rubriken">{{ with site.GetPage "/kanaele" }}<a class="rubrik" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+    {{- range $i, $t := $themen }}<span class="rubrik-trenner">{{ if $i }}·{{ else }}›{{ end }}</span><a class="rubrik" href="{{ $t.RelPermalink }}">{{ $t.Title }}</a>{{ end }}</div>
+  <h1>{{ .Title }}</h1>
+  <p class="meta">{{ partial "kanal-meta.html" $k }}</p>
+  <p><a class="kanal-youtube" href="{{ $k.url }}" rel="noopener">Kanal auf YouTube ansehen ↗</a></p>
+</header>
+{{ .Content }}
+{{ partial "kanal-folgen.html" $k }}
+{{ end }}

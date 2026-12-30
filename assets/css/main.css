@@ -593,6 +593,8 @@ main { padding-top: 2rem; padding-bottom: 3rem; }
 .wort .kana { display: block; font-size: .95rem; color: var(--text-leise); }
 .wort .umschrift { display: block; font-size: .85rem; color: var(--akzent); }
 /* Links: Reichweite der YouTube-Kanäle (Größenklasse) */
+.rubriken { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .45rem; }
+.rubrik-trenner { color: var(--text-leise); font-size: 0.85rem; }
 .reichweite { display: inline-block; margin-left: .4rem; padding: 0 .45rem; border-radius: 999px; background: var(--akzent-leise); color: var(--akzent); font-size: .8rem; }
 /* Sprachen, große Listen (1000 Wörter): Leiste mit Suche bleibt oben, Gruppen zum Aufklappen */
 .sprache-gross .sprache-leiste { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: .6rem 0; border-bottom: 1px solid var(--linie); }

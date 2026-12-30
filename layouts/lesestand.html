@@ -8,7 +8,7 @@
 </header>
 {{- $seiten := slice }}
 {{- range site.RegularPages }}
-  {{- if and .RelPermalink (ne .Params.archiv true) (ne .Section "filmjahrzehnte") }}{{ $seiten = $seiten | append . }}{{ end }}
+  {{- if and .RelPermalink (ne .Params.archiv true) (ne .Section "filmjahrzehnte") (ne .Section "kanaele") }}{{ $seiten = $seiten | append . }}{{ end }}
 {{- end }}
 <div class="lesestand-leiste" hidden>
   <p class="lesestand-zahl" data-lesestand-zahl></p>
