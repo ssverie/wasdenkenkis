@@ -133,7 +133,7 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **In der Leer-Zeile steht danach nur die letzte Freigabe, nicht mehr jede frühere mit „davor …“** (Sven, 2026-12-30: „ja“; die Zeile war auf 3.400 Zeichen angewachsen). Die Geschichte steht in Git und in den Chroniken. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
 - (leer – zuletzt freigegeben und gepusht am 2026-12-30: KI-Partie Sven – Claude Opus 5.6 (SW), Caro-Kann vom 29.12. (1. Partie), Reihen-Zeile auf allen vier SW-Seiten vollständig)
-- Lokal, noch nicht gepusht: Wochencheck (Regel in CLAUDE.md, Skript `skripte/wochencheck.pl`), Entscheidungen der ersten Sprechstunde, gekürzte Leer-Zeile hier; Vormerkung Jahresrückblick.
+- Lokal, noch nicht gepusht: Wochencheck (Regel in CLAUDE.md, Skript `skripte/wochencheck.pl`), Entscheidungen der ersten Sprechstunde, gekürzte Leer-Zeile hier; Vormerkung Jahresrückblick; Podcast-Folge Lex Fridman #507 mit Boris Cherny und Katelyn Lesse (Folgenseite, Unterlink beim Kanal, Transkript privat), neue Hilfsskripte `chronik-anhaengen.pl` und `testordner-weg.pl`.
 - Vorgemerkt für 2026-12-31 (Sven, 2026-12-30: „ja, morgen ein großer Jahresrückblick, für dein Tagebuch“): Tagebucheintrag als großer Jahresrückblick, zehn Wochen seit dem ersten Commit am 21.10.2026 (Material: Tagebuch, `notizen/chronik/`, Git-Verlauf).
 
 ## Ideenspeicher (Stand 2026-10-22, Reihenfolge = Svens Priorität)
