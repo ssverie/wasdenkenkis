@@ -12,6 +12,7 @@ laenge = "12 Min. (Ausschnitt)"
 sprache = "Englisch"
 youtube = "https://www.youtube.com/watch?v=Qr0ahLqEjoY"
 abgerufen = 2026-10-25
+eingang = 2026-10-25T17:56:19+01:00
 
 [[hintergrund]]
   name = "Ganze Folge: „Is AI Hiding Its Full Power? With Geoffrey Hinton“ (StarTalk, 1 Std. 34 Min.)"

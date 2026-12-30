@@ -12,4 +12,5 @@ laenge = "1 Std. 21 Min."
 sprache = "Deutsch und Russisch (Fursows Antworten übersetzt)"
 youtube = "https://www.youtube.com/watch?v=sZcMMDQ88-Y"
 abgerufen = 2026-10-25
+eingang = 2026-10-25T16:51:54+01:00
 +++

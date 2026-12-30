@@ -1,4 +1,13 @@
-{{- /* Ein Eintrag aus data/links.toml: Name, Adresse, bei Kanälen Reichweite und Sprache, Kommentar, Unterlinks */ -}}
+{{- /* Ein Eintrag aus data/links.toml: Name, Adresse, bei Kanälen Reichweite und Sprache, Kommentar, Folgen auf dieser Seite, Unterlinks.
+       Folgen auf dieser Seite: automatisch alle Podcast-Folgen, deren sendung_youtube die Adresse des Kanals ist, nach Erscheinen
+       absteigend wie im Kanal (Sven, 2026-12-30). Der Kanalname führt weiter zu YouTube; die Liste ist nur unsere Zwischenschicht.
+       Unterlinks von Hand auf eine dieser Folgen werden übersprungen (keine doppelten Zeilen). */ -}}
+    {{- $folgen := slice }}
+    {{- with site.GetPage "/podcasts" }}
+      {{- range .Pages }}{{ if eq (lower (string .Params.sendung_youtube)) (lower $.url) }}{{ $folgen = $folgen | append . }}{{ end }}{{ end }}
+    {{- end }}
+    {{- $eigene := slice }}{{ range $folgen }}{{ $eigene = $eigene | append .RelPermalink }}{{ end }}
+    {{- $weitere := slice }}{{ range .unterlinks }}{{ if not (in $eigene .url) }}{{ $weitere = $weitere | append . }}{{ end }}{{ end }}
     <li>
       <a class="liste-titel" href="{{ .url }}" rel="noopener">{{ .name }}</a>
       <div class="meta">{{ (urls.Parse .url).Host }}
@@ -11,7 +20,16 @@
         {{- with .sprache }} · {{ index (dict "de" "Deutsch" "en" "Englisch") . | default . }}{{ end }}
       </div>
       <p>{{ .text }}</p>
-      {{- with .unterlinks }}
+      {{- with $folgen }}
+      <div class="folgen-hier">{{ cond (eq (len .) 1) "Folge" "Folgen" }} auf dieser Seite:
+        <ul>
+          {{- range sort . "Params.erschienen" "desc" }}
+          <li><a href="{{ .RelPermalink }}">{{ replaceRE `^[^:]*:\s*` "" .LinkTitle }}</a>{{ with .Params.erschienen }} · {{ time.Format ":date_medium" . }}{{ end }}</li>
+          {{- end }}
+        </ul>
+      </div>
+      {{- end }}
+      {{- with $weitere }}
       <p class="unterlinks">
         {{- range $i, $u := . }}{{ if $i }} · {{ end }}<a href="{{ $u.url }}" rel="noopener">{{ $u.name }}</a>{{ end -}}
       </p>

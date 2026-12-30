@@ -12,4 +12,5 @@ laenge = "1 Std. 57 Min."
 sprache = "Englisch"
 youtube = "https://www.youtube.com/watch?v=2bbSgSIQsac"
 abgerufen = 2026-10-31
+eingang = 2026-10-31T10:54:32+01:00
 +++

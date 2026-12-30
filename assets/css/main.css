@@ -427,6 +427,10 @@ main { padding-top: 2rem; padding-bottom: 3rem; }
 /* Linksammlung */
 .links .liste-titel::after { content: " ↗"; font-weight: 400; }
 .unterlinks { font-size: 0.95rem; }
+/* Folgen eines Kanals, die auf dieser Seite stehen (link-eintrag.html) */
+.folgen-hier { margin-top: 0.5rem; font-size: 0.95rem; color: var(--text-leise); }
+.folgen-hier ul { list-style: none; margin: 0.2rem 0 0; padding: 0 0 0 1rem; }
+.liste .folgen-hier li { padding: 0.1rem 0; border-bottom: 0; }
 
 /* Bilder in Beiträgen */
 .bild { margin: 1.75rem 0; }

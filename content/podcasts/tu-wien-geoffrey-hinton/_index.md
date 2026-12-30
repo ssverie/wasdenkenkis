@@ -11,6 +11,7 @@ laenge = "1 Std. 20 Min. (Vortrag ab 6:28, Fragen ab 55:28)"
 sprache = "Englisch"
 youtube = "https://www.youtube.com/watch?v=TNffIt8eRb0"
 abgerufen = 2026-10-25
+eingang = 2026-10-25T21:42:00+01:00
 
 [[hintergrund]]
   name = "Ankündigung der TU Wien: „Vienna Gödel Lecture 2026 with Geoffrey Hinton“"

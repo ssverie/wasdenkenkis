@@ -1,7 +1,10 @@
-{{- /* Karten aller Podcast-Folgen (Begriffe der Taxonomie „podcasts“), neuestes oben nach Erscheinungsdatum (Svens Regel für alle Medien).
+{{- /* Karten aller Podcast-Folgen (Begriffe der Taxonomie „podcasts“), die zuletzt eingebaute oben (Feld eingang = Zeitpunkt,
+       an dem die Folge auf die Seite kam; Sven, 2026-12-30: „jede folge steht bei folgen chrono desc, so wie sie reingekommen ist“).
+       Auf den Kanalkarten stehen die Folgen dagegen nach Erscheinen (link-eintrag.html).
        Aufruf: partial "podcast-folgen-karten.html" (site.GetPage "/podcasts") */ -}}
 <ul class="karten">
-  {{- range sort .Pages "Params.erschienen" "desc" }}
+  {{- range .Pages }}{{ if not .Params.eingang }}{{ errorf "Podcast-Folge %s ohne Feld eingang (Zeitpunkt des Einbaus)" .RelPermalink }}{{ end }}{{ end }}
+  {{- range sort .Pages "Params.eingang" "desc" }}
   {{- $n := len .Pages }}
   <li>
     {{- /* Sendungsname am Titelanfang führt zum YouTube-Kanal (sendung_youtube), alles andere zur Folgenseite (Sven). Die Folge ist ein
