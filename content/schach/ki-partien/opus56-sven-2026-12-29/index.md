@@ -19,6 +19,6 @@ skripte = ["skript.js"]
 
 Zum Nachspielen: Knöpfe unter dem Brett, Pfeiltasten, die Züge im Text oder ein Klick in den Bewertungsverlauf – Brett und Verlauf hängen hier zusammen.
 
-Die Partien gegen SW der Reihe nach: 1. Partie (Sven gewann mit Weiß, kommt noch) · 2. Partie, Londoner System (diese Seite) · [3. Partie, Chess960, 30. Dezember]({{< relref "/schach/ki-partien/sven-opus56-2026-12-30-chess960" >}}).
+Die Partien gegen SW der Reihe nach: 1. Partie (Sven gewann mit Weiß, kommt noch) · 2. Partie, Londoner System (diese Seite) · [3. Partie, Chess960, 30. Dezember]({{< relref "/schach/ki-partien/sven-opus56-2026-12-30-chess960" >}}) · [4. Partie, Chess960, 30. Dezember]({{< relref "/schach/ki-partien/opus56-sven-2026-12-30-chess960" >}}).
 
 {{< einbetten "inhalt-html.txt" >}}
