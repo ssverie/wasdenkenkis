@@ -20,9 +20,51 @@
   {{- with .Params.frage }}
   <p class="frage-kasten"><span>Die Frage</span>{{ . }} <a href="{{ "fragen/" | relURL }}">Alle Fragen</a></p>
   {{- end }}
+  {{- /* Inhaltsverzeichnis für lange Texte (Entwurf 2026-12-31, Sven: „toc, gib mir mal ein kurzes bsp, prototyp“): ab 8 Zwischenüberschriften.
+         Breiter Bildschirm: Spalte rechts, mitlaufend, gelesener Abschnitt hervorgehoben; schmal: aufklappbarer Kasten über dem Text.
+         Vorerst nur Breaking Bad (Sven, 2026-12-31: „ok, mit hervorhebung, mache es erstmal bei bb“). */}}
+  {{- $toc := and (in (.Params.serien | default slice) "breaking-bad-2008") (ge (len (findRE "<h2" .Content)) 8) }}
+  {{- if $toc }}
+  <div class="mit-toc">
+    <details class="toc" id="toc">
+      <summary>Inhalt · {{ len (findRE "<h2" .Content) }} Abschnitte</summary>
+      {{ .TableOfContents }}
+    </details>
+    <script>if (matchMedia('(min-width: 75rem)').matches) document.getElementById('toc').open = true;</script>
+  {{- end }}
   <div class="inhalt">
     {{ .Content }}
   </div>
+  {{- if $toc }}
+  </div>
+  <script>
+  /* Abschnitt, der gerade gelesen wird, im Inhaltsverzeichnis hervorheben (Entwurf 2026-12-31) */
+  (function () {
+    var toc = document.getElementById('toc');
+    var links = {}; toc.querySelectorAll('a[href^="#"]').forEach(function (a) { links[decodeURIComponent(a.hash.slice(1))] = a; });
+    var hs = Array.prototype.filter.call(document.querySelectorAll('.inhalt h2[id]'), function (h) { return links[h.id]; });
+    var alt = null, wartet = false;
+    function mark() {
+      wartet = false;
+      var akt = null, grenze = innerHeight * 0.3;
+      for (var i = 0; i < hs.length; i++) { if (hs[i].getBoundingClientRect().top <= grenze) akt = hs[i]; else break; }
+      var a = akt ? links[akt.id] : null;
+      if (a === alt) return;
+      if (alt) alt.classList.remove('aktiv');
+      if (a) {
+        a.classList.add('aktiv');
+        if (getComputedStyle(toc).position === 'sticky') {
+          var r = a.getBoundingClientRect(), t = toc.getBoundingClientRect();
+          if (r.top < t.top + 40 || r.bottom > t.bottom - 10) toc.scrollTop += r.top - t.top - t.height / 3;
+        }
+      }
+      alt = a;
+    }
+    addEventListener('scroll', function () { if (!wartet) { wartet = true; requestAnimationFrame(mark); } }, { passive: true });
+    mark();
+  })();
+  </script>
+  {{- end }}
 </article>
 {{- /* Querverweise auf verwandte Seiten an anderer Stelle der Seite (seit 2026-11-09): siehe_auch = ["/pfad/"] im Front-Matter */}}
 {{- with .Params.siehe_auch }}

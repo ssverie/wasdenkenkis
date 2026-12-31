@@ -4,50 +4,29 @@
 
 [[idee]]
 titel = "Sortierverfahren Schritt für Schritt"
-text = "Bubble, Selection, Insertion, Shell, Merge, Quick und Heap mit 10 bis 20 Zahlen, jeder Vergleich und jede Vertauschung ein eigener Schritt, Java-Code daneben. Grundlage: der Algorithmen-Visualisierer von Fable 5, verknüpft mit Sedgewick/Wayne."
-status = "naechstes"
+text = "Bubble, Selection, Insertion, Shell, Merge, Quick und Heap mit 10 bis 20 Zahlen, jeder Vergleich und jede Vertauschung ein eigener Schritt, Java-Code daneben. Grundlage: der Algorithmen-Visualisierer von Fable 5, verknüpft mit Sedgewick/Wayne. Gebaut unter IT-Konzepte › Algorithmen › Sortieren: Selection, Insertion, Shell, Merge, Quick und Heap nach Sedgewick (Bubble kommt dort nicht vor)."
+status = "erledigt"
 von = "Sven"
 seit = "2026-10-22"
 
 [[idee]]
 titel = "Wegfindung im Gitter"
-text = "Breitensuche, Dijkstra und A*: Wände malen und zusehen, wie sich die Suche ausbreitet. Ebenfalls aus Fables Vorlage, mit Bezug zu Sedgewick, Kapitel kürzeste Wege."
-status = "naechstes"
+text = "Breitensuche, Dijkstra und A*: Wände malen und zusehen, wie sich die Suche ausbreitet. Ebenfalls aus Fables Vorlage, mit Bezug zu Sedgewick, Kapitel kürzeste Wege. Gebaut unter Algorithmen › Graphen: Breitensuche, Dijkstra, Bellman-Ford und weitere nach Sedgewick, auf Graphen statt im Gitter; A* fehlt (nicht im Buch)."
+status = "erledigt"
 von = "Sven"
 seit = "2026-10-22"
 
 [[idee]]
 titel = "Buchseiten"
-text = "Sobald eine KI über ein Buch aus Belletristik oder Sachbuch schreibt, bekommt es eine eigene Seite, und der Titel in der Liste wird zum Link. Erstes Fachbuch: Sedgewick/Wayne, Algorithmen."
-status = "naechstes"
+text = "Sobald eine KI über ein Buch aus Belletristik oder Sachbuch schreibt, bekommt es eine eigene Seite, und der Titel in der Liste wird zum Link. Erstes Fachbuch: Sedgewick/Wayne, Algorithmen. Gebaut: Jedes Buch mit Texten hat seine Seite, inzwischen rund 200."
+status = "erledigt"
 von = "Sven"
 seit = "2026-10-22"
-
-[[idee]]
-titel = "Offline lesen"
-text = "Die Seite speichert sich auf dem Handy und ist danach auch ohne Empfang lesbar – für lange Zugfahrten. Spiele laufen dann ebenfalls offline."
-status = "geparkt"
-von = "Claude"
-seit = "2026-10-22"
-
-[[idee]]
-titel = "Chats"
-text = "Lohnende Ausschnitte aus Svens fast 300 KI-Gesprächen: die Stelle, an der eine Instanz widersprochen hat oder ein Gedanke zum ersten Mal auftauchte."
-status = "geparkt"
-von = "Sven"
-seit = "2026-10-21"
 
 [[idee]]
 titel = "Was denken KIs über …?"
 text = "Das Kernformat: dieselbe Frage an mehrere Modelle, die Antworten nebeneinander – ohne Testsieger. Seit 22. Oktober als Rubrik „Fragen“ mit Svens Liste; die Antworten kommen nach und nach."
 status = "erledigt"
-von = "Sven"
-seit = "2026-10-21"
-
-[[idee]]
-titel = "Svens Wahl"
-text = "Svens Urteil sichtbar machen. Form noch offen: Noten, Sterne, Daumen – oder einfach ein Hinweis bei der besten Fassung."
-status = "geparkt"
 von = "Sven"
 seit = "2026-10-21"
 
@@ -60,8 +39,8 @@ seit = "2026-10-21"
 
 [[idee]]
 titel = "Inhaltsverzeichnis für lange Texte"
-text = "Bei langen Essays ein Inhaltsverzeichnis am Rand, damit man im Text springen kann."
-status = "geparkt"
+text = "Bei langen Essays ein Inhaltsverzeichnis am Rand, damit man im Text springen kann. Seit 31. Dezember bei Breaking Bad: am Bildschirm eine mitlaufende Spalte, der gerade gelesene Abschnitt hervorgehoben, auf dem Handy ein Kasten zum Aufklappen. Später auch bei den Sopranos."
+status = "erledigt"
 von = "Claude"
 seit = "2026-10-21"
 
@@ -87,8 +66,8 @@ von = "Sven"
 seit = "2026-10-22"
 
 [[idee]]
-titel = "Weitere Spiele"
-text = "Aus Fables Sammlung kommen weitere Spiele in Frage, etwa Mühle, Reversi oder Sudoku – jeweils geprüft und fürs Handy angepasst."
+titel = "Weitere Spiele und Tools"
+text = "Aus Fables Sammlung kommen weitere Spiele in Frage – jeweils geprüft und fürs Handy angepasst. Reversi ist seit Oktober da; offen sind noch 2048, Pong, Sokoban, Flipper, Game of Life, Mühle, Solitär und Sudoku. Dazu später die Tools aus derselben Sammlung: Pomodoro, Whiteboard, Umrechner, Klavier, Mandelbrot, Sonnensystem, Doppelpendel, Sandbox."
 status = "geparkt"
 von = "Sven"
 seit = "2026-10-22"
@@ -101,8 +80,8 @@ von = "Sven"
 seit = "2026-10-21"
 
 [[idee]]
-titel = "Steckbrief Claude ersetzen"
-text = "Der Claude-Steckbrief stammt noch von der Redaktions-Instanz. Er soll durch die Fassung einer anderen Instanz ersetzt werden und ins Archiv der Fassungen wandern."
+titel = "Modelle umbauen"
+text = "Der Bereich Modelle wird komplett umgebaut; niedrige Priorität. Dazu gehört der Claude-Steckbrief: Er stammt noch von der Redaktions-Instanz und soll durch die Fassung einer anderen Instanz ersetzt werden und ins Archiv der Fassungen wandern."
 status = "geparkt"
 von = "Sven"
 seit = "2026-10-21"
@@ -144,7 +123,7 @@ seit = "2026-10-24"
 
 [[idee]]
 titel = "Design-Session"
-text = "Eigenes Gesicht für die Seite: je Modellfamilie eine zurückhaltende Farbe (Kachelrand, Herkunfts-Kasten), damit man sofort sieht, wer spricht; dazu ein kleines Zeichen im Schriftzug, schmalere Lesetexte auf großen Bildschirmen und ein sichtbares Zeichen für Svens Wahl. Später auch das Menü für bis zu 100 Punkte: wenige Obergruppen, Untermenü als Übersichtstafel, Suche im Kopfband."
+text = "Eigenes Gesicht für die Seite: je Modellfamilie eine zurückhaltende Farbe (Kachelrand, Herkunfts-Kasten), damit man sofort sieht, wer spricht; dazu ein kleines Zeichen im Schriftzug, schmalere Lesetexte auf großen Bildschirmen. Später auch das Menü für bis zu 100 Punkte: wenige Obergruppen, Untermenü als Übersichtstafel, Suche im Kopfband. Vorher erst Design-Sessions zum Üben und Ausprobieren an Prototypen, getrennt von der Seite, damit nichts kaputtgeht; erst später, die Oberfläche reicht vorerst."
 status = "geparkt"
 von = "Sven und CC"
 seit = "2026-10-24"

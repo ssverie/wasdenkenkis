@@ -405,6 +405,21 @@ main { padding-top: 2rem; padding-bottom: 3rem; }
 .frage-kasten span { display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--akzent); }
 .frage-kasten a { font-weight: 400; font-size: 0.9rem; margin-left: 0.3rem; }
 
+/* Inhaltsverzeichnis langer Texte (Entwurf 2026-12-31): schmal ein Kasten über dem Text, breit eine mitlaufende Spalte rechts */
+.toc { margin: 1rem 0 1.5rem; padding: 0.6rem 1rem; border: 1px solid var(--linie); border-left: 4px solid var(--akzent); border-radius: var(--radius); font-size: 0.9rem; }
+.toc summary { cursor: pointer; font-weight: 700; color: var(--akzent); }
+.toc ul { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.toc li { margin: 0.2rem 0; line-height: 1.35; }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+.toc a.aktiv { font-weight: 700; color: var(--text); border-left: 3px solid var(--akzent); margin-left: -0.6rem; padding-left: calc(0.6rem - 3px); display: block; background: var(--akzent-leise); border-radius: 4px; }
+.inhalt h2 { scroll-margin-top: 1rem; }
+@media (min-width: 75rem) {
+  .mit-toc { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 2.5rem; align-items: start; }
+  .mit-toc .inhalt { grid-column: 1; grid-row: 1; }
+  .mit-toc .toc { grid-column: 2; grid-row: 1; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; margin-top: 0; }
+}
+
 /* Fragen */
 .fragen-gruppe { margin-top: 2rem; }
 .fragen-gruppe small { font-size: 0.85rem; font-weight: 400; color: var(--text-leise); margin-left: 0.4rem; }

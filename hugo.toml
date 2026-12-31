@@ -445,6 +445,12 @@ enableRobotsTXT = true
     parent = "cc"
     weight = 4
 
+# Inhaltsverzeichnis langer Texte (Entwurf 2026-12-31): nur die Zwischenüberschriften (h2)
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 2
+  ordered = false
+
 [markup.goldmark.renderer]
   unsafe = false
 

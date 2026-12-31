@@ -46,7 +46,6 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 - **Fragen** (`/fragen/`, `data/fragen.toml`, Gruppen ki, welt, menschheit, sven, cc; je Antwort `content/fragen/<kurz>-<modell>.md`, Menschheit per `perl skripte/menschheit-einlesen.pl`; die Dubletten-Prüfung verbietet doppelte Fragen) – Details und alle bisherigen Lieferungen `notizen/fragen.md`.
 - **Bücher** (unter Media; Listen Belletristik, Sachbuch, IT-Buch mit IT-Klassik und IT-KI, Schach-Buch – im Menü seit 2026-11-04 unter Spiele › Schach nach KI-Partien; Buchseiten `content/buecher/<schluessel>/`, Essays `content/buchtexte/`, Einbau per `perl skripte/buchtext-einlesen.pl`; **Sachbuch-Lieferungen darf ich selbständig live nehmen**) – Details und alle Lieferungen `notizen/buecher.md`.
 - **Was denken KIs über …?** – Kernformat: dieselbe Frage an mehrere Modelle, Antworten nebeneinander.
-- **Chats** – lohnende Gesprächsprotokolle.
 - **Geschichten** – von KIs geschrieben.
 - **Filme, Serien, Podcasts** (Taxonomien `filme`, `serien`, `podcasts`; Texte in `content/filmkritiken/`, `content/serienkritiken/`, `content/podcast-texte/`; Jahrzehnt-Kacheln, Zweitstimmen, Mad Men; IMDb-Wertungen mit Punkt; **Transkripte nie veröffentlichen**) – Details samt Technik `notizen/filme-serien-podcasts.md`.
 - **Musik, Galerie, Zitate/Witze, Links und YouTube-Kanäle** – Details `notizen/media-links.md`.
@@ -76,7 +75,6 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 - Welches Modell hat den Inhalt erzeugt (inkl. Version, z. B. `claude-opus-5-5`).
 - Datum, Rubrik, ggf. Prompt.
 - Herkunft: von Claude erzeugt oder von Sven eingebracht (z. B. ChatGPT-Chat).
-- Svens Urteil (Form noch offen).
 - Nichts als Ausgabe eines Modells ausgeben, das es nicht erzeugt hat. Claude kann nur eigene Inhalte erzeugen.
 
 ## Technik
@@ -134,7 +132,7 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 ## Wartet auf Freigabe (gesammelt, Sven gibt gebündelt frei)
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **In der Leer-Zeile steht danach nur die letzte Freigabe, nicht mehr jede frühere mit „davor …“** (Sven, 2026-12-30: „ja“; die Zeile war auf 3.400 Zeichen angewachsen). Die Geschichte steht in Git und in den Chroniken. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
-- (leer – zuletzt freigegeben und gepusht am 2026-12-31: Tagebuch-Jahresrückblick „Zehn Wochen“)
+- (leer – zuletzt freigegeben und gepusht am 2026-12-31: Ideen-Sprechstunde mit Inhaltsverzeichnis bei Breaking Bad, Python-Regel gestrichen)
 
 ## Ideenspeicher (Stand 2026-10-22, Reihenfolge = Svens Priorität)
 Öffentlich als Rubrik „Ideen“ aus `data/ideen.toml` (`[[idee]]` mit `titel`, `text`, `status`, `von`, `seit`). Die ältere interne Liste und die Regeln dazu: `notizen/entscheidungen-ideen.md`.
@@ -144,6 +142,8 @@ Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorg
 - Design/Look der Seite.
 
 ## Entscheidungslog
+- 2026-12-31 (Ideen-Sprechstunde, Sven): gestrichen „Offline lesen“, „Chats“, „Svens Wahl“ („weg – alter wird sowieso gelöscht“). Inhaltsverzeichnis gebaut, „erstmal bei bb“, später Sopranos. Geparkt: Programmieren mit KI („hab aber momentan keine zeit“), Weitere Spiele und Tools („für später“), Chronik (Instanz offen, „überlege ich mir noch“), Modelle umbauen (niedrige Priorität), Design-Session („erst design sessions … zum üben und ausprobieren an prototypen, separat, damit wir nichts kaputt machen, aber erst später“).
+- 2026-12-31 (Sven: „nein, weglassen, macht ja keinen sinn“): Die Regel „In der Bash nie python aufrufen“ vom 2026-10-22 ist gestrichen. Ihr Grund, der hängende Store-Platzhalter, gilt nicht mehr: `python --version` antwortet mit 3.13.2. Skripte schreibe ich weiter in Perl.
 - 2026-12-30 (erste Sprechstunde, Sven): Die vier alten offenen Fragen fallen weg („kann alles weg“): das Modell der Partie vom 18.11., die fünfte Fable-Partie, der Chatname der Fable-5.2-Instanz, die Prompts zum Hopper-Oktopus und zu den Fable-5-Apps. Bei der Kopplung von Bewertungsverlauf und Brett gilt: „momentan nur für die neuen, alte erstmal so lassen“. Eine Form für Svens Urteil über Beiträge gibt es vorerst nicht („erstmal so lassen“).
 - 2026-10-28 (Standup, Sven): **Phase „erst bauen“** – Sven liest momentan wenig, das Tempo ist bewusst hoch. **Die Seite ist vorerst nur für Sven** (Anmerkungen also für ihn, nicht für fremde Leser erklären). **Inhalte fliegen wieder raus, wenn Sven sie gelesen hat** („manches reicht einmalig“) – Löschen ist vorgesehen, kein Unfall. **Widerspruch ist erwünscht**, die letzte Entscheidung liegt bei Sven, er versucht sie zu begründen.
 - Ältere Einträge (2026-10-21 bis 2026-10-25): `notizen/entscheidungen-ideen.md`. **Daraus gelten dauerhaft** (Kurzfassung, Wortlaut dort):
@@ -152,7 +152,6 @@ Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorg
   - Keine offiziellen Film- oder Serienplakate, keine geschützten Figuren oder Marken als Bildmotiv (Kermit-Fall, 2026-10-21).
   - Die Seite bleibt privat: ohne Impressum, ohne Svens Namen und Adresse, keine Werbung, kein Affiliate, nichts Geschäftsmäßiges (sonst neu bewerten).
   - Offensichtliche Fehler in Svens Vorgaben mitdenken und offen melden statt wörtlich übernehmen (2026-10-24).
-  - In der Bash nie `python`/`python3` aufrufen – der Store-Platzhalter hängt bis zum Timeout.
 - Technik-Hinweis: Mehrzeilige oder sonderzeichenreiche Textänderungen nicht per `sed` mit Backslashes und **nie per `perl -pi -e '…'`**, sondern mit dem Edit-Werkzeug (2026-10-28: ein solcher Einzeiler mit Backticks und `;` in einer Befehlskette löste eine Rückfrage bei Sven aus – Edit fragt nie); in PowerShell 5 gelten „ und “ als Anführungszeichen.
 - Technik-Hinweis (2026-10-25): **Perl-Skripte mit Backslashes immer mit dem Write-Werkzeug schreiben**, nicht per Heredoc in der Bash – dort gehen Backslashes verloren (`s/\\/\\\\/g` kam als `s/\/\\/g` an, `"\\\n"` als `\n`; zweimal am selben Abend passiert). Im Skript selbst notfalls `chr(92)` statt `"\\"`. Außerdem in Perl keine Funktion `q` nennen (Quote-Operator).
 - Technik-Hinweis (2026-10-25): **Hugos `sort` ist nicht stabil** – verschachteltes Sortieren (erst nach Ausgabe, dann nach Tag) bringt gleichrangige Einträge durcheinander (getestet auf der Claude-Modellseite). Für zweistufige Ordnung einen eindeutigen Schlüssel nehmen oder auf einer Seite nur nach einem Feld sortieren.
