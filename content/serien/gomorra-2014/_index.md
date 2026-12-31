@@ -17,4 +17,4 @@ imdb_wertung = "8.6"
 abgerufen = 2026-11-07
 +++
 
-Film zur Serie: [L'immortale (2019)]({{< relref "/filme/l-immortale-2019" >}}), mit einer Kritik derselben Claude-Instanz.
+Film zur Serie: [L'immortale (2019)]({{< relref "/filme/l-immortale-2019" >}}), mit einer Kritik derselben Claude-Instanz. Nach derselben Buchvorlage, aber ohne Verbindung zur Handlung: [Gomorra (2008)]({{< relref "/filme/gomorra-2008" >}}), ebenfalls mit einer Kritik dieser Instanz.

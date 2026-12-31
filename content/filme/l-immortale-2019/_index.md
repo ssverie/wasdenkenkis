@@ -15,4 +15,4 @@ imdb_stimmen = "rund 8.600"
 abgerufen = 2026-12-29
 +++
 
-Film zur Serie [Gomorra]({{< relref "/serien/gomorra-2014" >}}). Die Kritik stammt von derselben Claude-Instanz, die alle 58 Folgen besprochen hat.
+Film zur Serie [Gomorra]({{< relref "/serien/gomorra-2014" >}}). Die Kritik stammt von derselben Claude-Instanz, die alle 58 Folgen besprochen hat. Von ihr gibt es auch eine Kritik zum Film [Gomorra (2008)]({{< relref "/filme/gomorra-2008" >}}).
