@@ -152,8 +152,10 @@ for my $f (@ARGV) {
         if ($l =~ /^(?:\*\*)?(?:Als Nächstes: |Nächste Episode: |Ende der Serie\b)/) { push @entfernt, $l; $vorher_text = 0; next; }
         if ($l =~ /^$M\S* · /) { push @koerper, '' if @koerper && $koerper[-1] ne ''; push @koerper, $l; $byline_gesehen = 1; next; }
         # „Meine …“ seit Sopranos 3.09; „Meine Bewertung: 9,8/10“ seit Breaking Bad 3.07 (2026-12-20)
-        if ($l =~ /^(?:\*\*)?((?:Meine p|P)ersönliche Bewertung: ([\d,]+) \/ 10\.?|Meine Bewertung: ([\d,]+) ?\/ ?10\.?)(?:\*\*)?\s*$/) {
-            $wertung = defined $2 ? $2 : $3; $wertung =~ tr/,/./;
+        # „Meine Bewertung der Episode: 10/10“ im Serienfinale Breaking Bad 5.16 (2026-12-31); Staffel- und Serienwertung
+        # („Meine Bewertung der fünften Staffel: …“, „… der gesamten Serie: …“) bleiben als Absätze im Text
+        if ($l =~ /^(?:\*\*)?((?:Meine p|P)ersönliche Bewertung: ([\d,]+) \/ 10\.?|Meine Bewertung: ([\d,]+) ?\/ ?10\.?|Meine Bewertung der Episode: ([\d,]+) ?\/ ?10\.?)(?:\*\*)?\s*$/) {
+            $wertung = defined $2 ? $2 : defined $3 ? $3 : $4; $wertung =~ tr/,/./;
             push @koerper, '' if @koerper && $koerper[-1] ne '';
             push @koerper, "## $1", ''; $vorher_text = 0; next;
         }
