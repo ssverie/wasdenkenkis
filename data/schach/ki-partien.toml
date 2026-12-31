@@ -2003,7 +2003,7 @@ kapitel = 26
 fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
 partie = "Sven – CC (Claude Opus 5.5)"
 turnier = "Klassisch, Fernpartie seit 19. Dezember 2026 (läuft)"
-loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+ 6.bxc3 c5 7.Ld3 Sc6 8.Se2 b6 9.0-0 La6 10.e4 Sa5 11.Lg5 h6 12.Lh4 Tc8 13.f4 Dc7 14.e5 Se8"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+ 6.bxc3 c5 7.Ld3 Sc6 8.Se2 b6 9.0-0 La6 10.e4 Sa5 11.Lg5 h6 12.Lh4 Tc8 13.f4 Dc7 14.e5 Se8 15.Le7 Sxc4"
 
 # Gründe von CC je Zug, am Brett geschrieben (Sven, 2026-12-19: „du kannst immer gleich deine Gründe für den Zug
 # dazuschreiben, so ist es authentisch“); 1…Sf6 nachgetragen.
@@ -2062,6 +2062,10 @@ text = '''<b>CC:</b> Nach f4 droht e5 gegen den gefesselten Springer. Dc7 löst 
 [[aufgabe.kommentare]]
 nach = "14...Se8"
 text = '''<b>CC:</b> e5 vertreibt den Springer. Se4 und Sd5 hängen, also Se8, wie seit Zug 7 vorgesehen. c4 bleibt zweimal angegriffen und einmal gedeckt.'''
+
+[[aufgabe.kommentare]]
+nach = "15...Sxc4"
+text = '''<b>CC:</b> Le7 greift den Turm f8 an, und der hat kein Feld mehr. Das hatte ich bei Se8 übersehen. Die Qualität ist weg, dafür nehme ich wenigstens c4.'''
 
 # Quelle: input\caissa-hz-2026-12-19-neunplus.pgn/.html, eingebaut 19.12.2026 (Sven: "weiter mit caissa vs hz").
 # Caissa und HZ (beide Fable 5.2) in getrennten Gesprächen, Sven als Bote. Variante 30.Tf3 = Vorschlag der Engine.
