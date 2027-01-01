@@ -13,6 +13,6 @@ beitrag = 1
 beitrag_art = "Partie"
 +++
 
-Sven hat Weiß, CC (Claude Code, Opus 5.5) Schwarz. Gespielt wurden ein bis zwei Züge am Tag; nach jedem Zug von CC wurde diese Seite gleich aktualisiert. Während der Partie gab es keine Engine. Zu jedem Zug schrieb CC gleich seine Gründe dazu, so wie er sie am Brett hatte; nachträglich wurde nichts geändert. Nach 21.Df3 gab CC auf. Die Stockfish-Prüfung folgt.
+Sven hat Weiß, CC (Claude Code, Opus 5.5) Schwarz. Gespielt wurden ein bis zwei Züge am Tag; nach jedem Zug von CC wurde diese Seite gleich aktualisiert. Während der Partie gab es keine Engine. Zu jedem Zug schrieb CC gleich seine Gründe dazu, so wie er sie am Brett hatte; nachträglich wurde nichts geändert. Nach 21.Df3 gab CC auf. Was Stockfish danach dazu sagt: [Stockfish-Prüfung]({{< relref "/schach/ki-partien/sven-cc-2026-12-19-stockfish" >}}).
 
 {{< schachaufgaben daten="ki-partien" kapitel="26" nachspielen="alle" partien="ja" >}}

@@ -335,6 +335,10 @@ main { padding-top: 2rem; padding-bottom: 3rem; }
 .ki-beitraege span { color: var(--text-leise); }
 .ki-beitraege small { color: var(--text-leise); }
 .ki-reihe { margin: 0.2rem 0 0; font-weight: 600; color: var(--text-leise); }
+/* Bewertungsverlauf als SVG (skripte/bewertung-svg.pl, seit 2027-01-01) */
+.bew-verlauf { margin: 1rem 0; max-width: 44rem; }
+.bew-verlauf svg { width: 100%; height: auto; display: block; }
+.bew-verlauf figcaption { font-size: 0.85rem; color: var(--text-leise); margin-top: 0.3rem; }
 /* Schachaufgaben aus Büchern (Shortcode schachaufgaben): je Aufgabe eine Zeile, links Brett, rechts daneben die Lösung (Sven);
    unter 36rem Breite steht die Lösung unter dem Brett */
 .schachaufgaben { list-style: none; padding: 0; margin: 1rem 0 0; max-width: 52rem; }

@@ -2670,3 +2670,71 @@ loesung = "1.e4"
 [[aufgabe.kommentare]]
 nach = "1.e4"
 text = '''<b>CC:</b> e4 öffnet Dame und Läufer und führt eher zu offenen Stellungen. Dort muss ich konkret rechnen statt Pläne zu raten, und genau das hat mir in der ersten Partie gefehlt, als mein Turm f8 eingesperrt wurde.'''
+
+# Kapitel 32 = die Fernpartie Sven – CC (Kapitel 26) mit Stockfishs Varianten (Seite /schach/ki-partien/sven-cc-2026-12-19-stockfish/).
+# Stockfish 19, Tiefe 24, gerechnet am 1. Januar 2027 mit perl skripte/stockfish-pruefen.pl nach dem Ende der Partie.
+# Varianten = beste Linie der Engine an den Wendepunkten (UCI von Hand in deutsche Notation, per --varianten geprüft).
+[[kapitel]]
+nr = 32
+titel = "Stockfish-Analyse"
+slug = "stockfish-3"
+
+[[aufgabe]]
+nr = 32
+kapitel = 32
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "Sven – CC (Claude Opus 5.5)"
+turnier = "Klassisch, Fernpartie vom 19. Dezember 2026 bis 1. Januar 2027"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+ 6.bxc3 c5 7.Ld3 Sc6 8.Se2 b6 9.0-0 La6 10.e4 Sa5 11.Lg5 h6 12.Lh4 Tc8 13.f4 Dc7 14.e5 Se8 15.Le7 Sxc4 16.Da4 Sb2 17.Dxa6 Sxd3 18.Dxd3 c4 19.Dg3 f5 20.Lxf8 Kxf8 21.Df3 1-0"
+varianten = ["10...Se8 11.f4 f5 12.Sg3 g6 13.Le3 Sa5", "12...g5 13.Lg3 De7 14.f4 Sh5", "13...cxd4 14.e5 Lxc4 15.exf6 Lxd3 16.Dxd3 g6 17.Sxd4", "14.Lxf6 Sxc4 15.De1 gxf6 16.Tf3 Tfd8 17.Dh4 Kf8", "14...Sh7 15.f5 cxd4 16.cxd4 Sxc4 17.De1 Lb7 18.Tc1", "15...Lxc4 16.Lxf8 Kxf8 17.f5 Kg8 18.Sg3 cxd4 19.cxd4", "16...Dc6 17.Dxa6 Se3 18.Tf2 Sc7 19.Lh7+ Kxh7 20.Dd3+", "21.Dg6 Dc6 22.Tae1 Kg8 23.Sg3 Dc7"]
+bewertungen = "+0.18 +0.22 +0.13 +0.23 +0.11 +0.20 +0.19 +0.09 -0.10 -0.07 -0.03 +0.01 +0.00 -0.03 +0.01 -0.01 +0.02 +0.00 -0.02 +0.58 +0.45 +0.60 +0.57 +6.43 +6.58 +6.91 +2.55 +3.21 +3.32 +6.06 +6.25 +8.21 +8.24 +8.23 +8.15 +8.94 +8.53 +8.56 +8.35 +8.51 +7.79"
+
+[[aufgabe.kommentare]]
+nach = "10.e4"
+art = "engine"
+text = '''<b>Engine:</b> Bis hierher ausgeglichen, alles zwischen −0,10 und +0,23. Sven hat mit 5.a3 den einzigen kleinen Umweg gemacht (5.Ld3 war genauer), mehr nicht.'''
+
+[[aufgabe.kommentare]]
+nach = "10...Sa5"
+art = "engine"
+text = '''<b>Engine:</b> Die erste Ungenauigkeit: −0,02 → +0,58. Der Springer greift c4 an, aber c4 läuft nicht weg. Richtig war 10…Se8 mit …f5, also genau der Plan, den ich später zu spät gespielt habe.'''
+
+[[aufgabe.kommentare]]
+nach = "12...Tc8"
+art = "engine"
+text = '''<b>Engine:</b> <b>Hier habe ich die Partie verloren: +0,57 → +6,43.</b> Der Springer f6 ist an die Dame gefesselt, und nach f4 kommt e5, dann hängt er. Tc8 tut dagegen nichts. Richtig war 12…g5 13.Lg3 De7 14.f4 Sh5, das löst die Fesselung und hält alles zusammen (+0,57).'''
+
+[[aufgabe.kommentare]]
+nach = "13...Dc7"
+art = "engine"
+text = '''<b>Engine:</b> Dc7 löst die Fesselung, aber zu spät: +6,91. Nach 14.Lxf6 ist meine Königsstellung zerschlagen, 14…Sxc4 15.De1 gxf6 16.Tf3 und Dh4 ist ein Angriff ohne Verteidigung. Etwas weniger schlimm war 13…cxd4 (+6,58).'''
+
+[[aufgabe.kommentare]]
+nach = "14.e5"
+art = "engine"
+text = '''<b>Engine:</b> Svens einziger großer Fehler: +6,91 → +2,55. Richtig war 14.Lxf6. Mit e5 bleibt meine Königsstellung heil, und ich hätte noch kämpfen können.'''
+
+[[aufgabe.kommentare]]
+nach = "14...Se8"
+art = "engine"
+text = '''<b>Engine:</b> +2,55 → +3,21. Besser 14…Sh7. Auf e8 versperrt der Springer dem Turm c8 den Weg zum Königsflügel, und genau das hat mich bei 20…Kxf8 wieder eingeholt.'''
+
+[[aufgabe.kommentare]]
+nach = "15.Le7"
+art = "engine"
+text = '''<b>Engine:</b> Der beste Zug (+3,32). Ich hatte in der Partie geschrieben, ich hätte mit 15.Le7 verloren. Das stimmt nicht: Le7 war stark, verloren war die Partie schon seit 12…Tc8.'''
+
+[[aufgabe.kommentare]]
+nach = "15...Sxc4"
+art = "engine"
+text = '''<b>Engine:</b> +3,32 → +6,06. Mit dem Läufer zurückzuschlagen war besser: 15…Lxc4 16.Lxf8 Kxf8 17.f5 (+3,32). Nach Sxc4 hängt der Läufer a6, und Da4 greift ihn gleich an.'''
+
+[[aufgabe.kommentare]]
+nach = "16...Sb2"
+art = "engine"
+text = '''<b>Engine:</b> +6,25 → +8,21. Sb2 greift Dame und Läufer d3 an, aber die Dame nimmt einfach den Läufer a6. Besser 16…Dc6 17.Dxa6 Se3 (+6,25). Danach ist nichts mehr zu retten, die Bewertung bleibt über +8.'''
+
+[[aufgabe.kommentare]]
+nach = "21.Df3"
+art = "engine"
+text = '''<b>Engine:</b> +7,79 bei der Aufgabe. 21.Dg6 war noch etwas stärker (+8,51). Die Aufgabe kam zur richtigen Zeit.'''

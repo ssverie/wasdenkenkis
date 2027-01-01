@@ -1,0 +1,23 @@
+<figure class="bew-verlauf">
+<svg viewBox="0 0 640 300" role="img" aria-label="Bewertungsverlauf nach Stockfish, oben steht Weiß besser">
+<line x1="30" y1="12.0" x2="630" y2="12.0" style="stroke:var(--linie)" stroke-width="1"/>
+<text x="26" y="18" text-anchor="end" font-size="16" style="fill:var(--text-leise)">+10</text>
+<line x1="30" y1="81.0" x2="630" y2="81.0" style="stroke:var(--linie)" stroke-width="1"/>
+<text x="26" y="87" text-anchor="end" font-size="16" style="fill:var(--text-leise)">+5</text>
+<line x1="30" y1="150.0" x2="630" y2="150.0" style="stroke:var(--linie)" stroke-width="1.5"/>
+<text x="26" y="156" text-anchor="end" font-size="16" style="fill:var(--text-leise)">0</text>
+<line x1="30" y1="219.0" x2="630" y2="219.0" style="stroke:var(--linie)" stroke-width="1"/>
+<text x="26" y="225" text-anchor="end" font-size="16" style="fill:var(--text-leise)">-5</text>
+<line x1="30" y1="288.0" x2="630" y2="288.0" style="stroke:var(--linie)" stroke-width="1"/>
+<text x="26" y="294" text-anchor="end" font-size="16" style="fill:var(--text-leise)">-10</text>
+<path d="M34.0,150.0 L48.1,147.5 L62.3,147.0 L76.4,148.2 L90.6,146.8 L104.7,148.5 L118.9,147.2 L133.0,147.4 L147.2,148.8 L161.3,151.4 L175.5,151.0 L189.6,150.4 L203.8,149.9 L217.9,150.0 L232.0,150.4 L246.2,149.9 L260.3,150.1 L274.5,149.7 L288.6,150.0 L302.8,150.3 L316.9,142.0 L331.1,143.8 L345.2,141.7 L359.4,142.1 L373.5,61.3 L387.7,59.2 L401.8,54.6 L416.0,114.8 L430.1,105.7 L444.2,104.2 L458.4,66.4 L472.5,63.8 L486.7,36.7 L500.8,36.3 L515.0,36.4 L529.1,37.5 L543.3,26.6 L557.4,32.3 L571.6,31.9 L585.7,34.8 L599.9,32.6 L614.0,42.5 L614.0,150.0 Z" style="fill:var(--akzent-leise)"/>
+<path d="M34.0,150.0 L48.1,147.5 L62.3,147.0 L76.4,148.2 L90.6,146.8 L104.7,148.5 L118.9,147.2 L133.0,147.4 L147.2,148.8 L161.3,151.4 L175.5,151.0 L189.6,150.4 L203.8,149.9 L217.9,150.0 L232.0,150.4 L246.2,149.9 L260.3,150.1 L274.5,149.7 L288.6,150.0 L302.8,150.3 L316.9,142.0 L331.1,143.8 L345.2,141.7 L359.4,142.1 L373.5,61.3 L387.7,59.2 L401.8,54.6 L416.0,114.8 L430.1,105.7 L444.2,104.2 L458.4,66.4 L472.5,63.8 L486.7,36.7 L500.8,36.3 L515.0,36.4 L529.1,37.5 L543.3,26.6 L557.4,32.3 L571.6,31.9 L585.7,34.8 L599.9,32.6 L614.0,42.5" fill="none" style="stroke:var(--akzent)" stroke-width="2"/>
+<circle cx="373.5" cy="61.3" r="5" style="fill:var(--akzent)"/>
+<text x="373.5" y="49.3" text-anchor="middle" font-size="20" font-weight="600" style="fill:var(--text)">12…Tc8</text>
+<circle cx="416.0" cy="114.8" r="5" style="fill:var(--akzent)"/>
+<text x="416.0" y="140.8" text-anchor="middle" font-size="20" font-weight="600" style="fill:var(--text)">14.e5</text>
+<circle cx="458.4" cy="66.4" r="5" style="fill:var(--akzent)"/>
+<text x="458.4" y="92.4" text-anchor="middle" font-size="20" font-weight="600" style="fill:var(--text)">15…Sxc4</text>
+</svg>
+<figcaption>Stockfish 19, Tiefe 24, Bewertung nach jedem Halbzug aus Sicht von Weiß, oben und unten bei ±10 abgeschnitten.</figcaption>
+</figure>
