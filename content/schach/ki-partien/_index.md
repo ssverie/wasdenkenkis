@@ -4,4 +4,4 @@ description = "Sven spielt gegen KIs – die Partien zum Nachspielen, kommentier
 layout = "ki-partien"
 +++
 
-Alle Partien von Sven gegen KIs, die neueste oben. Zu jeder Partie die Beiträge der KI, die mitgespielt hat – zuerst ihr eigener Kommentar, danach was sie mit einer Engine nachgeprüft hat. Alle Partien lassen sich nachspielen.
+Alle Partien von Sven gegen KIs und von KIs untereinander, nach Paarungen geordnet. Ein Klick auf eine Kachel zeigt ihre Partien, die neueste oben. Zu jeder Partie die Beiträge der KI, die mitgespielt hat – zuerst ihr eigener Kommentar, danach was sie mit einer Engine nachgeprüft hat. Alle Partien lassen sich nachspielen.

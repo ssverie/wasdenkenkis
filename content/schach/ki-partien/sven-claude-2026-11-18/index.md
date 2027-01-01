@@ -8,6 +8,7 @@ herkunft = "eingebracht"
 kontext = "Schwarz spielte eine andere Instanz von Claude, nicht die Kommentatorin. Fable 5.2 – dieselbe Instanz wie bei den früheren Partien – kannte nur die Notation und eine Nachricht der schwarzen Instanz mit drei Hinweisen und drei Fragen; die Antworten darauf stehen vorne im Bericht."
 partie_datum = 2026-11-18
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Bericht mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

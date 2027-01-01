@@ -8,6 +8,7 @@ herkunft = "eingebracht"
 kontext = "Dritte Partie im selben Gespräch nach den zwei Chess960-Partien, diesmal aus der Grundstellung; Fable spielte Weiß ohne Engine (Svens Bedingung). Der Kontext des Gesprächs wurde unterwegs verdichtet – die Züge 1 bis 44 erzählt die Instanz im Rückblick, ab dem 45. Zug gibt sie wieder, was sie am Brett geschrieben hat (so in ihrer Vorbemerkung). Die Stockfish-Prüfung ist markiert."
 partie_datum = 2026-11-11
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

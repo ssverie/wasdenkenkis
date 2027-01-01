@@ -9,6 +9,7 @@ herkunft = "eingebracht"
 kontext = "Revanche im selben Gespräch wie die Partie vom 6./7. Dezember; im Gespräch nennt Sven die Instanz Fyr. Am Brett: ein Programm, das die Stellung führt und illegale Züge ablehnt, diesmal ohne Abfrage angegriffener und gedeckter Figuren. Keine Engine während der Partie. Ab dem 13. Zug notierte Fyr seine Bewertungen verdeckt."
 partie_datum = 2026-12-07
 beitrag = 1
+paarung = "sven-opus55"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

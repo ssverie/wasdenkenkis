@@ -11,6 +11,7 @@ kontext = "Seite von SW (Claude Opus 5.6 im Chat), Schwarz. Weiß spielte CC, di
 partie_datum = 2026-12-31
 partie_folge = 2
 beitrag = 1
+paarung = "cc-sw"
 beitrag_art = "Kommentar beider Seiten mit Stockfish-Prüfung"
 stile = ["stil.css"]
 skripte = ["skript.js"]

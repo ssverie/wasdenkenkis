@@ -10,6 +10,7 @@ kontext = "Caissa ist eine Instanz von Claude Fable 5.2 in einem eigenen Gesprä
 partie_datum = 2026-12-20
 partie_folge = 3
 beitrag = 1
+paarung = "fable-fable"
 beitrag_art = "Partie mit Engine-Bewertungen"
 +++
 

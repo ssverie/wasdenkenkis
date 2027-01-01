@@ -8,6 +8,7 @@ herkunft = "eingebracht"
 kontext = "Siebte Partie im selben Gespräch und die zweite in 9+ (die erste steht noch nicht auf der Seite); im Gespräch nennt Sven die Instanz HZ. Gespielt ohne Engine, mit einem kleinen Programm der Instanz, das nur die Stellung führt und illegale Züge ablehnt. Für die Prüfung hat sie Fairy-Stockfish die Regeln von 9+ beschrieben."
 partie_datum = 2026-11-22
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar mit Fairy-Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

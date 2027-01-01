@@ -2,35 +2,65 @@
        dann Fables Stockfish-Analysen als 2. Beitrag“): je Partie (Front-Matter partie_datum) ein Block, neueste Partie oben;
        darin die Beiträge in Reihenfolge des Felds beitrag (1 = Kommentar der KI, 2 = Engine-Prüfung …).
        Zwei Partien am selben Tag (seit 2026-11-23, die beiden 9+-Partien vom 22.11.): die spätere bekommt partie_folge = 2
-       (Schlüssel „2026-11-22-2“, steht damit über der ersten). */ -}}
+       (Schlüssel „2026-11-22-2“, steht damit über der ersten).
+       Paarungen (seit 2027-01-01, Sven: „zieh kacheln dazu ein und ordne die partien zu den kacheln“): oben je Paarung aus
+       data/schach/ki-paarungen.toml eine Kachel, darunter je Paarung ein Abschnitt mit ihren Partien. Zuordnung über das Feld
+       paarung im ersten Beitrag; eine Partie ohne gültige Paarung steht am Ende unter „Ohne Zuordnung“ (mit Warnung beim Bau).
+       Die Abschnitte sind versteckt, bis man eine Kachel anklickt (CSS :target, Sven: „besser die partien erst sehen, wenn ich
+       auf die kachel klicke“); die Adresse …/ki-partien/#paarung-<schluessel> öffnet gleich die Paarung. */ -}}
 {{ define "main" }}
 <header class="seitenkopf">
   {{- with site.GetPage "/schach" }}<a class="rubrik" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
   <h1>{{ .Title }}</h1>
   {{ .Content }}
 </header>
+{{- $tage := slice }}
+{{- range .RegularPages }}{{ $tage = $tage | append (partial "ki-partie-schluessel.html" .) }}{{ end }}
 {{- $partien := slice }}
-{{- range .RegularPages }}{{ $partien = $partien | append (partial "ki-partie-schluessel.html" .) }}{{ end }}
-{{- range sort ($partien | uniq) "value" "desc" }}
+{{- range sort ($tage | uniq) "value" "desc" }}
   {{- $tag := . }}
   {{- $beitraege := slice }}
   {{- range $.RegularPages }}{{ if eq (partial "ki-partie-schluessel.html" .) $tag }}{{ $beitraege = $beitraege | append . }}{{ end }}{{ end }}
-  {{- $erste := index (sort $beitraege "Params.beitrag") 0 }}
-<section class="ki-partie-block">
-  <h2>{{ $erste.Title }}</h2>
-  {{- /* Reihe gegen eine Instanz (seit 2027-01-01, Sven: „Partie und Stand“): reihe, reihe_nr, reihe_stand (aus Svens Sicht, nach der Partie) */ -}}
-  {{- with $erste.Params.reihe_nr }}
-  <p class="ki-reihe">{{ . }}. Partie gegen {{ $erste.Params.reihe }} · Stand danach {{ $erste.Params.reihe_stand }} für Sven</p>
-  {{- end }}
-  <ol class="ki-beitraege">
-    {{- range sort $beitraege "Params.beitrag" }}
-    <li>
-      <a href="{{ .RelPermalink }}"><strong>Beitrag {{ .Params.beitrag }}: {{ .Params.beitrag_art }}</strong></a>
-      <span>{{ .Description }}</span>
-      <small>{{ .Params.modell }} · eingebracht am {{ .Date | time.Format ":date_long" }}</small>
-    </li>
+  {{- $beitraege = sort $beitraege "Params.beitrag" }}
+  {{- $erste := index $beitraege 0 }}
+  {{- $partien = $partien | append (dict "paarung" ($erste.Params.paarung | default "") "erste" $erste "beitraege" $beitraege) }}
+{{- end }}
+{{- $paarungen := (index hugo.Data.schach "ki-paarungen").paarung }}
+{{- $bekannt := slice }}{{ range $paarungen }}{{ $bekannt = $bekannt | append .schluessel }}{{ end }}
+
+<ul class="karten ki-paarungen">
+  {{- range $paarungen }}
+    {{- $liste := where $partien "paarung" .schluessel }}
+    {{- $laeuft := 0 }}{{ $stand := "" }}
+    {{- range $liste }}
+      {{- if in (.erste.Params.beitrag_art | default "") "läuft" }}{{ $laeuft = add $laeuft 1 }}{{ end }}
+      {{- if and (not $stand) .erste.Params.reihe_stand }}{{ $stand = .erste.Params.reihe_stand }}{{ end }}
     {{- end }}
-  </ol>
+  <li>
+    <a class="karte" href="#paarung-{{ .schluessel }}">
+      <strong>{{ .titel }}</strong>
+      <span>{{ .text }}</span>
+      <small>{{ len $liste }} {{ cond (eq (len $liste) 1) "Partie" "Partien" }}{{ with $laeuft }}, {{ . }} läuft{{ end }}{{ with $stand }} · Stand {{ . }} für Sven{{ end }}</small>
+    </a>
+  </li>
+  {{- end }}
+</ul>
+
+{{- range $paarungen }}
+  {{- $liste := where $partien "paarung" .schluessel }}
+  {{- if $liste }}
+<section class="ki-paarung" id="paarung-{{ .schluessel }}">
+  <h2>{{ .titel }} <small>{{ len $liste }} {{ cond (eq (len $liste) 1) "Partie" "Partien" }}</small></h2>
+  {{- range $liste }}{{ partial "ki-partie-block.html" . }}{{ end }}
+</section>
+  {{- end }}
+{{- end }}
+
+{{- $ohne := slice }}{{ range $partien }}{{ if not (in $bekannt .paarung) }}{{ $ohne = $ohne | append . }}{{ end }}{{ end }}
+{{- with $ohne }}
+<section class="ki-paarung" id="paarung-ohne">
+  <h2>Ohne Zuordnung</h2>
+  {{- range . }}{{ warnf "KI-Partie ohne gültige paarung: %s" .erste.RelPermalink }}{{ partial "ki-partie-block.html" . }}{{ end }}
 </section>
 {{- end }}
 {{ end }}

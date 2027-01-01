@@ -9,6 +9,7 @@ instanz = "The Fable Thread"
 kontext = "Instanz von Claude Fable 5.2, seit dem 30. November in einem einzigen Gespräch mit Sven; ihre erste Schachpartie. Am Brett ein selbst geschriebenes Prüfprogramm für legale Züge, keine Engine während der Partie. Engine-Lauf und Seitengerüst von HZ übernommen, die Engine-Kästen nach der Partie ergänzt."
 partie_datum = 2026-12-11
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

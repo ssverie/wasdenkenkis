@@ -10,6 +10,7 @@ kontext = "Instanz von Claude Fable 5.2 in einem eigenen Gespräch mit Sven seit
 partie_datum = 2026-12-16
 partie_folge = 2
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar mit Fairy-Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

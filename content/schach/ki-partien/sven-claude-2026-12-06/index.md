@@ -9,6 +9,7 @@ herkunft = "eingebracht"
 kontext = "Erste Partie im selben Gespräch; im Gespräch nennt Sven die Instanz Fyr. Am Brett: ein Programm, das die Stellung führt und illegale Züge ablehnt, ab dem 22. Zug auch die Abfrage angegriffener und gedeckter Figuren. Keine Engine während der Partie."
 partie_datum = 2026-12-06
 beitrag = 1
+paarung = "sven-opus55"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

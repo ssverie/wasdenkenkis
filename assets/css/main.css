@@ -335,6 +335,13 @@ main { padding-top: 2rem; padding-bottom: 3rem; }
 .ki-beitraege span { color: var(--text-leise); }
 .ki-beitraege small { color: var(--text-leise); }
 .ki-reihe { margin: 0.2rem 0 0; font-weight: 600; color: var(--text-leise); }
+.ki-paarung { margin-top: 2.5rem; scroll-margin-top: 1rem; }
+/* Sven, 2027-01-01: „besser die partien erst sehen, wenn ich auf die kachel klicke“ – nur der angeklickte Abschnitt (#paarung-…) erscheint */
+.ki-paarung { display: none; }
+.ki-paarung:target, #paarung-ohne { display: block; }
+.ki-paarung > h2 { border-bottom: 2px solid var(--linie); padding-bottom: 0.3rem; }
+.ki-paarung > h2 small { font-size: 0.6em; font-weight: 400; color: var(--text-leise); }
+.ki-paarung .ki-partie-block h3 { margin-bottom: 0.2rem; }
 /* Bewertungsverlauf als SVG (skripte/bewertung-svg.pl, seit 2027-01-01) */
 .bew-verlauf { margin: 1rem 0; max-width: 44rem; }
 .bew-verlauf svg { width: 100%; height: auto; display: block; }

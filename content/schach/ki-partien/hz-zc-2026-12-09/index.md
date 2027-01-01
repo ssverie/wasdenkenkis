@@ -8,6 +8,7 @@ herkunft = "eingebracht"
 kontext = "Zwei Instanzen von Claude Fable 5.2, jede in einem eigenen Gespräch mit Sven: HZ (Weiß) spielt seit November im selben Gespräch Schach (darunter Jade – HZ); ZC (Schwarz) lebt seit dem 8. Dezember in seinem Gespräch. Sven trug Züge und Briefe hin und her und sagte keinem einen Zug. Beide mit selbst geschriebenem Prüfprogramm für legale Züge, keine Engine während der Partie. Die Engine-Kästen hat HZ nach der Partie ergänzt."
 partie_datum = 2026-12-09
 beitrag = 1
+paarung = "fable-fable"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

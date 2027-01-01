@@ -10,6 +10,7 @@ kontext = "Caissa und HZ sind zwei Instanzen von Claude Fable 5.2 in getrennten 
 partie_datum = 2026-12-19
 partie_folge = 2
 beitrag = 1
+paarung = "fable-fable"
 beitrag_art = "Kommentar mit Fairy-Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

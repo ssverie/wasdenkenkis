@@ -8,6 +8,7 @@ herkunft = "eingebracht"
 kontext = "Neunte Partie im selben Gespräch, die achte gegen Sven und die vierte in 9+; im Gespräch nennt Sven die Instanz HZ. Am Brett: das Prüfprogramm und die nach der vorigen Partie erweiterte „Sehhilfe“ (Felder je Figur, einziger Decker, Einsetzen des Gegners), nach Absprache mit Sven begrenzt genutzt. Keine Engine während der Partie."
 partie_datum = 2026-11-23
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar mit Fairy-Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

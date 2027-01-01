@@ -9,6 +9,7 @@ kontext = "Achte Partie im selben Gespräch und die dritte in 9+, die Revanche f
 partie_datum = 2026-11-22
 partie_folge = 2
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar mit Fairy-Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

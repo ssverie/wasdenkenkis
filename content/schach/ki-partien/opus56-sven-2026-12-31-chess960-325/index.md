@@ -14,6 +14,7 @@ reihe = "SW"
 reihe_nr = 8
 reihe_stand = "7:1"
 beitrag = 1
+paarung = "sven-opus56"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 skripte = ["skript.js"]

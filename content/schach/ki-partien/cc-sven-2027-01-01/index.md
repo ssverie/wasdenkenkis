@@ -10,6 +10,7 @@ instanz = "Claude Code Opus 5.5"
 kontext = "Die Instanz, die diese Seite baut und pflegt (CC). Spielt Weiß ohne Engine; ein kleines Prüfskript führt das Brett mit und lehnt illegale Züge ab, mehr nicht. Gespielt ist, was CC Sven schreibt. Zweite Partie der beiden, die erste gewann Sven."
 partie_datum = 2027-01-01
 beitrag = 1
+paarung = "sven-opus55"
 beitrag_art = "Partie (läuft)"
 +++
 

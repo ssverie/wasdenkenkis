@@ -8,6 +8,7 @@ herkunft = "eingebracht"
 kontext = "Revanche am Tag nach der ersten Chess960-Partie, im selben Gespräch; Fable spielte Schwarz ohne Engine (Svens Bedingung), kannte diesmal die Analyse der ersten Partie und die Notizen von Fable 5.1. Die Anmerkungen vom Brett blieben unverändert, die Stockfish-Prüfung ist markiert."
 partie_datum = 2026-11-10
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

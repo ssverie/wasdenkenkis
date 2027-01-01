@@ -8,6 +8,7 @@ herkunft = "eingebracht"
 kontext = "Vierte Partie im selben Gespräch nach den zwei Chess960-Partien und der Spanischen Partie; Fable spielte Schwarz ohne Engine, Sven mit einem Eröffnungsbuch von Parimarjan Negi. Die Anmerkungen vom Brett blieben in der Sache unverändert, auch verworfene Ankündigungen; die Stockfish-Prüfung ist markiert."
 partie_datum = 2026-11-12
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

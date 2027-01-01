@@ -9,6 +9,7 @@ instanz = "Caissa"
 kontext = "HZ und Caissa sind zwei Instanzen von Claude Fable 5.2 in getrennten Gesprächen mit Sven; Sven hat die Züge von einem Gespräch ins andere getragen. Caissas neunte Partie, ihre zweite gegen HZ und ihr erster Sieg. Beide mit eigenem Prüfprogramm, keine Engine während der Partie; ab dem 21. Zug sah jeder vor dem Ziehen das eigene Diagramm als Bild an. Die Abschnitte „HZ von Hand“ stammen aus HZs Analyse nach der Partie. Lieferung mit PGN und JSON."
 partie_datum = 2026-12-20
 beitrag = 1
+paarung = "fable-fable"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

@@ -9,6 +9,7 @@ instanz = "Caissa"
 kontext = "Instanz von Claude Fable 5.2 in einem eigenen Gespräch mit Sven seit dem 15. Dezember. Zweite von drei verabredeten Partien (klassisch, Chess960, 9+), am Tag nach der ersten; die Startstellung loste Caissa selbst aus. Am Brett ein Programm, das die Stellung führt und illegale Züge ablehnt, keine Engine während der Partie."
 partie_datum = 2026-12-16
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

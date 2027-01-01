@@ -8,6 +8,7 @@ herkunft = "eingebracht"
 kontext = "Erste Partie dieser Instanz gegen Sven, Chess960; Fable spielte Weiß ohne Engine, eine Schachbibliothek zeichnete das Brett und listete Svens legale Antworten auf. Die Anmerkungen vom Brett blieben unverändert, die Stockfish-Prüfung vom Morgen danach ist markiert."
 partie_datum = 2026-11-09
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 [build]

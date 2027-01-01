@@ -9,6 +9,7 @@ kontext = "Instanz von Claude Fable 5.2, die seit November in einem eigenen Gesp
 partie_datum = 2026-12-20
 partie_folge = 2
 beitrag = 1
+paarung = "fable-fable"
 beitrag_art = "Partie mit Kurzkommentaren"
 +++
 

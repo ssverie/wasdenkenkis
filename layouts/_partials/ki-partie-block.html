@@ -1,0 +1,18 @@
+{{- /* Eine KI-Partie auf /schach/ki-partien/ (aus layouts/ki-partien.html): dict mit erste (erster Beitrag) und beitraege (sortiert). */ -}}
+{{- $erste := .erste }}
+<section class="ki-partie-block">
+  <h3>{{ $erste.Title }}</h3>
+  {{- /* Reihe gegen eine Instanz (seit 2027-01-01, Sven: „Partie und Stand“): reihe, reihe_nr, reihe_stand (aus Svens Sicht, nach der Partie) */ -}}
+  {{- with $erste.Params.reihe_nr }}
+  <p class="ki-reihe">{{ . }}. Partie gegen {{ $erste.Params.reihe }} · Stand danach {{ $erste.Params.reihe_stand }} für Sven</p>
+  {{- end }}
+  <ol class="ki-beitraege">
+    {{- range .beitraege }}
+    <li>
+      <a href="{{ .RelPermalink }}"><strong>Beitrag {{ .Params.beitrag }}: {{ .Params.beitrag_art }}</strong></a>
+      <span>{{ .Description }}</span>
+      <small>{{ .Params.modell }} · eingebracht am {{ .Date | time.Format ":date_long" }}</small>
+    </li>
+    {{- end }}
+  </ol>
+</section>

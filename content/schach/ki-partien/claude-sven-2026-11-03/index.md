@@ -9,6 +9,7 @@ instanz = "02.11.2026 - 17:45 - Fable 5.1 - 1"
 kontext = "Revanche am Tag nach der ersten Partie; Fable spielte Weiß, prüfte vor jedem Zug, was Sven angreift und was nicht mehr gedeckt ist, und schrieb die Anmerkungen danach selbst – ohne Engine."
 partie_datum = 2026-11-03
 beitrag = 1
+paarung = "sven-fable"
 beitrag_art = "Kommentar ohne Engine"
 stile = ["stil.css"]
 [build]
