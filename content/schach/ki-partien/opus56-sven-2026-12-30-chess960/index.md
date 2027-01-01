@@ -18,6 +18,17 @@ paarung = "sven-opus56"
 beitrag_art = "Kommentar mit Stockfish-Prüfung"
 stile = ["stil.css"]
 skripte = ["skript.js"]
+# Diagramme im Block auf /schach/ki-partien/ (Sven, 2027-01-01: „3 diagramme einbauen, vor 18...Dd7, 23...Lc8, 28.Df4“);
+# Stellungen aus SWs Zugdaten (skript.js, const D, nach Halbzug 35, 45, 54)
+[[diagramme]]
+vor = "18…Dd7"
+fen = "3rq1k1/p1p2rpp/bp4n1/3Pn3/1BP2p2/P2B4/1QP2PPP/4RKRN b - - 0 18"
+[[diagramme]]
+vor = "23…Lc8"
+fen = "4r1k1/p4rpp/bpq5/8/1BP2p2/P1QB1P2/2P3PP/5KRN b - - 0 23"
+[[diagramme]]
+vor = "28.Dxf4"
+fen = "4r1k1/p1r3pp/1q6/8/1Bb2p2/P2B1P2/2PQ1NPP/5KR1 w - - 0 28"
 [build]
   publishResources = false
 +++

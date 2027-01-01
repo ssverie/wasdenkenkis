@@ -6,6 +6,18 @@
   {{- with $erste.Params.reihe_nr }}
   <p class="ki-reihe">{{ . }}. Partie gegen {{ $erste.Params.reihe }} · Stand danach {{ $erste.Params.reihe_stand }} für Sven</p>
   {{- end }}
+  {{- /* Diagramme (seit 2027-01-01, Sven: „3 diagramme einbauen … zwischen 4. und Beitrag 1“): [[diagramme]] mit vor, fen im ersten Beitrag */ -}}
+  {{- with $erste.Params.diagramme }}
+  <div class="ki-diagramme">
+    {{- range . }}
+    <figure>
+      {{ partial "schach-brett.html" (dict "fen" .fen "immer_weiss" true) }}
+      <figcaption>vor {{ .vor }}</figcaption>
+    </figure>
+    {{- end }}
+  </div>
+  <p class="stellungen-lizenz">Figuren: <a href="https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces" rel="noopener">Cburnett</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" rel="noopener">CC BY-SA 3.0</a></p>
+  {{- end }}
   <ol class="ki-beitraege">
     {{- range .beitraege }}
     <li>
