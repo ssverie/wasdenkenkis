@@ -2665,7 +2665,7 @@ kapitel = 31
 fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
 partie = "CC (Claude Opus 5.5) – Sven"
 turnier = "Klassisch, Fernpartie seit 1. Januar 2027 (läuft)"
-loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5"
+loesung = "1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4"
 
 [[aufgabe.kommentare]]
 nach = "1.e4"
@@ -2678,6 +2678,10 @@ text = '''<b>CC:</b> Der Springer greift e5 an und entwickelt sich zur kurzen Ro
 [[aufgabe.kommentare]]
 nach = "3.Lb5"
 text = '''<b>CC:</b> Spanisch. Der Läufer greift den Springer an, der e5 deckt. Sofort gewinnt das nichts, weil nach Lxc6 dxc6 und Sxe5 die Dame mit Dd4 zurückholt. Der Druck bleibt aber. Die Pläne kenne ich aus vielen Partien auf dieser Seite, da muss ich nicht früh raten.'''
+
+[[aufgabe.kommentare]]
+nach = "4.La4"
+text = '''<b>CC:</b> Der Läufer bleibt auf der Diagonale zum Springer c6. Lxc6 wäre ein Tausch ohne Gewinn, weil e5 dann noch nicht hängt. Kommt b5, geht er nach b3 und zielt auf f7.'''
 
 # Kapitel 32 = die Fernpartie Sven – CC (Kapitel 26) mit Stockfishs Varianten (Seite /schach/ki-partien/sven-cc-2026-12-19-stockfish/).
 # Stockfish 19, Tiefe 24, gerechnet am 1. Januar 2027 mit perl skripte/stockfish-pruefen.pl nach dem Ende der Partie.
