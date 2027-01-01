@@ -2003,7 +2003,7 @@ kapitel = 26
 fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
 partie = "Sven – CC (Claude Opus 5.5)"
 turnier = "Klassisch, Fernpartie seit 19. Dezember 2026 (läuft)"
-loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+ 6.bxc3 c5 7.Ld3 Sc6 8.Se2 b6 9.0-0 La6 10.e4 Sa5 11.Lg5 h6 12.Lh4 Tc8 13.f4 Dc7 14.e5 Se8 15.Le7 Sxc4 16.Da4 Sb2 17.Dxa6 Sxd3 18.Dxd3 c4"
+loesung = "1.d4 Sf6 2.c4 e6 3.Sc3 Lb4 4.e3 0-0 5.a3 Lxc3+ 6.bxc3 c5 7.Ld3 Sc6 8.Se2 b6 9.0-0 La6 10.e4 Sa5 11.Lg5 h6 12.Lh4 Tc8 13.f4 Dc7 14.e5 Se8 15.Le7 Sxc4 16.Da4 Sb2 17.Dxa6 Sxd3 18.Dxd3 c4 19.Dg3 f5"
 
 # Gründe von CC je Zug, am Brett geschrieben (Sven, 2026-12-19: „du kannst immer gleich deine Gründe für den Zug
 # dazuschreiben, so ist es authentisch“); 1…Sf6 nachgetragen.
@@ -2078,6 +2078,10 @@ text = '''<b>CC:</b> Dxa6 nimmt meinen Läufer, und Tf8 hängt weiter. Retten ka
 [[aufgabe.kommentare]]
 nach = "c4"
 text = '''<b>CC:</b> Der Turm f8 ist ohnehin verloren. c4 kommt mit Tempo auf die Dame, die Dame c7 deckt den Bauern, und er nimmt Weiß das Feld d3.'''
+
+[[aufgabe.kommentare]]
+nach = "f5"
+text = '''<b>CC:</b> Die Dame zielt auf g7, und der Läufer nimmt ohnehin f8. f5 hält den f-Bauern auf, gibt dem Turm f7 frei und deckt nach Lf6 das Feld f6. Nach exf6 e.p. nehme ich mit dem Springer zurück.'''
 
 # Quelle: input\caissa-hz-2026-12-19-neunplus.pgn/.html, eingebaut 19.12.2026 (Sven: "weiter mit caissa vs hz").
 # Caissa und HZ (beide Fable 5.2) in getrennten Gesprächen, Sven als Bote. Variante 30.Tf3 = Vorschlag der Engine.
