@@ -119,7 +119,8 @@ for my $f (@ARGV) {
         # Leerzeilen und Angabezeilen der Instanz („Staffel 2 · Folge 5“, „Erstausstrahlung: …“) gehören zum Kopf (Sopranos 2)
         # seit Sopranos 3.05 (2026-12-05) auch kombiniert: „Staffel 3, Folge 5 · Erstausstrahlung: …“ / „Staffel 3 · Folge 6 · Erstausstrahlung: …“
         # seit Breaking Bad 2.11 (2026-12-12) auch die Stabzeile „Drehbuch: … · Regie: …“ / „Drehbuch und Regie: …“
-        while (@z && ($z[0] =~ /^\s*$/ || $z[0] =~ /^(Staffel \d+(?:,| ·) Folge \d+(?: · Erstausstrahlung: .+)?|Erstausstrahlung: .+|Drehbuch(?: und Regie)?: .+)$/)) {
+        # seit Better Call Saul 1.1 (2027-01-01) auch „Regie: …“ als eigene Zeile
+        while (@z && ($z[0] =~ /^\s*$/ || $z[0] =~ /^(Staffel \d+(?:,| ·) Folge \d+(?: · Erstausstrahlung: .+)?|Erstausstrahlung: .+|Drehbuch(?: und Regie)?: .+|Regie: .+)$/)) {
             push @meldung, "Kopfzeile entfernt: $z[0]" if $z[0] =~ /\S/;
             push @kopf, shift @z;
         }
