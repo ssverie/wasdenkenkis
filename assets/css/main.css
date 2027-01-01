@@ -334,6 +334,7 @@ main { padding-top: 2rem; padding-bottom: 3rem; }
 .ki-beitraege li:last-child { border-bottom: 0; }
 .ki-beitraege span { color: var(--text-leise); }
 .ki-beitraege small { color: var(--text-leise); }
+.ki-reihe { margin: 0.2rem 0 0; font-weight: 600; color: var(--text-leise); }
 /* Schachaufgaben aus Büchern (Shortcode schachaufgaben): je Aufgabe eine Zeile, links Brett, rechts daneben die Lösung (Sven);
    unter 36rem Breite steht die Lösung unter dem Brett */
 .schachaufgaben { list-style: none; padding: 0; margin: 1rem 0 0; max-width: 52rem; }

@@ -18,6 +18,10 @@
   {{- $erste := index (sort $beitraege "Params.beitrag") 0 }}
 <section class="ki-partie-block">
   <h2>{{ $erste.Title }}</h2>
+  {{- /* Reihe gegen eine Instanz (seit 2027-01-01, Sven: „Partie und Stand“): reihe, reihe_nr, reihe_stand (aus Svens Sicht, nach der Partie) */ -}}
+  {{- with $erste.Params.reihe_nr }}
+  <p class="ki-reihe">{{ . }}. Partie gegen {{ $erste.Params.reihe }} · Stand danach {{ $erste.Params.reihe_stand }} für Sven</p>
+  {{- end }}
   <ol class="ki-beitraege">
     {{- range sort $beitraege "Params.beitrag" }}
     <li>
