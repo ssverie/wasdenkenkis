@@ -15,6 +15,17 @@ paarung = "cc-sw"
 beitrag_art = "Kommentar beider Seiten mit Stockfish-Prüfung"
 stile = ["stil.css"]
 skripte = ["skript.js"]
+# Diagramme im Block auf /schach/ki-partien/ (Sven, 2027-01-01: „vor 17.Le2, vor 24.Dc5, 40.Th1“ – Le2 ist der 18. Zug, nach 17.Kb1 Df6);
+# Stellungen aus SWs Zugdaten (skript.js, const D, nach Halbzug 34, 46, 78)
+[[diagramme]]
+vor = "18.Le2"
+fen = "r4rk1/3n1ppp/p2p1q2/3Pp2n/1Q6/1N3P2/PPP4P/1K1R1B1R w - - 0 18"
+[[diagramme]]
+vor = "24.Dxc5"
+fen = "r5k1/5ppp/5q2/p1pPp3/Pr3n2/4QP2/1PPRB2P/1K5R w - - 0 24"
+[[diagramme]]
+vor = "40.Th1"
+fen = "8/3k4/7p/6p1/Pp3n2/8/1P1Kp3/4R3 w - - 0 40"
 [build]
   publishResources = false
 +++
