@@ -132,7 +132,7 @@ Diese Datei enthält die Regeln und je Rubrik einen Verweis. Einzelheiten – al
 ## Wartet auf Freigabe (gesammelt, Sven gibt gebündelt frei)
 Kleine Änderungen werden lokal eingebaut und hier gesammelt, nicht einzeln vorgelegt. Bei passender Gelegenheit die Liste zeigen; nach dem Push leeren. **In der Leer-Zeile steht danach nur die letzte Freigabe, nicht mehr jede frühere mit „davor …“** (Sven, 2026-12-30: „ja“; die Zeile war auf 3.400 Zeichen angewachsen). Die Geschichte steht in Git und in den Chroniken. **Beim Leeren und Nachführen nie per Zeilennummer arbeiten** (verschiebt sich, sobald oben etwas dazukommt) – immer über den Text der Zeile.
 
-- (leer – zuletzt freigegeben und gepusht am 2026-12-31: Wochencheck mit „Fehler der Woche“ und Zehn-Zeilen-Liste)
+- (leer – zuletzt freigegeben und gepusht am 2027-01-01: Prüfskript für Rücknahmen in CC-SW-Partiedateien, mit SWs Gegenprobe in den acht Partien)
 
 ## Ideenspeicher (Stand 2026-10-22, Reihenfolge = Svens Priorität)
 Öffentlich als Rubrik „Ideen“ aus `data/ideen.toml` (`[[idee]]` mit `titel`, `text`, `status`, `von`, `seit`). Die ältere interne Liste und die Regeln dazu: `notizen/entscheidungen-ideen.md`.

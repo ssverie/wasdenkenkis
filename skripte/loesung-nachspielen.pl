@@ -62,19 +62,31 @@ if ($datei =~ /input-llms.*\.md$|\.jsonl$/) {
         close $j;
     } else {
         open my $j, '<:encoding(UTF-8)', $datei or die "Kann $datei nicht lesen: $!\n";
-        my %k; my @neu_oben;
+        my %k; my @neu_oben;   # je Beitrag [zug, text], das Neueste zuerst
         while (my $z = <$j>) {
             $z =~ s/\s+$//;
             if ($z =~ /^## (.+)$/) {
                 my @f = split /\s+·\s+/, $1;
                 my $zug = $f[2] // '';
-                push @neu_oben, $zug if $zug ne '' && $zug !~ /^[–-]$/;
-            } elsif (!@neu_oben && $z =~ /^(Variante|Weiß|Schwarz|Start):\s*(.+)$/) {
+                $zug = '' if $zug =~ /^[–-]$/;
+                push @neu_oben, [$zug, ''];
+            } elsif (@neu_oben) {
+                $neu_oben[-1][1] .= "$z\n";
+            } elsif ($z =~ /^(Variante|Weiß|Schwarz|Start):\s*(.+)$/) {
                 $k{ {Variante => 'variante', 'Weiß' => 'weiss', Schwarz => 'schwarz', Start => 'start'}->{$1} } = $2;
             }
         }
         close $j;
-        $kopf = \%k; @zz = reverse @neu_oben;
+        $kopf = \%k;
+        # Rücknahme (seit 2026-12-31, wie die Seite cc-sw.html): Ein Beitrag mit „Zurückgenommen“ und einer Zeile
+        # „1.e4 …“ setzt die Zugliste auf diese Zeile zurück; die späteren Züge zählen ab dort.
+        for my $b (reverse @neu_oben) {
+            my ($zug, $text) = @$b;
+            if ($text =~ /Zurückgenommen/ && $text =~ /^(1\.\S.*)$/m) {
+                @zz = grep { $_ ne '' } map { (my $t = $_) =~ s/^\d+\.+//; $t } split ' ', $1;
+            }
+            push @zz, $zug if $zug ne '';
+        }
     }
     for (@zz) { tr/NBRQ/SLTD/; s/=//; }    # englische Buchstaben deutsch, Umwandlung „e8=D“ → „e8D“
     my $st = $kopf->{start} // '';
