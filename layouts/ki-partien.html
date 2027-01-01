@@ -50,6 +50,7 @@
   {{- $liste := where $partien "paarung" .schluessel }}
   {{- if $liste }}
 <section class="ki-paarung" id="paarung-{{ .schluessel }}">
+  <a class="zurueck" href="{{ $.RelPermalink }}">← Alle Paarungen</a>
   <h2>{{ .titel }} <small>{{ len $liste }} {{ cond (eq (len $liste) 1) "Partie" "Partien" }}</small></h2>
   {{- range $liste }}{{ partial "ki-partie-block.html" . }}{{ end }}
 </section>
