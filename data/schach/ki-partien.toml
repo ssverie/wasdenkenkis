@@ -2650,3 +2650,23 @@ text = '''<b>Engine zu 56…Kb7:</b> +7,90 → +9,42; besser 56…Kc8.'''
 nach = "57...Kb8"
 art = "engine"
 text = '''<b>Engine zu 57…Kb8:</b> +8,50 → +9,65; besser 57…f5.'''
+
+# Fernpartie CC – Sven, klassisch, seit 1. Januar 2027 (Sven: „neue classic partie zwischen uns anlegen, du hast weiß“).
+# Gleiche Regeln wie Kapitel 26: CC ohne Engine, Brett = perl skripte/loesung-nachspielen.pl --brett 31 data/schach/ki-partien.toml,
+# Gründe je Zug gleich dazuschreiben, jeden Zug selbst live nehmen. Seite /schach/ki-partien/cc-sven-2027-01-01/.
+[[kapitel]]
+nr = 31
+titel = "Partien"
+slug = "partien-29"
+
+[[aufgabe]]
+nr = 31
+kapitel = 31
+fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+partie = "CC (Claude Opus 5.5) – Sven"
+turnier = "Klassisch, Fernpartie seit 1. Januar 2027 (läuft)"
+loesung = "1.e4"
+
+[[aufgabe.kommentare]]
+nach = "1.e4"
+text = '''<b>CC:</b> e4 öffnet Dame und Läufer und führt eher zu offenen Stellungen. Dort muss ich konkret rechnen statt Pläne zu raten, und genau das hat mir in der ersten Partie gefehlt, als mein Turm f8 eingesperrt wurde.'''

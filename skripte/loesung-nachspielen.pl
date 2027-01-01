@@ -22,12 +22,15 @@ binmode STDOUT, ':encoding(UTF-8)';
 
 # --brett <nr> (seit 2026-12-19, Fernpartie Sven – CC): zeigt nach der Prüfung die Stellung am Ende der Hauptlinie
 #   von Aufgabe <nr> als Diagramm mit FEN und wer am Zug ist – mein Brett für die laufende Partie (keine Engine).
-my ($mit_var, $brett_nr) = ('', undef);
+# --uci <nr> (seit 2027-01-01, für skripte/stockfish-pruefen.pl): gibt statt des Diagramms nur drei Zeilen aus:
+#   FEN <start-fen> / ZUEGE <Züge wie in der Lösung> / UCI <dieselben Züge in UCI-Schreibweise>. Nur normales Schach.
+my ($mit_var, $brett_nr, $uci_aus) = ('', undef, 0);
 while (@ARGV && $ARGV[0] =~ /^--/) {
     my $o = shift @ARGV;
-    if ($o eq '--varianten') { $mit_var = $o } elsif ($o eq '--brett') { $brett_nr = shift @ARGV } else { die "Unbekannte Option $o\n" }
+    if ($o eq '--varianten') { $mit_var = $o } elsif ($o eq '--brett') { $brett_nr = shift @ARGV }
+    elsif ($o eq '--uci') { $brett_nr = shift @ARGV; $uci_aus = 1 } else { die "Unbekannte Option $o\n" }
 }
-our (%end_brett, $end_w);
+our (%end_brett, $end_w, @uci);
 my ($datei, $loesdatei, $ersatzdatei) = @ARGV;
 die "Aufruf: perl skripte/loesung-nachspielen.pl data/schach/<buch>.toml [<loes.txt>] [<fen-ersatz.txt>]\n" unless $datei;
 my (%fen, %loes, %var, $nr);
@@ -130,6 +133,11 @@ if (defined $brett_nr) {
     my $erg = spiele($fen{$brett_nr}, $loes{$brett_nr});
     die "Aufgabe $brett_nr: $erg\n" unless $erg eq 'ok';
     my @z = zuege($loes{$brett_nr});
+    if ($uci_aus) {
+        die "Aufgabe $brett_nr: Züge ohne UCI-Schreibweise (9+?)\n" if grep { $_ eq '?' } @uci;
+        print "FEN $fen{$brett_nr}\nZUEGE ", join(' ', map { $_->[0] . ($_->[1] ? '...' : '.') . ($_->[2] =~ s/^\d+\.(\.\.)?//r) } @z), "\nUCI @uci\n";
+        exit 0;
+    }
     my $letzter = '–';
     if (my $l = $z[-1]) { (my $s = $l->[2]) =~ s/^\d+\.(\.\.)?//; $letzter = $l->[0] . ($l->[1] ? '...' : '.') . $s }
     print "\nAufgabe $brett_nr nach $letzter, am Zug: ", ($end_w ? 'Weiß' : 'Schwarz'), "\n";
@@ -178,6 +186,7 @@ sub spiele {
     }
     my $w = $seite eq 'w' ? 1 : 0;
     my $ep = '';
+    @uci = ();
     (my $linie = $linie0) =~ s/\([^)]*\)//g;
     return 'keine Züge' unless $linie =~ /[a-h][1-8]|[0O]-[0O]/;    # leere Lösung nie „in Ordnung“
     for my $t (split /\s+/, $linie) {
@@ -187,8 +196,10 @@ sub spiele {
         my $schach = $t =~ /[+#]/;
         my $matt = $t =~ /#/;
         (my $s = $t) =~ s/[!?+#]+$//;
+        my %vor = %b;
         my $fehl = zug(\%b, $w, $s, \$ep);
         return "$t: $fehl" if $fehl;
+        push @uci, uci_zug(\%vor, \%b, $w);
         return "$t: eigener König steht danach im Schach" if im_schach(\%b, $w);
         my $gibt = im_schach(\%b, 1 - $w);
         return "$t: kein Schach" if $schach && !$gibt;
@@ -198,6 +209,23 @@ sub spiele {
     }
     %end_brett = %b; $end_w = $w;
     return 'ok';
+}
+
+# Zug in UCI-Schreibweise (e2e4, e1g1, e7e8q) aus dem Vergleich der Bretter vor und nach dem Zug (seit 2027-01-01,
+# für skripte/stockfish-pruefen.pl): von = eigenes Feld, das leer wurde (bei der Rochade das des Königs), nach = Feld, auf
+# dem jetzt eine eigene Figur steht, die vorher nicht dort stand (bei der Rochade das des Königs).
+sub uci_zug {
+    my ($v, $n, $w) = @_;
+    my (@von, @nach);
+    for my $f (map { my $c = $_; map { "$c$_" } 1 .. 8 } 'a' .. 'h') {
+        push @von, $f if eigen($v->{$f}, $w) && !defined $n->{$f};
+        push @nach, $f if eigen($n->{$f}, $w) && (!defined $v->{$f} || $v->{$f} ne $n->{$f});
+    }
+    if (@von > 1) { @von = grep { uc $v->{$_} eq 'K' } @von; @nach = grep { uc $n->{$_} eq 'K' } @nach }
+    return '?' unless @von == 1 && @nach == 1;    # 9+-Einsetzen u. Ä.: keine UCI-Schreibweise
+    my $z = $von[0] . $nach[0];
+    $z .= lc $n->{$nach[0]} if uc $v->{$von[0]} eq 'P' && uc $n->{$nach[0]} ne 'P';
+    return $z;
 }
 
 sub feld { my ($f, $r) = @_; return undef if $f < 0 || $f > 7 || $r < 1 || $r > 8; return chr(97 + $f) . $r }
