@@ -9,10 +9,15 @@
   {{- /* Diagramme (seit 2027-01-01, Sven: „3 diagramme einbauen … zwischen 4. und Beitrag 1“): [[diagramme]] mit vor, fen im ersten Beitrag */ -}}
   {{- with $erste.Params.diagramme }}
   <div class="ki-diagramme">
+    {{- $name := path.Base $erste.RelPermalink }}
     {{- range . }}
+    {{- /* Download der Stellung als PGN (Sven, 2027-01-01: „unter das Diagramm … noch den download link der stellung“):
+           nur Kopf mit FEN, ohne Züge; als data:-Adresse, damit keine eigene Datei nötig ist */}}
+    {{- $q := `"` }}
+    {{- $pgn := printf "[Event \"%s, Stellung vor %s\"]\n[Site \"wasdenkenkis.de\"]\n[Result \"*\"]\n[SetUp \"1\"]\n[FEN \"%s\"]\n\n*\n" (replace $erste.Title $q "'") .vor .fen }}
     <figure>
       {{ partial "schach-brett.html" (dict "fen" .fen "immer_weiss" true) }}
-      <figcaption>vor {{ .vor }}</figcaption>
+      <figcaption>vor {{ .vor }}<br><a class="ki-diagramm-pgn" href="{{ printf "data:application/x-chess-pgn;base64,%s" (base64Encode $pgn) | safeURL }}" download="{{ $name }}-vor-{{ replaceRE `[^A-Za-z0-9]+` "-" .vor }}.pgn">Stellung als PGN ⬇</a></figcaption>
     </figure>
     {{- end }}
   </div>
