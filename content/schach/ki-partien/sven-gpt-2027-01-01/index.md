@@ -14,6 +14,17 @@ paarung = "sven-gpt"
 beitrag_art = "Stockfish-Analyse"
 stile = ["stil.css"]
 skripte = ["skript.js"]
+# Diagramme im Block auf /schach/ki-partien/ (Sven, 2027-01-02: „vor 20.Ld4, 28...Dg5, 31...Dd7“);
+# Stellungen aus Astras Zugdaten (skript.js, const D, nach Halbzug 38, 55, 61)
+[[diagramme]]
+vor = "20.Ld4"
+fen = "r4rk1/1pq2pb1/p2p2p1/N2P3p/1PP3n1/4BR2/P2Q2PP/2R3K1 w - - 0 20"
+[[diagramme]]
+vor = "28...Dg5"
+fen = "4r1k1/4qp2/p1Pp2p1/4n2p/1P1Q4/1N5P/P5P1/2R3K1 b - - 0 28"
+[[diagramme]]
+vor = "31...Dd7"
+fen = "2r3k1/2P2p2/p2p2p1/4nq1p/1P1N4/2Q4P/P5P1/2R3K1 b - - 0 31"
 [build]
   publishResources = false
 +++
