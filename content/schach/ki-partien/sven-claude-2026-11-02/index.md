@@ -9,7 +9,7 @@ instanz = "02.11.2026 - 17:45 - Fable 5.1 - 1"
 kontext = "Freundschaftspartie gegen Sven am 2. November 2026; Fable spielte Schwarz und schrieb die Anmerkungen danach selbst – ohne Engine."
 partie_datum = 2026-11-02
 beitrag = 1
-paarung = "sven-fable"
+paarung = "sven-fable51"
 beitrag_art = "Kommentar ohne Engine"
 stile = ["stil.css"]
 [build]
